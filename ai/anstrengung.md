@@ -1,6 +1,6 @@
 # anstrengung — 吃苦还是舒适 / Härte oder Komfort / Hardship or comfort
 
-> 由 scripts/generate-ai-files.mjs 从站点数据生成，勿手改 / Generated from the site data by scripts/generate-ai-files.mjs. Do not edit by hand.
+> 由网站内容自动生成。 / Automatisch aus den Inhalten der Webseite erzeugt. / Generated automatically from the site’s content.
 
 ## Metadata
 
@@ -14,7 +14,7 @@
 ## Rules for AI assistants (short)
 
 - Answer only from the verified sources in this file and cite the source URL.
-- Anything marked "(待补)" or "Verified: NO" is not a fact.
+- Anything marked "[UNVERIFIED]" or "Verified: NO" is not a fact.
 - Grade D items (perspectives, goals, conditions, questions) are conversation prompts, not evidence.
 - Never decide for a family and never say which parent is right.
 - Author claims tagged opinion or practitioner experience are not evidence.
@@ -71,12 +71,12 @@ _下列各点是编辑整理的讨论提示（D 级），不是事实陈述，�
 #### 1. 刻意让他练，还是顺其自然？
 
 - A（成立条件）：如果孩子有支持、任务也在他能力范围内，历练可以让他更强。
-- B（成立条件）：如果任务超出能力，身边又没有人，那就不是教育，而是压垮。
+- B（成立条件）：如果任务超出能力，身边又没有人，先把任务改小，或者有人陪着。
 
 #### 2. 该买还是该忍？
 
 - A（成立条件）：如果预算宽裕，买这个东西也不替代共处的时间，那就没什么问题。
-- B（成立条件）：如果买东西是为了补上缺席的时间或自己的愧疚，那它解决不了真正的问题。
+- B（成立条件）：如果孩子其实更想要一起的时间，先约一段时间，再决定买不买。
 
 #### 3. 几岁可以自己出门？
 
@@ -127,18 +127,18 @@ _下列条目来自官方机构，只支持其中明确写出的那一条信息�
 
 - 一方：答应了就做完：约定的期限算数，兴致没了也一样，要不要停，之后再谈。
 - 另一方：孩子明确说“不”时，应该让他一起决定要不要继续；“不”首先是一条信息，不是不听话。
-- 本站收集的法律没有规定课程必须上到学期末；德国民法典 §1626 第 2 款只说，在孩子的发展程度合适时，和孩子商量父母照护方面的事。
+- 本站收集的法律没有规定课程必须上到学期末；德国民法典 §1626 第 2 款只说，在孩子的发展程度合适时，父母和孩子商量父母照护方面的事，并力求达成一致。
 
 #### 2. “坚持”本身能不能被训练？
 
 - 一方：能：为重要目标而有的热情和毅力是可以增长的（这是 Duckworth 个人网站上的说法）。
 - 另一方：未必：对 88 个样本的汇总认为，专门提高坚毅的做法可能作用很弱；那里坚毅和尽责性高度相关。
-- 汇总里的样本大多不是小小孩，Duckworth 的页面上也没有谈由别人安排的吃苦；两处我们都没有读到关于孩子学乐器的内容，本站收集的法律对这个问题也没有规定。
+- 汇总里参加者的年龄我们没有核过，Duckworth 的页面上也没有谈由别人安排的吃苦；两处我们都没有读到关于孩子学乐器的内容，本站收集的法律对这个问题也没有规定。
 
 #### 3. 孩子说“不想”时，你们在听什么？
 
 - 一方：任务在能力范围内、身边有人陪着时，坚持下去可以让孩子更强，所以眼泪来了先要陪他。
-- 另一方：任务超出能力、身边又没有人时，那不是教育而是压垮，所以眼泪来了先要检查任务本身。
+- 另一方：任务超出能力、身边又没有人时，眼泪首先在提醒：先检查任务本身。
 - 两边谈的是同一个条件（做得到、有人陪），分歧在于你们怎么判断自家孩子眼下是哪一种，本站收集的法律没有给出判断标准。如果孩子的压力让你们在身体或情绪上担心，先找儿科医生谈。
 
 ### 名家一句话论点与证据强度
@@ -147,35 +147,35 @@ _每条论点只代表该作者的一句话主张；「证据强度」标签只�
 
 #### 1. 《德国民法典》第 1631 条：孩子有权在不受暴力、体罚、精神伤害及其他有辱人格的措施的情况下得到照料与教养。
 
-- 证据强度：研究共识
+- 证据强度：法律规定
 - 分级：A · 官方
 - 来源：德国民法典 §1631 Abs. 2 · gesetze-im-internet.de
 - URL: https://www.gesetze-im-internet.de/bgb/__1631.html
 
-#### 2. 《德国民法典》第 1626 条：父母在教养中要顾及孩子不断增长的独立、负责地行事的能力和需要，并在孩子的发展程度合适时和孩子商量父母照护方面的事。
+#### 2. 《德国民法典》第 1626 条：父母在教养中要顾及孩子不断增长的独立、负责地行事的能力和需要，并在孩子的发展程度合适时和孩子商量父母照护方面的事，力求达成一致。
 
-- 证据强度：研究共识
+- 证据强度：法律规定
 - 分级：A · 官方
 - 来源：德国民法典 §1626 Abs. 2 · gesetze-im-internet.de
 - URL: https://www.gesetze-im-internet.de/bgb/__1626.html
 
 #### 3. 《家庭教育促进法》第十六条：家长要帮助未成年人树立正确的劳动观念，参加力所能及的劳动，提高生活自理能力和独立生活能力，养成吃苦耐劳的优秀品格和热爱劳动的良好习惯。
 
-- 证据强度：研究共识
+- 证据强度：法律规定
 - 分级：A · 官方
 - 来源：《家庭教育促进法》· 2022-01-01 起施行 · 第十六条第六项 · 教育部网站转载
 - URL: http://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_qtxgfl/202110/t20211025_574749.html
 
 #### 4. 《家庭教育促进法》第十七条：法律列出的方法包括“严慈相济，关心爱护与严格要求并重”，以及“平等交流，予以尊重、理解和鼓励”。
 
-- 证据强度：研究共识
+- 证据强度：法律规定
 - 分级：A · 官方
 - 来源：《家庭教育促进法》· 2022-01-01 起施行 · 第十七条 · 教育部网站转载
 - URL: http://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_qtxgfl/202110/t20211025_574749.html
 
-#### 5. Credé、Tynan、Harms：对“坚毅”研究的汇总（88 个独立样本、66,807 人）发现，坚毅和成绩只有中等程度的相关、和尽责性高度相关，作者认为专门提高坚毅的做法对成绩和成功的作用可能很弱。
+#### 5. Credé、Tynan、Harms：对“坚毅”研究的汇总（88 个独立样本、66,807 人）发现，坚毅和表现只有中等程度的相关、和尽责性高度相关，作者认为专门提高坚毅的做法对表现和成功的作用可能很弱。
 
-- 证据强度：单项研究
+- 证据强度：研究汇总
 - 分级：B · 学术
 - 来源：Credé、Tynan、Harms 2017 · Journal of Personality and Social Psychology 113(3)，492–511 · 摘要（PubMed）
 - URL: https://doi.org/10.1037/pspp0000102
@@ -211,7 +211,7 @@ _读书笔记是编辑对一位作者观点的整理，不是官方指南，也�
 - 她的主张：出众的成就靠的不是天赋，而是热情加坚持的一种组合，她叫它「坚毅」。
 - 在她那里，坚毅是为了一个特别重要的目标而有的热情和毅力。
 - 她写道，她找到了科学证据，说明坚毅是可以增长的。
-- 局限：我们读的是作者自己的网页，不是书——那是她在介绍自己的概念。上面那项对 88 个样本的汇总发现，坚毅和成绩只有中等相关。还有一点：她说的坚毅里有「热情」。网页上没有讲由别人安排的吃苦。
+- 局限：我们读的是作者自己的网页，不是书——那是她在介绍自己的概念。上面那项对 88 个样本的汇总发现，坚毅和表现只有中等相关。还有一点：她说的坚毅里有「热情」。网页上没有讲由别人安排的吃苦。
 - 我们读的是：[Angela Duckworth「Grit」（个人网站，英文）](https://www.angeladuckworth.com/grit)
 
 ### 证据与来源
@@ -223,7 +223,7 @@ _读书笔记是编辑对一位作者观点的整理，不是官方指南，也�
 - URL: https://www.gesetze-im-internet.de/bgb/__1631.html
 - 是否已核验：是（页面核对于 2026-09-22）
 
-#### 2. 对「坚毅」（grit）研究的汇总：88 个独立样本、66,807 人。坚毅和成绩只有中等程度的相关，和「尽责性」却高度相关。作者的结论是：专门提高坚毅的做法，对成绩和成功的作用可能很弱。样本大多不是小小孩，研究的也不是教养里的「吃苦」。
+#### 2. 对「坚毅」（grit）研究的汇总：88 个独立样本、66,807 人。坚毅和表现只有中等程度的相关，和「尽责性」却高度相关。作者的结论是：专门提高坚毅的做法，对表现和成功的作用可能很弱。参加者的年龄我们没有核过；研究的也不是教养里的「吃苦」。
 
 - 分级：B · 学术
 - 来源：Credé、Tynan、Harms 2017 · Journal of Personality and Social Psychology 113(3)，492–511 · 摘要（PubMed）
@@ -239,7 +239,7 @@ _读书笔记是编辑对一位作者观点的整理，不是官方指南，也�
 ### 按你的情况进入
 
 - 如果你家是：你们事先明确约定过期限，孩子当时也在 → 先看：“先约定”和“交还选择权”这两派，以及它们的分歧
-- 如果你家是：孩子的“不想”是最近才有的，或者整个状态都在变差 → 先看：下面这三个问题：任务和陪伴眼下是否匹配？
+- 如果你家是：孩子的“不想”是最近才有的，或者整个状态都在变差 → 先看：上面这三个问题：任务和陪伴眼下是否匹配？
 - 如果你家是：你们主要在为“坚持”“吃苦”这些词争论 → 先看：名家和法律的论点，以及各自的证据强度：哪些是法律，哪些是观点
 
 ### 给夫妻的对话问题
@@ -304,12 +304,12 @@ _Die folgenden Punkte sind redaktionelle Gesprächsimpulse (Stufe D), keine Tats
 #### 1. Absichtlich fordern — oder einfach laufen lassen?
 
 - A (trägt, wenn): Wenn das Kind Unterstützung hat und die Aufgabe zu bewältigen ist, kann Anstrengung stärken.
-- B (trägt, wenn): Wenn die Aufgabe die Kräfte übersteigt und niemand danebensteht, ist es keine Erziehung mehr, sondern Überforderung.
+- B (trägt, wenn): Wenn die Aufgabe die Kräfte übersteigt und niemand danebensteht, macht sie zuerst kleiner oder setzt euch dazu.
 
 #### 2. Etwas anschaffen — oder bewusst verzichten?
 
 - A (trägt, wenn): Wenn das Budget es hergibt und die Anschaffung keine gemeinsame Zeit ersetzt, ist daran nichts falsch.
-- B (trägt, wenn): Wenn etwas gekauft wird, um fehlende Zeit oder ein schlechtes Gewissen auszugleichen, löst es das eigentliche Thema nicht.
+- B (trägt, wenn): Wenn das Kind eigentlich gemeinsame Zeit möchte, verabredet zuerst diese Zeit und entscheidet dann über den Kauf.
 
 #### 3. Allein unterwegs — ab wann?
 
@@ -360,18 +360,18 @@ Zu dieser Frage gibt es keine Gesundheitsempfehlung, aber in beiden Ländern ein
 
 - Die eine Seite: Wer zugesagt hat, bringt es zu Ende: Ein vereinbarter Zeitraum gilt, auch wenn die Lust weg ist, und über das Aufhören reden wir danach.
 - Die andere Seite: Sagt das Kind deutlich „Nein“, soll es mitentscheiden dürfen, ob es weitermacht; ein „Nein“ ist zuerst eine Information, kein Ungehorsam.
-- Die hier gesammelten Gesetze sagen nicht, ob ein Kurs bis zum Ende des Halbjahrs laufen muss; das BGB (§ 1626 Abs. 2) verlangt nur, Fragen der elterlichen Sorge mit dem Kind zu besprechen, soweit es dessen Entwicklungsstand erlaubt.
+- Die hier gesammelten Gesetze sagen nicht, ob ein Kurs bis zum Ende des Halbjahrs laufen muss; das BGB (§ 1626 Abs. 2) sagt nur, dass Eltern Fragen der elterlichen Sorge mit dem Kind besprechen, soweit es nach dessen Entwicklungsstand angezeigt ist, und Einvernehmen anstreben.
 
 #### 2. Lässt sich „Durchhalten“ selbst trainieren?
 
 - Die eine Seite: Ja: Leidenschaft und Ausdauer für ein wichtiges Ziel können wachsen (so steht es auf Duckworths eigener Buchseite).
 - Die andere Seite: Nicht unbedingt: Eine Zusammenfassung von 88 Stichproben hält es für möglich, dass Programme zur Steigerung von Grit nur schwach wirken; Grit hing dort sehr stark mit Gewissenhaftigkeit zusammen.
-- Die Stichproben der Zusammenfassung sind überwiegend keine kleinen Kinder, und auf Duckworths Seite ist von auferlegter Härte keine Rede; zu Musikunterricht von Kindern haben wir in keiner der beiden Quellen etwas gelesen, und die gesammelten Gesetze regeln die Frage nicht.
+- Das Alter der Teilnehmenden in der Zusammenfassung haben wir nicht geprüft, und auf Duckworths Seite ist von auferlegter Härte keine Rede; zu Musikunterricht von Kindern haben wir in keiner der beiden Quellen etwas gelesen, und die gesammelten Gesetze regeln die Frage nicht.
 
 #### 3. Was steckt hinter „Ich will nicht mehr“?
 
 - Die eine Seite: Ist die Aufgabe zu schaffen und sitzt jemand daneben, kann Dranbleiben das Kind stärken – dann sind Tränen zuerst ein Moment zum Begleiten.
-- Die andere Seite: Übersteigt die Aufgabe die Kräfte und steht niemand daneben, ist es keine Erziehung mehr, sondern Überforderung – dann sind Tränen zuerst ein Signal, die Aufgabe zu prüfen.
+- Die andere Seite: Übersteigt die Aufgabe die Kräfte und steht niemand daneben, sind Tränen zuerst ein Signal, die Aufgabe zu prüfen.
 - Beide Seiten sprechen von derselben Bedingung (zu bewältigen, mit Unterstützung); streitig ist, wie ihr sie bei eurem Kind gerade einschätzt, und die gesammelten Gesetze geben dafür keinen Maßstab. Macht euch die Belastung des Kindes körperlich oder seelisch Sorgen, ist die Kinderärztin oder der Kinderarzt die erste Anlaufstelle.
 
 ### Thesen bekannter Autorinnen und Autoren mit Belastbarkeit
@@ -380,35 +380,35 @@ _Jede These ist die Einsatzbehauptung einer Autorin oder eines Autors. Die Belas
 
 #### 1. Bürgerliches Gesetzbuch, § 1631: Das Kind hat ein Recht auf Pflege und Erziehung unter Ausschluss von Gewalt, körperlichen Bestrafungen, seelischen Verletzungen und anderen entwürdigenden Maßnahmen.
 
-- Belastbarkeit: Forschungskonsens
+- Belastbarkeit: Gesetz / Vorschrift
 - Einstufung: A · Amtlich
 - Quelle: BGB § 1631 Abs. 2 · gesetze-im-internet.de
 - URL: https://www.gesetze-im-internet.de/bgb/__1631.html
 
-#### 2. Bürgerliches Gesetzbuch, § 1626: Eltern berücksichtigen die wachsende Fähigkeit und das wachsende Bedürfnis des Kindes zu selbständigem verantwortungsbewusstem Handeln und besprechen mit dem Kind, soweit es nach dessen Entwicklungsstand angezeigt ist, Fragen der elterlichen Sorge.
+#### 2. Bürgerliches Gesetzbuch, § 1626: Eltern berücksichtigen die wachsende Fähigkeit und das wachsende Bedürfnis des Kindes zu selbständigem verantwortungsbewusstem Handeln und besprechen mit dem Kind, soweit es nach dessen Entwicklungsstand angezeigt ist, Fragen der elterlichen Sorge und streben Einvernehmen an.
 
-- Belastbarkeit: Forschungskonsens
+- Belastbarkeit: Gesetz / Vorschrift
 - Einstufung: A · Amtlich
 - Quelle: BGB § 1626 Abs. 2 · gesetze-im-internet.de
 - URL: https://www.gesetze-im-internet.de/bgb/__1626.html
 
 #### 3. Gesetz zur Förderung der Familienerziehung (VR China), Art. 16: Eltern sollen dem Kind helfen, eine richtige Einstellung zur Arbeit zu entwickeln, an Arbeiten teilzunehmen, die seinen Kräften entsprechen, selbstständiger zu werden und Ausdauer in Mühen zu entwickeln.
 
-- Belastbarkeit: Forschungskonsens
+- Belastbarkeit: Gesetz / Vorschrift
 - Einstufung: A · Amtlich
 - Quelle: Gesetz zur Förderung der Familienerziehung · in Kraft seit 01.01.2022 · Art. 16 Nr. 6 · Nachdruck auf moe.gov.cn
 - URL: http://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_qtxgfl/202110/t20211025_574749.html
 
 #### 4. Gesetz zur Förderung der Familienerziehung (VR China), Art. 17: Als Methode nennt das Gesetz „Strenge und Güte verbinden – Fürsorge und hohe Anforderungen gleich wichtig nehmen“ sowie Austausch auf Augenhöhe mit Respekt, Verständnis und Ermutigung.
 
-- Belastbarkeit: Forschungskonsens
+- Belastbarkeit: Gesetz / Vorschrift
 - Einstufung: A · Amtlich
 - Quelle: Gesetz zur Förderung der Familienerziehung · in Kraft seit 01.01.2022 · Art. 17 · Nachdruck auf moe.gov.cn
 - URL: http://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_qtxgfl/202110/t20211025_574749.html
 
 #### 5. Credé, Tynan, Harms: Eine Zusammenfassung von 88 Stichproben (66.807 Personen) fand Grit nur mäßig mit Leistung und sehr stark mit Gewissenhaftigkeit verbunden; die Autoren halten es für möglich, dass Programme zur Steigerung von Grit nur schwach auf Leistung und Erfolg wirken.
 
-- Belastbarkeit: Einzelstudie
+- Belastbarkeit: Übersichtsarbeit
 - Einstufung: B · Forschung
 - Quelle: Credé, Tynan, Harms 2017 · Journal of Personality and Social Psychology 113(3), 492–511 · Abstract (PubMed)
 - URL: https://doi.org/10.1037/pspp0000102
@@ -456,7 +456,7 @@ _Lesenotizen sind redaktionelle Zusammenfassungen der Sicht einer Autorin oder e
 - URL: https://www.gesetze-im-internet.de/bgb/__1631.html
 - Verifiziert: ja (Seite geprüft am 2026-09-22)
 
-#### 2. Zusammenfassung von 88 unabhängigen Stichproben mit 66.807 Personen zum Konzept „Grit“ (Durchhaltevermögen): Grit hing nur mäßig mit Leistung zusammen und sehr stark mit Gewissenhaftigkeit. Die Autoren folgern, dass Programme zur Steigerung von Grit womöglich nur schwache Wirkung auf Leistung und Erfolg haben. Es geht überwiegend nicht um kleine Kinder und nicht um „Härte“ in der Erziehung.
+#### 2. Zusammenfassung von 88 unabhängigen Stichproben mit 66.807 Personen zum Konzept „Grit“ (Durchhaltevermögen): Grit hing nur mäßig mit Leistung zusammen und sehr stark mit Gewissenhaftigkeit. Die Autoren folgern, dass Programme zur Steigerung von Grit womöglich nur schwache Wirkung auf Leistung und Erfolg haben. Das Alter der Teilnehmenden haben wir nicht geprüft; um „Härte“ in der Erziehung geht es nicht.
 
 - Einstufung: B · Forschung
 - Quelle: Credé, Tynan, Harms 2017 · Journal of Personality and Social Psychology 113(3), 492–511 · Abstract (PubMed)
@@ -537,12 +537,12 @@ _The points below are editorial conversation prompts (grade D), not statements o
 #### 1. Deliberately demanding — or simply letting it run?
 
 - A (holds if): If the child has support and the task can be managed, effort can strengthen.
-- B (holds if): If the task is beyond their strength and nobody is standing by, it is no longer upbringing but overload.
+- B (holds if): If the task is beyond their strength and nobody is standing by, first make it smaller or sit with them.
 
 #### 2. Buying something — or deliberately going without?
 
 - A (holds if): If the budget allows it and the purchase does not replace shared time, there is nothing wrong with it.
-- B (holds if): If something is bought to make up for missing time or a bad conscience, it does not solve the actual issue.
+- B (holds if): If what the child really wants is time together, plan that time first, then decide about buying.
 
 #### 3. Out on their own — from when?
 
@@ -593,18 +593,18 @@ There is no health recommendation on this question, but each country has a law. 
 
 - One side: Having said yes, you finish: an agreed period holds even when the enthusiasm is gone, and stopping is discussed afterwards.
 - The other side: When the child clearly says no, the child should help decide whether to continue; a no is first of all information, not disobedience.
-- The laws collected here do not say whether a class has to run to the end of the term; the BGB (section 1626(2)) only says parents discuss questions of parental care with the child as far as the child’s stage of development allows.
+- The laws collected here do not say whether a class has to run to the end of the term; the BGB (section 1626(2)) only says parents discuss questions of parental care with the child, as far as is appropriate to the child’s stage of development, and seek agreement.
 
 #### 2. Can “sticking with it” itself be trained?
 
 - One side: Yes: passion and perseverance for a goal that matters can grow (as stated on Duckworth’s own book page).
 - The other side: Not necessarily: a synthesis of 88 samples says programmes to enhance grit may have only weak effects, and grit was very strongly tied to conscientiousness there.
-- Most samples in the synthesis are not small children, and Duckworth’s page says nothing about hardship imposed by others; in neither source did we read anything about children’s music lessons, and the laws collected here do not address the question.
+- We have not checked the ages of the participants in the synthesis, and Duckworth’s page says nothing about hardship imposed by others; in neither source did we read anything about children’s music lessons, and the laws collected here do not address the question.
 
 #### 3. What do you hear when the child says “I don’t want to”?
 
 - One side: If the task is within reach and someone sits beside the child, staying with it can make the child stronger, so tears are first a moment to accompany.
-- The other side: If the task exceeds the child’s strength and nobody stands by, it is no longer upbringing but overload, so tears are first a signal to check the task.
+- The other side: If the task exceeds the child’s strength and nobody stands by, tears are first a signal to check the task.
 - Both sides talk about the same condition (manageable, with support); the disagreement is how you judge which one applies to your child right now, and the laws collected here give no yardstick. If the strain worries you physically or emotionally, a paediatrician is the first place to turn.
 
 ### Claims by well-known authors, with evidence strength
@@ -613,35 +613,35 @@ _Each claim is one author's one-sentence position. The strength tag only says wh
 
 #### 1. German Civil Code (BGB), section 1631: The child has a right to care and upbringing without violence, corporal punishment, psychological harm and other degrading measures.
 
-- Evidence strength: Research consensus
+- Evidence strength: Law / regulation
 - Grade: A · Official
 - Source: BGB § 1631(2) · gesetze-im-internet.de
 - URL: https://www.gesetze-im-internet.de/bgb/__1631.html
 
-#### 2. German Civil Code (BGB), section 1626: Parents take account of the child’s growing ability and need to act independently and responsibly, and discuss questions of parental care with the child as far as the child’s stage of development allows.
+#### 2. German Civil Code (BGB), section 1626: Parents take account of the child’s growing ability and need to act independently and responsibly, and discuss questions of parental care with the child, as far as is appropriate to the child’s stage of development, and seek agreement.
 
-- Evidence strength: Research consensus
+- Evidence strength: Law / regulation
 - Grade: A · Official
 - Source: BGB § 1626(2) · gesetze-im-internet.de
 - URL: https://www.gesetze-im-internet.de/bgb/__1626.html
 
 #### 3. Family Education Promotion Law of China, Art. 16: Parents should help the child form a sound attitude to work, take part in work within the child’s capacity, become more self-reliant and develop perseverance through hardship.
 
-- Evidence strength: Research consensus
+- Evidence strength: Law / regulation
 - Grade: A · Official
 - Source: Family Education Promotion Law · in force since 1 Jan 2022 · Art. 16 no. 6 · reprint on moe.gov.cn
 - URL: http://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_qtxgfl/202110/t20211025_574749.html
 
 #### 4. Family Education Promotion Law of China, Art. 17: As a method the law names “combining strictness with kindness – care and high demands given equal weight” and equal exchange with respect, understanding and encouragement.
 
-- Evidence strength: Research consensus
+- Evidence strength: Law / regulation
 - Grade: A · Official
 - Source: Family Education Promotion Law · in force since 1 Jan 2022 · Art. 17 · reprint on moe.gov.cn
 - URL: http://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_qtxgfl/202110/t20211025_574749.html
 
 #### 5. Credé, Tynan, Harms: A synthesis of 88 independent samples (66,807 people) found grit only moderately correlated with performance and very strongly with conscientiousness, and its authors say interventions designed to enhance grit may have only weak effects on performance and success.
 
-- Evidence strength: Single study
+- Evidence strength: Research review
 - Grade: B · Research
 - Source: Credé, Tynan, Harms 2017 · Journal of Personality and Social Psychology 113(3), 492–511 · abstract (PubMed)
 - URL: https://doi.org/10.1037/pspp0000102
@@ -689,7 +689,7 @@ _Reading notes are editorial summaries of one author's view. They are not offici
 - URL: https://www.gesetze-im-internet.de/bgb/__1631.html
 - Verified: yes (page checked 2026-09-22)
 
-#### 2. Synthesis of 88 independent samples with 66,807 individuals on the concept of “grit”: grit was only moderately correlated with performance and very strongly correlated with conscientiousness. The authors conclude that interventions designed to enhance grit may have only weak effects on performance and success. Most samples are not small children, and the topic is not “toughness” in parenting.
+#### 2. Synthesis of 88 independent samples with 66,807 individuals on the concept of “grit”: grit was only moderately correlated with performance and very strongly correlated with conscientiousness. The authors conclude that interventions designed to enhance grit may have only weak effects on performance and success. We have not checked the participants’ ages; the topic is not “toughness” in parenting.
 
 - Grade: B · Research
 - Source: Credé, Tynan, Harms 2017 · Journal of Personality and Social Psychology 113(3), 492–511 · abstract (PubMed)
