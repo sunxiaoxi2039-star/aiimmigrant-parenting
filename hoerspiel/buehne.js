@@ -4,7 +4,7 @@ const $=id=>document.getElementById(id);
 const a=$('sound'), {chapters,lines,names}=story;
 const time=n=>[Math.floor(n/60),Math.floor(n%60)].map(v=>String(v).padStart(2,'0')).join(':');
 const num=n=>String(n).padStart(2,'0');
-let ready=false,loading=false,want=false,reader=false,at=0,scene=0,visible=-1,until=0,slide=false,waiting=false,choice=null,utter=null,busy=false,spoken=-1,wake=null;
+let ready=true,want=false,reader=false,at=0,scene=0,visible=-1,until=0,slide=false,waiting=false,choice=null,utter=null,busy=false,spoken=-1,wake=null;
 let synth;try{synth=window.speechSynthesis}catch{}
 function localVoice(){
  try{return synth?.getVoices().filter(v=>v.localService&&/^de(-|_|$)/i.test(v.lang)).sort((l,r)=>Number(r.default)-Number(l.default))[0]||null}catch{return null}
@@ -12,7 +12,7 @@ function localVoice(){
 function check(){
  const has=!!localVoice(); $('device').hidden=!has;$('device').style.display=has?'':'none';
  $('family').classList.toggle('primary',!has);
- $('hint').textContent=has?'„Gerät liest vor“ nutzt die deutsche Vorlesefunktion dieses Geräts. Beim Selbstvorlesen hört ihr Musik und Geräusche zum Text.':'Hier ist keine lokale deutsche Vorlesestimme verfügbar. Ihr könnt die Rollen selbst lesen. Die Musik und Geräusche laufen zum Text mit.';
+ $('hint').textContent=has?'„Gerät liest vor“ nutzt die deutsche Vorlesefunktion dieses Geräts. Beim Selbstvorlesen hört ihr Musik und Geräusche zum Text.':'Keine deutsche Stimme verfügbar? Öffnet die Seite in Safari oder Chrome mit einer installierten deutschen Stimme. „Selbst vorlesen“ spielt nur die Musik und Geräusche.';
 }
 check(); synth?.addEventListener?.('voiceschanged',check);setTimeout(check,900);
 function el(tag,txt){const x=document.createElement(tag);x.textContent=txt;return x}
@@ -37,7 +37,7 @@ $('read').onclick=()=>book(false);$('openbook').onclick=()=>book(true);$('close'
 function paint(t){
  if(!slide)$('pos').value=t;
  $('at').textContent=time(t);$('pos').setAttribute('aria-valuetext',time(t)+' von 30 Minuten');
- const j=Math.max(0,lines.findLastIndex(l=>l[0]<=t+.012));
+ let j=0;while(j+1<lines.length&&lines[j+1][0]<=t+.0001)j++;
  if(visible!==j){visible=j;const [,k,words,n]=lines[j];scene=n-1;
   $('now').textContent=chapters[scene][1];$('kicker').textContent='Szene '+num(n)+' von 10';
   $('speaker').textContent=names[k];$('words').textContent=words;
@@ -51,42 +51,33 @@ function state(){
  $('play').setAttribute('aria-label',want?'Pause':'Abspielen');
  $('mode').textContent=reader?'Gerät liest vor':'Selbst vorlesen';
 }
-async function load(){
- if(ready||loading)return;
- loading=true;
- try{
-  let next=0,done=0;const data=new Array(18);
-  async function fetchPart(){
-   while(next<data.length){
-    const i=next++;
-    let lastError;
-    for(let n=0;n<2;n++){
-     try{
-      const res=await fetch('ton/f01-'+num(i)+'.bin',{credentials:'omit'});
-      if(!res.ok)throw Error('HTTP '+res.status);
-      const buf=await res.arrayBuffer();if(buf.byteLength!==(i===17?999942:1000056))throw Error('Länge');
-      data[i]=buf;lastError=null;break
-     }catch(e){lastError=e;if(!n)await new Promise(r=>setTimeout(r,450))}
-    }
-    if(lastError)throw lastError;
-    $('notice').textContent='Die Bühne wird vorbereitet … '+Math.round(100*(++done)/18)+' %';
-   }
-  }
-  const doneJobs=await Promise.allSettled(Array.from({length:5},fetchPart));if(doneJobs.some(j=>j.status==='rejected'))throw Error('Teildatei');
-  a.src=URL.createObjectURL(new Blob(data,{type:'audio/mpeg'}));
-  await new Promise((ok,no)=>{a.onloadedmetadata=ok;a.onerror=no;a.preload='auto';a.load()});
-  a.onloadedmetadata=null;a.onerror=null;
-  if(!Number.isFinite(a.duration)||Math.abs(a.duration-1800)>.2)throw Error('Laufzeit');
-  ready=true;$('notice').textContent='';
- }catch{ $('notice').textContent='Die Tonspur konnte nicht vollständig geladen werden. Bitte noch einmal starten. Den Lesetext könnt ihr auch ohne Ton öffnen.' }
- finally{loading=false;$('family').disabled=$('device').disabled=false}
+const parts=a.getAttribute('data-parts')==='1';
+let part=0,base=0,offset=null,playId=0;
+function locate(t){
+ let j=0;while(j+1<chapters.length&&chapters[j+1][0]<=t+.0001)j++;
+ return parts?j:0;
 }
+function position(t){
+ const j=locate(t), change=part!==j||a.error;
+ part=j;base=chapters[j][0];offset=Math.max(0,t-base);
+ const url=parts?'audio/bremen-'+num(part+1)+'.mp3':'bremen.m4a';
+ if(change){++playId;a.src=url;}
+ $('direct').href=url;
+ if(a.readyState>=1){try{a.currentTime=offset;offset=null}catch{}}
+ else if(offset<.001)offset=null;
+}
+a.addEventListener('loadedmetadata',()=>{
+ if(offset!==null){try{a.currentTime=offset;offset=null}catch{}}
+});
+a.addEventListener('error',()=>{if(want){stop('Musik konnte nicht geladen werden. Noch einmal auf Wiedergabe tippen oder die Tonspur direkt öffnen.');$('direct').hidden=false}});
+a.addEventListener('waiting',()=>{if(want&&!waiting)$('msg').textContent='Musik lädt …'});
+a.addEventListener('playing',()=>{if($('msg').textContent==='Musik lädt …')$('msg').textContent=''});
 function cancelRead(){
  if(utter){utter.onend=utter.onerror=null;utter=null;try{synth.cancel()}catch{}}
  waiting=busy=false;spoken=-1;
 }
 function stop(message=''){
- want=false;a.pause();cancelRead();state();$('msg').textContent=message;
+ want=false;playId++;a.pause();cancelRead();state();$('msg').textContent=message;
  if(wake){wake.release().catch(()=>{});wake=null}
 }
 async function keepAwake(){
@@ -97,7 +88,7 @@ function failure(){stop('Die Vorlesefunktion ist nicht verfügbar. Über „Modu
 function nextRead(i){
  if(!reader||busy||spoken===i||!want||!choice)return;
  spoken=i;const [t,k,text]=lines[i];if(k==='@')return;
- if(!synth||!choice.localService){failure();return}
+ if(!synth||!choice.localService||typeof SpeechSynthesisUtterance==='undefined'){failure();return}
  const u=new SpeechSynthesisUtterance(text);u.lang=choice.lang;u.voice=choice;
  u.pitch=({N:1,E:.87,H:1.04,K:.98,G:1.14})[k];
  const slot=(lines[i+1]?.[0]??1800)-t;
@@ -112,35 +103,45 @@ function nextRead(i){
  setTimeout(()=>{if(u===utter&&want)failure()},Math.max(8000,slot*1700+3500))
 }
 function frame(){
- if(!want||slide||waiting)return;
- const t=Math.min(1800,a.currentTime);
+ if(!want||slide||waiting||offset!==null||a.readyState<1||a.seeking)return;
+ const t=Math.min((parts && part<9)?chapters[part+1][0]-.002:1800,base+a.currentTime);
  if(until>0&&t>=until){until=0;$('timer').value='0';stop('Schlummerzeit. Ihr könnt hier weiterhören.');paint(t);return}
  if(busy&&spoken>=0&&t+.012>=(lines[spoken+1]?.[0]??1800)){waiting=true;a.pause();return}
  at=t;nextRead(paint(t));
 }
 setInterval(frame,80);a.addEventListener('timeupdate',frame);
-a.addEventListener('ended',()=>{at=1800;stop('Ende der Geschichte. Gute Nacht!');paint(at)});
-a.addEventListener('pause',()=>{if(want&&!waiting&&!a.ended&&a.paused&&!slide)stop('Wiedergabe pausiert.')});
+a.addEventListener('ended',()=>{
+ if(parts&&part<9){
+  const next=chapters[part+1][0];
+  const halt=until>0&&next+.1>=until;
+  const run=want;want=false;cancelRead();at=next;position(at);paint(at);
+  if(halt){until=0;$('timer').value='0';stop('Schlummerzeit. Ihr könnt hier weiterhören.');return}
+  if(run)start();else state();return
+ }
+ at=1800;stop('Ende der Geschichte. Gute Nacht!');paint(at)});
+a.addEventListener('pause',()=>{if(want&&!waiting&&!a.ended&&a.paused&&!slide&&a.readyState>0)stop('Wiedergabe pausiert.')});
 function seek(to){
  const run=want;cancelRead();at=Math.min(1799.8,Math.max(0,to));const i=paint(at);
  if(reader&&lines[i][1]!=='@')at=lines[i][0];
- if(ready)a.currentTime=at;paint(at);$('msg').textContent='';
+ if(ready)position(at);paint(at);$('msg').textContent='';
  if($('timer').value!=='0')setTimer(); if(run)start();
 }
 function start(){
  if(!ready)return;
- if(a.ended||at>=1799.9)seek(0);
- if(reader&&!busy&&visible>=0&&lines[visible][1]!=='@'&&Math.abs(at-lines[visible][0])>.4){at=lines[visible][0];a.currentTime=at}
- want=true;$('msg').textContent='';state();keepAwake();
+ if(at>=1799.9){at=0;position(0);paint(0)}
+ if(reader&&!busy&&visible>=0&&lines[visible][1]!=='@'&&Math.abs(at-lines[visible][0])>.4){at=lines[visible][0];position(at)}
+ if(a.error)position(at);want=true;$('direct').hidden=true;$('msg').textContent='';state();keepAwake();const thisPlay=++playId;
  const attempt=a.play();if(reader)nextRead(paint(at));
- attempt.catch(()=>{if(want&&!waiting)stop('Die Bühne ist bereit. Zum Starten auf Wiedergabe tippen.')});
+ if(attempt)attempt.catch(()=>{if(thisPlay===playId&&want&&!waiting){stop('Zum Fortsetzen erneut auf Wiedergabe tippen.');$('direct').hidden=false}});
 }
-async function enter(useDevice){
- if(loading)return;
+function enter(useDevice){
+ if('mediaSession' in navigator){try{navigator.mediaSession.metadata=new MediaMetadata({title:'Die Bremer Stadtmusikanten · Vorlesen',artist:'Grimms Märchenbühne',artwork:[{src:new URL('cover.webp',location.href).href,type:'image/webp'}]});for(const [k,f] of Object.entries({pause:()=>stop(),play:start,previoustrack:()=>$('back').click(),nexttrack:()=>$('forward').click()}))navigator.mediaSession.setActionHandler(k,f)}catch{}}
+
+
  choice=useDevice?localVoice():null;
  if(useDevice&&!choice){check();$('notice').textContent='Keine lokale deutsche Vorlesestimme verfügbar.';return}
  reader=useDevice;$('family').disabled=$('device').disabled=true;
- if(!ready)await load();else $('family').disabled=$('device').disabled=false;
+ $('family').disabled=$('device').disabled=false;
  if(!ready)return;
  $('notice').textContent='';$('buehne').hidden=false;document.body.classList.add('live');
  seek(at);state();$('buehne').scrollIntoView();start()
