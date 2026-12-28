@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fcf6e8"><meta name="description" content="Die Bremer Stadtmusikanten zum Vorlesen und Mitspielen. Zehn Szenen mit Musik und Geräuschen für die ganze Familie.">
+<title>Die Bremer Stadtmusikanten · Grimms Märchenbühne</title>
+<link rel="canonical" href="https://parenting.aiimmigrant.de/hoerspiel/"><link rel="icon" href="/favicon.svg">
+<meta property="og:image" content="https://parenting.aiimmigrant.de/hoerspiel/cover.webp">
+<link rel="stylesheet" href="buehne.css">
+<script src="folge.js" defer></script><script src="buehne.js" defer></script>
+</head>
+<body>
+<header><nav><a href="/" class="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m11 5-7 7 7 7m-6-7h16"/></svg>Parenting</a>
+<b>Grimms Märchenbühne</b><a href="#szenen" class="toList"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.3M3 12h.3M3 18h.3"/></svg><span>Szenen</span></a></nav></header>
+<main>
+<section class="top">
+<div class="art"><img src="cover.webp" width="1360" height="766" fetchpriority="high" alt="Esel, Hund, Katze und Hahn entdecken im Mondschein ein hell erleuchtetes Waldhaus."></div>
+<div class="intro">
+<p class="label"><i>01</i> Familienfassung <span>·</span> 30 Min. <span>·</span> ab 4</p>
+<h1>Die Bremer<br>Stadtmusikanten</h1>
+<p class="lead">Drei Hufschläge und dann … nichts? Begleite vier Freunde auf der Suche nach dem vierten Schlag und einem Platz für die Nacht.</p>
+<div class="start"><button class="primary" id="device"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16v-4a9 9 0 0 1 18 0v4M3 14h5v7H5a2 2 0 0 1-2-2zm18 0h-5v7h3a2 2 0 0 0 2-2z"/></svg>Gerät liest vor</button><button id="family"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C8 3 5 4 2 4v15c4-1 7-1 10 1 3-2 6-2 10-1V4c-4-1-7-1-10 2v14"/></svg>Selbst vorlesen</button></div>
+<p class="small" id="hint">Mit deutscher Vorlesefunktion deines Geräts oder mit eurer eigenen Stimme. Musik und Geräusche begleiten beide Fassungen.</p>
+<p role="status" id="notice"></p>
+</div></section>
+<noscript>Für die Musik und die synchronen Texte bitte JavaScript aktivieren.</noscript>
+<section class="player" id="buehne" aria-label="Wiedergabe" hidden>
+<div class="bar"><span id="mode"></span><button id="switch">Modus wechseln</button></div>
+<div class="scene"><img src="cover.webp" width="96" height="60" alt=""><div><p id="kicker"></p><h2 id="now"></h2></div></div>
+<div id="line" tabindex="0"><b id="speaker"></b><p id="words"></p></div>
+<div id="next"></div>
+<div class="scrub"><input id="pos" type="range" min="0" max="1800" value="0" step="0.1" aria-label="Position in der Geschichte"><div><time id="at">00:00</time><time>30:00</time></div></div>
+<div class="buttons">
+<button id="back" aria-label="Vorige Szene"><svg viewBox="0 0 24 24"><path d="M5 5v14m14-14-10 7 10 7Z"/></svg></button>
+<button id="minus" aria-label="10 Sekunden zurück"><svg viewBox="0 0 32 32"><path d="M5 12a12 12 0 1 1 0 9M4 5v8h8"/></svg><small>10</small></button>
+<button id="play" aria-label="Abspielen"><svg class="go" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8z"/></svg><svg class="halt" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+<button id="plus" aria-label="10 Sekunden weiter"><svg viewBox="0 0 32 32"><path d="M27 12a12 12 0 1 0 0 9M28 5v8h-8"/></svg><small>10</small></button>
+<button id="forward" aria-label="Nächste Szene"><svg viewBox="0 0 24 24"><path d="M19 5v14M5 5l10 7-10 7Z"/></svg></button>
+</div>
+<div class="footbar"><button id="restart">Von vorn</button><label><svg viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></svg><select id="timer" aria-label="Schlummerzeit"><option value="0">Kein Timer</option><option value="-1">Bis Szenenende</option><option value="5">5 Min.</option><option value="10">10 Min.</option><option value="15">15 Min.</option></select></label><button id="openbook">Lesetext</button></div>
+<p role="status" id="msg"></p>
+</section>
+<section class="contents" id="szenen">
+<div class="section-title"><h2>Die zehn Szenen</h2><button class="textbutton" id="read">Ganzes Stück lesen <span aria-hidden="true">↗</span></button></div>
+<div id="list"></div></section>
+<aside>
+<div><p class="label">Zum Mitspielen</p><h2>Wer kennt die vierte Note?</h2>
+<p>Eine Hand aufs Knie legen und auf die drei Hufschläge hören. Beim nächsten Mal gehört der vierte Schlag euch. Gegen Ende lässt der Hund extra eine Lücke dafür.</p></div>
+<div><p class="label">Nach dem Hören</p><h2>Für wen ist die fünfte Schüssel?</h2>
+<p>Vier Freunde sitzen am Tisch. Der Hund deckt für fünf. Wen würdet ihr gerne mit an den Tisch holen?</p></div>
+</aside>
+<details><summary>Über diese Fassung</summary><p>Frei nach „Die Bremer Stadtmusikanten“ der Brüder Grimm. Für Kinder ab etwa vier Jahren in Begleitung. Der Hahn erzählt kurz, dass er im Kochtopf landen sollte. Die Räuber erschrecken und laufen davon. Niemand wird verletzt.</p>
+<p>Neue Dialoge und eine eigene Klanggeschichte mit KI-gestützter Musik, Geräuschen und Illustration. Ihr könnt die Rollen in der Familie verteilen. Mit „Gerät liest vor“ nutzt ihr die lokal verfügbare deutsche Vorlesestimme. Es gibt keine eingesprochene Tonspur. Lasst die Seite beim Vorlesen im Vordergrund. Je nach Gerät kann die Spielzeit leicht abweichen.</p>
+<p>Die Tonspur lädt erst beim Start (ca. 18 MB). Keine Anmeldung und keine Aufnahme. Der Lesestand bleibt nur in dieser geöffneten Seite erhalten.</p></details>
+</main>
+<footer><span>Parenting · Grimms Märchenbühne</span><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a></footer>
+<dialog id="book"><div class="booktop"><b>Die Bremer Stadtmusikanten</b><button id="close" aria-label="Lesetext schließen">✕</button></div><article id="script"></article></dialog>
+<audio id="sound" preload="none" playsinline></audio>
+</body></html>
