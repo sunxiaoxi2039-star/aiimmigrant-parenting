@@ -535,4 +535,28 @@
     <priority>0.6</priority>
   </url>
   <url><loc>https://parenting.aiimmigrant.de/hoerspiel/</loc><lastmod>2026-12-28</lastmod></url>
+  <url>
+    <loc>https://parenting.aiimmigrant.de/events/wuerth/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://parenting.aiimmigrant.de/events/wuerth/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://parenting.aiimmigrant.de/zh/events/wuerth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://parenting.aiimmigrant.de/en/events/wuerth/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://parenting.aiimmigrant.de/events/wuerth/" />
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://parenting.aiimmigrant.de/en/events/wuerth/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://parenting.aiimmigrant.de/events/wuerth/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://parenting.aiimmigrant.de/zh/events/wuerth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://parenting.aiimmigrant.de/en/events/wuerth/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://parenting.aiimmigrant.de/events/wuerth/" />
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://parenting.aiimmigrant.de/zh/events/wuerth/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://parenting.aiimmigrant.de/events/wuerth/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://parenting.aiimmigrant.de/zh/events/wuerth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://parenting.aiimmigrant.de/en/events/wuerth/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://parenting.aiimmigrant.de/events/wuerth/" />
+    <lastmod>2026-12-29</lastmod>
+  </url>
 </urlset>
