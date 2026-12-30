@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parenting//Chunjie 2027//DE
+BEGIN:VEVENT
+UID:chunjie-2027-baden-baden@parenting.aiimmigrant.de
+DTSTAMP:20261230T090000Z
+DTSTART:20270116T090000Z
+DTEND:20270116T120000Z
+SUMMARY:Baden-Baden · Jiaozi selber machen / 从揉面到包饺子
+DESCRIPTION:Jiaozi zum Neujahr. Kurs 33 € plus 20 € in bar für Zutate
+ n. Anmelden und vorab nach der Teilnahme von Kindern fragen.\n春节饺
+ 子课。学费 33 €，另带 20 € 现金付食材费。需报名，
+ 请先确认儿童能否参加。\nhttps://www.vhs-baden-baden.de/kurssuc
+ he/kurs/Chinesisches-Neujahr-erleben-Jiaozi-selbst-gemacht-neu/262G054
+LOCATION:VHS Kochstudio\, Raum 6\, Breisgaustr. 19a\, Baden-Baden
+URL:https://parenting.aiimmigrant.de/events/chunjie/#baden-baden
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

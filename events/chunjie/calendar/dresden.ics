@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parenting//Chunjie 2027//DE
+BEGIN:VEVENT
+UID:chunjie-2027-dresden@parenting.aiimmigrant.de
+DTSTAMP:20261230T090000Z
+DTSTART:20270123T130000Z
+DTEND:20270123T153000Z
+SUMMARY:Dresden · Kung-Fu\, Oper und Musik / 全家看功夫与戏曲
+DESCRIPTION:Nihao Dresden lädt Familien zu Kampfkunst\, Oper\, Tanz und M
+ usik ein. Einlass 13:15 Uhr. Preise auf der Ticketseite.\nNihao Dresden 
+ 明确邀请家庭参加。13:15 开门，节目有功夫、戏曲、歌
+ 舞、合唱和器乐。需票，票价请在购票页查询。\nhttps://
+ eventfrog.de/de/p/musicals-shows/show/chinesisches-fruehlingsfest-die-bue
+ hnenshow-2027-dresden-7526747149075230584.html
+LOCATION:Filmtheater Schauburg\, Königsbrücker Straße 55\, 01099 Dresde
+ n
+URL:https://parenting.aiimmigrant.de/events/chunjie/#dresden
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parenting//Chunjie 2027//DE
+BEGIN:VEVENT
+UID:chunjie-2027-berlin@parenting.aiimmigrant.de
+DTSTAMP:20261230T090000Z
+DTSTART:20270211T190000Z
+DTEND:20270211T210000Z
+SUMMARY:Berlin · Das große Neujahrskonzert / 柏林音乐厅民乐之夜
+DESCRIPTION:Erhu\, Pipa\, Suona und Dizi. Einlass 19 Uhr\, Ende ca. 22 Uhr
+ . 24–85 €. Bitte Mindestalter prüfen.\n中央音乐学院民族乐
+ 团演出，能听见二胡、琵琶、唢呐和笛子。19:00 开门，
+ 约 22:00 结束。场馆标价 24–85 欧。晚场，宜留意孩子作
+ 息及场馆年龄规定。\nhttps://www.konzerthaus.de/de/programm/das-g
+ roe-chinesische-neujahrskonzert/13540
+LOCATION:Konzerthaus Berlin\, Großer Saal\, Gendarmenmarkt\, 10117 Berlin
+URL:https://parenting.aiimmigrant.de/events/chunjie/#berlin
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

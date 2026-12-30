@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parenting//Chunjie 2027//DE
+BEGIN:VEVENT
+UID:chunjie-2027-kiel@parenting.aiimmigrant.de
+DTSTAMP:20261230T090000Z
+DTSTART:20270123T101500Z
+DTEND:20270123T150000Z
+SUMMARY:Kiel · Kalligrafie auf rotem Papier / 红纸上的新春祝福
+DESCRIPTION:Laut Eulenkurse 36 € plus 5 € Material. Die Neujahrswünsc
+ he nimmt man mit. Termin und Mindestalter bei der Förde-vhs bestätigen.
+ \n课程平台 Eulenkurse 刊登的 Förde-vhs 书法课，在红纸上
+ 写春节祝福带回家。学费 36 欧元，另付材料费 5 欧元。
+ 请先向开课方确认名额和儿童参加条件。\nhttps://eulenkurs
+ e.de/courses/2e8a1010-757c-4227-9f4c-f7af5a8ffb68/
+LOCATION:vhs-Kunstschule\, Neues Rathaus\, Raum 037\, Andreas-Gayk-Str. 31
+ \, Kiel
+URL:https://parenting.aiimmigrant.de/events/chunjie/#kiel
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR

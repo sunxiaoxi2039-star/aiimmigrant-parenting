@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parenting//Chunjie 2027//DE
+BEGIN:VEVENT
+UID:chunjie-2027-duisburg-diy@parenting.aiimmigrant.de
+DTSTAMP:20261230T090000Z
+DTSTART:20270113T150000Z
+DTEND:20270113T170000Z
+SUMMARY:Duisburg · Glückszeichen schreiben / 写一个新春吉祥字
+DESCRIPTION:Mit dem Kalligrafiestift auf rotes Papier schreiben. Für Juge
+ ndliche und Erwachsene. Kostenlos mit Anmeldung.\n用书法笔在红纸
+ 上写吉祥字。面向青少年和成人，免费，需提前报名。\
+ nhttps://konfuzius-institut-ruhr.de/veranstaltung/diy-lounge/
+LOCATION:Bezirksbibliothek Buchholz\, Sittardsberger Allee 14\, 47249 Duis
+ burg
+URL:https://parenting.aiimmigrant.de/events/chunjie/#duisburg-diy
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

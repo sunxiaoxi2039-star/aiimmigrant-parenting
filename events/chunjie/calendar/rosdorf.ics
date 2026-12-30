@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parenting//Chunjie 2027//DE
+BEGIN:VEVENT
+UID:chunjie-2027-rosdorf@parenting.aiimmigrant.de
+DTSTAMP:20261230T090000Z
+DTSTART:20270212T160000Z
+DTEND:20270212T200000Z
+SUMMARY:Rosdorf · Jiaozi mit zwei Füllungen / 从和面学起的饺子
+ 课
+DESCRIPTION:Die VHS zeigt Teig und Füllungen mit und ohne Fleisch. 59 €
+  inkl. Zutaten. Anmelden und Teilnahme von Kindern erfragen.\n哥廷根 V
+ HS 春节饺子课，学习和面、肉馅与素馅做法和包法。59 
+ 欧元含食材，需报名。未标注儿童能否参加，带孩子前
+ 请先问课程方。\nhttps://vhs-goettingen.de/programm/kochen-ernaehun
+ g/kurs/Glueck-Genuss-Tradition-Chinesische-Kueche-zum-Fruehlingsfest/27F0
+ 7134
+LOCATION:Familienzentrum Rosdorf\, Anne-Frank-Weg 2\, 37124 Rosdorf
+URL:https://parenting.aiimmigrant.de/events/chunjie/#rosdorf
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

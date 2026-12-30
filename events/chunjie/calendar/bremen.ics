@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parenting//Chunjie 2027//DE
+BEGIN:VEVENT
+UID:chunjie-2027-bremen@parenting.aiimmigrant.de
+DTSTAMP:20261230T090000Z
+DTSTART:20270213T090000Z
+DTEND:20270213T160000Z
+SUMMARY:Bremen · Wollschafe und Jiaozi / 羊毛小羊和饺子课
+DESCRIPTION:Schafe aus Wolle\, Scherenschnitt und ein Wurfspiel. Für Jiao
+ zi und Kalligrafie am Infotisch anmelden. Plätze begrenzt. 15 €\, 6–
+ 17 Jahre 7\,50 €.\n可以投壶、剪纸、用羊毛做小羊。饺子
+ 和书法课需在咨询台报名，名额有限。普通票 15 欧元，
+ 6 至 17 岁 7.50 欧元。\nhttps://www.uebersee-museum.de/veranstaltung
+ /chinesisches-neujahrfest/
+LOCATION:Übersee-Museum Bremen\, Bahnhofsplatz 13\, 28195 Bremen
+URL:https://parenting.aiimmigrant.de/events/chunjie/#bremen
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

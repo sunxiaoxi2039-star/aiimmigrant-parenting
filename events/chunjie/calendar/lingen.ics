@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parenting//Chunjie 2027//DE
+BEGIN:VEVENT
+UID:chunjie-2027-lingen@parenting.aiimmigrant.de
+DTSTAMP:20261230T090000Z
+DTSTART:20270207T150000Z
+DTEND:20270207T170000Z
+SUMMARY:Lingen (Ems) · Sechs Kinder in der Kung-Fu-Schule / 六个孩子
+ 的功夫奇遇
+DESCRIPTION:Sechs Kinder erkunden nachts eine Schule. Drei Generationen ze
+ igen Löwentanz\, Tai-Chi und Kung-Fu. Ab 18 €.\n当地 YSD 功夫学
+ 校在官网列为 2027 春节家庭演出。六个孩子夜探武馆的
+ 故事串起舞狮、太极和功夫，三代人同台。售票页显示 
+ 18 欧元起。\nhttps://emsland.de/de/veranstaltungen/termine/101306228.
+ php
+LOCATION:Theater an der Wilhelmshöhe\, Willy-Brandt-Ring 44\, 49808 Linge
+ n (Ems)
+URL:https://parenting.aiimmigrant.de/events/chunjie/#lingen
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

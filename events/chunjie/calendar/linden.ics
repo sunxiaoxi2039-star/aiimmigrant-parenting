@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parenting//Chunjie 2027//DE
+BEGIN:VEVENT
+UID:chunjie-2027-linden@parenting.aiimmigrant.de
+DTSTAMP:20261230T090000Z
+DTSTART:20270210T130000Z
+DTEND:20270210T150000Z
+SUMMARY:Stuttgart · Glücksbringer im Linden-Museum / 给自己做个羊
+ 年幸运符
+DESCRIPTION:Ferienprogramm für 8- bis 12-Jährige. Neujahrsbräuche in Os
+ tasien entdecken und einen Glücksbringer basteln. 4 € inkl. Ausstellun
+ g\, ohne Anmeldung.\n8–12 岁儿童假期活动。认识东亚新年习
+ 俗，亲手做个幸运符带回家。4 € 含展览，无需报名。\
+ nhttps://lindenmuseum.de/neujahr-ferienprogramm/
+LOCATION:Linden-Museum\, Hegelplatz 1\, 70174 Stuttgart
+URL:https://parenting.aiimmigrant.de/events/chunjie/#linden
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

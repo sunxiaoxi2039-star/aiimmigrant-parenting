@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parenting//Chunjie 2027//DE
+BEGIN:VEVENT
+UID:chunjie-2027-leipzig-7@parenting.aiimmigrant.de
+DTSTAMP:20261230T090000Z
+DTSTART:20270207T180000Z
+DTEND:20270207T220000Z
+SUMMARY:Leipzig · Festessen in 18 Gängen / 十八道菜的新春宴
+DESCRIPTION:Einlass 18:30 Uhr\, Essen 19:30 Uhr. 124 € pro Person\, bis 
+ 8 frei\, 9–14 halber Preis. Anzahlung nötig. Im Vorspann steht noch ei
+ n altes Jahr\, im Termin 2027.\n同一春节宴第二场，18:30 入场
+ ，19:30 开餐。124 欧/人，8 岁及以下免费，9–14 岁半价
+ ，预订需付订金。官网首段残留旧年份，正式时间栏与
+ 活动正文均明确 2027 年。\nhttps://www.drunkenmaster.de/events/ch
+ inabrenner-fruhlingsfest-2027-2027-02-07-19-00
+LOCATION:Backstein West\, Gießerstraße 18\, 04229 Leipzig
+URL:https://parenting.aiimmigrant.de/events/chunjie/#leipzig-7
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parenting//Chunjie 2027//DE
+BEGIN:VEVENT
+UID:chunjie-2027-duesseldorf-fu@parenting.aiimmigrant.de
+DTSTAMP:20261230T090000Z
+DTSTART:20270123T130000Z
+DTEND:20270123T160000Z
+SUMMARY:Düsseldorf · Frühlingsverse mit dem Pinsel / 看书法家写春
+ 联
+DESCRIPTION:Zusehen ohne Chinesischkenntnisse. Eintritt frei mit E-Mail-An
+ meldung. Zum Mitnehmen kostet 福 5 € für Mitglieder\, sonst 10 €\, 
+ ein Verspaar 15 € bzw. 25 €.\n现场看周阳写春联和福字，无
+ 需中文基础。免费入场，须提前邮件报名。带走手写作
+ 品另收费，福字会员 5 €、非会员 10 €，春联会员 15 
+ €、非会员 25 €。\nhttps://www.gdcf-duesseldorf.de/events/chinesi
+ sche-kalligrafie-2027-01
+LOCATION:Haus der Kulturen\, Seminarraum 02\, Yorckstraße 19–23\, 40476
+  Düsseldorf
+URL:https://parenting.aiimmigrant.de/events/chunjie/#duesseldorf-fu
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

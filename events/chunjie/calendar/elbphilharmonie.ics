@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parenting//Chunjie 2027//DE
+BEGIN:VEVENT
+UID:chunjie-2027-elbphilharmonie@parenting.aiimmigrant.de
+DTSTAMP:20261230T090000Z
+DTSTART:20270214T190000Z
+DTEND:20270214T213000Z
+SUMMARY:Hamburg · Neujahr in der Elbphilharmonie / 易北爱乐厅新春
+ 音乐会
+DESCRIPTION:Hong Kong Chinese Orchestra mit Guan\, Erhu und Pipa. Ab 36 
+ €. Ende gegen 22:30 Uhr\, eher für ältere Kinder.\n香港中乐团的
+ 春节音乐会，有管子独奏、二胡和琵琶。票价 36 欧元起
+ ，预计 22:30 结束，更适合能坐完整场的大孩子。\nhttps:/
+ /www.elbphilharmonie.de/de/programm/das-groe-chinesische-neujahrskonzert-
+ 2027/29088
+LOCATION:Elbphilharmonie\, Großer Saal\, Hamburg
+URL:https://parenting.aiimmigrant.de/events/chunjie/#elbphilharmonie
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

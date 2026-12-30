@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parenting//Chunjie 2027//DE
+BEGIN:VEVENT
+UID:chunjie-2027-duisburg@parenting.aiimmigrant.de
+DTSTAMP:20261230T090000Z
+DTSTART:20270123T130000Z
+DTEND:20270123T160000Z
+SUMMARY:Duisburg · Löwentanz und süße Reisbällchen / 舞狮、功夫
+ 和汤圆
+DESCRIPTION:Löwentanz\, Kampfkunst\, Tee und Tangyuan\, solange der Vorra
+ t reicht. Frei und ohne Anmeldung. Seiteneingang am Parkdeck nutzen.\n舞
+ 狮、武术、动手体验、茶和限量汤圆。免费免报名，周
+ 末走停车平台侧门。时间见市活动页。\nhttps://konfuzius-in
+ stitut-ruhr.de/veranstaltung/duisburg-feiert-das-chinesische-fruehlingsfe
+ st-2027-1/
+LOCATION:Konfuzius-Institut Metropole Ruhr\, Bismarckstr. 120\, 47057 Duis
+ burg-Neudorf
+URL:https://parenting.aiimmigrant.de/events/chunjie/#duisburg
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

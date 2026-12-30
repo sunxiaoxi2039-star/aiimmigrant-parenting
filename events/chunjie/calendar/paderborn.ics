@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parenting//Chunjie 2027//DE
+BEGIN:VEVENT
+UID:chunjie-2027-paderborn@parenting.aiimmigrant.de
+DTSTAMP:20261230T090000Z
+DTSTART:20270121T163000Z
+DTEND:20270121T193000Z
+SUMMARY:Paderborn · Gemeinsam das Festessen kochen / 一起准备年夜
+ 饭
+DESCRIPTION:Jiaozi\, Huhn und mehr. 40 € pro Person\, auch für Kinder. 
+ 20 Plätze\, E-Mail-Anmeldung und Vorkasse. Ende ca. 20:30 Uhr.\n一起
+ 准备年夜饭，菜单有饺子、八宝鸡、酸菜鱼和酱烧茄子
+ 。大小同价 40 €，限 20 人，需邮件报名和预付，约 20:3
+ 0 结束。\nhttps://konfuzius-paderborn.de/2026/11/10/21-januar-2027-chi
+ nesischer-kochkurs-chinesisches-neujahr/
+LOCATION:IN VIA Akademie\, Giersmauer 35\, 33098 Paderborn
+URL:https://parenting.aiimmigrant.de/events/chunjie/#paderborn
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
