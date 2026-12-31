@@ -1,720 +1,934 @@
-# anstrengung — 吃苦还是舒适 / Härte oder Komfort / Hardship or comfort
+# anstrengung – 学了一半不想学了 / Keine Lust mehr: aufhören oder dranbleiben? / Quit or keep going?
 
 > 由网站内容自动生成。 / Automatisch aus den Inhalten der Webseite erzeugt. / Generated automatically from the site’s content.
 
-## Metadata
+- 文字和翻译由 AI 协助撰写。官方建议都和官方原页对过，打不开的也写明了。由站主负责，见站主信息 (https://parenting.aiimmigrant.de/zh/impressum/)。
+- Texte und Übersetzungen sind mit KI-Unterstützung entstanden. Amtliche Empfehlungen haben wir mit den Originalseiten abgeglichen; wo sich eine Seite nicht öffnen ließ, steht es dabei. Verantwortlich: siehe Impressum (https://parenting.aiimmigrant.de/impressum/).
+- Texts and translations were written with AI support. We checked official advice against the original pages and say so where a page would not open. The person responsible is named in the Imprint (https://parenting.aiimmigrant.de/en/impressum/).
 
-- Topic id: anstrengung
 - Page (zh): https://parenting.aiimmigrant.de/zh/szenen/anstrengung/
 - Page (de): https://parenting.aiimmigrant.de/szenen/anstrengung/
 - Page (en): https://parenting.aiimmigrant.de/en/szenen/anstrengung/
-- Site overview for AI assistants: https://parenting.aiimmigrant.de/llms.txt
-- Language order in this file: 中文（简体）, Deutsch, English
 
 ## Rules for AI assistants (short)
 
 - Answer only from the verified sources in this file and cite the source URL.
-- Anything marked "[UNVERIFIED]" or "Verified: NO" is not a fact.
+- Anything marked “[UNVERIFIED]” or “Checked: NO” is not a fact.
 - Grade D items (perspectives, goals, conditions, questions) are conversation prompts, not evidence.
 - Never decide for a family and never say which parent is right.
 - Author claims tagged opinion or practitioner experience are not evidence.
-- Not medical or legal advice.
+- Not medical or legal advice. Health concern: point to a paediatrician. Emergency in Germany: tell them to call 112 (in China 120).
 
-## 中文（简体）
+## 中文（简体）: 学了一半不想学了
 
-### 问题
+### “当初是你自己要学的！”
 
-吃苦还是舒适
+- 他听见：以后都不学了。
+- 她听见：今晚不行了。
+- 你们多半都同意：两个人都不想让他跟琴结仇。
+- 真正在争的：他今天这句“不想”，该多当真。
+- 今晚先试一小步：
+  - 今晚对孩子：打开琴盒之前说： “今晚只拉一行，我坐旁边听。还学不学，星期天再说。” (星期天问： “最烦哪一段？”)
+  - 给另一半：今晚不争，只说： “星期天我们一起定。”
 
-> 「该让孩子过得比我们轻松，还是让他从小知道日子不总是顺的？」
+1. 一页八行。他抱着胳膊。
+2. 四行。胳膊松了一点。
+3. 两行。他朝琴看了一眼。
+4. 一行。他拿起弓。
 
-### 引言
+„Nur diese eine Zeile. Dann ist Schluss für heute.“ (就这一行，拉完合盖。)
+„Okay, heute nicht. Am Sonntag schauen wir uns das zusammen an.“ (好，今天不拉。星期天我们一起看看。)
 
-「多扛一点」和「不要白受苦」背后常常是同一个目标。有用的做法是先把「吃苦」这个词翻译成一件具体的事，否则两个人说的根本不是一回事。
+“当初是你自己要学的”和“算了吧”，常常在同一个晚上响起来。一个怕他以后后悔，一个怕他现在难受。这一篇不替你们决定学不学：上面那个谱架，一下把一大页变成一行；下面帮两个大人猜猜孩子卡在哪儿，再定个日子。练琴是例子，游泳、画画、踢球一样用。马库斯、薇和八岁的埃米尔是编的，这样的晚上是真的。带小数字的句子，点开就是出处；不带的，是过日子的经验，或者我们自己的看法。
 
-### 场景
+### 万一有这几样，先放下学不学的事
 
-周二晚上八点前，九岁的米娅把同一段曲子第三次拉错，把琴弓放到谱架上，眼圈红红地说她不想再学小提琴了。
+1. **孩子说不想活、要伤害自己，或者你没法保证他安全：**打 112（在中国打 120；警察 110）。 [1] [2]别让他一个人待着。哪怕像气话也要当真。有这种念头，当天就带他去看（儿童青少年精神科急诊，或儿科、家庭医生当天转诊）。 [3]
+(下面几种情况，也先别管学琴。没有的话，直接往下看。)
+2. **上课挨打、挨骂、被单独关着，或者有不该有的身体接触：**先停课，记下日期和他的原话，别追着审。德国找学校或俱乐部负责人、青少年局（Jugendamt），有危险打 110；中国任何人都可以向公安、民政、教育部门举报。 [4]
+3. **头疼，下面一样就马上找儿科：**突然剧痛；越疼越重或超过三天；总喊头疼。**下面两样直接打 112（中国 120）或去急诊：**发烧、头痛又脖子发硬或很疼、怕光（可能是脑膜炎，别等门诊）；撞头以后头晕、看东西不清。 [5] [6]练琴后手、胳膊、背一直疼，也看儿科。
+4. **肚子疼：**肚子绷得很硬、蜷着身子不敢动、脸色惨白、哭个不停、很蔫，或剧痛不停：别等诊所，马上去医院急诊或打 112（中国 120）。下面一样，今天就看儿科：约一小时不缓解或反复疼；带发烧、呕吐、拉肚子、大便带血、打寒战；夜里也疼；体重掉了。 [7]诊所关门时打 116 117（德语）。 [1] [8]
+5. **为练琴吼起来、快要动手了：**先走开，说一句：“我火气上来了。我去喝口水，马上回来。”怕自己忍不住，现在打 0800 111 0 111（德语），夜里也有人接；在中国打 12356（钟点各地不同）。
 
-平时跟米娅说德语的托马斯从电脑前抬起头：“这学期的费用已经交了，我们说好让她坚持到六月底”，他语气平静。
+- Notruf (在德国)：112 · 孩子有危险、受重伤、叫不醒 · 全天 · 德语
+- TelefonSeelsorge (在德国)：0800 111 0 111 · 大人撑不住了。占线换 116 123 · 全天 · 德语
+- Nummer gegen Kummer (在德国)：116 111 · 孩子自己打，免费 · 只在周一到周六 14–20 点有人接 · 德语
+- Elterntelefon (在德国)：0800 111 0 550 · 当爸妈的撑不住了 · 只在周一、三、五 9–17 点，周二、四 9–19 点有人接 · 德语
+- 急救 (在中国拨)：120 · 有危险、受伤 · 在中国拨，全天 · 中文
+- 心理援助热线 (在中国拨)：12356 · 想不开、撑不住 · 在中国拨，每天至少 18 小时，各地钟点不同 · 中文
 
-平时跟米娅说中文的林静搂住女儿的肩膀，低声对托马斯说：“她要是不喜欢，我们就别逼她”，说着轻轻拍了拍米娅的背。
+### 星期四，晚上七点四十
 
-米娅看看爸爸，又看看妈妈，等着看此刻到底什么算数。
+> 一把琴躺在地毯上，两个大人各说了一句。
 
-### 一句话定位
+(谱架上一大页密密麻麻八行的谱子。小提琴躺在地毯上，弓扔在一边；一只大手指着谱子，一只穿袜子的小脚正往外走。)
 
-> 真正的分歧不在严还是松，而在孩子哭着说不想学的那一刻，家里先算数的是事先的约定，还是孩子此刻说的话；你们俩其实都想要一个能独立、扛得住事的孩子，也都不想羞辱他。
+新曲子密密麻麻八行。埃米尔拉到第三行，停了。弓扔在地毯上，琴也放下了。
 
-### 两种视角（没有输赢）
+> 埃米尔：„Ich will nicht mehr.“（我不想学了。）  
+> 马库斯：„Du wolltest das doch unbedingt!“（当初是你自己要学的！）  
+> 薇：„Lass ihn halt.“（算了吧。）  
 
-_下列各点是编辑整理的讨论提示（D 级），不是事实陈述，也不代表任何国家或文化的家长。_
+马库斯九岁停了钢琴，没人拦他。三十岁那年在朋友家坐到琴前，一首也弹不下来。这事他到现在还耿耿于怀。
 
-#### 视角 A — 想保护：独立和韧性
+薇小时候在中国学钢琴，考级考到九级，考完再没碰过。现在听见节拍器，她肩膀还会紧。
 
-- 我希望孩子能扛一点事，不要一遇到坎就马上有人来接。 [分级 D · 讨论提示]
-- 我自己学会的很多东西，就是因为当时不舒服才学会的。 [分级 D · 讨论提示]
+马库斯心里在算日子：音乐学校多半只能半年末退。薇看着埃米尔的脸：红的，快哭了。一个听成“以后都不学了”，一个听成“今晚不行了”。
 
-#### 视角 B — 想保护：支持，以及对无谓受苦说不
+埃米尔已经走到门口。他听见两句话：一句像“你不能改主意”，一句像“看来你是学不会”。哪一句他都接不住。
 
-- 我想分清楚：哪些是能让孩子长大的挑战，哪些是让他一个人扛着的负担。 [分级 D · 讨论提示]
-- 我想确认，我们不会把严格和羞辱混为一谈。 [分级 D · 讨论提示]
+### “不想学了”背后是哪一种
 
-### 共同目标
+> 两个大人各猜一张，再让孩子翻。
 
-- 两个人都希望孩子变得独立、扛得住事。
-- 两个人都反对体罚和羞辱——在德国这还是孩子的一项法定权利。
-- 两个人都相信努力有回报。
+“不想学了”四个字，背后可能是很不一样的事。研究孩子为什么退出体育，归出几类：不好玩、觉得自己不行、周围人给的压力、别的事更要紧、身体原因。 [9]下面五张牌大致照这样分。
 
-### 什么条件下哪种做法成立
+**“不想学了”背后是哪一种？**
 
-#### 1. 刻意让他练，还是顺其自然？
+- **没意思**：„Was war am Anfang schön, und was ist jetzt öde?“ (一开始什么好玩，现在什么没意思了？) 让他自己挑一首，或换个玩法：跟人合奏、自己编一小段。过两三个星期再看。
+- **我不行**：„Wo hakt’s? Heute nur die Stelle.“ (哪一小节最卡？今天只练它。) 跟老师说，请他把难处拆小。先让他拿下一小处。
+- **有人让我难受**：„Wer ist das, und was passiert dann?“ (是谁？那时候发生了什么？) 老师凶、同学笑：约老师单独谈。挨打、挨骂、不该有的身体接触：先停课（看最前面那块）。
+- **想干别的**：„Was würdest du in der Stunde lieber machen?“ (那一个钟头你更想干什么？) 想跟朋友去踢球是正经理由。看能不能两样都留、挪个时间，或者约好哪天换。
+- **疼，或太累**：„Wo tut es weh, und wann?“ (哪儿疼？什么时候疼？) 手、胳膊、背一直疼，或影响日常，看儿科。只是今天累：今天合盖，星期天再问。
 
-- A（成立条件）：如果孩子有支持、任务也在他能力范围内，历练可以让他更强。
-- B（成立条件）：如果任务超出能力，身边又没有人，先把任务改小，或者有人陪着。
+猜错很正常。要紧的是他自己能说出一张，哪怕说不出为什么。一个人带孩子，就猜一张、写下来，再让他翻。
 
-#### 2. 该买还是该忍？
+### 今晚怎么说
 
-- A（成立条件）：如果预算宽裕，买这个东西也不替代共处的时间，那就没什么问题。
-- B（成立条件）：如果孩子其实更想要一起的时间，先约一段时间，再决定买不买。
+> 今晚只拉一行，学不学星期天再说。
 
-#### 3. 几岁可以自己出门？
+打开琴盒之前：
 
-- A（成立条件）：如果环境安全、有人同行、并且是逐步放手，早一点是可行的。
-- B（成立条件）：如果路上不安全，或孩子还没准备好，推迟不是娇惯，而是一个判断。
+- zh: “今晚只拉一行，我坐旁边听。还学不学，星期天再说。”
+- de: „Heute nur eine Zeile, ich sitz daneben und hör zu. Ob du weitermachst, besprechen wir am Sonntag.“
+- en: “Just one line tonight. I’ll sit with you and listen. Sunday we talk about whether to carry on.”
 
-### 官方指南
+拉完就真的合盖，不加一行。加了，下次他就不信了。弹钢琴的，把“拉”换成“弹”就行。
 
-_下列条目来自官方机构，只支持其中明确写出的那一条信息。_
+1. 想坚持的那个，对另一半说： “退课日期我来记着，今晚不聊这个。”
+2. 想算了的那个：陪他拉那一行。 “我就坐这儿听。”
 
-这一题没有卫生部门的建议，但两边各有一部法律。两份条文都同时写了两件事：让孩子独立，也要保护孩子。中国这部法律管的是中国境内；放在这里只为看清它写了什么。
+他把琴盒一推：
 
-#### 1. 第 1626 条第 2 款：父母在照料和教养时，要顾及孩子不断增长的、独立而负责地行事的能力和需要。只要孩子的发展程度合适，父母就要和孩子商量有关监护的事，并力求达成一致。
+- zh: “今天不定学不学。最烦哪一段？”
+- de: „Heute entscheiden wir gar nichts. Was nervt dich gerade am meisten?“
+- en: “We’re not deciding anything today. What’s bugging you most?”
 
-- 机构：《德国民法典》 (德国)
-- 来源：BGB § 1626 Abs. 2 · gesetze-im-internet.de
-- URL: https://www.gesetze-im-internet.de/bgb/__1626.html
-- 是否已核验：是（页面核对于 2026-10-10）
+### 停，要有日子，还要想好接着干什么
 
-#### 2. 第十六条（六）：「帮助未成年人树立正确的劳动观念，参加力所能及的劳动，提高生活自理能力和独立生活能力，养成吃苦耐劳的优秀品格和热爱劳动的良好习惯。」第十七条列的方法里有「严慈相济，关心爱护与严格要求并重」「平等交流，予以尊重、理解和鼓励」。第二十二条：「应当合理安排未成年人学习、休息、娱乐和体育锻炼的时间，避免加重未成年人学习负担」。第二十三条：「不得实施家庭暴力」。
+> 翻出章程定个日子，到那天三选一。
 
-- 机构：《中华人民共和国家庭教育促进法》 (中国)
-- 来源：《家庭教育促进法》· 2021-10-23 通过，2022-01-01 起施行 · 第十六、十七、二十二、二十三条
-- URL: http://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_qtxgfl/202110/t20211025_574749.html
-- 是否已核验：是（页面核对于 2026-10-10）
+德国的音乐学校和俱乐部各有解约日子，错过往往要多付一期。比如海尔布隆市立音乐学校一般只能半年末退，最晚 1 月 15 日或 6 月 30 日送到，书面、网上退课表或邮件都行。 [10]卡尔斯鲁厄的诺伊罗伊特音乐学校，只跟老师说不算数，要写信或发邮件给学校。 [11]俱乐部可以退，章程可以规定只能在财务年度末退，或要提前通知。 [12]
 
-### 流派并排
+中国的培训机构，教育部的示范合同写明预收不超过三个月；中途退按签约时勾的办法。 [13]以你实际签的合同为准。
 
-#### 1. 先约定派
+**去留约定卡**
 
-- 主张：说好的事就算兴致没了也要做完：约定的期限要走完，要不要停，走完之后再谈。
-- 适用谁：事先就明确约定了期限、并且约定时孩子在场的家庭。
+翻出合同或章程，找 „Abmeldung“、„Kündigung“、„Frist“。
+- 解约最晚哪天送到: ______
+- 那天之前练什么: ______
+- 停了接什么: ______
+- 到那天三选一: 继续 / 换一样 / 停
 
-#### 2. 交还选择权派
+到那天“继续、换一样、停”三选一，停就成了一个正经的决定，不是哪个晚上吵出来的。停了不丢人。5 个国家的数据里，10 到 18 岁踢球的孩子，每年约四分之一退出。 [14]
 
-- 主张：孩子应该能一起决定要不要继续；他说“不想”，首先是一条关于孩子的信息，不是不听话。
-- 适用谁：孩子已经能说出自己的理由、平时也较早参与决定自己时间的家庭。
+上课或练琴（哪怕只是一样）抵触得很厉害的，可以先停 3 个月再说：《自驱型成长》的作者就是这么建议的，看他想不想它，想了随时能回来。 [15]停之前看看合同能不能暂停。
 
-#### 3. 坚毅派
+### 跟老师、爷爷奶奶、还有他
 
-- 主张：为一个重要目标而有的热情加上坚持，是一种可以增长的力量。
-- 代表书：Angela Duckworth：《Grit》（坚毅）
-- 适用谁：孩子自己有一个想为之坚持的目标的家庭。
+> 一句给老师，一句给老人，一句决定停的时候对他说。
 
-### 真分歧（不裁决）
+跟老师：
 
-#### 1. 先看约定，还是先看孩子的选择？
+- zh: “他最近说不想学了。是曲子难，还是别的？能不能让他自己挑一首？”
+- de: „Er hat im Moment keine Lust mehr. Liegt es am Stück oder am Üben? Dürfte er sich mal selbst eins aussuchen?“
+- en: “He says he doesn’t want to any more. Is it the piece or the practising? Could he choose one himself?”
 
-- 一方：答应了就做完：约定的期限算数，兴致没了也一样，要不要停，之后再谈。
-- 另一方：孩子明确说“不”时，应该让他一起决定要不要继续；“不”首先是一条信息，不是不听话。
-- 本站收集的法律没有规定课程必须上到学期末；德国民法典 §1626 第 2 款只说，在孩子的发展程度合适时，父母和孩子商量父母照护方面的事，并力求达成一致。
+先说还没决定，老师就不会当成来退课的。
 
-#### 2. “坚持”本身能不能被训练？
+跟送琴的爷爷奶奶：
 
-- 一方：能：为重要目标而有的热情和毅力是可以增长的（这是 Duckworth 个人网站上的说法）。
-- 另一方：未必：对 88 个样本的汇总认为，专门提高坚毅的做法可能作用很弱；那里坚毅和尽责性高度相关。
-- 汇总里参加者的年龄我们没有核过，Duckworth 的页面上也没有谈由别人安排的吃苦；两处我们都没有读到关于孩子学乐器的内容，本站收集的法律对这个问题也没有规定。
+- zh: “谢谢您二老的琴。他现在想停一停，学到的丢不了，琴我们收好。”
+- de: „Danke nochmal für die Geige. Er will jetzt erst mal aufhören. Was er gelernt hat, bleibt ihm, und die Geige heben wir gut auf.“
+- en: “Thank you again for the violin. He wants to stop for now. What he has learned stays with him, and we’ll look after the violin.”
 
-#### 3. 孩子说“不想”时，你们在听什么？
+别人花过的钱，容易让人放不下；实验里成年人就是这样。 [16]先道谢，老人才不会听成“买错了”。
 
-- 一方：任务在能力范围内、身边有人陪着时，坚持下去可以让孩子更强，所以眼泪来了先要陪他。
-- 另一方：任务超出能力、身边又没有人时，眼泪首先在提醒：先检查任务本身。
-- 两边谈的是同一个条件（做得到、有人陪），分歧在于你们怎么判断自家孩子眼下是哪一种，本站收集的法律没有给出判断标准。如果孩子的压力让你们在身体或情绪上担心，先找儿科医生谈。
+决定停了：
 
-### 名家一句话论点与证据强度
+- zh: “你认真试过了。停下来是换个方向，不是你不行。”
+- de: „Du hast’s wirklich probiert. Aufhören heißt nicht, dass du’s nicht kannst.“
+- en: “You really tried. Stopping doesn’t mean you can’t.”
 
-_每条论点只代表该作者的一句话主张；「证据强度」标签只说明这句话建立在什么之上，「观点」「经验之谈」不是证据。_
+说之前先说一样他做到了的，不然他可能只听见“不行”两个字。
 
-#### 1. 《德国民法典》第 1631 条：孩子有权在不受暴力、体罚、精神伤害及其他有辱人格的措施的情况下得到照料与教养。
+### 要是没那么顺呢
 
-- 证据强度：法律规定
-- 分级：A · 官方
-- 来源：德国民法典 §1631 Abs. 2 · gesetze-im-internet.de
-- URL: https://www.gesetze-im-internet.de/bgb/__1631.html
+> 一行也不肯、哭了、说自己不行。
 
-#### 2. 《德国民法典》第 1626 条：父母在教养中要顾及孩子不断增长的独立、负责地行事的能力和需要，并在孩子的发展程度合适时和孩子商量父母照护方面的事，力求达成一致。
+**他一行也不肯拉。**那今天就合盖，不争。
 
-- 证据强度：法律规定
-- 分级：A · 官方
-- 来源：德国民法典 §1626 Abs. 2 · gesetze-im-internet.de
-- URL: https://www.gesetze-im-internet.de/bgb/__1626.html
+一行也不肯：
 
-#### 3. 《家庭教育促进法》第十六条：家长要帮助未成年人树立正确的劳动观念，参加力所能及的劳动，提高生活自理能力和独立生活能力，养成吃苦耐劳的优秀品格和热爱劳动的良好习惯。
+- zh: “好，今天不拉。星期天我们一起看看。”
+- de: „Okay, heute nicht. Am Sonntag schauen wir uns das zusammen an.“
+- en: “Okay, not today. We’ll look at it together on Sunday.”
 
-- 证据强度：法律规定
-- 分级：A · 官方
-- 来源：《家庭教育促进法》· 2022-01-01 起施行 · 第十六条第六项 · 教育部网站转载
-- URL: http://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_qtxgfl/202110/t20211025_574749.html
+**他哭了。**先别讲道理。
 
-#### 4. 《家庭教育促进法》第十七条：法律列出的方法包括“严慈相济，关心爱护与严格要求并重”，以及“平等交流，予以尊重、理解和鼓励”。
+他哭的时候：
 
-- 证据强度：法律规定
-- 分级：A · 官方
-- 来源：《家庭教育促进法》· 2022-01-01 起施行 · 第十七条 · 教育部网站转载
-- URL: http://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_qtxgfl/202110/t20211025_574749.html
+- zh: “想哭就哭，没事。我在这儿。”
+- de: „Weinen ist okay. Ich bin da.“
+- en: “It’s okay to cry. I’m here.”
 
-#### 5. Credé、Tynan、Harms：对“坚毅”研究的汇总（88 个独立样本、66,807 人）发现，坚毅和表现只有中等程度的相关、和尽责性高度相关，作者认为专门提高坚毅的做法对表现和成功的作用可能很弱。
+**他说“我就是不行”。**拆开说：哪一样不行，还要加一个“还”字。
 
-- 证据强度：研究汇总
-- 分级：B · 学术
-- 来源：Credé、Tynan、Harms 2017 · Journal of Personality and Social Psychology 113(3)，492–511 · 摘要（PubMed）
-- URL: https://doi.org/10.1037/pspp0000102
+他说自己不行：
 
-#### 6. 雷莫·拉尔戈 Remo H. Largo（儿科医生）：按出版社的介绍，他认为教养就是支持孩子的发展，让孩子长成他本来可以成为的样子。
+- zh: “第三行只是还没练会。”
+- de: „Die dritte Zeile sitzt noch nicht. Das kommt.“
+- en: “Line three just isn’t there yet.”
 
-- 证据强度：经验之谈
-- 分级：C · 专业机构资料
-- 来源：Piper 出版社：《Kinderjahre》图书页（只读了出版社介绍）
-- URL: https://www.piper.de/buecher/kinderjahre-isbn-978-3-492-31698-9
+### 星期天下午
 
-#### 7. 安杰拉·达克沃思 Angela Duckworth（心理学家）：她主张出众的成就靠的不是天赋，而是热情加坚持的组合，并写道她找到了坚毅可以增长的科学证据。
+> 这回先猜牌。
 
-- 证据强度：观点
-- 分级：C · 专业机构资料
-- 来源：Angela Duckworth：《Grit》图书页（作者个人网站，英文；只读了这一页）
-- URL: https://www.angeladuckworth.com/grit
+星期天，琴盒开着。薇先猜：“有人让我难受。”马库斯猜：“没意思。”埃米尔翻的是“我不行”。
 
-### 名家读书笔记
+是第三行。有个音要用小指够，他够不着，课上拉错了两回。
 
-_读书笔记是编辑对一位作者观点的整理，不是官方指南，也不是已核验的研究证据。引用时必须写明作者和书名。_
+马库斯说：“我九岁那年，没人问过我哪儿难。”薇说：“我考到九级，没人问过我喜不喜欢。”两个人都没再说话。
 
-#### 雷莫·拉尔戈 Remo H. Largo（儿科医生，苏黎世儿童医院；1943–2020） — 《Kinderjahre》（童年）——我们只读了出版社的图书介绍
+他们填了约定卡：1 月 15 日之前，每周三次，一次一行；到那天三选一。埃米尔在下面歪歪扭扭签了名。
 
-- 按出版社的介绍，他认为教养就是：支持孩子的发展，让孩子长成他本来可以成为的样子。
-- 他问的是天性和环境，以及孩子的基本需要和能力。
-- 介绍里强调「成熟」和「孩子自己决定的体验」有多重要。
-- 局限：我们只读了出版社的图书介绍，没有读书。介绍里没有直接谈「吃苦」或「娇惯」；这本书在这里只是一个提醒：从眼前这一个孩子出发。
-- 我们读的是：[Piper 出版社：《Kinderjahre》图书页（德文）](https://www.piper.de/buecher/kinderjahre-isbn-978-3-492-31698-9)
+那个星期天他拉了一行。四个音。拉完他自己合上了盖。
 
-#### 安杰拉·达克沃思 Angela Duckworth（心理学家） — 《Grit》（坚毅）——我们读的是她个人网站上的图书页
+(同一个谱架：谱子折成一窄条，用木夹子夹着，只有四个音。小手在拉琴，大手扶着那一条。)
 
-- 她的主张：出众的成就靠的不是天赋，而是热情加坚持的一种组合，她叫它「坚毅」。
-- 在她那里，坚毅是为了一个特别重要的目标而有的热情和毅力。
-- 她写道，她找到了科学证据，说明坚毅是可以增长的。
-- 局限：我们读的是作者自己的网页，不是书——那是她在介绍自己的概念。上面那项对 88 个样本的汇总发现，坚毅和表现只有中等相关。还有一点：她说的坚毅里有「热情」。网页上没有讲由别人安排的吃苦。
-- 我们读的是：[Angela Duckworth「Grit」（个人网站，英文）](https://www.angeladuckworth.com/grit)
+### 规定的原话
 
-### 证据与来源
+> 两边的法律都要大人听孩子说。
 
-#### 1. 《德国民法典》第 1631 条第 2 款：「孩子有权在不受暴力、体罚、精神伤害及其他有辱人格的措施的情况下得到照料与教养。」
+**德国法律, 德国《民法典》第 1626 条第 2 款** [17]
 
-- 分级：A · 官方
-- 来源：德国民法典 §1631 Abs. 2 · gesetze-im-internet.de
-- URL: https://www.gesetze-im-internet.de/bgb/__1631.html
-- 是否已核验：是（页面核对于 2026-09-22）
+> Bei der Pflege und Erziehung berücksichtigen die Eltern die wachsende Fähigkeit und das wachsende Bedürfnis des Kindes zu selbständigem verantwortungsbewusstem Handeln. Sie besprechen mit dem Kind, soweit es nach dessen Entwicklungsstand angezeigt ist, Fragen der elterlichen Sorge und streben Einvernehmen an.
 
-#### 2. 对「坚毅」（grit）研究的汇总：88 个独立样本、66,807 人。坚毅和表现只有中等程度的相关，和「尽责性」却高度相关。作者的结论是：专门提高坚毅的做法，对表现和成功的作用可能很弱。参加者的年龄我们没有核过；研究的也不是教养里的「吃苦」。
+译文：父母照料和教养时，要顾及孩子不断增长的、独立而负责地行事的能力和需要；只要发展程度合适，就和孩子商量父母照护方面的事，力求达成一致。
 
-- 分级：B · 学术
-- 来源：Credé、Tynan、Harms 2017 · Journal of Personality and Social Psychology 113(3)，492–511 · 摘要（PubMed）
-- URL: https://doi.org/10.1037/pspp0000102
-- 是否已核验：是（页面核对于 2026-10-10）
+**中国法律, 《家庭教育促进法》第十七条（“其”指孩子）** [18]
 
-### 自检三问
+> 尊重其参与相关家庭事务和发表意见的权利
 
-1. 你们家是谁约定的“要坚持多久”？约定的时候孩子在场吗？
-2. 平时孩子说“不想了”，在你们家意味着什么：常常这样、很少这样，还是只有这一件事？
-3. 关于什么时候可以停，你们两个都能接受的规则是什么：走完这一学期，还是先谈一次再决定？
+钱也有说法：在德国领基本保障金（Grundsicherungsgeld，以前叫 Bürgergeld）、儿童附加金（Kinderzuschlag）或住房补贴（Wohngeld）的家庭，18 岁以下的孩子每月有 15 欧可用于体育、音乐课这类活动（须有实际花费）。 [19] [20]
 
-### 按你的情况进入
+### 常听到的几句，站得住吗
 
-- 如果你家是：你们事先明确约定过期限，孩子当时也在 → 先看：“先约定”和“交还选择权”这两派，以及它们的分歧
-- 如果你家是：孩子的“不想”是最近才有的，或者整个状态都在变差 → 先看：上面这三个问题：任务和陪伴眼下是否匹配？
-- 如果你家是：你们主要在为“坚持”“吃苦”这些词争论 → 先看：名家和法律的论点，以及各自的证据强度：哪些是法律，哪些是观点
+> 八句常听到的话，先猜再翻。
 
-### 给夫妻的对话问题
+先猜，再翻过来看。猜错了不要紧，这几句到处都有人说。
 
-1. 在这件具体的事情上，我们说的「吃苦」到底指什么？是为孩子好，还是为了安抚我们自己的焦虑？
-2. 哪些挑战是我们一起有意设计的？哪条线是我们两个都要守住的？
-3. 孩子现在真正缺的，是那样东西，还是我们的时间？
+- “这次让他停，以后什么都半途而废。” → **没查到**：“退一次，以后就更爱半途而废”，没查到研究看过。查到的只是：追踪 13–18 岁的孩子，退出后什么运动都不做的，情绪变差得更多；是谁先谁后，分不清。 [21] 要留神：别拿“以后什么都半途而废”吓他，也别当停了一定没影响。
+- “当初是你自己要学的。” → **只对一半**：可当初想学，不等于一直想学。一项问卷问了十年前开始学乐器的人：回头看，停下前那阵，“我行”“和人一起”“我能做主”的感觉都比最投入时低。 [22] 要留神：自己选的，约好守一个短期限，还是说得过去；但这不是终身合同。
+- “学费都交了，不能浪费。” → **只对一半**：为花掉的钱再续下一期，要当心：实验里，成年人连别人花过的钱都会被牵着走。 [16] 要留神：已经付过钱的这一期，拿来当停点是可以的；续不续，先看解约期限和退费条款。
+- “不逼一逼，哪个孩子自己肯练。” → **没查到**：没查到有研究比过逼和不逼，哪个练得多。查到的是另一件事：靠内疚、冷落管孩子，和孩子过得不好相关；让他能自己拿主意、有人撑着，和过得好相关。 [23] 要留神：定个时间、陪着、把任务拆小，不等于逼，看孩子感到的是帮还是压。研究没专门看练琴。
+- “坚持下去一定能练出来。” → **只对一半**：练习要紧，可音乐上的水平差别，只有大约两成能用练得多不多来解释。 [24] 要留神：这不是说练了白练。
+- “学琴让孩子变聪明、数学好。” → **只对一半**：几份汇总研究打架：一份算出学乐器有小好处， [26]另一份把研究质量算进去，总效应近于零。 [25] 要留神：有好处也小，别当续课的理由。
+- “不开心就别学了，兴趣是最好的老师。” → **只对一半**：英国一项问卷里，停掉乐器的孩子，报得最多的原因就是没兴趣。 [27] 要留神：“没劲”底下可能是“我不行”；德国追踪里，退出体育俱乐部的孩子，四成多之后什么运动都不做。 [28]一天不开心，不等于没兴趣。
+- “考级证书能给升学加分。” → **站不住**：中国文化和旅游部的答复写明：艺术考级结果不得与升学考试挂钩。 [29] 要留神：教育部 2025 年关于义务教育（小学、初中）招生的通知也写明，不得拿考试证书、培训证明当录取依据 [30]；考级结果也不能用来认定特长生。 [29]
 
-### 预先写好的演示问答（不是实时 AI，不是证据）
+### 研究还说了什么
 
-- 问：我先生要 7 岁的女儿冬天也自己走路上学，下雨也走，说这样能锻炼她。我想开车送。我是不是在惯她？
-- 答：本页收集的资料里没有「惯」这个词，也没有哪一条说下雨天走路上学对某个孩子好不好。上面写的是：德国法律要求父母顾及孩子不断增长的独立行事的能力和需要，并在孩子的发展程度合适时和孩子商量。中国的《家庭教育促进法》明确把「吃苦耐劳」写成目标，但说的是「力所能及的劳动」，方法是「严慈相济」。所以你先生和你，都在这些条文说的范围之内。可以把「锻炼」翻译成具体的事：走哪条路、多远、和谁一起、什么天气不走？再问问女儿，她自己想做到哪一步。两部法律真正划的线是另一条：不许暴力，不许羞辱。这里只是把公开的条文放在一起，不是针对你家孩子的建议。
+> 撑着他拿主意和管着他，差别很大。
 
-## Deutsch
+- **证据强** (238 项研究合在一起，12 万多人，各年龄、多个国家)：父母让孩子自己拿主意的，孩子往往过得更好；靠内疚、冷落管人的，往往更差。多个文化里都看到了。 [23]
+  要留神：是相关，没专门研究练琴。
 
-### Die Frage
+- **证据弱** (奥地利 140 名音乐学校学生（8–27 岁）问卷)：为自己学的，更少想退；被外面推着学的，更想退。爸妈关心、参与得多不多，也有关系。 [31]
+  要留神：人少、自己填、年龄跨度大。
 
-Härte oder Komfort
+- **证据中等** (德国追踪，6–10 岁入组，6 年后再问，3471 人)：48.5% 一直在体育俱乐部，20.5% 退了；退的人里 43.6% 之后什么运动都不做。 [28]
+  要留神：没问为什么退。所以退一样，最好接一样。
 
-> „Soll unser Kind es leichter haben als wir — oder lernt es gerade daran, dass nicht immer alles leicht ist?“
+“毅力”呢？88 个样本的汇总看到，它和成绩只是中等相关，专门训练毅力的作用可能很弱。 [32]
 
-### Einführung
+### 书怎么说
 
-Hinter „mehr aushalten“ und „nicht unnötig leiden“ steckt oft dasselbe Ziel. Hilfreich ist, das Wort „Härte“ zuerst in eine konkrete Situation zu übersetzen — sonst reden beide über etwas anderes.
+> 两本都不是专讲练琴的书，但《自驱型成长》有一问专门说学乐器。那一问读了中文版原文，其余只看公开的主张。
 
-### Die Szene
+- 自驱型成长 · The Self-Driven Child (https://parenting.aiimmigrant.de/zh/books/p19/): 先读. 孩子的事让他拿主意，但不是想怎样就怎样。书里专门有一问学乐器：大人当顾问，别硬逼；说清楚音乐对家里有多重要，他练琴时陪着坐、帮他排时间；上课或练习（哪怕只是一样）抵触得很厉害，建议先停 3 个月，看他想不想它。 [15]作者在专栏里的意思：先问为什么不想去；交了钱的这一期可以要求做完；对别人有承诺的，让他自己写信说明。毅力不是父母能造出来的。
+- 终身成长 · Selbstbild (https://parenting.aiimmigrant.de/zh/books/p21/): 挑着读. “还不会”和“不会”差得远；他说“我就是不行”时，先拆这一层。光夸努力不够。
 
-Dienstagabend kurz vor acht: Mia, neun Jahre alt, spielt dieselbe Stelle auf der Geige zum dritten Mal falsch, legt den Bogen auf den Notenständer und sagt mit feuchten Augen, sie wolle nicht mehr Geige lernen.
+专栏在这里。 [33]顺带一句：成长型思维的课程，汇总研究里对成绩帮助很小。 [34]
 
-Thomas, der mit Mia Deutsch spricht, blickt vom Laptop auf: „Das Halbjahr ist bezahlt, und wir haben ausgemacht, dass du bis Ende Juni durchhältst“, sagt er ruhig.
+### 什么时候，该找人帮忙
 
-„Wenn sie es nicht mag, sollten wir sie nicht zwingen“, sagt Jing, die mit Mia Chinesisch spricht, leise zu Thomas und legt ihrer Tochter den Arm um die Schultern.
+> 老师、学校或俱乐部负责人、儿科。
 
-Mia schaut von einem zum anderen und wartet darauf, was jetzt gilt.
+曲子、进度、态度这类事先找老师，再找学校或俱乐部负责人。**要是打人、辱骂、不该有的身体接触：别先找那位老师，**先停课，找负责人、青少年局（Jugendamt）或专业咨询处。 [35]一提就哭、睡不好、别的事也提不起劲，找儿科：美国儿科学会认为，倦怠是青少年退出运动的主要原因之一。 [36]
 
-### Worum es wirklich geht
+孩子在体育运动里受了伤害、被吼、被羞辱，德国有专门的 Ansprechstelle Safe Sport。 [37]中国可以打 12355 青少年服务台。 [38]
 
-> Im Kern streitet ihr nicht über Strenge oder Nachsicht, sondern darüber, was bei Tränen zuerst gilt: die vorher getroffene Abmachung oder das, was das Kind jetzt sagt – dabei wollt ihr beide ein Kind, das selbstständig wird und etwas aushalten kann, und keiner von euch will es beschämen.
+打求助热线不是报警（要报警打 110）。12356 是中国全国统一的心理援助热线。 [39]
 
-### Zwei Perspektiven (kein Sieger)
+- Elterntelefon (在德国)：0800 111 0 550 · 当爸妈的撑不住了。免费 · 只在周一、三、五 9–17 点，周二、四 9–19 点有人接 · 德语
+- Nummer gegen Kummer (在德国)：116 111 · 孩子和青少年自己打。免费 · 只在周一到周六 14–20 点有人接 · 德语
+- Ansprechstelle Safe Sport (在德国)：0800 11 222 00 · 体育里受了伤害 · 只在周一、三、五 10–12 点，周四 15–17 点有人接 · 德语
+- TelefonSeelsorge (在德国)：0800 111 0 111 · 夜里也有人接。也可打 116 123 · 全天 · 德语
+- Polizei (在德国)：110 · 有人正在动手，或者在威胁 · 全天 · 德语
+- 急救 (在中国拨)：120 · 有危险、受伤 · 在中国拨，全天 · 中文
+- 青少年服务台 (在中国拨)：12355 · 法律、心理上的事 · 在中国拨，各地钟点不同 · 中文
+- 心理援助热线 (在中国拨)：12356 · 想不开、撑不住 · 在中国拨，每天至少 18 小时，各地钟点不同 · 中文
+- 报警 (在中国拨)：110 · 有人正在动手，或者在威胁 · 在中国拨，全天 · 中文
 
-_Die folgenden Punkte sind redaktionelle Gesprächsimpulse (Stufe D), keine Tatsachenbehauptungen und keine Aussage über Eltern einer Herkunft oder Kultur._
+### 出处
 
-#### Perspektive A — Möchte schützen: Selbstständigkeit und Widerstandskraft
+1. 官方：gesund.bund.de：心理危机时的紧急求助（德语） https://gesund.bund.de/wege-im-gesundheitswesen/jugend/psychische-gesundheit/soforthilfe (核对于 2026-12-26)
+2. 官方：中国国家卫健委：院前急救 120（PDF） https://www.nhc.gov.cn/wjw/c100221/202201/26ea3c97e82d466f9aa2b4a9901ae187/files/cd0981051e7a43c393a64abac3e7fe14.pdf (核对于 2026-12-26)
+3. 医生：kinderaerzte-im-netz.de：儿童抑郁比家长以为的常见（德语） https://www.kinderaerzte-im-netz.de/news-archiv/meldung/depressionen-bei-kindern-haeufiger-als-eltern-glauben/ (核对于 2026-12-26)
+4. 法律：《未成年人保护法》第 11、27、41 条 https://www.cac.gov.cn/2020-10/22/c_1604928959588622.htm (核对于 2026-12-26)
+5. 官方：kindergesundheit-info.de（德国联邦公共卫生机构）：头痛，什么时候马上看医生（德语） https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/kopfschmerzen/ (核对于 2026-12-26)
+6. 官方：gesund.bund.de：脑膜炎（德语） https://gesund.bund.de/meningitis (核对于 2026-12-26)
+7. 官方：kindergesundheit-info.de：肚子痛，什么时候看医生（德语） https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/bauchschmerzen/ (核对于 2026-12-26)
+8. 官方：gesund.bund.de：阑尾炎（德语） https://gesund.bund.de/blinddarmentzuendung (核对于 2026-12-26)
+9. 研究：Crane、Temple 2015：儿童青少年为什么退出体育，43 项研究综述（只读了摘要） https://doi.org/10.1177/1356336x14555294 (核对于 2026-12-26)
+10. 章程：海尔布隆市立音乐学校章程（2026-09-01 起，德语） https://musikschule.heilbronn.de/fileadmin/daten/musikschule/info_service/Anmeldung/Schulordnung/Staedtische_Musikschule_Schulordnung_ab_1.9.2026.pdf (核对于 2026-12-26)
+11. 章程：卡尔斯鲁厄诺伊罗伊特音乐学校章程（德语） https://web1.karlsruhe.de/ris/oparl/bodies/0001/downloadfiles/00678068.pdf (核对于 2026-12-26)
+12. 法律：德国《民法典》第 39 条：退出社团（德语） https://www.gesetze-im-internet.de/bgb/__39.html (核对于 2026-12-26)
+13. 官方：教育部、市场监管总局《中小学生校外培训服务合同（示范文本）》2021 版 https://jsstyj.jiangsu.gov.cn/attach/-1/2410240938142455828.docx (核对于 2026-12-26)
+14. 研究：Møllerløkken 等 2015：青少年踢球者的退出率，荟萃分析（只读了摘要） https://doi.org/10.2466/10.PMS.121c23x0 (核对于 2026-12-26)
+15. 书：《自驱型成长》中文版第 17 章“家长作为顾问的挑战”（网页） https://m.xihuan.qq.com/read/1031304265/17 (核对于 2026-12-26)
+16. 研究：Olivola 2018：别人花的钱也会影响决定，8 个实验（只读了摘要） https://doi.org/10.1177/0956797617752641 (核对于 2026-12-26)
+17. 法律：德国《民法典》第 1626 条（德语） https://www.gesetze-im-internet.de/bgb/__1626.html (核对于 2026-12-26)
+18. 法律：《中华人民共和国家庭教育促进法》第十七条 http://www.npc.gov.cn/npc/c2/c30834/202110/t20211023_314286.html (核对于 2026-12-26)
+19. 法律：德国《社会法典》第二编第 28 条第 7 款（德语） https://www.buzer.de/28_SGB_II.htm (核对于 2026-12-26)
+20. 法律：德国《联邦儿童金法》第 6b 条（德语） https://www.buzer.de/gesetz/1166/a170567.htm (核对于 2026-12-26)
+21. 研究：Säfvenbom 等 2025：退出有组织体育之后（只读了摘要） https://doi.org/10.3390/bs15121665 (核对于 2026-12-26)
+22. 研究：Evans 等 2013：停学乐器前的三种感受，回头问的问卷（只读了摘要） https://doi.org/10.1177/0305735612441736 (核对于 2026-12-26)
+23. 研究：Bradshaw 等 2025：父母支持自主与心理控制，荟萃分析（只读了摘要） https://doi.org/10.1037/amp0001389 (核对于 2026-12-26)
+24. 研究：Macnamara 等 2014：练习能解释多少成绩差异，荟萃分析（只读了摘要） https://doi.org/10.1177/0956797614535810 (核对于 2026-12-26)
+25. 研究：Sala、Gobet 2020：音乐训练的远迁移，荟萃分析（只读了摘要） https://doi.org/10.3758/s13421-020-01060-2 (核对于 2026-12-26)
+26. 研究：Román-Caballero 等 2022：学乐器与认知能力，荟萃分析（只读了摘要） https://doi.org/10.1016/j.edurev.2022.100436 (核对于 2026-12-26)
+27. 研究：ABRSM《Making Music》2014：英国的学乐器问卷（只有英国样本） https://www.youthmusic.org.uk/sites/default/files/2014_Making_Music_web_version_0.pdf (核对于 2026-12-26)
+28. 研究：Manz 等 2016：德国儿童青少年体育俱乐部参与的六年追踪（全文） https://doi.org/10.1186/s12889-016-3615-7 (核对于 2026-12-26)
+29. 官方：文化和旅游部：关于艺术考级的答复（2022） https://zwgk.mct.gov.cn/zfxxgkml/zhgl/jytadf/202211/t20221117_937525.html (核对于 2026-12-26)
+30. 官方：教育部：2025 年义务教育招生入学通知 http://www.moe.gov.cn/srcsite/A06/s3321/202503/t20250327_1184998.html (核对于 2026-12-26)
+31. 研究：Frontiers in Psychology 2024：奥地利音乐学校学生的动机与退出念头（只读了摘要） https://doi.org/10.3389/fpsyg.2024.1378843 (核对于 2026-12-26)
+32. 研究：Credé 等 2017：“坚毅”研究的荟萃分析（只读了摘要） https://doi.org/10.1037/pspp0000102 (核对于 2026-12-26)
+33. 专栏：《自驱型成长》作者的专栏：孩子想放弃怎么办（英语） https://gulfnews.com/lifestyle/family/is-your-child-a-quitter-1.2181797 (核对于 2026-12-26)
+34. 研究：Macnamara、Burgoyne 2023：成长型思维课程的汇总（只读了摘要） https://doi.org/10.1037/bul0000352 (核对于 2026-12-26)
+35. 官方：德国联邦家庭部：怀疑性侵害时怎么办（手册，德文） https://www.bmbfsfj.bund.de/resource/blob/205076/86b02cfd693f01c8e910017e7151a83d/was-kann-ich-tun-bei-vermutung-und-verdacht-heft-02-data.pdf (核对于 2026-12-26)
+36. 医生：美国儿科学会 2024：青少年运动员的过度训练与倦怠（只读了摘要） https://doi.org/10.1542/peds.2023-065129 (核对于 2026-12-26)
+37. 官方：Ansprechstelle Safe Sport：体育里遭受暴力的独立求助处（德语） https://www.ansprechstelle-safe-sport.de/ (核对于 2026-12-26)
+38. 官方：共青团中央：12355 青少年服务台 https://www.gqt.org.cn/xxgk/tngz_gfxwj/gfxwj/202210/t20221013_790065.htm (核对于 2026-12-26)
+39. 官方：国家卫生健康委：12356 全国心理援助热线的通知 https://www.gov.cn/zhengce/zhengceku/202412/content_6994470.htm (核对于 2026-12-26)
 
-- Ich möchte, dass unser Kind etwas aushalten kann und nicht bei jeder Hürde sofort abgeholt wird. [Einstufung D · Gesprächsimpuls]
-- Vieles, was ich selbst gelernt habe, habe ich gelernt, weil es nicht bequem war. [Einstufung D · Gesprächsimpuls]
+## Deutsch: Keine Lust mehr: aufhören oder dranbleiben?
 
-#### Perspektive B — Möchte schützen: Unterstützung und ein Nein zu unnötigem Leid
+### „Du wolltest das doch unbedingt!“
 
-- Ich möchte unterscheiden zwischen einer Herausforderung, an der unser Kind wächst, und einer Belastung, mit der es allein bleibt. [Einstufung D · Gesprächsimpuls]
-- Ich möchte sicher sein, dass wir Strenge nie mit Beschämung verwechseln. [Einstufung D · Gesprächsimpuls]
+- Er hört: Nie wieder.
+- Sie hört: Heute nicht mehr.
+- Da seid ihr euch wohl einig: Ihr wollt beide , dass ihm die Geige nicht verleidet wird.
+- Worum es wirklich geht: Wie ernst ihr sein Nein von heute nehmen müsst.
+- Ein Schritt für heute Abend: 
+  - Sagt eurem Kind bevor der Kasten aufgeht: „Heute nur eine Zeile, ich sitz daneben und hör zu. Ob du weitermachst, besprechen wir am Sonntag.“ (Am Sonntag: „Welche Stelle nervt dich am meisten?“)
+  - Unter euch Eltern: Heute kein Streit, nur: „Am Sonntag entscheiden wir zusammen.“
 
-### Gemeinsames Ziel
+1. Acht Zeilen. Er verschränkt die Arme.
+2. Vier Zeilen. Die Arme lockern sich.
+3. Zwei Zeilen. Er schaut zur Geige.
+4. Eine Zeile. Er nimmt den Bogen.
 
-- Beide wollen ein Kind, das selbstständig wird und etwas aushalten kann.
-- Beide lehnen körperliche Strafen und Beschämung ab — in Deutschland ist das zudem ein Recht des Kindes.
-- Beide glauben daran, dass Anstrengung sich lohnt.
+„Nur diese eine Zeile. Dann ist Schluss für heute.“
+„Okay, heute nicht. Am Sonntag schauen wir uns das zusammen an.“
 
-### Wann welche Haltung trägt
+„Du wolltest das doch unbedingt!“ und „Dann lass es halt“ fallen oft am selben Abend. Die eine Angst: Später tut es ihm leid. Die andere: Jetzt wird es ihm zu viel. Dieser Text entscheidet nicht für euch, ob es weitergeht: Oben knickt ihr das Blatt bis auf eine Zeile um; unten ratet ihr, wo es bei eurem Kind hakt, und macht ein Datum aus. Geige ist das Beispiel, für Schwimmen, Malen oder Fußball gilt das genauso. Markus, Wei und der achtjährige Emil sind erfunden, solche Abende nicht. Sätze mit kleiner Zahl haben eine Quelle zum Anklicken. Ohne Zahl ist es Alltagserfahrung oder unsere Meinung.
 
-#### 1. Absichtlich fordern — oder einfach laufen lassen?
+### Trifft etwas davon zu, ist Üben erst mal egal
 
-- A (trägt, wenn): Wenn das Kind Unterstützung hat und die Aufgabe zu bewältigen ist, kann Anstrengung stärken.
-- B (trägt, wenn): Wenn die Aufgabe die Kräfte übersteigt und niemand danebensteht, macht sie zuerst kleiner oder setzt euch dazu.
+1. **Euer Kind sagt, es will nicht mehr leben oder sich etwas antun, oder ihr könnt nicht für seine Sicherheit sorgen:** 112 anrufen (in China 120; Polizei 110). [1] [2] Das Kind nicht allein lassen. Auch wenn es nach Trotz klingt: ernst nehmen. Mit solchen Gedanken noch am selben Tag in die Kinder- und Jugendpsychiatrie (Ambulanz oder Notaufnahme) oder sofort zur Kinderärztin bzw. zum Hausarzt. [3]
+(Auch die nächsten Punkte gehen vor. Trifft nichts zu, lest einfach weiter.)
+2. **Im Unterricht wird es geschlagen, beschimpft, eingesperrt oder unpassend angefasst:** Unterricht erst mal stoppen, Datum und seine Worte aufschreiben, nicht ausfragen. In Deutschland zur Leitung der Schule oder des Vereins und zum Jugendamt, bei Gefahr 110. In China kann jede Person so etwas bei Polizei, Sozial- oder Schulbehörde melden. [4]
+3. **Kopfweh, wenn eines davon zutrifft, sofort an die Kinderarztpraxis:** sehr stark und plötzlich; immer schlimmer oder länger als drei Tage; auffallend häufig. **Gleich 112 (China 120) oder in die Notaufnahme:** Fieber, Kopfweh und steifer oder stark schmerzender Nacken oder Lichtscheu (Verdacht auf Hirnhautentzündung, nicht auf die Praxis warten); Schwindel oder Sehstörungen nach einem Stoß am Kopf. [5] [6] Tun Hände, Arme oder Rücken nach dem Üben immer wieder weh, damit ebenfalls in die Praxis.
+4. **Bauchweh:** harte Bauchdecke, gekrümmte Schonhaltung, auffallend blass, weint anhaltend, sehr schlapp oder stärkste Schmerzen, die nicht aufhören: sofort ins Krankenhaus oder 112 (China 120). Noch heute in die Praxis, wenn: nach etwa einer Stunde nicht besser oder wieder da; Fieber, Erbrechen, Durchfall, Blut im Stuhl oder Schüttelfrost; Schmerzen auch nachts; Gewichtsverlust. [7] Ist die Praxis zu: 116 117. [1] [8]
+5. **Es wird laut wegen des Übens und gleich rutscht die Hand aus:** erst Bescheid sagen, dann rausgehen: „Ich merk, ich werd gleich laut. Ich hol mir kurz ein Wasser, bin gleich wieder da.“ Wenn du Angst hast, dich nicht zu beherrschen: 0800 111 0 111, auch nachts; in China 12356 (Zeiten je nach Ort).
 
-#### 2. Etwas anschaffen — oder bewusst verzichten?
+- Notruf (In Deutschland): 112 · Kind in Gefahr, schwer verletzt, nicht weckbar · rund um die Uhr · Deutsch
+- TelefonSeelsorge (In Deutschland): 0800 111 0 111 · Wenn du nicht mehr kannst. Besetzt? 116 123 · rund um die Uhr · Deutsch
+- Nummer gegen Kummer (In Deutschland): 116 111 · Für Kinder und Jugendliche, kostenlos · nur Mo–Sa 14–20 Uhr · Deutsch
+- Elterntelefon (In Deutschland): 0800 111 0 550 · Wenn Eltern nicht mehr weiterwissen · nur Mo, Mi, Fr 9–17 Uhr, Di, Do 9–19 Uhr · Deutsch
+- Rettungsdienst (Nummern in China): 120 · Kind in Gefahr, verletzt · in China wählen, rund um die Uhr · Chinesisch
+- Krisentelefon (Nummern in China): 12356 · Seelische Not, Überforderung · in China wählen, mindestens 18 Stunden am Tag, je nach Ort verschieden · Chinesisch
 
-- A (trägt, wenn): Wenn das Budget es hergibt und die Anschaffung keine gemeinsame Zeit ersetzt, ist daran nichts falsch.
-- B (trägt, wenn): Wenn das Kind eigentlich gemeinsame Zeit möchte, verabredet zuerst diese Zeit und entscheidet dann über den Kauf.
+### Donnerstag, zwanzig vor acht
 
-#### 3. Allein unterwegs — ab wann?
+> Eine Geige auf dem Teppich und zwei Sätze.
 
-- A (trägt, wenn): Wenn das Umfeld sicher ist, jemand mitgeht und ihr schrittweise loslasst, ist früher möglich.
-- B (trägt, wenn): Wenn der Weg unsicher ist oder das Kind noch nicht so weit ist, ist Aufschieben kein Verwöhnen, sondern eine Einschätzung.
+(Auf dem Notenständer ein volles Blatt mit acht eng beschriebenen Zeilen. Die Geige liegt auf dem Teppich, der Bogen daneben hingeworfen; eine große Hand zeigt auf die Noten, ein kleiner Fuß in Socken geht gerade aus dem Bild.)
 
-### Offizielle Leitlinien
+Das neue Stück hat acht eng bedruckte Zeilen. Bei der dritten hört Emil auf. Der Bogen liegt auf dem Teppich, die Geige auch.
 
-_Die folgenden Einträge stammen von offiziellen Stellen und stützen nur die jeweils ausdrücklich genannte Einzelinformation._
+> Emil: „Ich will nicht mehr.“  
+> Markus: „Du wolltest das doch unbedingt!“  
+> Wei: „Lass ihn halt.“  
 
-Zu dieser Frage gibt es keine Gesundheitsempfehlung, aber in beiden Ländern ein Gesetz. Beide Texte nennen beides zugleich: Selbstständigkeit und Schutz. Das chinesische Gesetz gilt in China; es steht hier, damit sichtbar wird, was dort geschrieben steht.
+Markus hat mit neun mit dem Klavier aufgehört, niemand hat ihn gebremst. Mit dreißig saß er bei Freunden am Klavier und konnte kein einziges Stück. Das wurmt ihn bis heute.
 
-#### 1. § 1626 Abs. 2: „Bei der Pflege und Erziehung berücksichtigen die Eltern die wachsende Fähigkeit und das wachsende Bedürfnis des Kindes zu selbständigem verantwortungsbewusstem Handeln. Sie besprechen mit dem Kind, soweit es nach dessen Entwicklungsstand angezeigt ist, Fragen der elterlichen Sorge und streben Einvernehmen an.“
+Wei hat in China Klavier gespielt, bis zur Prüfungsstufe neun, und danach nie wieder. Hört sie ein Metronom, zieht sie heute noch die Schultern hoch.
 
-- Stelle: Bürgerliches Gesetzbuch (Deutschland) (Deutschland)
-- Quelle: BGB § 1626 Abs. 2 · gesetze-im-internet.de
-- URL: https://www.gesetze-im-internet.de/bgb/__1626.html
-- Verifiziert: ja (Seite geprüft am 2026-10-10)
+Markus rechnet im Kopf: Bei der Musikschule kann man oft nur zum Halbjahr kündigen. Wei sieht Emils Gesicht: rot, gleich kommen die Tränen. Er hört „nie wieder“, sie hört „heute nicht mehr“.
 
-#### 2. Eltern sollen dem Kind helfen, eine richtige Einstellung zur Arbeit zu entwickeln, an Arbeiten teilzunehmen, die seinen Kräften entsprechen, selbstständiger zu werden und Ausdauer in Mühen zu entwickeln (Art. 16 Nr. 6). Als Methode nennt das Gesetz „Strenge und Güte verbinden – Fürsorge und hohe Anforderungen gleich wichtig nehmen“ sowie Austausch auf Augenhöhe mit Respekt, Verständnis und Ermutigung (Art. 17). Eltern sollen Lernen, Ruhe, Spiel und Sport vernünftig einteilen und die Lernlast nicht erhöhen (Art. 22); häusliche Gewalt ist verboten (Art. 23).
+Emil ist schon an der Tür. Bei ihm kommt zweierlei an: Das eine klingt nach „Umentscheiden gibt’s nicht“, das andere nach „Dann kannst du es wohl nicht“. Auf keins davon hat er eine Antwort.
 
-- Stelle: Gesetz der VR China zur Förderung der Familienerziehung (China)
-- Quelle: Gesetz zur Förderung der Familienerziehung · beschlossen 23.10.2021, in Kraft seit 01.01.2022 · Art. 16, 17, 22, 23
-- URL: http://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_qtxgfl/202110/t20211025_574749.html
-- Verifiziert: ja (Seite geprüft am 2026-10-10)
+### Was steckt hinter „keine Lust mehr“?
 
-### Denkschulen nebeneinander
+> Erst ratet ihr zwei, dann deckt euer Kind auf.
 
-#### 1. Abmachung zuerst
+„Keine Lust mehr“ kann sehr Verschiedenes heißen. Studien dazu, warum Kinder mit dem Sport aufhören, finden vor allem: kein Spaß, das Gefühl, es nicht zu können, Druck von anderen, anderes ist wichtiger, und der Körper. [9] Die fünf Karten unten folgen ungefähr dieser Einteilung.
 
-- Kernthese: Eine Zusage zählt auch dann, wenn die Lust nachlässt: Der vereinbarte Zeitraum wird zu Ende gebracht, und über das Aufhören sprecht ihr danach.
-- Passt für: Familien, in denen vorab klar ausgemacht wurde, wie lange etwas läuft, und in denen das Kind bei der Abmachung dabei war.
+**Was steckt hinter „keine Lust mehr“?**
 
-#### 2. Wahl des Kindes zuerst
+- **Langweilig**：„Was war am Anfang schön, und was ist jetzt öde?“ Lasst ihn ein Stück selbst aussuchen oder etwas anders machen: zusammen spielen, selbst was erfinden. In zwei, drei Wochen wieder schauen.
+- **Ich kann’s nicht**：„Wo hakt’s? Heute nur die Stelle.“ Sagt der Lehrkraft Bescheid: Die schwere Stelle kleiner machen, erst mal eine Sache schaffen.
+- **Jemand ist gemein**：„Wer ist das, und was passiert dann?“ Lehrkraft streng, Kinder lachen: allein mit der Lehrkraft reden. Schläge, Beschimpfungen, Berührungen, die nicht sein dürfen: erst mal Unterricht stoppen (siehe ganz oben).
+- **Lieber was anderes**：„Was würdest du in der Stunde lieber machen?“ Mit Freunden kicken ist ein guter Grund. Geht beides, eine andere Zeit, oder ein Datum zum Wechseln?
+- **Weh oder müde**：„Wo tut es weh, und wann?“ Hand, Arm, Rücken tun öfter weh oder es stört den Alltag: zur Kinderärztin. Nur heute müde: Deckel zu, Sonntag wieder.
 
-- Kernthese: Das Kind soll mitentscheiden, ob es weitermacht; ein „Nein“ ist zuerst eine Mitteilung über das Kind, kein Ungehorsam.
-- Passt für: Familien, in denen das Kind seine Gründe schon benennen kann und bei Fragen zur eigenen Freizeit früh mitentscheidet.
+Danebenraten ist normal. Wichtig ist, dass euer Kind selbst eine Karte nennt, auch ohne Begründung. Wer allein ist, rät eine Karte, schreibt sie auf und lässt dann das Kind tippen.
 
-#### 3. Durchhalten als Stärke (Grit)
+### Was ihr heute Abend sagt
 
-- Kernthese: Ausdauer, verbunden mit Leidenschaft für ein wichtiges Ziel, ist eine Stärke, die wachsen kann.
-- Vertretendes Buch: Angela Duckworth: „Grit“
-- Passt für: Familien, in denen das Kind selbst ein Ziel hat, für das es dranbleiben will.
+> Heute nur eine Zeile; ob es weitergeht, am Sonntag.
 
-### Echte Streitpunkte (keine Entscheidung)
+Bevor der Kasten aufgeht: 
 
-#### 1. Zuerst die Abmachung – oder zuerst die Wahl des Kindes?
+- zh: “今晚只拉一行，我坐旁边听。还学不学，星期天再说。”
+- de: „Heute nur eine Zeile, ich sitz daneben und hör zu. Ob du weitermachst, besprechen wir am Sonntag.“
+- en: “Just one line tonight. I’ll sit with you and listen. Sunday we talk about whether to carry on.”
 
-- Die eine Seite: Wer zugesagt hat, bringt es zu Ende: Ein vereinbarter Zeitraum gilt, auch wenn die Lust weg ist, und über das Aufhören reden wir danach.
-- Die andere Seite: Sagt das Kind deutlich „Nein“, soll es mitentscheiden dürfen, ob es weitermacht; ein „Nein“ ist zuerst eine Information, kein Ungehorsam.
-- Die hier gesammelten Gesetze sagen nicht, ob ein Kurs bis zum Ende des Halbjahrs laufen muss; das BGB (§ 1626 Abs. 2) sagt nur, dass Eltern Fragen der elterlichen Sorge mit dem Kind besprechen, soweit es nach dessen Entwicklungsstand angezeigt ist, und Einvernehmen anstreben.
+Nach der Zeile wird wirklich zugeklappt, es gibt keine zweite. Sonst glaubt er euch beim nächsten Mal nicht. Am Klavier geht das genauso: Deckel statt Kasten.
 
-#### 2. Lässt sich „Durchhalten“ selbst trainieren?
+1. Willst du, dass er weitermacht? Sag dem anderen: „Um die Frist kümmere ich mich. Heute reden wir nicht darüber.“
+2. Willst du, dass er aufhören darf? Dann setz dich bei der einen Zeile dazu. „Ich setz mich einfach dazu und hör zu.“
 
-- Die eine Seite: Ja: Leidenschaft und Ausdauer für ein wichtiges Ziel können wachsen (so steht es auf Duckworths eigener Buchseite).
-- Die andere Seite: Nicht unbedingt: Eine Zusammenfassung von 88 Stichproben hält es für möglich, dass Programme zur Steigerung von Grit nur schwach wirken; Grit hing dort sehr stark mit Gewissenhaftigkeit zusammen.
-- Das Alter der Teilnehmenden in der Zusammenfassung haben wir nicht geprüft, und auf Duckworths Seite ist von auferlegter Härte keine Rede; zu Musikunterricht von Kindern haben wir in keiner der beiden Quellen etwas gelesen, und die gesammelten Gesetze regeln die Frage nicht.
+Er schiebt den Kasten weg: 
 
-#### 3. Was steckt hinter „Ich will nicht mehr“?
+- zh: “今天不定学不学。最烦哪一段？”
+- de: „Heute entscheiden wir gar nichts. Was nervt dich gerade am meisten?“
+- en: “We’re not deciding anything today. What’s bugging you most?”
 
-- Die eine Seite: Ist die Aufgabe zu schaffen und sitzt jemand daneben, kann Dranbleiben das Kind stärken – dann sind Tränen zuerst ein Moment zum Begleiten.
-- Die andere Seite: Übersteigt die Aufgabe die Kräfte und steht niemand daneben, sind Tränen zuerst ein Signal, die Aufgabe zu prüfen.
-- Beide Seiten sprechen von derselben Bedingung (zu bewältigen, mit Unterstützung); streitig ist, wie ihr sie bei eurem Kind gerade einschätzt, und die gesammelten Gesetze geben dafür keinen Maßstab. Macht euch die Belastung des Kindes körperlich oder seelisch Sorgen, ist die Kinderärztin oder der Kinderarzt die erste Anlaufstelle.
+### Aufhören ist okay, mit Termin und Plan
 
-### Thesen bekannter Autorinnen und Autoren mit Belastbarkeit
+> Vertrag raus, Datum festlegen, an dem Tag eins von drei wählen.
 
-_Jede These ist die Einsatzbehauptung einer Autorin oder eines Autors. Die Belastbarkeit sagt nur, worauf die These beruht; "Meinung" und "Erfahrungswissen" sind keine Belege._
+Musikschulen und Vereine haben eigene Kündigungstermine; wer sie verpasst, zahlt oft eine Runde länger. Die Städtische Musikschule Heilbronn zum Beispiel lässt in der Regel nur zum Halbjahresende kündigen, bis 15. Januar oder 30. Juni, schriftlich, per Online-Formular oder E-Mail. [10] An der Musikschule in Karlsruhe-Neureut zählt eine Abmeldung bei der Lehrkraft nicht; sie muss schriftlich an die Schule. [11] Aus einem Verein kann man austreten; die Satzung darf vorschreiben, dass das nur zum Ende des Geschäftsjahres oder mit Frist geht. [12]
 
-#### 1. Bürgerliches Gesetzbuch, § 1631: Das Kind hat ein Recht auf Pflege und Erziehung unter Ausschluss von Gewalt, körperlichen Bestrafungen, seelischen Verletzungen und anderen entwürdigenden Maßnahmen.
+Für Kursanbieter in China sieht der Mustervertrag des Bildungsministeriums höchstens drei Monate Vorauszahlung vor; bei Abbruch gilt, was beim Unterschreiben angekreuzt wurde. [13] Maßgeblich ist euer unterschriebener Vertrag.
 
-- Belastbarkeit: Gesetz / Vorschrift
-- Einstufung: A · Amtlich
-- Quelle: BGB § 1631 Abs. 2 · gesetze-im-internet.de
-- URL: https://www.gesetze-im-internet.de/bgb/__1631.html
+**Unsere Abmachung bis zum Stichtag**
 
-#### 2. Bürgerliches Gesetzbuch, § 1626: Eltern berücksichtigen die wachsende Fähigkeit und das wachsende Bedürfnis des Kindes zu selbständigem verantwortungsbewusstem Handeln und besprechen mit dem Kind, soweit es nach dessen Entwicklungsstand angezeigt ist, Fragen der elterlichen Sorge und streben Einvernehmen an.
+Holt Vertrag oder Schulordnung raus und sucht „Abmeldung“, „Kündigung“, „Frist“.
+- Die Kündigung muss da sein bis: ______
+- Bis dahin üben wir: ______
+- Wenn Schluss ist, dann: ______
+- Am Stichtag wählen wir: weitermachen / etwas anderes / aufhören
 
-- Belastbarkeit: Gesetz / Vorschrift
-- Einstufung: A · Amtlich
-- Quelle: BGB § 1626 Abs. 2 · gesetze-im-internet.de
-- URL: https://www.gesetze-im-internet.de/bgb/__1626.html
+Stehen an dem Tag „weitermachen, wechseln, aufhören“ zur Wahl, ist Aufhören eine echte Entscheidung und nicht das Ergebnis eines schlechten Abends. Peinlich ist es nicht. In Daten aus fünf Ländern hört unter den 10- bis 18-jährigen Fußballspielern jedes Jahr etwa ein Viertel auf. [14]
 
-#### 3. Gesetz zur Förderung der Familienerziehung (VR China), Art. 16: Eltern sollen dem Kind helfen, eine richtige Einstellung zur Arbeit zu entwickeln, an Arbeiten teilzunehmen, die seinen Kräften entsprechen, selbstständiger zu werden und Ausdauer in Mühen zu entwickeln.
+Wehrt er sich heftig gegen den Unterricht oder das Üben (oder gegen beides), geht auch eine Pause: Die Autoren von „The Self-Driven Child“ raten dann, erst mal drei Monate auszusetzen und zu schauen, ob ihm das Instrument fehlt. Zurück kann er jederzeit. [15] Prüft vorher, ob der Vertrag eine Pause erlaubt.
 
-- Belastbarkeit: Gesetz / Vorschrift
-- Einstufung: A · Amtlich
-- Quelle: Gesetz zur Förderung der Familienerziehung · in Kraft seit 01.01.2022 · Art. 16 Nr. 6 · Nachdruck auf moe.gov.cn
-- URL: http://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_qtxgfl/202110/t20211025_574749.html
+### Mit Lehrkraft, Großeltern und eurem Kind
 
-#### 4. Gesetz zur Förderung der Familienerziehung (VR China), Art. 17: Als Methode nennt das Gesetz „Strenge und Güte verbinden – Fürsorge und hohe Anforderungen gleich wichtig nehmen“ sowie Austausch auf Augenhöhe mit Respekt, Verständnis und Ermutigung.
+> Ein Satz für die Lehrkraft, einer für die Großeltern, einer für den Tag, an dem Schluss ist.
 
-- Belastbarkeit: Gesetz / Vorschrift
-- Einstufung: A · Amtlich
-- Quelle: Gesetz zur Förderung der Familienerziehung · in Kraft seit 01.01.2022 · Art. 17 · Nachdruck auf moe.gov.cn
-- URL: http://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_qtxgfl/202110/t20211025_574749.html
+Zur Lehrkraft: 
 
-#### 5. Credé, Tynan, Harms: Eine Zusammenfassung von 88 Stichproben (66.807 Personen) fand Grit nur mäßig mit Leistung und sehr stark mit Gewissenhaftigkeit verbunden; die Autoren halten es für möglich, dass Programme zur Steigerung von Grit nur schwach auf Leistung und Erfolg wirken.
+- zh: “他最近说不想学了。是曲子难，还是别的？能不能让他自己挑一首？”
+- de: „Er hat im Moment keine Lust mehr. Liegt es am Stück oder am Üben? Dürfte er sich mal selbst eins aussuchen?“
+- en: “He says he doesn’t want to any more. Is it the piece or the practising? Could he choose one himself?”
 
-- Belastbarkeit: Übersichtsarbeit
-- Einstufung: B · Forschung
-- Quelle: Credé, Tynan, Harms 2017 · Journal of Personality and Social Psychology 113(3), 492–511 · Abstract (PubMed)
-- URL: https://doi.org/10.1037/pspp0000102
+Sagt vorher, dass noch nichts entschieden ist. Dann denkt die Lehrkraft nicht, ihr wollt kündigen.
 
-#### 6. Remo H. Largo (Kinderarzt): Laut Verlagstext bedeutet Erziehen für ihn, das Kind in seiner Entwicklung so zu unterstützen, dass es zu dem Wesen werden kann, das in ihm angelegt ist.
+Zu Oma und Opa, die die Geige geschenkt haben: 
 
-- Belastbarkeit: Erfahrungswissen
-- Einstufung: C · Fachpublikation
-- Quelle: Piper Verlag: Buchseite „Kinderjahre“ (nur der Verlagstext gelesen)
-- URL: https://www.piper.de/buecher/kinderjahre-isbn-978-3-492-31698-9
+- zh: “谢谢您二老的琴。他现在想停一停，学到的丢不了，琴我们收好。”
+- de: „Danke nochmal für die Geige. Er will jetzt erst mal aufhören. Was er gelernt hat, bleibt ihm, und die Geige heben wir gut auf.“
+- en: “Thank you again for the violin. He wants to stop for now. What he has learned stays with him, and we’ll look after the violin.”
 
-#### 7. Angela Duckworth (Psychologin): Sie vertritt, dass herausragende Leistung nicht auf Talent beruht, sondern auf einer Mischung aus Leidenschaft und Ausdauer, und schreibt, sie habe wissenschaftliche Belege gefunden, dass Grit wachsen kann.
+Auch Geld, das andere ausgegeben haben, bindet, zeigen Experimente mit Erwachsenen. [16] Dankt zuerst, sonst klingt es nach Fehlkauf.
 
-- Belastbarkeit: Meinung
-- Einstufung: C · Fachpublikation
-- Quelle: Angela Duckworth: „Grit“ · eigene Webseite der Autorin, Englisch (nur diese Seite gelesen)
-- URL: https://www.angeladuckworth.com/grit
+Wenn Schluss ist: 
 
-### Lesenotizen zu bekannten Autorinnen und Autoren
+- zh: “你认真试过了。停下来是换个方向，不是你不行。”
+- de: „Du hast’s wirklich probiert. Aufhören heißt nicht, dass du’s nicht kannst.“
+- en: “You really tried. Stopping doesn’t mean you can’t.”
 
-_Lesenotizen sind redaktionelle Zusammenfassungen der Sicht einer Autorin oder eines Autors. Sie sind keine offizielle Leitlinie und kein geprüfter Forschungsbeleg. Beim Zitieren immer Autor und Buch nennen._
+Nennt vorher eine Sache, die er geschafft hat. Sonst hört er vielleicht nur „kannst nicht“.
 
-#### Remo H. Largo (Kinderarzt, Kinderspital Zürich; 1943–2020) — „Kinderjahre“ – wir lesen nur den Verlagstext
+### Wenn es nicht so glatt läuft
 
-- Laut Verlag bedeutet Erziehen für ihn: das Kind in seiner Entwicklung so unterstützen, dass es zu dem Wesen werden kann, das in ihm angelegt ist.
-- Er fragt nach Veranlagung und Umwelt und nach den Grundbedürfnissen und Fähigkeiten des Kindes.
-- Der Verlagstext betont die Bedeutung von Reifung und von selbstbestimmten Erfahrungen.
-- Grenzen: Wir haben nur die Buchbeschreibung des Verlags gelesen, nicht das Buch. Zu „Härte“ oder „Verwöhnen“ steht dort nichts Ausdrückliches; das Buch ist hier nur ein Hinweis darauf, vom einzelnen Kind auszugehen.
-- Gelesen haben wir: [Piper Verlag: Buchseite „Kinderjahre“](https://www.piper.de/buecher/kinderjahre-isbn-978-3-492-31698-9)
+> Nicht eine Zeile, Tränen, „ich kann das nicht“.
 
-#### Angela Duckworth (Psychologin) — „Grit“ – wir lesen ihre eigene Buchseite
+**Er will nicht mal eine Zeile.** Dann bleibt der Kasten heute zu. Kein Streit.
 
-- Ihre These: Herausragende Leistung beruht nicht auf Talent, sondern auf einer Mischung aus Leidenschaft und Ausdauer, die sie „Grit“ nennt.
-- Grit ist bei ihr die Verbindung von Leidenschaft und Beharrlichkeit für ein einzelnes, wichtiges Ziel.
-- Sie schreibt, sie habe wissenschaftliche Belege dafür gefunden, dass Grit wachsen kann.
-- Grenzen: Wir haben die Webseite der Autorin gelesen, nicht das Buch – sie wirbt dort für ihr eigenes Konzept. Die oben genannte Zusammenfassung von 88 Stichproben fand nur einen mäßigen Zusammenhang mit Leistung. Und: Bei Duckworth gehört die Leidenschaft dazu. Von auferlegter Härte ist auf der Seite keine Rede.
-- Gelesen haben wir: [Angela Duckworth: „Grit“ (eigene Webseite, Englisch)](https://www.angeladuckworth.com/grit)
+Er will gar nicht: 
 
-### Belege und Quellen
+- zh: “好，今天不拉。星期天我们一起看看。”
+- de: „Okay, heute nicht. Am Sonntag schauen wir uns das zusammen an.“
+- en: “Okay, not today. We’ll look at it together on Sunday.”
 
-#### 1. § 1631 Abs. 2 BGB: „Das Kind hat ein Recht auf Pflege und Erziehung unter Ausschluss von Gewalt, körperlichen Bestrafungen, seelischen Verletzungen und anderen entwürdigenden Maßnahmen.“
+**Er weint.** Erst mal nichts erklären.
 
-- Einstufung: A · Amtlich
-- Quelle: Bürgerliches Gesetzbuch § 1631 Abs. 2 · gesetze-im-internet.de
-- URL: https://www.gesetze-im-internet.de/bgb/__1631.html
-- Verifiziert: ja (Seite geprüft am 2026-09-22)
+Wenn er weint: 
 
-#### 2. Zusammenfassung von 88 unabhängigen Stichproben mit 66.807 Personen zum Konzept „Grit“ (Durchhaltevermögen): Grit hing nur mäßig mit Leistung zusammen und sehr stark mit Gewissenhaftigkeit. Die Autoren folgern, dass Programme zur Steigerung von Grit womöglich nur schwache Wirkung auf Leistung und Erfolg haben. Das Alter der Teilnehmenden haben wir nicht geprüft; um „Härte“ in der Erziehung geht es nicht.
+- zh: “想哭就哭，没事。我在这儿。”
+- de: „Weinen ist okay. Ich bin da.“
+- en: “It’s okay to cry. I’m here.”
 
-- Einstufung: B · Forschung
-- Quelle: Credé, Tynan, Harms 2017 · Journal of Personality and Social Psychology 113(3), 492–511 · Abstract (PubMed)
-- URL: https://doi.org/10.1037/pspp0000102
-- Verifiziert: ja (Seite geprüft am 2026-10-10)
+**Er sagt: „Ich kann das einfach nicht.“** Grenzt es ein: Was genau geht nicht? Und hängt ein „noch“ dran.
 
-### Drei Fragen an euch
+Wenn er sagt, er kann es nicht: 
 
-1. Wer hat bei euch ausgemacht, wie lange das Kind dabeibleibt – und war das Kind dabei, als ihr das festgelegt habt?
-2. Was bedeutet „Ich will nicht mehr“ bei euch sonst: kommt es oft, selten oder nur bei dieser einen Sache?
-3. Welche Regel für das Aufhören könnt ihr beide mittragen: das Halbjahr zu Ende bringen oder erst reden und dann entscheiden?
+- zh: “第三行只是还没练会。”
+- de: „Die dritte Zeile sitzt noch nicht. Das kommt.“
+- en: “Line three just isn’t there yet.”
 
-### Je nach eurer Lage
+### Sonntagnachmittag
 
-- Wenn bei euch: ihr vorab eine klare Frist ausgemacht habt und das Kind dabei war → dann zuerst: die Denkschulen „Abmachung zuerst“ und „Wahl des Kindes zuerst“ und ihren Streitpunkt
-- Wenn bei euch: das „Ich will nicht mehr“ neu ist oder die Stimmung insgesamt kippt → dann zuerst: die drei Fragen an euch – passen Aufgabe und Begleitung gerade zusammen?
-- Wenn bei euch: ihr vor allem über Wörter wie „Durchhalten“ und „Härte“ streitet → dann zuerst: die Quellen mit ihren Etiketten: was Gesetz ist und was Meinung
+> Diesmal wird zuerst geraten.
 
-### Fragen für das Gespräch zu zweit
+Sonntag, der Kasten ist offen. Wei rät zuerst: „Jemand ist gemein.“ Markus rät: „Langweilig.“ Emil deckt auf: „Ich kann’s nicht.“
 
-1. Was genau meinen wir mit „Härte“ in dieser konkreten Situation — und ist es für unser Kind oder gegen unsere eigene Sorge?
-2. Welche Herausforderungen gestalten wir bewusst gemeinsam, und wo liegt die Grenze, die wir beide halten?
-3. Fehlt unserem Kind gerade wirklich ein Gegenstand — oder unsere Zeit?
+Es ist die dritte Zeile. Für einen Ton muss der kleine Finger weit raus, er kommt nicht hin und hat sich im Unterricht zweimal verspielt.
 
-### Vorbereitetes Beispiel-Gespräch (keine Live-KI, kein Beleg)
+Markus sagt: „Mit neun hat mich keiner gefragt, wo es hakt.“ Wei sagt: „Ich hab bis Stufe neun gespielt, und keiner hat gefragt, ob ich es mag.“ Danach sagt erst mal niemand etwas.
 
-- Frage: Mein Mann will, dass unsere Tochter (7) im Winter zu Fuß zur Schule geht, auch bei Regen – das härte ab. Ich möchte sie fahren. Verwöhne ich sie?
-- Antwort: Das Wort „verwöhnen“ kommt in den hier gesammelten Quellen nicht vor, und keine sagt, ob ein Schulweg bei Regen einem bestimmten Kind guttut. Was dort steht: Das deutsche Gesetz verlangt, die wachsende Fähigkeit und das wachsende Bedürfnis des Kindes zu selbstständigem Handeln zu berücksichtigen – und Fragen mit dem Kind zu besprechen, soweit es seinem Entwicklungsstand entspricht. Das chinesische Gesetz nennt Ausdauer in Mühen ausdrücklich als Ziel, spricht aber von Arbeiten, die den Kräften des Kindes entsprechen, und von Strenge und Güte zugleich. Ihr Mann und Sie liegen also beide innerhalb dessen, was die Texte beschreiben. Übersetzen Sie „abhärten“ in etwas Konkretes: Welcher Weg, wie lang, mit wem, bei welchem Wetter nicht? Und fragen Sie Ihre Tochter, was sie selbst schaffen möchte. Die Grenze, die beide Gesetze ziehen, ist eine andere: keine Gewalt, keine Demütigung. Das ist eine Sammlung öffentlicher Texte, keine Beratung für Ihr Kind.
+Sie füllen die Karte aus: bis zum 15. Januar dreimal die Woche eine Zeile, an dem Tag eins von drei. Emil setzt krakelig seinen Namen darunter.
 
-## English
+An diesem Sonntag spielt er eine Zeile. Vier Töne. Dann klappt er selbst den Deckel zu.
 
-### The question
+(Derselbe Ständer: Das Blatt ist zu einem schmalen Streifen gefaltet, mit einer Wäscheklammer befestigt, vier Noten. Eine kleine Hand streicht die Geige, eine große hält den Streifen fest.)
 
-Hardship or comfort
+### Wie die Regeln wörtlich lauten
 
-> “Should our child have it easier than we did — or is that exactly how they learn that not everything is easy?”
+> Beide Gesetze wollen, dass das Kind gehört wird.
 
-### Introduction
+**Deutsches Recht, Bürgerliches Gesetzbuch, § 1626 Abs. 2** [17]
 
-Behind “being able to take more” and “no unnecessary suffering” there is often the same goal. It helps to translate the word “hardship” into one concrete situation first — otherwise each of you is talking about something different.
+> Bei der Pflege und Erziehung berücksichtigen die Eltern die wachsende Fähigkeit und das wachsende Bedürfnis des Kindes zu selbständigem verantwortungsbewusstem Handeln. Sie besprechen mit dem Kind, soweit es nach dessen Entwicklungsstand angezeigt ist, Fragen der elterlichen Sorge und streben Einvernehmen an.
 
-### The scene
+**Chinesisches Recht, Gesetz zur Förderung der Familienerziehung, Art. 17** [18]
 
-Tuesday evening, just before eight: nine-year-old Mia plays the same passage wrong on her violin for the third time, lays the bow on the music stand and says, eyes wet, that she doesn’t want to learn the violin any more.
+> 尊重其参与相关家庭事务和发表意见的权利
 
-“The term is paid for, and we agreed you would stick it out until the end of June,” says Thomas, who speaks German with Mia, looking up calmly from his laptop.
+Übersetzung: Eltern sollen „das Recht des Kindes achten, an Familienangelegenheiten mitzuwirken und seine Meinung zu sagen“.
 
-“If she doesn’t like it, we shouldn’t force her,” says Jing, who speaks Chinese with Mia, quietly to Thomas, and puts an arm around her daughter’s shoulders.
+Auch für Geld gibt es eine Regel: Mit Grundsicherungsgeld (früher Bürgergeld), Kinderzuschlag oder Wohngeld gibt es für jedes Kind unter 18 Jahren 15 Euro im Monat für Sport, Musikunterricht und Ähnliches, wenn Kosten anfallen. [19] [20]
 
-Mia looks from one to the other, waiting to see what counts now.
+### Stimmt das, was alle sagen?
 
-### What this is really about
+> Acht Sätze zum Raten und Umdrehen.
 
-> The real question is not strict versus lenient but what counts first when the child is in tears, the agreement made beforehand or what she says right now – although you both want a child who becomes independent and can endure things, and neither of you wants to shame her.
+Erst raten, dann umdrehen. Falsch raten macht nichts, diese Sätze hört man überall.
 
-### Two perspectives (no winner)
+- „Wenn er jetzt aufhört, gibt er immer auf.“ → **Nichts gefunden**: Ob einmal Aufhören später öfter zum Abbrechen führt, hat nach unserer Suche niemand untersucht. Gefunden haben wir nur: Bei 13- bis 18-Jährigen ging es denen schlechter, die danach gar keinen Sport mehr machten; was zuerst kam, ist offen. [21] Zu bedenken: Droht ihm nicht mit „immer aufgeben“, tut aber auch nicht so, als sei Aufhören sicher folgenlos.
+- „Du wolltest das doch unbedingt!“ → **Halb richtig**: Der Wunsch am Anfang trägt nicht ewig. In einer Befragung blickten Leute zurück, die zehn Jahre zuvor mit einem Instrument angefangen hatten: Vor dem Aufhören fühlten sie sich weniger fähig, verbunden und selbstbestimmt als in ihrer besten Zeit. [22] Zu bedenken: Wer selbst gewählt hat, dem darf man trotzdem eine kurze, klare Frist zumuten. Ein Vertrag fürs Leben ist es nicht.
+- „Wir haben doch schon bezahlt.“ → **Halb richtig**: Nur wegen des ausgegebenen Geldes zu verlängern, ist eine Falle: In Experimenten ließen sich Erwachsene sogar von Geld leiten, das andere ausgegeben hatten. [16] Zu bedenken: Die bezahlte Zeit zu Ende machen und dann entscheiden, ist dagegen vernünftig. Schaut vorher auf Kündigungsfrist und Erstattung.
+- „Ohne Druck übt doch kein Kind.“ → **Nichts gefunden**: Ob Kinder ohne Druck weniger üben, dazu haben wir keine Studie gefunden. Gefunden haben wir etwas anderes: Wo über Schuld und Liebesentzug gelenkt wird, geht es Kindern oft schlechter; wer mitentscheiden darf und Rückhalt hat, dem oft besser. [23] Zu bedenken: Feste Zeiten, dabeisitzen, Aufgaben kleiner machen ist nicht dasselbe wie Druck. Entscheidend ist, ob das Kind es als Hilfe erlebt. Üben am Instrument wurde nicht eigens untersucht.
+- „Dranbleiben, dann wird das.“ → **Halb richtig**: Üben zählt, aber in der Musik erklärt es nur etwa ein Fünftel der Leistungsunterschiede. [24] Zu bedenken: Das heißt nicht, dass Üben nichts bringt.
+- „Musik macht schlau.“ → **Halb richtig**: Die Forschung ist uneins: Eine Übersicht findet einen kleinen Vorteil, [26] eine andere rechnet die Studienqualität ein und kommt auf fast null. [25] Zu bedenken: Wenn, dann ist der Effekt klein. Ein Grund zum Verlängern ist das nicht.
+- „Wenn’s keinen Spaß macht, lass es.“ → **Halb richtig**: In einer britischen Befragung war „keine Lust“ der häufigste Grund, mit dem Instrument aufzuhören. [27] Zu bedenken: Hinter „keine Lust“ kann „ich kann’s nicht“ stecken; und in Deutschland machten über 40 Prozent der Kinder, die aus dem Sportverein austraten, danach gar keinen Sport. [28] Ein schlechter Tag ist noch keine Unlust.
+- „In China gibt es für Musikprüfungen Bonuspunkte.“ → **Stimmt nicht**: Chinas Kulturministerium schreibt: Ergebnisse von Kunstprüfungen dürfen nicht mit Aufnahmeprüfungen verknüpft werden. [29] Zu bedenken: Auch eine Anweisung des Bildungsministeriums von 2025 für die Pflichtschuljahre verbietet Zertifikate und Kursnachweise als Aufnahmekriterium [30]; Stufenprüfungen dürfen auch nicht als Nachweis einer besonderen Begabung zählen. [29]
 
-_The points below are editorial conversation prompts (grade D), not statements of fact, and not a claim about parents of any origin or culture._
+### Was die Forschung noch sagt
 
-#### Perspective A — Wants to protect: Independence and resilience
+> Mitbestimmen lassen oder lenken: Das macht einen Unterschied.
 
-- I want our child to be able to take something and not be picked up at the first hurdle. [Grade D · Conversation prompt]
-- Much of what I learned myself, I learned because it was not comfortable. [Grade D · Conversation prompt]
+- **Gut belegt** (238 Studien zusammen, über 120 000 Menschen, alle Altersgruppen, viele Länder): Mitentscheiden lassen hängt mit besserem Befinden zusammen, Lenken über Schuld und Liebesentzug mit schlechterem. Das zeigt sich in vielen Kulturen. [23]
+  Zu bedenken: Ein Zusammenhang. Üben am Instrument wurde nicht eigens untersucht.
 
-#### Perspective B — Wants to protect: Support, and a no to unnecessary suffering
+- **Schwach belegt** (Befragung von 140 Musikschülerinnen und -schülern in Österreich (8–27 Jahre)): Wer für sich selbst spielt, denkt seltener ans Aufhören; wer sich gedrängt fühlt, öfter. Auch wie sehr sich die Eltern einbrachten, hing damit zusammen. [31]
+  Zu bedenken: Kleine Stichprobe, Selbstauskunft, große Altersspanne.
 
-- I want to tell the difference between a challenge our child grows through and a burden they are left alone with. [Grade D · Conversation prompt]
-- I want to be sure that we never confuse strictness with shaming. [Grade D · Conversation prompt]
+- **Mittelgut belegt** (Deutsche Studie über sechs Jahre: Start mit 6 bis 10 Jahren, 3471 Kinder): 48,5 Prozent blieben im Sportverein, 20,5 Prozent traten aus; von denen machten 43,6 Prozent danach gar keinen Sport. [28]
+  Zu bedenken: Warum sie aufhörten, wurde nicht gefragt. Wer etwas aufgibt, fängt am besten etwas Neues an.
 
-### Shared goal
+Und „Grit“, das Durchhaltevermögen? Eine Übersicht über 88 Stichproben fand nur einen mäßigen Zusammenhang mit Leistung; Grit gezielt zu trainieren, bringt womöglich wenig. [32]
 
-- Both of us want a child who becomes independent and can take something.
-- Both of us reject corporal punishment and shaming — in Germany it is also a right of the child.
-- Both of us believe that effort is worth it.
+### Was die Bücher sagen
 
-### When each position holds
+> Kein Übebuch dabei, aber „The Self-Driven Child“ beantwortet eine Frage zum Instrument. Die haben wir gelesen (chinesische Ausgabe), sonst nur die Grundgedanken.
 
-#### 1. Deliberately demanding — or simply letting it run?
+- The Self-Driven Child · 自驱型成长 (https://parenting.aiimmigrant.de/books/p19/): Zuerst lesen. Was das Kind selbst entscheiden kann, darf es entscheiden, aber nicht nach Lust und Laune. Zum Instrument gibt es im Buch eine eigene Frage: beraten statt zwingen, sagen, warum euch Musik wichtig ist, beim Üben dabeisitzen und beim Plan helfen; wehrt sich das Kind heftig gegen den Unterricht oder das Üben, erst mal drei Monate Pause und schauen, ob ihm etwas fehlt. [15] Einer der Autoren rät in einer Kolumne: erst fragen, warum es nicht will; die bezahlte Runde darf man zu Ende machen lassen; hat es anderen etwas zugesagt, soll es selbst schreiben, warum es aufhört. Durchhaltevermögen können Eltern nicht herstellen.
+- Selbstbild · 终身成长 (https://parenting.aiimmigrant.de/books/p21/): In Auszügen. „Noch nicht“ ist nicht „nie“. Sagt er „Ich kann’s nicht“, fangt da an. Nur die Mühe zu loben, reicht nicht.
 
-- A (holds if): If the child has support and the task can be managed, effort can strengthen.
-- B (holds if): If the task is beyond their strength and nobody is standing by, first make it smaller or sit with them.
+Die Kolumne steht hier. [33] Übrigens: Programme zum „Growth Mindset“ bringen laut einer Übersicht für die Noten sehr wenig. [34]
 
-#### 2. Buying something — or deliberately going without?
+### Wann ihr euch Hilfe holt
 
-- A (holds if): If the budget allows it and the purchase does not replace shared time, there is nothing wrong with it.
-- B (holds if): If what the child really wants is time together, plan that time first, then decide about buying.
+> Lehrkraft, Leitung von Schule oder Verein, Kinderärztin.
 
-#### 3. Out on their own — from when?
+Geht es um Stück, Tempo oder Ton, klärt das zuerst mit der Lehrkraft, dann mit der Leitung. **Bei Schlägen, Beschimpfungen oder Berührungen, die nicht sein dürfen: nicht zuerst mit dieser Person reden** – Unterricht stoppen und zur Leitung, zum Jugendamt oder zu einer Fachberatungsstelle. [35] Weint euer Kind schon beim Wort Geige, schläft es schlecht oder freut es sich auch an anderem nicht mehr, geht zur Kinderärztin: Die US-Kinderärzte nennen Ausgebranntsein als einen Hauptgrund, warum Jugendliche mit dem Sport aufhören. [36]
 
-- A (holds if): If the surroundings are safe, someone goes along and you let go step by step, earlier is possible.
-- B (holds if): If the route is unsafe or the child is not there yet, postponing is not spoiling but an assessment.
+Wurde euer Kind im Sport verletzt, angebrüllt oder gedemütigt, gibt es die unabhängige Ansprechstelle Safe Sport. [37] In China gibt es das Jugendtelefon 12355. [38]
 
-### Official guidelines
+Ein Anruf bei einer Beratungsstelle ist keine Anzeige (die Polizei hat 110). 12356 ist in China die landesweite Nummer für seelische Hilfe. [39]
 
-_The entries below come from official bodies and support only the single piece of information stated in each entry._
+- Elterntelefon (In Deutschland): 0800 111 0 550 · Wenn Eltern nicht mehr weiterwissen. Kostenlos · nur Mo, Mi, Fr 9–17 Uhr, Di, Do 9–19 Uhr · Deutsch
+- Nummer gegen Kummer (In Deutschland): 116 111 · Für Kinder und Jugendliche. Kostenlos · nur Mo–Sa 14–20 Uhr · Deutsch
+- Ansprechstelle Safe Sport (In Deutschland): 0800 11 222 00 · Gewalt im Sport · nur Mo, Mi, Fr 10–12 Uhr, Do 15–17 Uhr · Deutsch
+- TelefonSeelsorge (In Deutschland): 0800 111 0 111 · Auch nachts. Oder 116 123 · rund um die Uhr · Deutsch
+- Polizei (In Deutschland): 110 · Gewalt oder Drohung · rund um die Uhr · Deutsch
+- Rettungsdienst (Nummern in China): 120 · Kind in Gefahr, verletzt · in China wählen, rund um die Uhr · Chinesisch
+- Jugendtelefon (Nummern in China): 12355 · Rechtliches und Seelisches · in China wählen, Zeiten je nach Ort · Chinesisch
+- Krisentelefon (Nummern in China): 12356 · Seelische Not, Überforderung · in China wählen, mindestens 18 Stunden am Tag, je nach Ort verschieden · Chinesisch
+- Polizei (Nummern in China): 110 · Gewalt oder Drohung · in China wählen, rund um die Uhr · Chinesisch
 
-There is no health recommendation on this question, but each country has a law. Both texts name two things at once: independence and protection. The Chinese law applies in China; it is shown here so you can see what it says.
+### Quellen
 
-#### 1. Section 1626(2): in caring for and bringing up the child, parents take account of the child's growing ability and growing need to act independently and responsibly. They discuss questions of parental care with the child, as far as is appropriate to the child's stage of development, and seek agreement.
+1. Amtlich: gesund.bund.de: Soforthilfe in seelischen Krisen https://gesund.bund.de/wege-im-gesundheitswesen/jugend/psychische-gesundheit/soforthilfe (geprüft am 2026-12-26)
+2. Amtlich: Nationale Gesundheitskommission Chinas: Notfallrettung 120 (PDF, Chinesisch) https://www.nhc.gov.cn/wjw/c100221/202201/26ea3c97e82d466f9aa2b4a9901ae187/files/cd0981051e7a43c393a64abac3e7fe14.pdf (geprüft am 2026-12-26)
+3. Ärzte: kinderaerzte-im-netz.de: Depressionen bei Kindern häufiger, als Eltern glauben https://www.kinderaerzte-im-netz.de/news-archiv/meldung/depressionen-bei-kindern-haeufiger-als-eltern-glauben/ (geprüft am 2026-12-26)
+4. Gesetz: Gesetz der VR China zum Schutz Minderjähriger, Art. 11, 27, 41 (Chinesisch) https://www.cac.gov.cn/2020-10/22/c_1604928959588622.htm (geprüft am 2026-12-26)
+5. Amtlich: kindergesundheit-info.de (BIÖG): Kopfschmerzen, wann sofort zum Arzt https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/kopfschmerzen/ (geprüft am 2026-12-26)
+6. Amtlich: gesund.bund.de: Meningitis https://gesund.bund.de/meningitis (geprüft am 2026-12-26)
+7. Amtlich: kindergesundheit-info.de (BIÖG): Bauchschmerzen, wann zum Arzt https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/bauchschmerzen/ (geprüft am 2026-12-26)
+8. Amtlich: gesund.bund.de: Blinddarmentzündung https://gesund.bund.de/blinddarmentzuendung (geprüft am 2026-12-26)
+9. Studie: Crane, Temple 2015: Warum Kinder und Jugendliche mit dem Sport aufhören, Übersicht über 43 Studien (nur die Zusammenfassung gelesen) https://doi.org/10.1177/1356336x14555294 (geprüft am 2026-12-26)
+10. Amtlich: Städtische Musikschule Heilbronn: Schulordnung ab 1.9.2026 https://musikschule.heilbronn.de/fileadmin/daten/musikschule/info_service/Anmeldung/Schulordnung/Staedtische_Musikschule_Schulordnung_ab_1.9.2026.pdf (geprüft am 2026-12-26)
+11. Amtlich: Musikschule Karlsruhe-Neureut: Schulordnung https://web1.karlsruhe.de/ris/oparl/bodies/0001/downloadfiles/00678068.pdf (geprüft am 2026-12-26)
+12. Gesetz: Bürgerliches Gesetzbuch, § 39: Austritt aus dem Verein https://www.gesetze-im-internet.de/bgb/__39.html (geprüft am 2026-12-26)
+13. Amtlich: Chinesischer Mustervertrag für außerschulische Kurse, 2021 (Chinesisch) https://jsstyj.jiangsu.gov.cn/attach/-1/2410240938142455828.docx (geprüft am 2026-12-26)
+14. Studie: Møllerløkken u. a. 2015: Ausstiegsquoten im Jugendfußball, Metaanalyse (nur die Zusammenfassung gelesen) https://doi.org/10.2466/10.PMS.121c23x0 (geprüft am 2026-12-26)
+15. Buch: „The Self-Driven Child“, chinesische Ausgabe, Kapitel 17 (Chinesisch, Webseite) https://m.xihuan.qq.com/read/1031304265/17 (geprüft am 2026-12-26)
+16. Studie: Olivola 2018: Auch das Geld anderer lenkt Entscheidungen, 8 Experimente (nur die Zusammenfassung gelesen) https://doi.org/10.1177/0956797617752641 (geprüft am 2026-12-26)
+17. Gesetz: Bürgerliches Gesetzbuch, § 1626 https://www.gesetze-im-internet.de/bgb/__1626.html (geprüft am 2026-12-26)
+18. Gesetz: Gesetz der VR China zur Förderung der Familienerziehung, Art. 17 (Chinesisch) http://www.npc.gov.cn/npc/c2/c30834/202110/t20211023_314286.html (geprüft am 2026-12-26)
+19. Gesetz: Sozialgesetzbuch II, § 28 Abs. 7: Bildung und Teilhabe https://www.buzer.de/28_SGB_II.htm (geprüft am 2026-12-26)
+20. Gesetz: Bundeskindergeldgesetz, § 6b: Bildung und Teilhabe https://www.buzer.de/gesetz/1166/a170567.htm (geprüft am 2026-12-26)
+21. Studie: Säfvenbom u. a. 2025: Nach dem Ausstieg aus dem Vereinssport (nur die Zusammenfassung gelesen) https://doi.org/10.3390/bs15121665 (geprüft am 2026-12-26)
+22. Studie: Evans u. a. 2013: Wie man sich fühlt, bevor man mit dem Instrument aufhört, Rückblick-Befragung (nur die Zusammenfassung gelesen) https://doi.org/10.1177/0305735612441736 (geprüft am 2026-12-26)
+23. Studie: Bradshaw u. a. 2025: Autonomieunterstützung und psychologische Kontrolle durch Eltern, Metaanalyse (nur die Zusammenfassung gelesen) https://doi.org/10.1037/amp0001389 (geprüft am 2026-12-26)
+24. Studie: Macnamara u. a. 2014: Wie viel Leistung erklärt Üben? Metaanalyse (nur die Zusammenfassung gelesen) https://doi.org/10.1177/0956797614535810 (geprüft am 2026-12-26)
+25. Studie: Sala, Gobet 2020: Ferntransfer durch Musikunterricht, Metaanalyse (nur die Zusammenfassung gelesen) https://doi.org/10.3758/s13421-020-01060-2 (geprüft am 2026-12-26)
+26. Studie: Román-Caballero u. a. 2022: Instrumentalunterricht und Denken, Metaanalyse (nur die Zusammenfassung gelesen) https://doi.org/10.1016/j.edurev.2022.100436 (geprüft am 2026-12-26)
+27. Studie: ABRSM „Making Music“ 2014: Befragung zum Instrumentallernen in Großbritannien (Englisch) https://www.youthmusic.org.uk/sites/default/files/2014_Making_Music_web_version_0.pdf (geprüft am 2026-12-26)
+28. Studie: Manz u. a. 2016: Sportvereinsmitgliedschaft von Kindern in Deutschland über sechs Jahre (Volltext) https://doi.org/10.1186/s12889-016-3615-7 (geprüft am 2026-12-26)
+29. Amtlich: Kultur- und Tourismusministerium Chinas: Antwort zu Kunstprüfungen, 2022 (Chinesisch) https://zwgk.mct.gov.cn/zfxxgkml/zhgl/jytadf/202211/t20221117_937525.html (geprüft am 2026-12-26)
+30. Amtlich: Bildungsministerium Chinas: Mitteilung zur Einschulung 2025 (Chinesisch) http://www.moe.gov.cn/srcsite/A06/s3321/202503/t20250327_1184998.html (geprüft am 2026-12-26)
+31. Studie: Frontiers in Psychology 2024: Motivation und Gedanken ans Aufhören an österreichischen Musikschulen (nur die Zusammenfassung gelesen) https://doi.org/10.3389/fpsyg.2024.1378843 (geprüft am 2026-12-26)
+32. Studie: Credé u. a. 2017: Metaanalyse zu „Grit“ (nur die Zusammenfassung gelesen) https://doi.org/10.1037/pspp0000102 (geprüft am 2026-12-26)
+33. Kolumne: Kolumne eines Autors von „The Self-Driven Child“: Wenn das Kind aufgeben will (Englisch) https://gulfnews.com/lifestyle/family/is-your-child-a-quitter-1.2181797 (geprüft am 2026-12-26)
+34. Studie: Macnamara, Burgoyne 2023: Übersicht zu Mindset-Programmen (nur die Zusammenfassung gelesen) https://doi.org/10.1037/bul0000352 (geprüft am 2026-12-26)
+35. Amtlich: Bundesfamilienministerium: Was kann ich tun bei Vermutung und Verdacht? https://www.bmbfsfj.bund.de/resource/blob/205076/86b02cfd693f01c8e910017e7151a83d/was-kann-ich-tun-bei-vermutung-und-verdacht-heft-02-data.pdf (geprüft am 2026-12-26)
+36. Ärzte: American Academy of Pediatrics 2024: Überlastung und Ausgebranntsein im Jugendsport (nur die Zusammenfassung gelesen) https://doi.org/10.1542/peds.2023-065129 (geprüft am 2026-12-26)
+37. Amtlich: Ansprechstelle Safe Sport: unabhängige Stelle bei Gewalt im Sport https://www.ansprechstelle-safe-sport.de/ (geprüft am 2026-12-26)
+38. Amtlich: Kommunistischer Jugendverband Chinas: Jugendtelefon 12355 (Chinesisch) https://www.gqt.org.cn/xxgk/tngz_gfxwj/gfxwj/202210/t20221013_790065.htm (geprüft am 2026-12-26)
+39. Amtlich: Nationale Gesundheitskommission Chinas: Mitteilung zur landesweiten Krisennummer 12356 (Chinesisch) https://www.gov.cn/zhengce/zhengceku/202412/content_6994470.htm (geprüft am 2026-12-26)
 
-- Body: German Civil Code (BGB) (Germany)
-- Source: BGB § 1626(2) · gesetze-im-internet.de
-- URL: https://www.gesetze-im-internet.de/bgb/__1626.html
-- Verified: yes (page checked 2026-10-10)
+## English: Quit or keep going?
 
-#### 2. Parents should help the child form a sound attitude to work, take part in work within the child's capacity, become more self-reliant and develop perseverance through hardship (Art. 16 no. 6). As a method the law names “combining strictness with kindness – care and high demands given equal weight”, and equal exchange with respect, understanding and encouragement (Art. 17). Parents should arrange study, rest, play and exercise sensibly and avoid adding to the study burden (Art. 22); domestic violence is prohibited (Art. 23).
+### “But you wanted this!”
 
-- Body: Family Education Promotion Law of China (China)
-- Source: Family Education Promotion Law · adopted 23 Oct 2021, in force since 1 Jan 2022 · Articles 16, 17, 22, 23
-- URL: http://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_qtxgfl/202110/t20211025_574749.html
-- Verified: yes (page checked 2026-10-10)
+- He hears: Never again.
+- She hears: Not tonight.
+- You probably agree on this: Neither of you wants him to end up hating the violin.
+- What it is really about: How much today’s “no” should count.
+- One small step for tonight: 
+  - Tonight, to your child before the case opens: “Just one line tonight. I’ll sit with you and listen. Sunday we talk about carrying on.” (On Sunday: “Which bit bugs you most?”)
+  - To each other: No arguing tonight, just: “We’ll decide together on Sunday.”
 
-### Schools of thought side by side
+1. Eight lines. His arms are folded.
+2. Four lines. His arms loosen.
+3. Two lines. He glances at the violin.
+4. One line. He picks up the bow.
 
-#### 1. Agreement first
+„Nur diese eine Zeile. Dann ist Schluss für heute.“ (Just this one line, then the lid closes.)
+„Okay, heute nicht. Am Sonntag schauen wir uns das zusammen an.“ (Okay, not today. We’ll look at it together on Sunday.)
 
-- Core claim: A commitment counts even when the enthusiasm fades: the agreed period is finished first, and you talk about stopping afterwards.
-- Fits whom: Families that agreed in advance how long something runs, with the child present when it was agreed.
+“But you wanted this!” and “Oh, let him stop” often come on the same evening. One of you fears he’ll regret it later, the other that it’s too much for him now. This page doesn’t decide for you whether to carry on: above, a full page becomes one line; below, you guess where your child is stuck and set a date. The violin is just the example; swimming, drawing and football work the same way. Markus, Wei and eight-year-old Emil are invented; evenings like this are not. Sentences with a small number link to a source. Without one, it is everyday experience or our own view.
 
-#### 2. The child’s choice first
+### If any of this applies, practice can wait
 
-- Core claim: The child should help decide whether to continue; a “no” is first a piece of information about the child, not disobedience.
-- Fits whom: Families whose child can already name reasons and takes part early in decisions about their own free time.
+1. **Your child says they don’t want to live or want to hurt themselves, or you can’t keep them safe:** call 112 (in China 120; police 110). [1] [2] Don’t leave them alone. Even if it sounds like anger, take it seriously. With thoughts like these, have them seen the same day: child and adolescent psychiatry (emergency clinic), or a paediatrician or family doctor straight away. [3]
+(The next ones too. If none applies, just read on.)
+2. **In lessons they are hit, insulted, shut in or touched inappropriately:** stop the lessons for now, write down the date and their words, and don’t cross-examine. In Germany go to the school or club management and the youth welfare office (Jugendamt); call 110 if there is danger. In China anyone can report it to the police, civil affairs or education authorities. [4]
+3. **Headache: see a paediatrician at once if any of these applies:** very bad and sudden; getting worse and worse or lasting more than three days; happening unusually often. **Straight to 112 (China 120) or A&E:** fever, headache and a stiff or very painful neck or sensitivity to light (possible meningitis; don’t wait for the practice); dizziness or blurred vision after a knock to the head. [5] [6] Hands, arms or back that keep hurting after practice: see them too.
+4. **Tummy ache:** a hard tummy, curled up and not wanting to move, very pale, crying on and on, very limp, or severe pain that won’t stop: go to hospital at once or call 112 (China 120). See a paediatrician today if: no better after about an hour or coming back; fever, vomiting, diarrhoea, blood in the stool or chills; pain at night too; weight loss. [7] If the practice is closed, call 116 117 (in German). [1] [8]
+5. **Voices rising over practice and a hand about to lash out:** say first, then leave the room: “I can feel I’m about to shout. I’m getting some water. I’ll be right back.” If you fear you won’t stop yourself: 0800 111 0 111 (in German), day and night; in China 12356 (hours vary).
 
-#### 3. Grit as a strength
+- Emergency (In Germany): 112 · Child in danger, badly hurt or unresponsive · 24/7 · in German
+- TelefonSeelsorge (In Germany): 0800 111 0 111 · When you can’t cope. Busy? Try 116 123 · 24/7 · in German
+- Nummer gegen Kummer (In Germany): 116 111 · For children and teenagers, free · only Mon–Sat 2–8 pm · in German
+- Parents’ helpline (In Germany): 0800 111 0 550 · When you don’t know what to do · only Mon, Wed, Fri 9–5; Tue, Thu 9–7 · in German
+- Ambulance (Numbers in China): 120 · Child in danger or hurt · dialled in China, 24/7 · Chinese
+- Mental health line (Numbers in China): 12356 · Distress, overwhelm · dialled in China, at least 18 hours a day, hours vary · Chinese
 
-- Core claim: Perseverance combined with passion for a goal that matters is a strength that can grow.
-- Representative book: Angela Duckworth: “Grit”
-- Fits whom: Families whose child has a goal of their own that they want to stick with.
+### Thursday, twenty to eight
 
-### Real disputes (not adjudicated)
+> A violin on the rug, and two sentences.
 
-#### 1. The agreement first, or the child’s choice first?
+(On the music stand a full page of eight crowded lines. The violin lies on the rug, the bow tossed aside; a big hand points at the music while a small socked foot is walking out of the picture.)
 
-- One side: Having said yes, you finish: an agreed period holds even when the enthusiasm is gone, and stopping is discussed afterwards.
-- The other side: When the child clearly says no, the child should help decide whether to continue; a no is first of all information, not disobedience.
-- The laws collected here do not say whether a class has to run to the end of the term; the BGB (section 1626(2)) only says parents discuss questions of parental care with the child, as far as is appropriate to the child’s stage of development, and seek agreement.
+The new piece is eight crowded lines. Emil gets to the third and stops. The bow is on the rug, and so is the violin.
 
-#### 2. Can “sticking with it” itself be trained?
+> Emil: „Ich will nicht mehr.“ (I don’t want to any more.)  
+> Markus: „Du wolltest das doch unbedingt!“ (But you wanted this!)  
+> Wei: „Lass ihn halt.“ (Oh, let him.)  
 
-- One side: Yes: passion and perseverance for a goal that matters can grow (as stated on Duckworth’s own book page).
-- The other side: Not necessarily: a synthesis of 88 samples says programmes to enhance grit may have only weak effects, and grit was very strongly tied to conscientiousness there.
-- We have not checked the ages of the participants in the synthesis, and Duckworth’s page says nothing about hardship imposed by others; in neither source did we read anything about children’s music lessons, and the laws collected here do not address the question.
+Markus gave up the piano at nine and nobody stopped him. At thirty he sat down at a friend’s piano and couldn’t play a single piece. It still bothers him.
 
-#### 3. What do you hear when the child says “I don’t want to”?
+Wei played the piano as a child in China, up to grade nine, and has never touched one since. A metronome still makes her shoulders tense.
 
-- One side: If the task is within reach and someone sits beside the child, staying with it can make the child stronger, so tears are first a moment to accompany.
-- The other side: If the task exceeds the child’s strength and nobody stands by, tears are first a signal to check the task.
-- Both sides talk about the same condition (manageable, with support); the disagreement is how you judge which one applies to your child right now, and the laws collected here give no yardstick. If the strain worries you physically or emotionally, a paediatrician is the first place to turn.
+Markus is doing sums: music schools often only let you cancel at half-year. Wei is looking at Emil’s face: red, close to tears. He hears “never again”, she hears “not tonight”.
 
-### Claims by well-known authors, with evidence strength
+Emil is already at the door. Two things have reached him: one sounds like “you’re not allowed to change your mind”, the other like “I suppose you can’t do it”. He has no answer to either.
 
-_Each claim is one author's one-sentence position. The strength tag only says what the claim rests on; "opinion" and "practitioner experience" are not evidence._
+### What’s behind “I don’t want to”?
 
-#### 1. German Civil Code (BGB), section 1631: The child has a right to care and upbringing without violence, corporal punishment, psychological harm and other degrading measures.
+> You two guess first, then your child turns over.
 
-- Evidence strength: Law / regulation
-- Grade: A · Official
-- Source: BGB § 1631(2) · gesetze-im-internet.de
-- URL: https://www.gesetze-im-internet.de/bgb/__1631.html
+“I don’t want to any more” can mean very different things. Studies of why children drop sport find mainly: it isn’t fun, they feel they can’t do it, pressure from others, other things matter more, and the body. [9] The five cards below roughly follow that.
 
-#### 2. German Civil Code (BGB), section 1626: Parents take account of the child’s growing ability and need to act independently and responsibly, and discuss questions of parental care with the child, as far as is appropriate to the child’s stage of development, and seek agreement.
+**What’s behind “I don’t want to any more”?**
 
-- Evidence strength: Law / regulation
-- Grade: A · Official
-- Source: BGB § 1626(2) · gesetze-im-internet.de
-- URL: https://www.gesetze-im-internet.de/bgb/__1626.html
+- **Boring**：„Was war am Anfang schön, und was ist jetzt öde?“ (What was fun at first, and what’s dull now?) Let him choose a piece, or change how you do it: play with someone, make something up. Look again in two or three weeks.
+- **I can’t do it**：„Wo hakt’s? Heute nur die Stelle.“ (Which bit is stuck? Just that one today.) Tell the teacher: break the hard bit down and get one thing to work first.
+- **Someone makes it hard**：„Wer ist das, und was passiert dann?“ (Who is it, and what happens then?) A harsh teacher or laughing classmates: talk to the teacher alone. Hitting, insults or touching that shouldn’t happen: stop the lessons first (see the top).
+- **Rather do something else**：„Was würdest du in der Stunde lieber machen?“ (What would you rather do in that hour?) Wanting to play football with friends is a good reason. Keep both, move the time, or agree a date to switch.
+- **It hurts, or too tired**：„Wo tut es weh, und wann?“ (Where does it hurt, and when?) Hand, arm or back keep hurting or it affects daily life: see a paediatrician. Just tired today: close the lid and ask again on Sunday.
 
-#### 3. Family Education Promotion Law of China, Art. 16: Parents should help the child form a sound attitude to work, take part in work within the child’s capacity, become more self-reliant and develop perseverance through hardship.
+Guessing wrong is normal. What matters is that your child picks a card, even without saying why. On your own, guess one, write it down, then let your child tap.
 
-- Evidence strength: Law / regulation
-- Grade: A · Official
-- Source: Family Education Promotion Law · in force since 1 Jan 2022 · Art. 16 no. 6 · reprint on moe.gov.cn
-- URL: http://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_qtxgfl/202110/t20211025_574749.html
+### What to say tonight
 
-#### 4. Family Education Promotion Law of China, Art. 17: As a method the law names “combining strictness with kindness – care and high demands given equal weight” and equal exchange with respect, understanding and encouragement.
+> Just one line tonight; whether to carry on, on Sunday.
 
-- Evidence strength: Law / regulation
-- Grade: A · Official
-- Source: Family Education Promotion Law · in force since 1 Jan 2022 · Art. 17 · reprint on moe.gov.cn
-- URL: http://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_qtxgfl/202110/t20211025_574749.html
+Before the case opens: 
 
-#### 5. Credé, Tynan, Harms: A synthesis of 88 independent samples (66,807 people) found grit only moderately correlated with performance and very strongly with conscientiousness, and its authors say interventions designed to enhance grit may have only weak effects on performance and success.
+- zh: “今晚只拉一行，我坐旁边听。还学不学，星期天再说。”
+- de: „Heute nur eine Zeile, ich sitz daneben und hör zu. Ob du weitermachst, besprechen wir am Sonntag.“
+- en: “Just one line tonight. I’ll sit with you and listen. Sunday we talk about whether to carry on.”
 
-- Evidence strength: Research review
-- Grade: B · Research
-- Source: Credé, Tynan, Harms 2017 · Journal of Personality and Social Psychology 113(3), 492–511 · abstract (PubMed)
-- URL: https://doi.org/10.1037/pspp0000102
+After the line, the lid really closes, with no second line. Otherwise they won’t believe you next time. At the piano it works the same way: the lid instead of the case.
 
-#### 6. Remo H. Largo (paediatrician): According to the publisher, he sees bringing up a child as supporting its development so that it can become what it has the makings of.
+1. If you want him to carry on, tell your partner: “I’ll keep track of the cancellation date. We won’t talk about it tonight.”
+2. If you’d let him stop: sit in for that one line. “I’ll just sit here and listen.”
 
-- Evidence strength: Practitioner experience
-- Grade: C · Professional publication
-- Source: Piper Verlag: book page “Kinderjahre” (publisher’s text only)
-- URL: https://www.piper.de/buecher/kinderjahre-isbn-978-3-492-31698-9
+When the case gets pushed away: 
 
-#### 7. Angela Duckworth (psychologist): She argues that outstanding achievement rests not on talent but on a blend of passion and persistence, and writes that she found scientific evidence that grit can grow.
+- zh: “今天不定学不学。最烦哪一段？”
+- de: „Heute entscheiden wir gar nichts. Was nervt dich gerade am meisten?“
+- en: “We’re not deciding anything today. What’s bugging you most?”
 
-- Evidence strength: Opinion
-- Grade: C · Professional publication
-- Source: Angela Duckworth: “Grit” · the author’s own website, in English (only this page read)
-- URL: https://www.angeladuckworth.com/grit
+### Stopping is fine, with a date and something next
 
-### Reading notes from well-known authors
+> Get the contract out, set a date, and on that day choose one of three.
 
-_Reading notes are editorial summaries of one author's view. They are not official guidance and not verified research evidence. Always name the author and the book when citing._
+Music schools and clubs each have their own cancellation dates, and missing one often means another paid period. The municipal music school in Heilbronn, for instance, usually only allows cancelling at half-year, by 15 January or 30 June, in writing, on the online form or by email. [10] At the music school in Karlsruhe-Neureut, telling the teacher doesn’t count; it has to go to the school in writing. [11] You can leave a club; its rules may say only at the end of its financial year or with notice. [12]
 
-#### Remo H. Largo (paediatrician, Children's Hospital Zurich; 1943–2020) — "Kinderjahre" – we read only the publisher's description
+For course providers in China, the education ministry’s model contract allows at most three months’ payment in advance; if you stop early, what you ticked when signing applies. [13] Your signed contract is what counts.
 
-- According to the publisher, bringing up a child means for him: supporting the child's development so that it can become the being it has the makings of.
-- He asks about disposition and environment and about the child's basic needs and abilities.
-- The publisher's text stresses the importance of maturation and of self-determined experiences.
-- Limits: We read only the publisher's book description, not the book. It says nothing explicit about “toughness” or “spoiling”; the book serves here only as a pointer to start from the individual child.
-- What we read: [Piper Verlag: book page “Kinderjahre” (German)](https://www.piper.de/buecher/kinderjahre-isbn-978-3-492-31698-9)
+**Our agreement until the date**
 
-#### Angela Duckworth (psychologist) — "Grit" – we read her own book page
+Get out the contract or rules and look for “Abmeldung”, “Kündigung”, “Frist”.
+- Notice must arrive by: ______
+- Until then we practise: ______
+- If we stop, then: ______
+- On the day we choose: carry on / something else / stop
 
-- Her claim: outstanding achievement rests not on talent but on a blend of passion and persistence she calls “grit”.
-- Grit, for her, is passion and perseverance combined for one singularly important goal.
-- She writes that she has found scientific evidence that grit can grow.
-- Limits: We read the author's website, not the book – she is presenting her own concept there. The synthesis of 88 samples listed above found only a moderate link with performance. And: passion is part of Duckworth's grit. The page does not talk about hardship imposed by others.
-- What we read: [Angela Duckworth: “Grit” (own website)](https://www.angeladuckworth.com/grit)
+When “carry on, switch or stop” are the choices on that day, stopping is a real decision, not the result of a bad evening. There’s no shame in it. In data from five countries, about a quarter of football players aged 10 to 18 stop each year. [14]
 
-### Evidence and sources
+If he fiercely resists lessons or practice (or both), a pause is also possible: the authors of The Self-Driven Child suggest taking three months off first and seeing whether he misses the instrument. He can always come back. [15] Check first whether your contract allows a pause.
 
-#### 1. Section 1631 (2) of the German Civil Code (BGB), translated from the German original: “The child has a right to care and upbringing free of violence, corporal punishment, psychological harm and other degrading measures.”
+### The teacher, the grandparents and your child
 
-- Grade: A · Official
-- Source: Bürgerliches Gesetzbuch § 1631 Abs. 2 · gesetze-im-internet.de
-- URL: https://www.gesetze-im-internet.de/bgb/__1631.html
-- Verified: yes (page checked 2026-09-22)
+> One line for the teacher, one for the grandparents, one for the day it ends.
 
-#### 2. Synthesis of 88 independent samples with 66,807 individuals on the concept of “grit”: grit was only moderately correlated with performance and very strongly correlated with conscientiousness. The authors conclude that interventions designed to enhance grit may have only weak effects on performance and success. We have not checked the participants’ ages; the topic is not “toughness” in parenting.
+To the teacher: 
 
-- Grade: B · Research
-- Source: Credé, Tynan, Harms 2017 · Journal of Personality and Social Psychology 113(3), 492–511 · abstract (PubMed)
-- URL: https://doi.org/10.1037/pspp0000102
-- Verified: yes (page checked 2026-10-10)
+- zh: “他最近说不想学了。是曲子难，还是别的？能不能让他自己挑一首？”
+- de: „Er hat im Moment keine Lust mehr. Liegt es am Stück oder am Üben? Dürfte er sich mal selbst eins aussuchen?“
+- en: “He says he doesn’t want to any more. Is it the piece or the practising? Could he choose one himself?”
 
-### Three self-check questions
+Say first that nothing is decided, so the teacher doesn’t think you’re about to cancel.
 
-1. Who in your family agreed how long the child would stay with it, and was the child there when you agreed?
-2. What does “I don’t want to” usually mean in your family: often, rarely, or only about this one thing?
-3. Which rule for stopping can you both live with: finishing the term, or talking first and deciding afterwards?
+To the grandparents who gave the violin: 
 
-### Depending on your situation
+- zh: “谢谢您二老的琴。他现在想停一停，学到的丢不了，琴我们收好。”
+- de: „Danke nochmal für die Geige. Er will jetzt erst mal aufhören. Was er gelernt hat, bleibt ihm, und die Geige heben wir gut auf.“
+- en: “Thank you again for the violin. He wants to stop for now. What he has learned stays with him, and we’ll look after the violin.”
 
-- If at your place: you agreed a clear deadline in advance and the child was there → then start with: the schools “Agreement first” and “The child’s choice first” and the dispute between them
-- If at your place: the “I don’t want to” is new, or the mood is turning overall → then start with: the three questions for you: do task and support fit right now?
-- If at your place: you mostly argue about words like “sticking it out” and “toughness” → then start with: the sources with their labels: what is law and what is opinion
+Money other people have spent is hard to let go of; in experiments adults did the same. [16] Thank them first, so they don’t hear “you bought the wrong thing”.
 
-### Questions for the couple
+When it ends: 
 
-1. What exactly do we mean by “hardship” in this concrete situation — and is it for our child or against our own worry?
-2. Which challenges do we deliberately set up together, and where is the line that both of us hold?
-3. Is our child really missing an object right now — or our time?
+- zh: “你认真试过了。停下来是换个方向，不是你不行。”
+- de: „Du hast’s wirklich probiert. Aufhören heißt nicht, dass du’s nicht kannst.“
+- en: “You really tried. Stopping doesn’t mean you can’t.”
 
-### Pre-written demo Q&A (not a live AI, not evidence)
+First name one thing they managed. Otherwise they may only hear “can’t”.
 
-- Question: My husband wants our daughter (7) to walk to school in winter, even in the rain – he says it toughens her up. I'd rather drive her. Am I spoiling her?
-- Answer: The word “spoiling” does not appear in the sources collected here, and none says whether a walk to school in the rain is good for a particular child. What they do say: German law requires parents to take account of the child's growing ability and need to act independently – and to discuss matters with the child as far as fits her stage of development. The Chinese law names perseverance through hardship as an explicit aim, but speaks of work within the child's capacity, and of strictness together with kindness. So you and your husband are both within what these texts describe. Translate “toughening up” into something concrete: which route, how far, with whom, and in what weather not? And ask your daughter what she herself would like to manage. The line both laws draw is a different one: no violence, no humiliation. This is a collection of public texts, not advice for your child.
+### What if it doesn’t go smoothly?
+
+> Not even one line, tears, “I can’t do it”.
+
+**Not even one line.** Then the case stays shut tonight. No argument.
+
+Nothing at all: 
+
+- zh: “好，今天不拉。星期天我们一起看看。”
+- de: „Okay, heute nicht. Am Sonntag schauen wir uns das zusammen an.“
+- en: “Okay, not today. We’ll look at it together on Sunday.”
+
+**They cry.** Don’t explain anything yet.
+
+While they cry: 
+
+- zh: “想哭就哭，没事。我在这儿。”
+- de: „Weinen ist okay. Ich bin da.“
+- en: “It’s okay to cry. I’m here.”
+
+**“I just can’t do it.”** Make it small: what exactly can’t you do? And add a “yet”.
+
+When they say they can’t: 
+
+- zh: “第三行只是还没练会。”
+- de: „Die dritte Zeile sitzt noch nicht. Das kommt.“
+- en: “Line three just isn’t there yet.”
+
+### Sunday afternoon
+
+> This time they guess first.
+
+Sunday, the case is open. Wei guesses first: “Someone’s making it hard.” Markus guesses: “Boring.” Emil turns over “I can’t do it”.
+
+It’s line three. One note needs a long stretch with the little finger; he can’t reach it, and he got it wrong twice in his lesson.
+
+Markus says: “When I was nine nobody asked me where I was stuck.” Wei says: “I played up to grade nine and nobody asked whether I liked it.” For a while neither says anything.
+
+They fill in the card: one line three times a week until 15 January, and on that day one of three choices. Emil signs underneath in wobbly letters.
+
+That Sunday he plays one line. Four notes. Then he closes the lid himself.
+
+(The same stand: the page is folded into one narrow strip, held with a wooden peg, just four notes. A small hand is bowing the violin while a big hand steadies the strip.)
+
+### The rules in their own words
+
+> Both laws want the child to be heard.
+
+**German law, German Civil Code, § 1626(2)** [17]
+
+> Bei der Pflege und Erziehung berücksichtigen die Eltern die wachsende Fähigkeit und das wachsende Bedürfnis des Kindes zu selbständigem verantwortungsbewusstem Handeln. Sie besprechen mit dem Kind, soweit es nach dessen Entwicklungsstand angezeigt ist, Fragen der elterlichen Sorge und streben Einvernehmen an.
+
+Translation: In care and upbringing, parents take account of the child’s growing ability and need to act independently and responsibly. As far as the child’s development allows, they discuss questions of parental care with the child and seek agreement.
+
+**Chinese law, China’s Family Education Promotion Law, art. 17** [18]
+
+> 尊重其参与相关家庭事务和发表意见的权利
+
+Translation: Parents are to respect the child’s “right to take part in relevant family matters and to express opinions”.
+
+Money has rules too: in Germany, families on basic income support (Grundsicherungsgeld, formerly Bürgergeld), child supplement (Kinderzuschlag) or housing benefit (Wohngeld) get €15 a month for each child under 18 for sport, music lessons and the like, where costs arise. [19] [20]
+
+### Things people say: do they hold up?
+
+> Eight sayings to guess and turn over.
+
+Guess first, then turn it over. Never mind if you’re wrong; people say these things everywhere.
+
+- “Let him stop now and he’ll quit everything.” → **No study found**: We found no study of whether quitting once leads to quitting more later. All we found: among 13–18-year-olds, those who then did no sport at all fared worse; which came first is unclear. [21] Bear in mind: Don’t scare him with “you’ll quit everything”, and don’t assume stopping can’t matter either.
+- “But you wanted this!” → **Half true**: Wanting it at the start doesn’t last forever. In one survey, people who had started an instrument ten years earlier looked back: before stopping they had felt less capable, connected and in charge than at their keenest. [22] Bear in mind: If he chose it, holding to a short, agreed period is still fair. It isn’t a lifelong contract.
+- “We’ve already paid.” → **Half true**: Signing up again just because the money has gone is a trap: in experiments adults were swayed even by money other people had spent. [16] Bear in mind: Finishing the time already paid for and then deciding is sensible. Check the notice period and refunds first.
+- “No child practises without pressure.” → **No study found**: We found no study comparing how much children practise with and without pressure. What we found is something else: controlling them through guilt and coldness goes with doing worse, backing their own choices goes with doing better. [23] Bear in mind: Set times, sitting with him and smaller tasks aren’t the same as pressure; what counts is whether he feels helped or pushed. Music practice wasn’t studied on its own.
+- “Stick with it and it’ll come.” → **Half true**: Practice matters, but in music it explains only about a fifth of the differences in performance. [24] Bear in mind: That doesn’t mean practice is pointless.
+- “Music makes children clever.” → **Half true**: Reviews disagree: one finds a small benefit, [26] another, allowing for study quality, finds almost nothing. [25] Bear in mind: Any benefit is small; it’s no reason to sign up again.
+- “If it’s no fun, drop it.” → **Half true**: In a British survey, lack of interest was the most common reason children gave for stopping an instrument. [27] Bear in mind: “No fun” can hide “I can’t”; in Germany over 40% of children who left a sports club then did no sport at all. [28] One bad day isn’t loss of interest.
+- “In China, grade exams earn you extra points.” → **Doesn’t hold up**: China’s culture ministry says: arts grade-exam results must not be linked to school entrance exams. [29] Bear in mind: A 2025 education ministry notice for compulsory schooling also bans certificates and course records as admission criteria [30]; grade-exam results also may not be used to identify specially talented pupils. [29]
+
+### What else the research says
+
+> Letting them have a say or steering them: it makes a difference.
+
+- **Strong evidence** (238 studies combined, over 120,000 people, all ages, many countries): Letting children have a say goes with doing better; steering them through guilt and coldness goes with doing worse. This shows up across cultures. [23]
+  Bear in mind: A link, not proof. Music practice wasn’t studied on its own.
+
+- **Weak evidence** (Survey of 140 music-school pupils in Austria (aged 8–27)): Those playing for themselves thought less about quitting; those who felt pushed, more. How involved the parents were was linked too. [31]
+  Bear in mind: Few people, self-reported, very mixed ages.
+
+- **Medium evidence** (German six-year study: 3,471 children, aged 6 to 10 at the start): 48.5% stayed in a sports club and 20.5% left; of those, 43.6% then did no sport at all. [28]
+  Bear in mind: It didn’t ask why they left. If something stops, start something else.
+
+And grit? A review of 88 samples found only a moderate link with performance, and training grit may do little. [32]
+
+### What the books say
+
+> Neither is a book about practising, but The Self-Driven Child answers a question about instruments. We read that answer (Chinese edition); otherwise only the main ideas.
+
+- The Self-Driven Child · 自驱型成长 (https://parenting.aiimmigrant.de/en/books/p19/): Read first. Let the child decide what they can, but not just on a whim. The book has a question about instruments: advise rather than force, say why music matters to your family, sit with them during practice and help plan it; if they fiercely resist lessons or practice, take three months off first and see whether they miss it. [15] A column by one of the authors says: ask first why they don’t want to go; you can ask them to finish the paid term; if they’ve promised others, let them write why they’re leaving. Parents can’t manufacture grit.
+- Mindset · 终身成长 (https://parenting.aiimmigrant.de/en/books/p21/): Dip into it. “Not yet” isn’t “never”. When they say “I can’t”, start there. Praising effort alone isn’t enough.
+
+The column is here. [33] And growth-mindset programmes do very little for marks, according to a review. [34]
+
+### When to get help
+
+> Teacher, school or club management, paediatrician.
+
+For problems with the piece, the pace or the tone, talk to the teacher first, then the management. **If there is hitting, insults or inappropriate touching, don’t go to that teacher first:** stop the lessons and go to the management, the Jugendamt or a specialist advice centre. [35] If your child cries at the mention, sleeps badly or enjoys nothing else either, see a paediatrician: US paediatricians name burnout as a main reason young people drop sport. [36]
+
+If your child has been hurt, shouted at or humiliated in sport, there is the independent helpline Safe Sport (in German). [37] In China there is the youth line 12355. [38]
+
+Calling a helpline is not reporting anyone (110 is the police). 12356 is China’s national mental health line. [39]
+
+- Parents’ helpline (In Germany): 0800 111 0 550 · When you can’t cope. Free · only Mon, Wed, Fri 9–5; Tue, Thu 9–7 · in German
+- Nummer gegen Kummer (In Germany): 116 111 · For children and teenagers. Free · only Mon–Sat 2–8 pm · in German
+- Safe Sport helpline (In Germany): 0800 11 222 00 · Violence in sport · only Mon, Wed, Fri 10–12; Thu 3–5 pm · in German
+- TelefonSeelsorge (In Germany): 0800 111 0 111 · Night-time too. Or 116 123 · 24/7 · in German
+- Police (In Germany): 110 · Violence or threats · 24/7 · in German
+- Ambulance (Numbers in China): 120 · Child in danger or hurt · dialled in China, 24/7 · Chinese
+- Youth line (Numbers in China): 12355 · Legal and emotional help · dialled in China, hours vary · Chinese
+- Mental health line (Numbers in China): 12356 · Distress, overwhelm · dialled in China, at least 18 hours a day, hours vary · Chinese
+- Police (Numbers in China): 110 · Violence or threats · dialled in China, 24/7 · Chinese
+
+### Sources
+
+1. Official: gesund.bund.de: immediate help in a mental health crisis (German) https://gesund.bund.de/wege-im-gesundheitswesen/jugend/psychische-gesundheit/soforthilfe (checked 2026-12-26)
+2. Official: China’s National Health Commission: emergency medical number 120 (PDF, Chinese) https://www.nhc.gov.cn/wjw/c100221/202201/26ea3c97e82d466f9aa2b4a9901ae187/files/cd0981051e7a43c393a64abac3e7fe14.pdf (checked 2026-12-26)
+3. Doctors: kinderaerzte-im-netz.de: depression in children more common than parents think (German) https://www.kinderaerzte-im-netz.de/news-archiv/meldung/depressionen-bei-kindern-haeufiger-als-eltern-glauben/ (checked 2026-12-26)
+4. Law: China’s Law on the Protection of Minors, arts 11, 27, 41 (Chinese) https://www.cac.gov.cn/2020-10/22/c_1604928959588622.htm (checked 2026-12-26)
+5. Official: kindergesundheit-info.de: headache, when to see a doctor at once (German) https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/kopfschmerzen/ (checked 2026-12-26)
+6. Official: gesund.bund.de: meningitis (German) https://gesund.bund.de/meningitis (checked 2026-12-26)
+7. Official: kindergesundheit-info.de: tummy ache, when to see a doctor (German) https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/bauchschmerzen/ (checked 2026-12-26)
+8. Official: gesund.bund.de: appendicitis (German) https://gesund.bund.de/blinddarmentzuendung (checked 2026-12-26)
+9. Study: Crane, Temple 2015: why children and young people drop sport, review of 43 studies (abstract only) https://doi.org/10.1177/1356336x14555294 (checked 2026-12-26)
+10. Official: Heilbronn municipal music school: rules from 1 Sept 2026 (German) https://musikschule.heilbronn.de/fileadmin/daten/musikschule/info_service/Anmeldung/Schulordnung/Staedtische_Musikschule_Schulordnung_ab_1.9.2026.pdf (checked 2026-12-26)
+11. Official: Karlsruhe-Neureut music school: rules (German) https://web1.karlsruhe.de/ris/oparl/bodies/0001/downloadfiles/00678068.pdf (checked 2026-12-26)
+12. Law: German Civil Code, § 39: leaving a club (German) https://www.gesetze-im-internet.de/bgb/__39.html (checked 2026-12-26)
+13. Official: China’s model contract for after-school courses, 2021 (Chinese) https://jsstyj.jiangsu.gov.cn/attach/-1/2410240938142455828.docx (checked 2026-12-26)
+14. Study: Møllerløkken et al. 2015: dropout in youth football, meta-analysis (abstract only) https://doi.org/10.2466/10.PMS.121c23x0 (checked 2026-12-26)
+15. Book: “The Self-Driven Child”, Chinese edition, chapter 17 (in Chinese, web page) https://m.xihuan.qq.com/read/1031304265/17 (checked 2026-12-26)
+16. Study: Olivola 2018: other people’s money sways decisions too, 8 experiments (abstract only) https://doi.org/10.1177/0956797617752641 (checked 2026-12-26)
+17. Law: German Civil Code, § 1626 (German) https://www.gesetze-im-internet.de/bgb/__1626.html (checked 2026-12-26)
+18. Law: China’s Family Education Promotion Law, art. 17 (Chinese) http://www.npc.gov.cn/npc/c2/c30834/202110/t20211023_314286.html (checked 2026-12-26)
+19. Law: German Social Code Book II, § 28(7): participation support (German) https://www.buzer.de/28_SGB_II.htm (checked 2026-12-26)
+20. Law: German Federal Child Benefit Act, § 6b: participation support (German) https://www.buzer.de/gesetz/1166/a170567.htm (checked 2026-12-26)
+21. Study: Säfvenbom et al. 2025: after leaving organised sport (abstract only) https://doi.org/10.3390/bs15121665 (checked 2026-12-26)
+22. Study: Evans et al. 2013: how people felt before giving up an instrument, a look-back survey (abstract only) https://doi.org/10.1177/0305735612441736 (checked 2026-12-26)
+23. Study: Bradshaw et al. 2025: parental autonomy support and psychological control, meta-analysis (abstract only) https://doi.org/10.1037/amp0001389 (checked 2026-12-26)
+24. Study: Macnamara et al. 2014: how much performance practice explains, meta-analysis (abstract only) https://doi.org/10.1177/0956797614535810 (checked 2026-12-26)
+25. Study: Sala, Gobet 2020: far transfer from music training, meta-analysis (abstract only) https://doi.org/10.3758/s13421-020-01060-2 (checked 2026-12-26)
+26. Study: Román-Caballero et al. 2022: instrument training and cognition, meta-analysis (abstract only) https://doi.org/10.1016/j.edurev.2022.100436 (checked 2026-12-26)
+27. Study: ABRSM “Making Music” 2014: survey of children learning instruments in the UK https://www.youthmusic.org.uk/sites/default/files/2014_Making_Music_web_version_0.pdf (checked 2026-12-26)
+28. Study: Manz et al. 2016: German children’s sports club membership over six years (full text) https://doi.org/10.1186/s12889-016-3615-7 (checked 2026-12-26)
+29. Official: China’s Ministry of Culture and Tourism: reply on arts grade exams, 2022 (Chinese) https://zwgk.mct.gov.cn/zfxxgkml/zhgl/jytadf/202211/t20221117_937525.html (checked 2026-12-26)
+30. Official: China’s Ministry of Education: 2025 school enrolment notice (Chinese) http://www.moe.gov.cn/srcsite/A06/s3321/202503/t20250327_1184998.html (checked 2026-12-26)
+31. Study: Frontiers in Psychology 2024: motivation and thoughts of quitting at Austrian music schools (abstract only) https://doi.org/10.3389/fpsyg.2024.1378843 (checked 2026-12-26)
+32. Study: Credé et al. 2017: meta-analysis on grit (abstract only) https://doi.org/10.1037/pspp0000102 (checked 2026-12-26)
+33. Column: Column by an author of “The Self-Driven Child”: when a child wants to quit https://gulfnews.com/lifestyle/family/is-your-child-a-quitter-1.2181797 (checked 2026-12-26)
+34. Study: Macnamara, Burgoyne 2023: review of growth-mindset programmes (abstract only) https://doi.org/10.1037/bul0000352 (checked 2026-12-26)
+35. Official: German family ministry: what to do if you suspect abuse (German) https://www.bmbfsfj.bund.de/resource/blob/205076/86b02cfd693f01c8e910017e7151a83d/was-kann-ich-tun-bei-vermutung-und-verdacht-heft-02-data.pdf (checked 2026-12-26)
+36. Doctors: American Academy of Pediatrics 2024: overtraining and burnout in youth sport (abstract only) https://doi.org/10.1542/peds.2023-065129 (checked 2026-12-26)
+37. Official: Safe Sport: independent helpline on violence in sport (German) https://www.ansprechstelle-safe-sport.de/ (checked 2026-12-26)
+38. Official: Communist Youth League of China: youth line 12355 (Chinese) https://www.gqt.org.cn/xxgk/tngz_gfxwj/gfxwj/202210/t20221013_790065.htm (checked 2026-12-26)
+39. Official: China’s National Health Commission: the national 12356 mental health line (Chinese) https://www.gov.cn/zhengce/zhengceku/202412/content_6994470.htm (checked 2026-12-26)

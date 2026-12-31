@@ -1,9 +1,12 @@
-@font-face{font-family:Manrope;src:url(/assets/manrope-latin-400-normal-PaqtzbVb.woff2)format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:Manrope;src:url(/assets/manrope-latin-700-normal-BZp_XxE4.woff2)format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Manrope;src:url(/spiel/fonts/manrope-400.woff2)format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Manrope;src:url(/spiel/fonts/manrope-700.woff2)format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Manrope L";src:url(/spiel/fonts/manrope-400.woff2)format("woff2");font-weight:400;font-display:swap;unicode-range:U+20-7E,U+A0-FF,U+152-153,U+2212}
+@font-face{font-family:"Manrope L";src:url(/spiel/fonts/manrope-700.woff2)format("woff2");font-weight:700;font-display:swap;unicode-range:U+20-7E,U+A0-FF,U+152-153,U+2212}
 @font-face{font-family:Newsreader;src:url(/assets/newsreader-latin-500-normal-B66TYsaK.woff2)format("woff2");font-weight:500;font-display:swap}
 :root{--ink:#1c211e;--red:#9f3c27;--green:#153e39;--paper:#fbf6ec;--line:#d8ccba;--muted:#66594f;--serif:Newsreader,Georgia,'Songti SC','Noto Serif CJK SC',serif}
 *{box-sizing:border-box}
-body{margin:0;color:var(--ink);background:var(--paper);font:400 16px/1.65 Manrope,Arial,'PingFang SC',sans-serif}
+body{margin:0;color:var(--ink);background:linear-gradient(rgb(252 252 253/.74) 0 0),url(/optik/wand.webp) 0 0/330px var(--paper);font:400 16px/1.65 Manrope,system-ui,'PingFang SC','Noto Sans SC',sans-serif;-webkit-font-smoothing:antialiased}
+body:lang(zh){font-family:"Manrope L",'PingFang SC','Noto Sans SC','Microsoft YaHei',system-ui,sans-serif}
 header,footer,main{width:min(1120px,88%);margin:auto}
 header,footer,nav,.legend,.overline,.real{display:flex;align-items:center}
 header,.legend{justify-content:space-between}
@@ -89,3 +92,40 @@ footer span{flex-basis:100%}
 }
 .opening-copy{display:flex;flex-direction:column;align-items:flex-start}.intro{order:-1}@media(max-width:760px){.opening-copy{margin-top:15px}.intro{order:0;margin-bottom:0}}
 @media(max-width:465px){.meta{display:block;font-size:13px}.venue{display:block;font-size:15px}.feature figure{margin-top:16px}.legend{letter-spacing:.045em}}
+
+/* 2026-12-30：和全站同一个样子（浅蓝底、圆体标题、黄毛毡缝红线）；原来那块深绿底白字也改成浅的。只换样子，字没动 */
+@font-face{font-family:"Rund L";font-weight:800;font-display:swap;src:url(/spiel/fonts/rund-latin.woff2) format("woff2")}
+@font-face{font-family:"T events";font-weight:800;font-display:swap;src:url(t-events.woff2) format("woff2");unicode-range:U+2014,U+2018-201D,U+2026,U+2E80-9FFF,U+FF00-FFEF}
+:root{--ink:#22303a;--red:#b3261b;--green:#14566e;--paper:#edf5f8;--line:#cbdae1;--muted:#4b5b66;--serif:"Rund L","T events","Yuanti SC","PingFang SC","Noto Sans SC",system-ui,sans-serif}
+:lang(zh){--serif:"T events","Rund L","Yuanti SC","PingFang SC","Noto Sans SC",sans-serif} :is(h1,h2):lang(zh){font-feature-settings:"halt"}
+a:focus-visible,video:focus-visible,summary:focus-visible{outline-color:#cf3529}
+.overline,.legend,h3{letter-spacing:0;text-transform:none;font-size:14px}h1,h2{font-weight:800;letter-spacing:0}h1{font-size:clamp(33px,5.4vw,66px);line-height:1.1;color:var(--ink)}h1 em{font-style:normal;font-weight:800;color:var(--red)}h2{font-size:clamp(25px,3vw,40px);line-height:1.18}
+.place{margin:18px 0 10px}.legend{color:var(--muted)}video{border-radius:18px;box-shadow:0 1px 1px rgba(34,48,58,.14),0 10px 26px rgba(34,48,58,.2)}
+.real{border-radius:24px;padding:12px 20px}.real:hover{background:#1f6f8b}
+.question{position:relative;color:var(--ink);background:#efd56e url(/optik/filz-klein.webp) 50% 0/420px;border-radius:22px;box-shadow:0 1px 1px rgba(34,48,58,.12),0 8px 22px rgba(34,48,58,.13)}.question::before{content:"";position:absolute;inset:9px;border:2.5px dashed #cf3529;border-radius:15px;pointer-events:none}
+.question .overline{color:#9d1f15}aside{border-color:rgba(34,48,58,.28)}aside small{color:#3f4f5a;font-size:14px}
+.trip{padding-top:44px}.facts div{padding:16px 18px;border:0;border-radius:18px;background:#fffdf8;box-shadow:0 1px 1px rgba(34,48,58,.1),0 6px 18px rgba(34,48,58,.1)}.facts{gap:18px}
+:lang(zh) h1{font-size:clamp(31px,4.8vw,60px);line-height:1.2}:lang(zh) h2{line-height:1.32}
+@media(max-width:760px){h1{font-size:clamp(32px,9.2vw,50px);line-height:1.12}:lang(zh) h1{font-size:clamp(29px,8.2vw,44px)}.legend{font-size:14px}.question{padding:26px 24px}aside{border-color:rgba(34,48,58,.28)}.real{border-radius:24px}.facts{gap:12px}}
+
+/* 短片套一个木相框（和「一起玩」的窗框一种木头）；框底下垂一根红毛线，贴着说明一直走到黄毛毡底下，接上那圈红缝线。影片和封面原样 */
+.feature{--w:min(100%,max(290px,calc(34svh + 24px)))}
+figure{position:relative;z-index:1;justify-self:end;width:var(--w)}
+.legend{margin-bottom:9px}.legend strong,.real{text-wrap:balance}
+.rahmen{--b:12px;position:relative;padding:var(--b);border-radius:4px;background:url(/optik/regal-brett.webp) 0 0/auto var(--b) repeat-x,url(/optik/regal-brett.webp) -190px 100%/auto var(--b) repeat-x,#ac7c49;box-shadow:0 1px 1px rgba(60,34,4,.35),0 8px 18px -4px rgba(34,48,58,.5)}
+.rahmen::before{content:"";position:absolute;inset:0;border-radius:inherit;background:url(/optik/regal-seite.webp) 0 0/var(--b) auto repeat-y,url(/optik/regal-seite.webp) 100% -130px/var(--b) auto repeat-y;clip-path:polygon(0 0,var(--b) var(--b),var(--b) calc(100% - var(--b)),0 100%,0 0,100% 0,calc(100% - var(--b)) var(--b),calc(100% - var(--b)) calc(100% - var(--b)),100% 100%,100% 0)}
+.rahmen::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 1px 0 rgba(255,240,210,.7),inset 0 0 0 1px rgba(72,42,8,.18);pointer-events:none}
+.rahmen video{position:relative;border-radius:1px;box-shadow:0 0 0 1px rgba(72,42,8,.55),0 0 0 2px rgba(255,240,210,.35)}
+figcaption{margin-top:0;padding:16px 0 4px 28px}
+.feature::after{content:"";grid-area:1/2/3/3;place-self:stretch end;width:9px;margin:200px calc(var(--w) - 15px) -80px 0;background:url(/optik/garn-hoch.webp) 50% 0/9px auto repeat-y;filter:drop-shadow(1.5px 1px 1px rgba(34,48,58,.3));pointer-events:none}
+@media(max-width:760px){
+.feature{--w:min(100%,max(290px,calc(41svh + 24px)));display:grid;grid-template-columns:minmax(0,1fr)}
+.opening{grid-area:1/1}figure{grid-area:2/1;justify-self:start;margin-inline:0}.opening-copy{grid-area:3/1;padding-left:28px}
+.feature::after{grid-area:2/1/4/2;justify-self:start;margin:200px 0 -70px 6px}
+}
+/* 电脑宽：说明像美术馆墙上的小牌子，挂在画框左下角旁边，黄毛毡就能上到第一屏 */
+@media(min-width:1180px){
+.feature{--w:clamp(290px,34svh + 24px,336px);grid-template-columns:minmax(450px,1fr) minmax(0,auto);column-gap:4%}
+figure{display:grid;grid-template-columns:minmax(0,212px) var(--w);column-gap:24px;width:auto}.legend,.rahmen{grid-column:2}figcaption{grid-area:2/1;align-self:end;padding:0 0 2px}
+.legend{justify-self:end;width:max-content;min-width:100%}
+}

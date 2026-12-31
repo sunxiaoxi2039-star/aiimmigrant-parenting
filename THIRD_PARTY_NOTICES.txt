@@ -1,46 +1,12 @@
 PARENTING THIRD-PARTY NOTICES
 
-This distribution includes or acknowledges the following open-source work.
-The Parenting catalog copy, German introductions, and visual system are newly
-authored. No sanshengai.top logo, mascot, book-cover image, PDF, website
-copy, or compiled website asset is included.
+This distribution includes the following open-source work.
 
-This public distribution does not include publishers' original book covers.
-The book plates are Parenting's own typographic designs. Book titles and author
-names identify the discussed publications; they do not imply endorsement.
+The bookshelf shows no publishers' cover images and copies no text from the
+books. Titles, authors, publishers, years and ISBNs identify the editions; they
+do not imply endorsement.
 
-The live 33-book index, individual book pages, and the author's ait-19 article
-may be linked as attributed secondary research. Their prose, screenshots,
-branding, and page assets are not imported. Any Parenting summary of themes found
-there is newly written and remains visibly separate from verified original-book
-evidence. The live website did not publish a reuse license; the MIT notice
-below applies only to the separate repository.
-
-1. sanshengai/sansheng-distill (editorial architecture reference)
-
-MIT License
-
-Copyright (c) 2026 叁笙 (sansheng)
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-2. React and React DOM
+1. React and React DOM
 
 MIT License
 
@@ -64,7 +30,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-3. Lucide Icons
+2. Lucide Icons
 
 ISC License
 
@@ -106,13 +72,17 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-4. Manrope and Newsreader fonts
+3. Manrope, Newsreader and Resource Han Rounded fonts
 
 Copyright 2019 The Manrope Project Authors
 (https://github.com/sharanda/manrope)
 
 Copyright 2020 The Newsreader Project Authors
 (http://github.com/productiontype/Newsreader)
+
+Copyright (c) 2018-2019 Cyano Hao. Portions (c) 2014, 2015, 2018 Adobe
+(http://www.adobe.com/). The round headline fonts ("Parenting Rund") are cut
+down from Resource Han Rounded CN Heavy to the characters the pages use.
 
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
 
@@ -194,3 +164,12 @@ FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL,
 INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF
 CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE
 THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.
+
+The play pages (/spiel/) and their four small 3D worlds, with their own notices
+in spiel/THIRD_PARTY_NOTICES.txt:
+
+- Rabbit character (3D model, rig and animations): generated with Tripo
+  (https://www.tripo3d.ai/) from our own artwork, edited by us.
+  兔子模型用 Tripo 生成，我们自己改过。
+- three.js r165, MIT License, Copyright 2010-2024 three.js authors
+  (full text in spiel/welt/vendor/three/LICENSE).

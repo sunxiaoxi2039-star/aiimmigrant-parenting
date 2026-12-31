@@ -1,0 +1,25 @@
+NOTICES FOR /spiel/ (play pages and the four small worlds)
+
+1. Rabbit character (3D model, skeleton, walk and jump animations)
+
+Generated with Tripo (https://www.tripo3d.ai/) from our own artwork on
+2026-07-06 (image to 3D), then edited by us in Blender (tail and arms).
+The files are in welt/assets/models/.
+
+兔子模型用 Tripo 生成，我们自己改过。
+Das Hasenmodell wurde mit Tripo erzeugt und von uns bearbeitet.
+
+2. three.js r165 (welt/vendor/three/)
+
+MIT License, Copyright 2010-2024 three.js authors.
+Full text: welt/vendor/three/LICENSE
+
+3. Manrope and Resource Han Rounded fonts (fonts/)
+
+SIL Open Font License 1.1.
+Full text: fonts/LICENSE-Manrope.txt. rund-latin.woff2 and t-spiel.woff2 are cut down from
+Resource Han Rounded CN Heavy, Copyright (c) 2018-2019 Cyano Hao, portions (c) 2014, 2015, 2018 Adobe.
+
+4. Sounds in the small worlds
+
+Synthesised in the browser by our own code (welt/klang.js). No recordings.

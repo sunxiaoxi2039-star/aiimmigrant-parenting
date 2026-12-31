@@ -1,0 +1,36 @@
+/* 正文和别的页一个字（src/brief.css 那一串）：字母数字 Manrope，中文黑体；中文里的引号留给中文字体，所以另有一份只借字母的 */
+@font-face{font-family:"Manrope";font-weight:400;font-display:swap;src:url(/spiel/fonts/manrope-400.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:700;font-display:swap;src:url(/spiel/fonts/manrope-700.woff2) format("woff2")}
+@font-face{font-family:"Manrope L";font-weight:400;font-display:swap;src:url(/spiel/fonts/manrope-400.woff2) format("woff2");unicode-range:U+20-7E,U+A0-FF,U+152-153,U+2212}
+@font-face{font-family:"Manrope L";font-weight:700;font-display:swap;src:url(/spiel/fonts/manrope-700.woff2) format("woff2");unicode-range:U+20-7E,U+A0-FF,U+152-153,U+2212}
+@font-face{font-family:"Rund L";font-weight:800;font-display:swap;src:url(/spiel/fonts/rund-latin.woff2) format("woff2")}
+@font-face{font-family:"T hoerspiel";font-weight:800;font-display:swap;src:url(t-hoerspiel.woff2) format("woff2");unicode-range:U+2014,U+2018-201D,U+2026,U+2E80-9FFF,U+FF00-FFEF}
+:root{--ink:#22303a;--paper:#edf5f8;--dim:#4b5b66;--rule:#cbdae1;--red:#b3261b;--serif:"Rund L","T hoerspiel","Yuanti SC","PingFang SC",system-ui,sans-serif;--sl:"Manrope",system-ui,"PingFang SC","Noto Sans SC",sans-serif;--sz:"Manrope L","PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{scroll-padding-top:14px;-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);background:linear-gradient(rgb(252 252 253/.74) 0 0),url(/optik/wand.webp) 0 0/330px var(--paper);font:400 17px/1.5 var(--sl);text-wrap:pretty;-webkit-font-smoothing:antialiased}body:lang(zh){font:400 17px/1.7 var(--sz)}.mit :lang(de){font-family:var(--sl)}
+a{color:inherit}:focus-visible{outline:3px solid #cf3529;outline-offset:2px}
+main,footer{width:min(1100px,100%);margin:auto;padding-inline:max(18px,env(safe-area-inset-left))}
+.label{margin:16px 0 0;color:var(--red);font-weight:700;font-size:14px}
+h1{margin:4px 0 4px;font:800 clamp(29px,7vw,52px)/1.16 var(--serif)}.lead{margin:0;font-size:17px;max-width:46ch}
+.wahl{display:flex;flex-wrap:wrap;gap:0 18px;margin:4px 0 8px}.wahl a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:4px}
+.folgen{display:grid;gap:22px}.folge{border-radius:22px;overflow:hidden;background:#fffdf8;box-shadow:0 1px 1px rgba(34,48,58,.12),0 8px 22px rgba(34,48,58,.13);min-width:0}
+.folge img{display:block;width:100%;height:auto;aspect-ratio:2.4;object-fit:cover}.in{padding:14px 16px 18px}
+.klein{margin:0;color:var(--red);font-size:14px;font-weight:600}h2{margin:2px 0 4px;font:800 26px/1.2 var(--serif)}h2 small{font-size:16px;color:var(--dim)}.satz{margin:0 0 10px}
+audio{width:100%}.bereit audio{display:none}
+.pult[hidden]{display:none}.tasten{display:flex;align-items:center;gap:8px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+.play{flex:none;display:grid;place-items:center;width:68px;height:68px;border-radius:50%;background:url(/optik/kugel.webp) 50%/112%;color:#fff;box-shadow:0 2px 6px rgba(34,48,58,.3)}.play svg{width:34px;height:34px;fill:currentColor;filter:drop-shadow(0 1px 2px rgba(60,0,0,.7))}.play .halt,.play.an .go{display:none}.play.an .halt{display:block}
+.minus,.plus{flex:none;width:46px;height:46px;border:1px solid #a9bdc8;border-radius:50%;font-size:14px;font-weight:700}
+.wo{margin:0 0 0 4px;min-width:0;line-height:1.35}.wo b{display:block;font-size:16px}.uhr{font-size:14px;color:var(--dim);font-variant-numeric:tabular-nums}
+.stelle{display:block;width:100%;height:44px;margin:2px 0 0;accent-color:#cf3529}
+.dauer{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;border:0}.dauer legend{padding:0;font-size:14px;color:var(--dim)}.dauer label{position:relative}.dauer input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.dauer span{display:flex;align-items:center;min-height:44px;padding:0 13px;border:1px solid #a9bdc8;border-radius:22px;font-size:15px}.dauer input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:700}.dauer input:focus-visible+span{outline:3px solid #cf3529;outline-offset:2px}
+.meldung{margin:10px 0 0;color:var(--red);font-weight:600}.meldung:empty{display:none}
+h3{margin:16px 0 2px;font-size:17px}.szenen{list-style:none;margin:0;padding:0}.szenen a{display:flex;align-items:center;gap:14px;min-height:48px;border-bottom:1px solid var(--rule);text-decoration:none}.szenen time{flex:none;color:var(--dim);font-size:14px;font-variant-numeric:tabular-nums}.szenen a[aria-current]{color:var(--red);font-weight:700}
+.mit{display:grid;gap:10px;margin-top:16px}.mit>div{padding:11px 13px;border-radius:14px;background:var(--paper)}.mit p{margin:2px 0 0}.datei{margin:8px 0 0;font-size:14px}.datei a{display:inline-flex;align-items:center;min-height:44px;color:var(--dim)}
+.extra,.danach{margin-top:26px}.extra h2,.danach h2{font-size:24px}.extra p{margin:0}.knopf{display:inline-flex;align-items:center;min-height:46px;margin-top:10px;padding:0 18px;border:1.500px solid var(--ink);border-radius:23px;font-weight:600;text-decoration:none}
+.danach ul{list-style:none;margin:0;padding:0}.danach a{display:flex;align-items:center;min-height:48px;border-bottom:1px solid var(--rule);font-weight:600;text-decoration:none}
+details{margin:20px 0}summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600}details p{margin:0 0 10px;color:var(--dim)}
+footer{display:flex;flex-wrap:wrap;gap:0 18px;padding-block:8px 24px;border-top:1px solid var(--rule);font-size:14px}footer a{display:inline-flex;align-items:center;min-height:44px}
+@media (min-width:840px){.folgen{grid-template-columns:1fr 1fr;align-items:start}.in{padding:20px 24px 24px}}
+@media (max-width:359px){.play{width:58px;height:58px}.tasten{gap:5px}}

@@ -60,7 +60,7 @@ function locate(t){
 function position(t){
  const j=locate(t), change=part!==j||a.error;
  part=j;base=chapters[j][0];offset=Math.max(0,t-base);
- const url=parts?'audio/bremen-'+num(part+1)+'.mp3':'bremen.m4a';
+ const url=parts?'audio/bremen-'+num(part+1)+'.mp3':'../bremen.m4a';
  if(change){++playId;a.src=url;}
  $('direct').href=url;
  if(a.readyState>=1){try{a.currentTime=offset;offset=null}catch{}}
@@ -135,7 +135,7 @@ function start(){
  if(attempt)attempt.catch(()=>{if(thisPlay===playId&&want&&!waiting){stop('Zum Fortsetzen erneut auf Wiedergabe tippen.');$('direct').hidden=false}});
 }
 function enter(useDevice){
- if('mediaSession' in navigator){try{navigator.mediaSession.metadata=new MediaMetadata({title:'Die Bremer Stadtmusikanten · Vorlesen',artist:'Grimms Märchenbühne',artwork:[{src:new URL('cover.webp',location.href).href,type:'image/webp'}]});for(const [k,f] of Object.entries({pause:()=>stop(),play:start,previoustrack:()=>$('back').click(),nexttrack:()=>$('forward').click()}))navigator.mediaSession.setActionHandler(k,f)}catch{}}
+ if('mediaSession' in navigator){try{navigator.mediaSession.metadata=new MediaMetadata({title:'Die Bremer Stadtmusikanten · Vorlesen',artist:'Grimms Märchenbühne',artwork:[{src:new URL('../cover.webp',location.href).href,type:'image/webp'}]});for(const [k,f] of Object.entries({pause:()=>stop(),play:start,previoustrack:()=>$('back').click(),nexttrack:()=>$('forward').click()}))navigator.mediaSession.setActionHandler(k,f)}catch{}}
 
 
  choice=useDevice?localVoice():null;
@@ -159,5 +159,5 @@ function setTimer(){const m=+$('timer').value;until=m===-1?(chapters[scene+1]?.[
 $('timer').onchange=setTimer;
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&want&&reader){stop('Zum Vorlesen die Seite geöffnet lassen.')}else if(!document.hidden&&want)keepAwake()});
 window.addEventListener('pagehide',()=>stop());
-if('mediaSession' in navigator){try{navigator.mediaSession.metadata=new MediaMetadata({title:'Die Bremer Stadtmusikanten',artist:'Grimms Märchenbühne',artwork:[{src:new URL('cover.webp',location.href).href,type:'image/webp'}]});for(const [k,f] of Object.entries({pause:()=>stop(),play:start,previoustrack:()=>$('back').click(),nexttrack:()=>$('forward').click()}))navigator.mediaSession.setActionHandler(k,f)}catch{}}
+if('mediaSession' in navigator){try{navigator.mediaSession.metadata=new MediaMetadata({title:'Die Bremer Stadtmusikanten',artist:'Grimms Märchenbühne',artwork:[{src:new URL('../cover.webp',location.href).href,type:'image/webp'}]});for(const [k,f] of Object.entries({pause:()=>stop(),play:start,previoustrack:()=>$('back').click(),nexttrack:()=>$('forward').click()}))navigator.mediaSession.setActionHandler(k,f)}catch{}}
 })();

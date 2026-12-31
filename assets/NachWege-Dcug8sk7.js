@@ -1,0 +1,1 @@
+import{n as e,t}from"./jsx-runtime-B-hcVAMW.js";import{i as n}from"./router-CM69UkbF.js";import{n as r}from"./Danach-C_mtiAtw.js";import{n as i,t as a}from"./Wege-DmCyCr6S.js";e();var o=t();function s(e){let t=i(e.id,e.lang);return(0,o.jsx)(r,{...e,wege:t?(0,o.jsx)(a,{wege:t,lang:e.lang,navigate:e.navigate,zeig:n}):void 0})}export{s as Nach};

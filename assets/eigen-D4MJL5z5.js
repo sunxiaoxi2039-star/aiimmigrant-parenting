@@ -1,0 +1,1 @@
+var e={zh:`我们写的例子，不是书里原话`,de:`Unser Beispiel, kein Zitat`,en:`Our example, not a quote`},t={zh:`照这本书的办法，可以这么说`,de:`Nach diesem Buch könnte es so klingen`,en:`In the spirit of this book, you could say`};export{t as n,e as t};

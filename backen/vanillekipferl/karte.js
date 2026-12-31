@@ -5,13 +5,15 @@
   const readings = {i:document.querySelector('#stock'),s:document.querySelector('#count')};
   const key = 'parenting.vanillekipferl.1';
   const base = new URLSearchParams(location.search).get('from');
-  const home = document.querySelector('#home');
-  home.href = base === 'de' ? '/' : base === 'en' ? '/en/' : '/zh/';
+  const heads = Array.from(document.querySelectorAll('.kopf'));
+  // The page head comes in three languages (src/hoerspiel/bauen.mjs). Show the one the visitor came from, so its links lead back there.
+  const head = name => heads.forEach(k => { k.hidden = k.dataset.von !== name; });
+  head(base === 'de' || base === 'en' ? base : 'zh');
   function mode(name) {
     root.dataset.mode = name;
     root.lang = name === 'de' ? 'de' : 'zh-Hans';
     buttons.forEach(b => b.setAttribute('aria-pressed',String(b.dataset.lang === name)));
-    if (!base) home.href = name === 'de' ? '/' : '/zh/';
+    if (!base) head(name === 'de' ? 'de' : 'zh');
   }
   buttons.forEach(btn=>btn.addEventListener('click',()=>mode(btn.dataset.lang)));
   function refresh() {

@@ -1,0 +1,1 @@
+var e=[1,2,2,1,2,0,0,1],t=16650;function n(n,r,i=3){let a=t;for(let e of n)a=a*31+e.charCodeAt(0)>>>0;let o=(e[(r+a)%e.length]+(a>>>3))%i;return Array.from({length:i},(e,t)=>(t+o)%i)}export{n as t};

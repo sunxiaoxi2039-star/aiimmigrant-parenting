@@ -59,7 +59,7 @@
       filters.forEach(b=>{if(on(b.dataset.filter))p.set(b.dataset.filter,'1')});
       history.replaceState(null,'',location.pathname+(p.size?'?'+p:'')+'#dates');
     }
-    for(const a of document.querySelectorAll('nav a')){
+    for(const a of document.querySelectorAll('.lang a')){
       a.href=a.pathname+location.search+location.hash;
     }
   }

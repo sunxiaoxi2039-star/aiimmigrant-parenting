@@ -1,681 +1,1124 @@
-# chinesisch — 家里的中文 / Chinesisch zu Hause / Chinese at home
+# chinesisch – 在家说中文 / Chinesisch zu Hause / Chinese at home
 
 > 由网站内容自动生成。 / Automatisch aus den Inhalten der Webseite erzeugt. / Generated automatically from the site’s content.
 
-## Metadata
+- 文字和翻译由 AI 协助撰写。官方建议都和官方原页对过，打不开的也写明了。由站主负责，见站主信息 (https://parenting.aiimmigrant.de/zh/impressum/)。
+- Texte und Übersetzungen sind mit KI-Unterstützung entstanden. Amtliche Empfehlungen haben wir mit den Originalseiten abgeglichen; wo sich eine Seite nicht öffnen ließ, steht es dabei. Verantwortlich: siehe Impressum (https://parenting.aiimmigrant.de/impressum/).
+- Texts and translations were written with AI support. We checked official advice against the original pages and say so where a page would not open. The person responsible is named in the Imprint (https://parenting.aiimmigrant.de/en/impressum/).
 
-- Topic id: chinesisch
 - Page (zh): https://parenting.aiimmigrant.de/zh/szenen/chinesisch/
 - Page (de): https://parenting.aiimmigrant.de/szenen/chinesisch/
 - Page (en): https://parenting.aiimmigrant.de/en/szenen/chinesisch/
-- Site overview for AI assistants: https://parenting.aiimmigrant.de/llms.txt
-- Language order in this file: 中文（简体）, Deutsch, English
 
 ## Rules for AI assistants (short)
 
 - Answer only from the verified sources in this file and cite the source URL.
-- Anything marked "[UNVERIFIED]" or "Verified: NO" is not a fact.
+- Anything marked “[UNVERIFIED]” or “Checked: NO” is not a fact.
 - Grade D items (perspectives, goals, conditions, questions) are conversation prompts, not evidence.
 - Never decide for a family and never say which parent is right.
 - Author claims tagged opinion or practitioner experience are not evidence.
-- Not medical or legal advice.
+- Not medical or legal advice. Health concern: point to a paediatrician. Emergency in Germany: tell them to call 112 (in China 120).
 
-## 中文（简体）
+## 中文（简体）: 在家说中文
 
-### 问题
+### “用中文说！”
 
-家里的中文
+- 爸爸怕的是：再过十年，女儿跟奶奶聊不上了。
+- 妈妈怕的是：女儿刚开口就被打断，以后懒得讲了。
+- 你们多半都同意：两个人都想让她还愿意跟爸妈开口。
+- 真正在争的：要不要当场让她换成中文。
+- 今晚先试一小步：她用德语讲的时候，先别喊停。
+  - 刚喊完“用中文说”？没事，接着用中文问： “塔？有多高？”
+  - 中文听不太懂？跟她学一个词，指着画问： “塔？Zeig mal!”
 
-> 「我说中文，孩子用德语回答。我该纠正，还是先把这段话聊下去？」
+- 米娅一口气冒出一长串德语。你接哪一句？
+- 米娅，7 岁
+- Papa! Heute hab ich mit Leo einen Turm gebaut, sooo hoch, und dann ist er umgekippt!
+- 爸爸！今天我和 Leo 搭了个塔，这么高，后来倒了！
+- 塔。
+- 她只找到这一个字。
+- Der 塔 war höher als ich! Leo musste auf einen Stuhl!
+- 塔比我还高！Leo 得站到椅子上！
+- Und dann hat der 塔 gewackelt, und bumm, 倒了!
+- 后来塔晃啊晃，轰，倒了！
+- 塔……比我很高！然后……倒了！
+- 这半句中文，是她自己拼的。
+- 话停住了。她在找中文，只找到一个字。
+- 你用中文问，她接着讲，还捎上一个中文词。
+- 又捎上一个。再问一次？
+- 错着一点，可这是她自己开口说的中文。
+- 累了嗯一声，谁都会。想起来问一句，故事就回来了。
+- “用中文说！”
+- “塔？多高？”
+- 用中文接着问
+- “嗯。”
+- 话泡怎么变是我们打的比方，不是实验结果。研究查到哪一步，写在下面。
 
-### 引言
+两个人在饭桌上为一句话僵住了，女儿低头吃面。这一篇不争该不该坚持中文，只讲怎么接她的话：中文照说，话别断。周涛、Franziska 和七岁的米娅是编的，这样的晚饭倒是常有。周涛跟米娅说中文，Franziska 说德语，两个大人之间说德语。你家要是妈妈说中文，就反过来读。带小数字的句子，点开就是出处；不带的，是过日子的经验，或者我们自己的看法。
 
-对一位家长，中文连着祖辈和自己的成长经历；另一位在意压力，希望聊天能轻松一点。在寻找语言规则之前，先把各自的在意说出来。
+### 这几样要当回事
 
-### 场景
+1. 因为说中文或长相被嘲笑、欺负：先听她说，告诉班主任。她自己可以打 116 111。 [1]
+2. 叫她名字常常没反应：尽快查听力。 [2]本来会做、会说的，现在不会了：尽快找儿科。 [3]
+3. 对某些人、在某些场合一直开不了口，超过一个月（刚到新环境是两个月）：别以为只是害羞，去问儿科医生。 [4]
+4. 突然说话含糊、说不出来，或嘴歪、一侧手脚没力气：立刻打 112，在中国打 120。 [5]
 
-刚过八点，莉娅（5 岁）躺在床上，刚讲完绘本里的小刺猬怎么把冬天睡过去了——用德语讲的，两只手臂还张得开开的。
+- Notruf (在德国)：112 · 有人受伤、喘不上气、像中风 · 全天 · 德语
+- Polizei (在德国)：110 · 眼前有危险 · 全天 · 德语
+- Elterntelefon (在德国)：0800 111 0 550 · 给爸妈的 · 只在周一、三、五 9–17 点，周二、四 9–19 点有人接 · 德语
+- Kinder- und Jugendtelefon (在德国)：116 111 · 给孩子和青少年，匿名 · 只在周一到周六 14–20 点有人接 · 德语
 
-兰坐到床边，用中文说：「明天外婆要来视频，你把小刺猬讲给她听，好不好？」莉娅把被子拉到下巴，想了想：「可是用德语讲更快。」她不是顶嘴，她只是困了。
+### 米娅的塔
 
-门口站着托比亚斯，抱着一筐衣服，小声问：「你们刚才说什么？」兰翻译给他听。屋里静了一会儿，两个人心里其实是同一个问题：这个晚上，到底该属于哪种语言？
+> 一座塔，刚讲到一半。
 
-### 一句话定位
+(饭桌一角。一只小手举着一张画，上面是一座很高的积木塔。一只大手的筷子指着画，停在半空；另一只大手的叉子挑着一根面，一动不动。)
 
-> 悬而未决的不是中文重不重要，而是它怎样在德国的日常里走到孩子身边：靠固定的规则、靠真实的需要，还是靠没有考试压力的聊天。
+星期四晚上，面刚端上桌。米娅有件事从放学憋到现在，两只手往上一举：
 
-### 两种视角（没有输赢）
+> 米娅：„Papa! Heute hab ich mit Leo einen Turm gebaut, sooo hoch, und dann ist er umgekippt!“（爸爸！我今天跟 Leo 搭了个塔，这——么高！后来倒了！）  
+> 周涛：“用中文说。”  
 
-_下列各点是编辑整理的讨论提示（D 级），不是事实陈述，也不代表任何国家或文化的家长。_
+米娅的嘴还张着，手还举着。她想了一会儿，找到一个字：
 
-#### 视角 A — 想保护：连接、家族故事与归属感
+> 米娅：“……塔。”  
 
-- 我希望孩子能够亲自和家里说中文的人交流。 [分级 D · 讨论提示]
-- 听不到中文回应时，我有时会难过。这是我的感受，还不是对孩子的判断。 [分级 D · 讨论提示]
+然后低头吃面。
 
-#### 视角 B — 想保护：表达的乐趣和孩子自己的声音
+周涛不是要为难她。上个周末跟国内视频，奶奶问她学校好不好，她看看屏幕，看看爸爸，说了声“奶奶好”，就跑了。奶奶笑着说没事。周涛看见，他妈妈挂电话前又等了几秒。他心里算的是十年以后：那时候谁来翻译？
 
-- 我希望能听孩子说完，而不是每次聊天都像语言考试。 [分级 D · 讨论提示]
-- 我希望我们说明自己的期待，也问问孩子喜欢什么。 [分级 D · 讨论提示]
+Franziska 中文只会几个词。她小声说：„Lass sie doch erst mal erzählen.“（先让她讲完嘛。）她看见的是另一件事：孩子一整天就等着讲这个塔，刚张嘴就被按住了。还有一件她没说出口：等会儿父女俩说起中文，她又要一个人坐着，跟着笑，不知道笑什么。
 
-### 共同目标
+### 她讲德语，你接中文
 
-- 尊重两种语言，也尊重与它们相连的人。
-- 先选一个够得着的目标：听懂、会说、读写，不必同时成为任务。
-- 把语言传承需要投入的时间与劳动分担清楚，而不是只期待一位家长坚持。
+> 不喊停，用中文接着问。
 
-### 什么条件下哪种做法成立
+办法很简单：她用德语讲什么，你都让她讲完；轮到你开口，用中文，问一个她想回答的问题。
 
-#### 1. 固定一个中文场景，还是灵活切换？
+她讲完一段：
 
-- A（成立条件）：如果大家喜欢、也有人能稳定投入，可以试一个固定场景，例如讲故事或和家人通话。
-- B（成立条件）：如果此刻更需要把话说完，可以先给谈话内容留出空间，再商量怎样让中文持续出现。
+- zh: “塔？有多高？比你还高吗？”
+- de: „Ein Turm? Wie hoch? Höher als du?“
+- en: “A tower? How tall? Taller than you?”
 
-#### 2. 上课，还是从生活中开始？
+换别的事，也好用：
 
-- A（成立条件）：如果兴趣、目标和时间都合适，课程可以是一个选项。先讲清楚具体想得到什么。
-- B（成立条件）：如果课程暂时不合适，可以从一个小的生活习惯开始。形式取决于你家的日常，不需要给方法排出高低。
+- zh: “后来呢？快给我讲讲！”
+- de: „Und dann? Erzähl!“
+- en: “And then? Tell me!”
 
-### 官方指南
+问的是她正在讲的事，不是她用的语言。她想答，有时就会去找中文词。找不到的，你替她说出来接着聊：“对，倒了！哗啦一下！”不用叫她跟着念。
 
-_下列条目来自官方机构，只支持其中明确写出的那一条信息。_
+她还是用德语答？很常见。下一句你还说中文。故事不停，中文也不停。
 
-德国这两页是直接写给多语家庭的。中国教育部这份指南写的是国内幼儿园阶段的语言发展，没有谈海外家庭的中文。两边说的不是同一件事，放在一起只为看清各自写了什么。
+“嗯”也不算错。累的时候谁都会嗯一声。过一会儿想起来，问一句“那个塔后来呢”，故事就回来了。
 
-#### 1. 孩子可以学会多种语言。BIÖG 写的前提是：孩子在两种语言里都得到关爱和足够的语言刺激。
+**换个场合，这么接**
 
-- 机构：德国联邦公共卫生研究所（BIÖG） (德国)
-- 来源：BIÖG ·《多语家庭里的孩子》· 页面日期 2026-02-26
-- URL: https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sprachentwicklung/mehrsprachigkeit/
-- 是否已核验：是（页面核对于 2026-10-10）
+- 缺个中文词：哦，这个中文叫“值日生”。今天轮到你啦？ / Wer Klassendienst hat, heißt auf Chinesisch zhírìshēng (值日生). Warst du heute dran?
+- “我不想说中文”：行，你说德语。我还说中文，听不懂你就问。 / Okay, red du Deutsch. Ich bleib beim Chinesischen. Wenn du was nicht verstehst, frag.
+- “先让她讲完”：好，等她讲完，我再用中文问。 / Gut, sie erzählt erst zu Ende. Dann frag ich sie was auf Chinesisch.
+- 她说错了：对，比你高好多！ / Genau, viel höher als du!
+- 奶奶问起来：妈，她听得懂。您问她今天吃了啥，她答得上。 / (Zur Oma) Mama, sie versteht dich. Frag sie, was sie heute gegessen hat, das kriegt sie hin.
+- 在外面：在外面你想我怎么跟你说？咱们定个暗号。 / Wie soll ich mit dir reden, wenn andere dabei sind? Wir machen was aus.
 
-#### 2. 尤其在头几年：爸爸妈妈各自始终用自己最有把握的语言和孩子说话，通常就是自己的母语。家里要有清楚、并尽量始终照做的「语言规则」。尤其到了上学年龄，母语常有萎缩的危险；即使孩子有些阶段只说德语，父母也应一直用自己习惯的语言回答。两种语言混着说，在某些发展阶段是正常的。有担心就找儿科医生。
+### 另一个坐在桌边的人
 
-- 机构：BIÖG · 给多语家庭的日常建议 (德国)
-- 来源：BIÖG · 日常建议《如果您的孩子在多语环境里长大》· 页面日期 2026-07-17
-- URL: https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/mehrsprachigkeit-unterstuetzen/
-- 是否已核验：是（页面核对于 2026-10-10）
+> 听不懂的人，也在这张桌上。
 
-#### 3. 幼儿的语言能力是在交流和运用的过程中发展起来的；应为幼儿创设自由、宽松的语言交往环境，每天有足够的时间与幼儿交谈。5–6 岁的目标之一是「会说本民族或本地区的语言和普通话，发音正确清晰」。用机械记忆和强化训练的方式让幼儿过早识字，不符合其学习特点和接受能力。
+父女俩说起中文，妈妈端着碗跟着笑，笑完问一句 „Was?“，他们说“没什么”。一次两次没事。天天这样，她就成了自家饭桌上的客人，有时心里还会冒一个念头：他们是不是在说我？这一段没查到研究，是我们的看法：她不用等人翻译，可以直接插进来。
 
-- 机构：中国教育部 (中国)
-- 来源：教育部《3-6岁儿童学习与发展指南》语言领域 · 教基二〔2012〕4号 · 2012-10-09（原文在该页附件）
-- URL: http://www.moe.gov.cn/srcsite/A06/s3327/201210/t20121009_143254.html
-- 是否已核验：是（页面核对于 2026-10-10）
+她想插进来：
 
-### 流派并排
+- zh: “你们笑什么？给我也说说。”
+- de: „Was ist so lustig? Lasst mich mitlachen!“
+- en: “What’s so funny? Let me in on it.”
 
-#### 1. 一人一语
+办法不是少说中文，是让妈妈也有份：她当学生，米娅当老师。
 
-- 主张：每位家长始终用自己的语言和孩子说话，并遵守清楚的、尽量始终照做的语言规则。
-- 适用谁：两位家长各自有把握说不同的语言，而且每天都和孩子聊得比较多的家庭。
+她讲完以后：
 
-#### 2. 在家全家说较弱的那种语言
+- zh: “米娅，教教妈妈：‘塔’怎么说？”
+- de: „Mia, bring Mama mal was bei: Was heißt ‚Turm‘ auf Chinesisch?“
+- en: “Mia, teach Mum: how do you say tower in Chinese?”
 
-- 主张：在家里，尽量全家人都说在外面处于弱势的那种语言；德语孩子本来就会在家庭之外学到。
-- 代表书：Grosjean《Bilingual: Life and Reality》（哈佛大学出版社，2010）——我们只读了他的网页
-- 适用谁：两位大人在家都能、也愿意说中文的家庭。
+妈妈声调说错了正好。七岁的人最爱纠正大人，纠正一遍，中文又说了一遍，还很得意。
 
-#### 3. 先保住开口的乐趣
+说中文的那一位也做一件事：隔一会儿给她翻一句，别让她自己猜。两个人先说好一个暗号，比如她敲两下桌子，就是“翻一句”。
 
-- 主张：让孩子愿意开口：聊天不变成语言考试，孩子用德语回答或混着说，也不必每次都纠正。
-- 适用谁：用中文聊天容易变得费劲，或者觉得轻松比纠正更重要的家庭。
+两个大人找个吃饱了、不赶时间的时候，各说一句自己怕什么。
 
-### 真分歧（不裁决）
+爸爸对妈妈：
 
-#### 1. 要不要坚持让孩子用中文回答？
+- zh: “我不是考她，是怕她的中文慢慢丢了。这事得你帮我。”
+- de: „Ich will sie nicht abfragen. Ich will nur nicht, dass sie ihr Chinesisch nach und nach verliert. Dabei musst du mir helfen.“
+- en: “I’m not testing her. I’m just afraid her Chinese will slip away. I need your help with this.”
 
-- 一方：有人担心，孩子很少用中文回话，中文会慢慢留不住，所以想温和地坚持，让它有被用到的机会。
-- 另一方：有人担心，聊天一变成语言考试，孩子就不想开口了，所以想先把话听完。
-- BIÖG 写的是：即使孩子有些阶段只说德语，父母也应一直用自己习惯的语言回答和说话。要不要坚持让孩子用中文回答，这一页没有说。
+妈妈对爸爸：
 
-#### 2. 语言分开说，还是允许混着说？
+- zh: “我不是反对中文，是怕她以后什么都不跟我们讲了。”
+- de: „Ich hab nichts gegen Chinesisch. Ich hab nur Angst, dass sie uns irgendwann gar nichts mehr erzählt.“
+- en: “I’m not against Chinese. I’m just afraid one day she won’t tell us anything.”
 
-- 一方：有人看重清楚的规则：按人、按场景把语言分开，并尽量一直照做。
-- 另一方：有人更看重松弛：孩子只要还乐意开口，混着说也没关系。
-- BIÖG 两样都写了：要有清楚、尽量始终照做的语言规则；同时，两种语言混着说在某些发展阶段是正常的。
+### 中文，谁一个人扛着
 
-#### 3. 中文是为了听懂、开口，还是读写？
+> 别让中文只靠一个人。
 
-- 一方：有人希望及早接触汉字，免得读写以后变成一道高坎。
-- 另一方：有人主张先从对话和故事开始，文字晚一点再来。
-- 中国教育部的 3–6 岁指南认为，用机械记忆和强化训练让幼儿过早识字，不符合其学习特点。它写的是国内幼儿园阶段的孩子，没有谈海外家庭里的中文。
+很多这样的家里，中文是一个人的活：讲故事的是他，送中文班的是他，看老师消息的是他，催她跟奶奶视频的还是他。一个人扛久了，嘴边就只剩一句硬邦邦的“用中文说”。
 
-### 名家一句话论点与证据强度
+说话这件事，多半只能靠会中文的那一位。可围着中文转的很多事，不会中文也能做：
 
-_每条论点只代表该作者的一句话主张；「证据强度」标签只说明这句话建立在什么之上，「观点」「经验之谈」不是证据。_
+**中文这一摊，现在谁拿着？**
 
-#### 1. 德国联邦公共卫生研究所（BIÖG）：孩子可以学会多种语言，前提是孩子在两种语言里都得到关爱和足够的语言刺激。
+- 睡前讲中文故事
+- 周末中文班：报名、开车接送
+- 跟中文老师发微信，记着作业
+- 约奶奶的视频，到点提醒
+- 买中文书，找儿歌
+- 放中文动画片时坐旁边看
+- 每天跟她学一个词
 
-- 证据强度：官方建议
-- 分级：A · 官方
-- 来源：BIÖG ·《多语家庭里的孩子》· 页面日期 2026-02-26
-- URL: https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sprachentwicklung/mehrsprachigkeit/
+今晚两个人各挑一样归自己。不会中文的那一位，接送、陪看、学一个词，都能整件拿走。
 
-#### 2. 德国联邦公共卫生研究所（BIÖG）：尤其在头几年，父母应一直用自己有把握的语言和孩子说话；即使孩子有些阶段只说德语，也应一直用自己习惯的语言回答。对孩子的语言发展有担心，就找儿科医生。
+只有一个大人的家，也照着这张单子想一想：哪一样能请奶奶、请中文老师、请认识的中国家庭搭把手。
 
-- 证据强度：官方建议
-- 分级：A · 官方
-- 来源：BIÖG · 日常建议《如果您的孩子在多语环境里长大》· 页面日期 2026-07-17
-- URL: https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/mehrsprachigkeit-unterstuetzen/
+奶奶来住一阵的时候，两代人怎么商量，看[《老人来帮忙》](/zh/szenen/grosseltern/)。
 
-#### 3. 安妮克·德豪尔 Annick De Houwer：在一项对 1899 个家庭的问卷调查中，父母双方在家都用少数语言、且最多只有一方说多数语言的，孩子会说少数语言的机会高。「一人一语」既不是必要条件，也不是充分条件；这是问卷调查，只说明相关，不证明因果。
+### 她说：“别跟我说中文”
 
-- 证据强度：单项研究
-- 分级：B · 学术
-- 来源：De Houwer 2007 · Applied Psycholinguistics 28(3)，411–424
-- URL: https://doi.org/10.1017/S0142716407070221
+> 不肯说，常常不是懒。先问在外面出了什么事。
 
-#### 4. 弗朗索瓦·格罗让 François Grosjean：他把「双语会让孩子说话晚」称为迷思，并把「需要」看作关键：孩子要感到日常生活里两种语言都用得上。BIÖG 有一页写，头几年里，孩子学多种语言时，发展步骤在时间上和只学一种语言的孩子相同；另一页写，尤其是同时学几种语言时，语言发展起初也可能稍慢一些，比如词汇少一点、句子简单一点，可能一直到小学低年级；这是正常的，一般过一阵子就好了。如果你们担心，就去问儿科医生。
+二年级的一天，周涛在校门口喊她。米娅低着头走过来，小声说：„Sprich nicht Chinesisch.“（别说中文。）他心里一凉。
 
-- 证据强度：观点
-- 分级：C · 专业机构资料
-- 来源：Grosjean《Myths about bilingualism》（个人网站，英文，未列出具体研究）
-- URL: https://www.francoisgrosjean.ch/myths_en.html
+先别讲道理。孩子忽然不肯说，常常不是懒，也不一定是冲着爸爸。先打听一下：是不是有人学过她的腔调，拿她开过玩笑。
 
-#### 5. 安妮克·德豪尔 Annick De Houwer（HaBilNet）：按 HaBilNet 的说法，「和谐的双语发展」指的是孩子和家庭在双语环境里整体过得好。这是一个以支持双语为宗旨的网络，不是中立的综述。
+只有你们俩的时候：
 
-- 证据强度：观点
-- 分级：C · 专业机构资料
-- 来源：HaBilNet「For families」（英文）
-- URL: https://www.habilnet.org/for-families/
+- zh: “是不是有人笑过你说中文？跟我说说好不好？”
+- de: „Hat jemand gelacht, als du Chinesisch gesprochen hast? Magst du mir davon erzählen?“
+- en: “Did someone laugh at you for speaking Chinese? Will you tell me about it?”
 
-#### 6. 中国教育部：3–6 岁指南希望给孩子自由、宽松的交谈环境，认为用机械记忆和强化训练让幼儿过早识字不符合其学习特点。它写的是国内幼儿园阶段的孩子，没有谈海外家庭的中文。
+真有人学怪腔、起外号、拿长相取笑：记下日期和原话，告诉班主任，学校有社工（Schulsozialarbeit）的也找社工。这不是小孩子闹着玩。
 
-- 证据强度：官方建议
-- 分级：A · 官方
-- 来源：教育部《3-6岁儿童学习与发展指南》语言领域 · 教基二〔2012〕4号 · 2012-10-09
-- URL: http://www.moe.gov.cn/srcsite/A06/s3327/201210/t20121009_143254.html
+在外面她暂时不想说，可以先说好：校门口说德语，回家说中文。给她面子，不等于放弃中文。
 
-### 名家读书笔记
+### 要是没那么顺呢
 
-_读书笔记是编辑对一位作者观点的整理，不是官方指南，也不是已核验的研究证据。引用时必须写明作者和书名。_
+> 忘了、恼了、躲了，都还能接上。
 
-#### 弗朗索瓦·格罗让 François Grosjean（心理语言学家，瑞士纳沙泰尔大学） — 《Bilingual: Life and Reality》，哈佛大学出版社 2010——我们读的是他个人网站上的《关于双语的迷思》
+**我又喊了“用中文说”。** 马上补一句：
 
-- 他把「双语会让孩子说话晚」称为迷思。
-- 按他的说法，家里的语言不会妨碍学校的语言，反而可以当作学另一种语言的底子。
-- 他认为关键是「需要」：孩子得感到日常生活里两种语言都用得上。「一人一语」常常败在这里；他觉得更好的办法是，在家里尽量全家都用较弱的那种语言。
-- 局限：我们读的是他的网页，不是书。网页是概括，没有逐条列研究出处。BIÖG 有一页写，头几年里，孩子学多种语言时，发展步骤在时间上和只学一种语言的孩子相同；另一页写，尤其是同时学几种语言时，语言发展起初也可能稍慢一些，比如词汇少一点、句子简单一点，可能一直到小学低年级；这是正常的，一般过一阵子就好了。如果你们担心，就去问儿科医生。几种说法这里照实并列。
-- 我们读的是：[Grosjean《Myths about bilingualism》（个人网站，英文）](https://www.francoisgrosjean.ch/myths_en.html)
+刚打断她以后：
 
-#### 安妮克·德豪尔 Annick De Houwer（语言学家，HaBilNet 负责人） — 「和谐双语」网络 HaBilNet——我们读的是它写给家庭的那一页
+- zh: “刚才打断你了。你接着讲，那个塔后来呢？”
+- de: „Ich hab dich unterbrochen. Erzähl weiter: Was war dann mit dem Turm?“
+- en: “I cut you off. Carry on: what happened to the tower?”
 
-- 她写道：从小听两种语言的孩子没有总体上的语言迟缓，至少有一种语言会达到这个年龄该有的水平。
-- 需要留意的情况是：一岁半还没有用任何语言说出词，或者两岁生日后不久还没有用任何语言把词连成小句子。按她的说法，原因从来不是双语环境。
-- 她说的「和谐双语」指的是一家人对自己这几种语言的感受好不好，不只是孩子说得好不好。
-- 局限：这是一个以支持双语为宗旨的网络写的文字，不是中立的综述。我们读的是网页，不是她的书。她自己 2007 年的问卷研究列在上面的证据里。
-- 我们读的是：[HaBilNet「For families」（英文）](https://www.habilnet.org/for-families/)
-- 我们读的是：[HaBilNet「What is HaBilNet?」（英文）](https://www.habilnet.org/what-is-habilnet/)
+**她干脆不说了。** 别追问。你用中文讲一件自己小时候的事，讲完就完，不考她。
 
-### 证据与来源
+**爸爸觉得妈妈拆台。** „Lass sie erst erzählen“ 听着像反对中文。可以换成：„Erst erzählt sie, dann fragst du auf Chinesisch.“（她先讲，你再用中文问。）
 
-#### 1. 对 1899 个家庭的问卷调查（父母至少一方说的不是当地多数语言，孩子 6–10 岁）：孩子都会说多数语言，少数语言却不是都会说。父母双方在家都用少数语言、且最多只有一方说多数语言的家庭，孩子会说的机会高。「一人一语」既不是必要条件，也不是充分条件。这是问卷调查，只说明相关，不证明因果。
+**妈妈觉得被晾在一边。** 直接说：“翻一句给我。”说中文的那位停下来翻一句，再接着聊。
 
-- 分级：B · 学术
-- 来源：De Houwer 2007 · Applied Psycholinguistics 28(3)，411–424 · 摘要第 3、6、7 句（原句见 Crossref 收录的摘要）
-- URL: https://doi.org/10.1017/S0142716407070221
-- 是否已核验：是（页面核对于 2026-10-10）
+**只有一个大人在家。** 视频是现成的帮手：让她把塔先讲给奶奶听一遍。
 
-### 自检三问
+### 奶奶，塔！
 
-1. 中文在你们家是为了听懂、开口还是读写，这个目标你们俩有没有当面说出来过？
-2. 孩子今天真正用得上中文的地方在哪里，比如和外公外婆通话，大概多久发生一次？
-3. 孩子用德语回答时，你们各自怎么回应，另一方对这种回应感觉如何？
+> 手机靠在面碗边。
 
-### 按你的情况进入
+星期天，手机靠在面碗边，屏幕里奶奶在挥手。米娅把画凑到镜头跟前：
 
-- 如果你家是：你们争得最多的是：要不要坚持让孩子用中文回答。 → 先看：先看第一个分歧和 BIÖG 关于回答的说明，再回答对你们俩的三个问题。
-- 如果你家是：你们担心孩子的语言发展。 → 先看：去和儿科医生谈；BIÖG 对此怎么写的，在证据那一栏里。
-- 如果你家是：你们还没有谈拢中文在家里要达到什么目标。 → 先看：先回答第一问和第二问，再去选方法。
+> 米娅：“奶奶！塔！比我高！”  
+> 奶奶：“哎哟！后来呢？”  
 
-### 给夫妻的对话问题
+米娅想了想，两手一摊：
 
-1. 我们希望中文保留哪一种连接？眼下怎样的目标是现实的？
-2. 我们能为此创造哪个真实场景，由谁投入时间？
-3. 孩子用德语回答时，我们怎样回应，能让谈话继续？
+> 米娅：“倒了！”  
 
-### 预先写好的演示问答（不是实时 AI，不是证据）
+奶奶笑得镜头直晃。Franziska 在旁边跟着学：“到了。”米娅立刻转头：“不是‘到’，是‘倒’！dǎo！”妈妈又说了一遍，差一点点。米娅很满意，决定明天接着教。
 
-- 问：我跟 5 岁的女儿说中文，她总是用德语回答。我先生说别逼她。我要不要坚持让她用中文回答？
-- 答：要不要「坚持让她用中文回答」，本页收集的资料没有直接说。BIÖG 写的是：即使孩子有些阶段只说德语，父母也应一直用自己习惯的语言回答和说话——也就是说，你可以继续说中文，不必打断这段话。BIÖG 还写到，尤其到了上学年龄，母语常有萎缩的危险；孩子需要有机会把两种语言都真正用起来。一项对 1899 个家庭的问卷调查发现：父母双方在家都用少数语言的，孩子会说这种语言的机会更高。你先生在意的是另一件事：别让聊天变成考试。这两点可以放在一起：你照常说中文，两个人再一起找一个她真的用得上中文的场景，比如和外公外婆视频。这里只是把公开的官方建议放在一起，不是针对你家孩子的建议。
+(同一张桌子。手机靠在面碗边，屏幕里一只老人的手在挥；小手把那张积木塔的画凑到屏幕跟前。筷子和叉子放下了，两只大手搁在桌上。)
 
-## Deutsch
+### 她回德语，怎么接？研究看到哪
 
-### Die Frage
+> 小小孩身上有几项小研究；上学的孩子，没查到。
 
-Chinesisch zu Hause
+常见的接法有：接着用中文聊；把她的话用中文重说一遍（“哦，塔倒了！”）；猜着问（“你是说塔倒了？”）；也有人装没听懂（“啥？”），或者干脆换成德语。研究给不出哪种最好的排名。
 
-> „Ich spreche Chinesisch, unser Kind antwortet auf Deutsch. Muss ich es korrigieren — oder darf das Gespräch einfach weitergehen?“
+“装没听懂最管用”这话，常拿对一个两岁孩子的观察来撑，那只是个猜想。 [6]后来在蒙特利尔看了五个两岁多的孩子：大人问“啥？”以后，孩子多半只是把原话再说一遍。 [7]一篇没经过评审的硕士论文里（6 个西英孩子），大人装没听懂、猜着问，或用那门话重说一遍以后，孩子下一句约三分之二换回去；只接着聊，约三分之一。 [8]另一项小研究里，陪玩的研究助理说话掺得多，两岁多的孩子也跟着掺得多。 [9]
 
-### Einführung
+上面都是两三岁的孩子，人很少。荷兰一项研究看的是 3 到 6 岁的，隔大约一年又看了 50 个家庭：大人怎么接混着说的话，跟孩子那门语言里会说多少词没什么关系；量的只是词汇，不是肯不肯开口。 [10]哪种接法能让孩子几年后还说中文，我们没查到研究；对上小学的孩子，也没查到。
 
-Für einen Elternteil steckt in Chinesisch die Nähe zu Großeltern und zur eigenen Geschichte. Der andere sorgt sich um Druck und darum, dass Gespräche leicht bleiben. Es hilft, diese Anliegen auszusprechen, bevor ihr eine Sprachregel sucht.
+**今晚那一步是我们的判断：**让你接着问，是先要她肯讲下去。要说清楚：那篇硕士论文里，大人只是接着聊时，孩子下一句换回去的反而少得多。 [8]想知道你家哪种管用，记一个星期：你怎么接的，她下一句是长了、短了，还是不说了。
 
-### Die Szene
+### 两种语言，会让她说话晚吗？
 
-Kurz nach acht: Lia (5) liegt im Bett und hat gerade erzählt, wie der Igel aus ihrem Bilderbuch den Winter verschlafen hat – auf Deutsch, mit beiden Armen.
+> 开口不晚；起步时词汇可能少些。有担心，照样去查。
 
-Lan setzt sich auf die Bettkante und sagt auf Chinesisch: „Morgen ruft Waipo an. Erzählst du ihr vom Igel?“ Lia zieht die Decke bis zum Kinn, überlegt und antwortet: „Aber auf Deutsch geht es schneller.“ Sie meint es nicht frech, sie ist müde.
+德国联邦公共卫生研究所给家长的页面说：在多语环境里长大的孩子，学说话的步子和单语孩子一样，只是每种语言里认的词起初可能不一样多；前提是两种话里她都有足够的陪伴和刺激。 [11]一项研究比了 31 个双语、30 个单语的孩子，13 个月和 20 个月大时，开口能说的词总数没差别。 [12]同一机构的日常建议页说得更谨慎：同时学两种，起步可能慢一点，词汇少些、句子简单些。这些差别有时到上小学前后还看得出，一般过一阵就好。 [13]
 
-In der Tür steht Tobias mit dem Wäschekorb und fragt leise: „Was habt ihr gerade gesagt?“ Lan übersetzt, und für einen Moment sagt keiner etwas, weil beide dieselbe Frage im Kopf haben: Welche Sprache gehört eigentlich zu diesem Abend?
+“在家说中文，德语会学不好”呢？长远看不会，上学前可能暂时落后一些；不过下面两项研究里，学校那门话是英语，不是德语。美国一项研究里，两岁半到五岁、在家说两种语言的孩子，英语词汇平均晚半年到一年，落后多少跟家里说英语的多少有关系； [14]澳大利亚追踪一批孩子，5 岁时英语词汇低一点，10 岁时词汇和成绩都看不出差别。 [15]
 
-### Worum es wirklich geht
+**别因为“双语嘛，晚一点正常”就拖着不查。**哪种话让你不放心，哪怕一点点，就问儿科医生。 [13]下萨克森州网站挂出的一份折页（不来梅一位教授写的）说：到两岁，哪种话里都还没把两个词连着说，是早期警示；因为说话有问题就只留一种语言，这么劝是错的。 [16]
 
-> Offen ist weniger, ob Chinesisch wichtig ist, als wie es im deutschen Alltag zum Kind kommt: über feste Regeln, über echten Bedarf oder über Gespräche ohne Prüfungsdruck.
+还在学开口的小一点的孩子，看[《两岁，说话这件事》](/zh/szenen/sprechen/)。
 
-### Zwei Perspektiven (kein Sieger)
+### 必须一人一语吗？混着说呢？
 
-_Die folgenden Punkte sind redaktionelle Gesprächsimpulse (Stufe D), keine Tatsachenbehauptungen und keine Aussage über Eltern einer Herkunft oder Kultur._
+> 一人一语是一种办法，不是唯一的，也不保证。
 
-#### Perspektive A — Möchte schützen: Verbindung, Familiengeschichten und Zugehörigkeit
+**我们的看法：**比起逼她回中文，说中文的那位自己守住中文更要紧。比利时一项问了 1899 个家庭的问卷：一个大人说少数语言、另一个说当地话，74% 的家里至少有一个孩子会说那门少数语言；说少数语言的那位自己也掺着当地话，就只有 36%。 [17]这是家长自己填的、只问了一次，不代表你家换个做法，就一定从三成变七成。
 
-- Ich möchte, dass unser Kind mit den chinesischsprachigen Menschen in unserer Familie selbst sprechen kann. [Einstufung D · Gesprächsimpuls]
-- Wenn kaum Chinesisch zurückkommt, bin ich manchmal traurig. Das ist mein Gefühl — noch kein Urteil über unser Kind. [Einstufung D · Gesprächsimpuls]
+荷兰另一项研究里，两到四岁的孩子，听到的量一样时，几种分法的差别大半就没了：要紧的是听到多少。 [18]
 
-#### Perspektive B — Möchte schützen: Sprechfreude und Platz für die Stimme des Kindes
+混着说呢？德国官方页面说，有些阶段混语是正常的；同一页也建议家里有清楚的语言规则，别随意换来换去。 [13]这一家：爸爸跟米娅尽量一直说中文，妈妈说德语，两个大人之间说德语。我们的看法：可以照旧，只是这样一来，中文就主要靠爸爸。
 
-- Ich möchte zuhören können, ohne dass jedes Gespräch zu einer Sprachprüfung wird. [Einstufung D · Gesprächsimpuls]
-- Ich wünsche mir, dass wir unsere Erwartungen erklären und auch fragen, was unserem Kind Freude macht. [Einstufung D · Gesprächsimpuls]
+### 要听多少、说多少？动画算不算？
 
-### Gemeinsames Ziel
+> 天天听、天天有机会说；光看动画不够。
 
-- Beiden Sprachen und den Menschen, die damit verbunden sind, Wertschätzung geben.
-- Ein erreichbares Ziel wählen: Verstehen, Sprechen und Lesen müssen nicht dieselbe Priorität haben.
-- Die sprachliche Alltagsarbeit sichtbar verteilen, statt sie nur von einem Elternteil zu erwarten.
+很多研究合起来看：比起大人说得多，大人说得花样多（词不重样、句子丰富）跟孩子语言的关系更大。 [19]孩子自己开口越多，这门语言里会说的词涨得越快。 [20]让她讲那座塔，就是给她开口的机会。
 
-### Wann welche Haltung trägt
+先知道有这么个坎就好：美国一项研究里，6 到 8 岁的普英双语孩子，普通话词汇并不比 3 到 5 岁的多，英语却在长，家里中文并不少。 [21]对德国几户中文家庭的访谈里，上小学常是个转折点：德语越用越顺，开始抵触“只许说中文”和认字作业。 [22]要是这时候吃力了，我们的看法：先别怪自己。
 
-#### 1. Eine feste Sprachsituation — oder offen wechseln?
+动画呢？九个月大的婴儿听真人说普通话，辨音的本事保住了；看同样内容的录像，没有这个效果。 [23]一岁多的孩子看学词的碟片，学到的词不比没看的多。 [24]上学的华裔孩子里，中文媒体用得多少，看不出跟中文水平有什么关系。 [25]动画可以当话头：看完让她用中文讲给奶奶听。
 
-- A (trägt, wenn): Eine wiederkehrende Situation kann passen, wenn die Beteiligten sie mögen und zuverlässig Zeit dafür haben, etwa eine Geschichte oder ein Anruf.
-- B (trägt, wenn): Ein offenerer Umgang kann passen, wenn zuerst das Gespräch und sein Inhalt Raum brauchen. Besprecht, wie Chinesisch trotzdem regelmäßig vorkommt.
+中文班呢？它有多大用，没查到过硬的实验。美国 258 个华裔孩子里，参加中文课外活动的，词汇和认字更好； [25]加拿大一项研究里，上周末班跟读写好一些有关系，跟开口说得好不好关系不大；只是相关。 [26]要认多少字？给海外孩子的、靠得住的数，我们没查到。国内课标定的识字量是给天天泡在中文里的孩子的，别拿来要求她。
 
-#### 2. Kurs — oder Alltagssprache?
+### 话说不到一块儿，会生分吗？
 
-- A (trägt, wenn): Ein Kurs kann eine Option sein, wenn Interesse, Ziel und Zeit dazu passen. Klärt vorher, was ihr euch davon konkret erwartet.
-- B (trägt, wenn): Ein kleiner Alltagsrhythmus kann ein Anfang sein, wenn ein Kurs gerade nicht passt. Die passende Form ergibt sich aus eurem Alltag, nicht aus einer Rangliste von Methoden.
+> 亲近和开口，常常在一起。
 
-### Offizielle Leitlinien
+美国 620 多个亚裔和拉美裔青少年里，和爸妈各说各话的，亲近和交流确实少一些。可追了两年：看现在说什么话，猜不出这两年里会变亲还是变疏；看现在亲不亲，倒能猜出话以后怎么变。 [27]德国和英国约十四岁的移民子女里，只有在本来就亲近的家里，才看得到：家里话说得越多，孩子的行为问题越少。 [28]这些只说明两件事常一起出现，说不清谁影响谁。
 
-_Die folgenden Einträge stammen von offiziellen Stellen und stützen nur die jeweils ausdrücklich genannte Einzelinformation._
+我们的看法：先让她愿意跟你们讲事，中文才有地方长。哪天不累，两个人聊聊这几个问题：
 
-Die deutschen Seiten richten sich ausdrücklich an mehrsprachige Familien. Die chinesische Leitlinie beschreibt die Sprachentwicklung von Kindergartenkindern in China – über Chinesisch als Familiensprache im Ausland sagt sie nichts. Beides steht hier nebeneinander, damit sichtbar wird, was jeweils geschrieben steht.
+- 你小时候，家里说几种话？有没有哪种，你现在说不利索了，想起来可惜？
+- 十年以后，你最盼着她能用中文做什么：跟奶奶聊天、看懂菜单，还是读一本书？
+- 她用德语回你的时候，你是什么滋味？
+- 她跟爸爸说中文、你坐在旁边的时候呢？怎样你会舒服一点？
 
-#### 1. Kinder können mehrere Sprachen lernen. Voraussetzung ist laut BIÖG, dass das Kind Zuwendung und genügend sprachliche Anregungen in beiden Sprachen erhält.
+### 这些话站得住吗？
 
-- Stelle: BIÖG – Bundesinstitut für Öffentliche Gesundheit (Deutschland)
-- Quelle: BIÖG · Kinder in mehrsprachigen Familien · Seite vom 26.02.2026
-- URL: https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sprachentwicklung/mehrsprachigkeit/
-- Verifiziert: ja (Seite geprüft am 2026-10-10)
+> 七句常听到的话，先猜再看。
 
-#### 2. Vor allem in den ersten Jahren: als Mutter oder Vater immer in der Sprache mit dem Kind sprechen, die man selbst sicher beherrscht – in der Regel die eigene Muttersprache. In der Familie braucht es klare und möglichst konsequent eingehaltene „Sprachregeln“. Vor allem im Schulalter besteht oft die Gefahr, dass die Muttersprache verkümmert; auch wenn das Kind phasenweise nur Deutsch spricht, sollten Eltern immer in ihrer eigenen, gewohnten Sprache antworten. Sprachvermischungen sind in bestimmten Entwicklungsphasen normal. Bei Sorgen: Kinderärztin oder Kinderarzt ansprechen.
+- “两种语言会让孩子说话晚。” → **只对一半**：开口不晚：13、20 个月大时，双语和单语孩子能说的词总数没差别。 [12]可德国官方建议页也写着：同时学两种，起步可能慢一点，词汇少些、句子简单些，有时到上小学前后还看得出，这属正常。 [13] 要留神：说话晚的双语孩子，照样要查：两岁了，哪种话里都还没有两个词连着说，就问儿科。 [16]
+- “在家说中文，德语会学不好。” → **只对一半**：上学前，学校那门语言的词汇可能晚半年到一年，看家里用得多少； [14]澳大利亚追到 10 岁，看不出差别了。 [15] 要留神：但不等于德语接触很少也没关系。研究里是英语，不是德语。
+- “中德混着说，是脑子乱了。” → **站不住**：有些阶段混着说是正常的。一项只有 5 个孩子的研究里，两岁左右就分得开两种语言。 [30]换语言常是为了说清楚。 [29] 要留神：官方页面还是建议：家里定好语言规则，别随意换来换去。 [13]
+- “必须一人一语，不然学不会。” → **站不住**：1899 个家庭的问卷里：一人一语的，74% 至少有一个孩子会说那门少数语言；两人都只说少数语言的是 97%。 [17]要紧的是听到多少。 [18] 要留神：不是说一人一语不好。
+- “她回德语，你就装听不懂。” → **只对一半**：只有五个两岁多的孩子：被问“啥？”以后，多半只是把话再说一遍。 [7]一篇硕士论文里，有时能拉回来。 [8] 要留神：上学的孩子，没查到研究。
+- “中文以后想学再学。” → **只对一半**：后来当然能学。可现在让她开口，值得：有研究比过学西班牙语的大学生，小时候只是旁听过的，口音占了便宜，语法没有；小时候自己开口说过的，语法也好些。 [31] 要留神：不能说错过就没了。
+- “给她看中文动画就会了。” → **站不住**：实验里，婴儿看录像，没像听真人那样保住辨音的本事； [23]上学的华裔孩子，中文媒体用得多少，也预测不了中文水平。 [25] 要留神：不是说动画有害。看完聊一聊，是个好话头。
 
-- Stelle: BIÖG – Alltagstipp für mehrsprachige Familien (Deutschland)
-- Quelle: BIÖG · Alltagstipp „Wenn Ihr Kind mehrsprachig aufwächst“ · Seite vom 17.07.2026
-- URL: https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/mehrsprachigkeit-unterstuetzen/
-- Verifiziert: ja (Seite geprüft am 2026-10-10)
+### 学校和官方怎么说
 
-#### 3. Sprachfähigkeit entwickelt sich im Austausch und im Gebrauch; Kinder brauchen eine freie, entspannte Gesprächsumgebung, und Erwachsene sollen jeden Tag genügend Zeit zum Gespräch mit dem Kind haben. Als Ziel für 5 bis 6 Jahre steht dort: die Sprache der eigenen Volksgruppe oder Region und Hochchinesisch sprechen, mit richtiger, klarer Aussprache. Frühes Schriftzeichenlernen durch mechanisches Auswendiglernen und Drill entspricht laut Leitlinie nicht der Lernweise kleiner Kinder.
+> 德国把家里话当资源；有的地方开中文母语课。
 
-- Stelle: Bildungsministerium der VR China (China)
-- Quelle: Leitlinie „Lernen und Entwicklung von Kindern von 3 bis 6 Jahren“, Bereich Sprache · Erlass 教基二〔2012〕4号 · 09.10.2012 (Wortlaut im Anhang der Seite)
-- URL: http://www.moe.gov.cn/srcsite/A06/s3327/201210/t20121009_143254.html
-- Verifiziert: ja (Seite geprüft am 2026-10-10)
+德国各州给幼儿园的共同框架说：多语是孩子和这个家的资源，要珍视、要支持。 [32]
 
-### Denkschulen nebeneinander
+有些州在正课之外开母语课。北威州一般一周 5 节课，小学要长期凑够 15 人才开； [33]多特蒙德 2026/27 学年的母语课表上，新开了中文。 [34]别的地方，问学校或教育局。
 
-#### 1. Eine Person – eine Sprache
+### 书在这里说法不一样
 
-- Kernthese: Jeder Elternteil spricht durchgehend seine eigene Sprache mit dem Kind, nach klaren und möglichst konsequent eingehaltenen Sprachregeln.
-- Passt für: Familien, in denen beide Eltern verschiedene Sprachen sicher sprechen und beide täglich viel mit dem Kind reden.
+> 多说，还是先接住？两样都要。
 
-#### 2. Die schwächere Sprache für alle zu Hause
+- 父母的语言 · Thirty Million Words：跟着孩子在看的东西，多说，一来一回。
+- 如何说孩子才会听 · So sag ich’s meinem Kind：孩子心里好受了，才做得好：先接住。
 
-- Kernthese: Zu Hause sprechen möglichst alle die Sprache, die draußen die schwächere ist; Deutsch lernt das Kind ohnehin außerhalb der Familie.
-- Vertretendes Buch: Grosjean: „Bilingual: Life and Reality“ (Harvard University Press, 2010) – wir haben nur seine Webseite gelesen
-- Passt für: Familien, in denen beide Erwachsenen zu Hause Chinesisch sprechen können und wollen.
+**多说，还是先接住？**《父母的语言》讲跟着孩子、多说、你一句我一句； [35]《如何说孩子才会听》先接住感受。 [36]放到这一家：她不想说的时候先接住，再接着用中文聊。这两本都不专讲双语。语言怎么分，官方页面让各说自己最拿手的， [13]语言学者 Pearson 偏向全家在家尽量说社会上少见的那门，对这一家就是中文。 [37]我们的看法：这一家照旧也可以，德语在学校和外面有得是；代价是中文主要靠爸爸。想多加一点，妈妈跟着学几句也是一条路。
 
-#### 3. Sprechfreude zuerst
+- 父母的语言 · Thirty Million Words (https://parenting.aiimmigrant.de/zh/books/p20/): 想多说一点. 跟着她正在看的东西说。不专讲双语。
+- 如何说孩子才会听 · So sag ich’s meinem Kind (https://parenting.aiimmigrant.de/zh/books/p09/): 她不肯说时. 先认下她的“不想”，再谈用哪门话。
 
-- Kernthese: Das Kind soll gern sprechen: Gespräche werden nicht zur Sprachprüfung, und deutsche Antworten oder Mischsätze werden nicht jedes Mal korrigiert.
-- Passt für: Familien, in denen Gespräche auf Chinesisch schnell zäh werden oder in denen Gelassenheit wichtiger ist als Korrektur.
+### 什么时候该找个人
 
-### Echte Streitpunkte (keine Entscheidung)
+> 担心她说话或听力，就问儿科医生。
 
-#### 1. Auf einer chinesischen Antwort bestehen – oder das Gespräch weiterlaufen lassen?
+哪种话让你不放心，问儿科医生； [13]担心听力，也从儿科开始，需要时看专科。 [2]被嘲笑、被针对，找学校社工或学校心理咨询；柏林有专门给学校的反歧视处。 [38]联邦反歧视局不受理公立学校的事 [39]，别的州找当地的反歧视咨询点（联邦反歧视局网站有地图）。 [40]
 
-- Die eine Seite: Manche befürchten, dass Chinesisch verloren geht, wenn das Kind kaum auf Chinesisch zurückspricht, und möchten sanft darauf bestehen.
-- Die andere Seite: Andere befürchten, dass das Kind nicht mehr erzählen mag, sobald jedes Gespräch zur Sprachprüfung wird, und möchten erst einmal zuhören.
-- Das BIÖG schreibt: Auch wenn das Kind phasenweise nur Deutsch spricht, sollten Eltern immer in ihrer eigenen, gewohnten Sprache antworten und sprechen. Ob man eine chinesische Antwort einfordern soll, sagt die Seite nicht.
+- Notruf (在德国)：112 · 有人受伤、喘不上气、像中风 · 全天 · 德语
+- Polizei (在德国)：110 · 眼前有危险 · 全天 · 德语
+- Elterntelefon (在德国)：0800 111 0 550 · 给爸妈的 · 只在周一、三、五 9–17 点，周二、四 9–19 点有人接 · 德语
+- Kinder- und Jugendtelefon (在德国)：116 111 · 给孩子和青少年，匿名 · 只在周一到周六 14–20 点有人接 · 德语
+- 急救 (在中国拨)：120 · 有人受伤、喘不上气 · 全天 · 中文
+- 报警 (在中国拨)：110 · 眼前有危险 · 全天 · 中文
+- 心理援助热线 (在中国拨)：12356 · 想找人说话 · 中文
 
-#### 2. Sprachen sauber trennen – oder Mischen zulassen?
+### 出处
 
-- Die eine Seite: Manche setzen auf klare Regeln: Sprachen nach Person oder Situation trennen und möglichst immer so handhaben.
-- Die andere Seite: Andere setzen auf Gelassenheit: Mischen ist in Ordnung, solange das Kind gern spricht.
-- Das BIÖG nennt beides: klare, konsequent eingehaltene Sprachregeln und die Aussage, dass Sprachvermischungen in bestimmten Entwicklungsphasen normal sind.
+1. 机构：Nummer gegen Kummer：孩子和青少年电话 116 111 https://www.nummergegenkummer.de/kinder-und-jugendberatung/kinder-und-jugendtelefon/ (核对于 2026-12-26)
+2. 官方：BIÖG：听力问题，有一点怀疑就查 https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/hoervermoegen/hoerstoerungen/ (核对于 2026-12-26)
+3. 官方：美国疾控中心的发育页：本来会的又不会了，就跟医生说（英语，讲的是 5 岁以下） https://www.cdc.gov/act-early/milestones/5-years.html (核对于 2026-12-26)
+4. 官方：英国 NHS：选择性缄默 https://www.nhs.uk/mental-health/conditions/selective-mutism/ (核对于 2026-12-26)
+5. 机构：IQWiG：中风的表现和急救 https://www.gesundheitsinformation.de/schlaganfall.html (核对于 2026-12-26)
+6. 研究：Lanza 1992：一个两岁孩子，挪威语和英语，只读了摘要 https://doi.org/10.1017/s0305000900011600 (核对于 2026-12-26)
+7. 研究：Nicoladis、Genesee 1998：蒙特利尔五个两岁多的孩子，全文 https://doi.org/10.1177/136700699800200104 (核对于 2026-12-26)
+8. 研究：Brooksbank 2017：硕士论文，6 个孩子，未经同行评审，全文 https://ruor.uottawa.ca/bitstreams/8bbed18d-6acb-4f30-ac0f-4032f65c4661/download (核对于 2026-12-26)
+9. 研究：Comeau 等 2003：6 个约两岁半的孩子，只读了摘要 https://doi.org/10.1177/13670069030070020101 (核对于 2026-12-26)
+10. 研究：Verhoeven 等 2026：荷兰 86 个家庭，约一年后 50 个，只读了摘要 https://doi.org/10.1177/13670069261496421 (核对于 2026-12-26)
+11. 官方：BIÖG：多语家庭里的孩子 https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sprachentwicklung/mehrsprachigkeit/ (核对于 2026-12-26)
+12. 研究：De Houwer 等 2014：31 个双语和 30 个单语孩子，13 和 20 个月 https://doi.org/10.1017/s0142716412000744 (核对于 2026-12-26)
+13. 官方：BIÖG：多语家庭里的日常建议 https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/mehrsprachigkeit-unterstuetzen/ (核对于 2026-12-26)
+14. 研究：Hoff 等 2017：美国双语家庭的英语词汇，只读了摘要 https://doi.org/10.1016/j.jpeds.2017.06.071 (核对于 2026-12-26)
+15. 研究：Armstrong 等 2025：澳大利亚追踪到 10 岁，只读了摘要 https://doi.org/10.1080/13670050.2025.2453185 (核对于 2026-12-26)
+16. 官方：下萨克森州社会部门网站上的折页：语言发展警示（德语） https://soziales.niedersachsen.de/download/215169 (核对于 2026-12-26)
+17. 研究：De Houwer 2007：比利时 1899 个家庭问卷，摘要和转述 https://doi.org/10.1017/S0142716407070221 (核对于 2026-12-26)
+18. 研究：Verhagen 等 2022：荷兰 136 个双语家庭，全文 https://doi.org/10.1017/S0142716422000297 (核对于 2026-12-26)
+19. 研究：Anderson 等 2021，Child Development，元分析，只读了摘要 https://doi.org/10.1111/cdev.13508 (核对于 2026-12-26)
+20. 研究：Ribot 等 2018：47 个西英双语幼儿，只读了摘要 https://doi.org/10.1111/cdev.12770 (核对于 2026-12-26)
+21. 研究：Sheng 等 2011：普英双语儿童的词汇，只读了摘要 https://doi.org/10.1017/s1366728910000647 (核对于 2026-12-26)
+22. 研究：Yin Yu 2026：德国中文家庭的访谈，几户人家，只读了摘要 https://doi.org/10.1080/14790718.2025.2611343 (核对于 2026-12-26)
+23. 研究：Kuhl 等 2003，PNAS，随机实验 https://doi.org/10.1073/pnas.1532872100 (核对于 2026-12-26)
+24. 研究：DeLoache 等 2010，Psychological Science，随机实验 https://doi.org/10.1177/0956797610384145 (核对于 2026-12-26)
+25. 研究：Chen 等 2018：258 个美国华裔孩子，追踪两年，只读了摘要 https://doi.org/10.1080/13670050.2018.1547680 (核对于 2026-12-26)
+26. 研究：Makarova 2026：加拿大周末班，70 人，只读了摘要 https://doi.org/10.3389/feduc.2026.1772909 (核对于 2026-12-26)
+27. 研究：Tseng、Fuligni 2000：620 多个美国青少年，追两年，只读了摘要 https://doi.org/10.1111/j.1741-3737.2000.00465.x (核对于 2026-12-26)
+28. 研究：Kilpi-Jakonen 等 2023：四国约 14 岁移民子女，只读了摘要 https://doi.org/10.1007/s10964-023-01807-5 (核对于 2026-12-26)
+29. 研究：Tulloch、Hoff 2023：34 个孩子换语言常是为了说清楚，只读了摘要 https://doi.org/10.1017/S0305000922000307 (核对于 2026-12-26)
+30. 研究：Genesee 等 1995：5 个两岁左右的孩子能分开两种语言，只读了摘要 https://doi.org/10.1017/s0305000900009971 (核对于 2026-12-26)
+31. 研究：Au 等 2002、2008：小时候旁听过和小时候说过的大学生，每组十几人，只读了摘要 https://doi.org/10.1016/j.jml.2007.11.001 (核对于 2026-12-26)
+32. 官方：各州文教部长会议和青年部长会议：幼儿园早期教育共同框架（德语） https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2004/2004_06_03-Fruehe-Bildung-Kindertageseinrichtungen.pdf (核对于 2026-12-26)
+33. 法律：北威州母语课法令 BASS 13-61 Nr. 2（德语） https://bass.schule.nrw/Inhalt/16253.htm (核对于 2026-12-26)
+34. 官方：多特蒙德市：2026/27 学年母语课时间表 https://www.dortmund.de/dortmund/projekte/rathaus/verwaltung/schule/unterrichtszeiten-hsu-sj-2025_26_stand_24.09.2026.pdf (核对于 2026-12-26)
+35. 访谈：芝加哥大学播客：Suskind 谈多说、轮流说（英文） https://news.uchicago.edu/podcasts/big-brains/how-talk-builds-babies-brains (核对于 2026-12-26)
+36. 书：Faber、Mazlish《如何说孩子才会听》德文版试读 https://oberstebrink.de/wp-content/uploads/2024/02/9783963040337_lp.pdf (核对于 2026-12-26)
+37. 文章：B. Z. Pearson 2010：一人一语不是最好的办法（英文，全文） https://www.umass.edu/aae/Pearson2010_linguist_magazine_OPOL.pdf (核对于 2026-12-26)
+38. 官方：柏林学校反歧视处（德语） https://www.berlin.de/sen/bjf/service/qualitaets-und-beschwerdemanagement/diskriminierung/ (核对于 2026-12-26)
+39. 官方：联邦反歧视局：哪些事帮不了（德语） https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/jetzt-kontakt-aufnehmen/jetzt-kontakt-aufnehmen-node.html (核对于 2026-12-26)
+40. 官方：联邦反歧视局：找当地反歧视咨询点的地图（德语） https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/andere_beratungsstellen_finden_advd/beratungsstellenlandkarte_advd_node.html (核对于 2026-12-26)
 
-#### 3. Wozu Chinesisch – verstehen, sprechen oder lesen und schreiben?
+## Deutsch: Chinesisch zu Hause
 
-- Die eine Seite: Manche wünschen sich früh Schriftzeichen, damit Lesen und Schreiben später kein hoher Berg wird.
-- Die andere Seite: Andere beginnen mit Gesprächen und Geschichten und lassen die Schrift später kommen.
-- Die chinesische Leitlinie für 3- bis 6-Jährige hält frühes Zeichenlernen durch mechanisches Auswendiglernen und Drill für nicht passend. Sie beschreibt Kindergartenkinder in China und sagt nichts über Chinesisch als Familiensprache im Ausland.
+### „Sag das auf Chinesisch!“
 
-### Thesen bekannter Autorinnen und Autoren mit Belastbarkeit
+- Der Vater fürchtet: In zehn Jahren kann sie nicht mehr richtig mit Oma reden.
+- Die Mutter fürchtet: Wird sie mittendrin gestoppt, erzählt sie bald nichts mehr.
+- Da seid ihr euch wohl einig: Ihr wollt beide, dass sie euch weiter gern erzählt.
+- Worum es wirklich geht: Ob sie mitten im Erzählen ins Chinesische wechseln soll.
+- Ein Schritt für heute Abend: Erzählt sie auf Deutsch, lass sie ausreden.
+  - Gerade „auf Chinesisch!“ gerufen? Halb so wild, frag, wie hoch: „塔？有多高？“ (Tǎ? Yǒu duō gāo?)
+  - Kein Chinesisch? Ein Wort und ein Finger aufs Bild:  „塔 (tǎ)? Zeig mal!“
 
-_Jede These ist die Einsatzbehauptung einer Autorin oder eines Autors. Die Belastbarkeit sagt nur, worauf die These beruht; "Meinung" und "Erfahrungswissen" sind keine Belege._
+- Mia sprudelt auf Deutsch los. Was sagst du?
+- Mia, 7
+- Papa! Heute hab ich mit Leo einen Turm gebaut, sooo hoch, und dann ist er umgekippt!
+- 
+- 塔。
+- tǎ = Turm. Mehr findet sie nicht.
+- Der 塔 war höher als ich! Leo musste auf einen Stuhl!
+- 塔 (tǎ) = Turm
+- Und dann hat der 塔 gewackelt, und bumm, 倒了!
+- 倒了 (dǎo le) = umgefallen
+- 塔……比我很高！然后……倒了！
+- Tǎ bǐ wǒ hěn gāo … dǎo le: höher als ich … umgefallen.
+- Die Geschichte stockt. Sie sucht Chinesisch und findet ein Wort.
+- Du fragst auf Chinesisch, sie erzählt weiter und nimmt ein Wort mit.
+- Noch eins. Frag noch mal.
+- Nicht ganz richtig, aber es ist ihr Chinesisch.
+- Müde sagt jeder mal mhm. Eine Frage holt die Geschichte zurück.
+- „Auf Chinesisch!“
+- „塔? 多高?“
+- Tǎ? Duō gāo?
+- „Mhm.“
+- Dass die Sprechblase wächst oder schrumpft, ist nur ein Bild, kein Versuchsergebnis. Was die Forschung weiß, steht unten.
 
-#### 1. BIÖG – Bundesinstitut für Öffentliche Gesundheit: Kinder können mehrere Sprachen lernen, vorausgesetzt, sie erhalten in beiden Sprachen Zuwendung und genügend sprachliche Anregung.
+Ein Satz beim Abendessen, und die Tochter starrt in ihre Nudeln. Diese Seite entscheidet nicht, ob man auf Chinesisch bestehen soll. Sie zeigt, wie ihr an Mias Geschichte anknüpft, damit Chinesisch dazukommt und das Erzählen nicht abreißt. Zhou Tao, Franziska und die siebenjährige Mia gibt es nicht, solche Abendessen schon. Tao spricht mit Mia Chinesisch, Franziska Deutsch, miteinander reden die beiden Deutsch. Spricht bei euch die Mutter Chinesisch, lest es andersherum. Wo eine kleine Ziffer steht, gibt es eine Quelle, der Rest ist Alltagserfahrung oder unsere Meinung.
 
-- Belastbarkeit: Offizielle Empfehlung
-- Einstufung: A · Amtlich
-- Quelle: BIÖG · Kinder in mehrsprachigen Familien · Seite vom 26.02.2026
-- URL: https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sprachentwicklung/mehrsprachigkeit/
+### Das nehmt ernst
 
-#### 2. BIÖG – Bundesinstitut für Öffentliche Gesundheit: Vor allem in den ersten Jahren sollten Eltern mit dem Kind immer in der Sprache sprechen, die sie selbst sicher beherrschen, und auch dann in ihrer eigenen Sprache antworten, wenn das Kind phasenweise nur Deutsch spricht. Bei Sorgen um die Sprachentwicklung: Kinderärztin oder Kinderarzt ansprechen.
+1. Wird sie wegen ihres Chinesisch oder ihres Aussehens ausgelacht oder gemobbt: erst zuhören, dann mit der Klassenlehrerin sprechen. Euer Kind kann auch selbst die 116 111 anrufen. [1]
+2. Reagiert sie oft nicht, wenn ihr sie ruft: bald das Gehör testen lassen. [2] Kann sie etwas nicht mehr, was sie schon konnte, auch beim Sprechen: bald in die Kinderarztpraxis. [3]
+3. Kann sie mit bestimmten Menschen oder in bestimmten Situationen länger als einen Monat gar nicht sprechen (nach Umzug oder Schulwechsel: zwei Monate): nicht als Schüchternheit abtun, in der Kinderarztpraxis fragen. [4]
+4. Spricht sie plötzlich verwaschen oder gar nicht, hängt ein Mundwinkel, ist ein Arm oder Bein kraftlos: sofort 112, in China 120. [5]
 
-- Belastbarkeit: Offizielle Empfehlung
-- Einstufung: A · Amtlich
-- Quelle: BIÖG · Alltagstipp „Wenn Ihr Kind mehrsprachig aufwächst“ · Seite vom 17.07.2026
-- URL: https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/mehrsprachigkeit-unterstuetzen/
+- Notruf (In Deutschland): 112 · Bei Verletzungen, Atemnot, Schlaganfall-Zeichen · rund um die Uhr · Deutsch
+- Polizei (In Deutschland): 110 · Akute Gefahr · rund um die Uhr · Deutsch
+- Elterntelefon (In Deutschland): 0800 111 0 550 · Für Eltern · nur Mo, Mi, Fr 9–17 · Di, Do 9–19 · Deutsch
+- Kinder- und Jugendtelefon (In Deutschland): 116 111 · Für Kinder und Jugendliche, anonym · nur Mo–Sa 14–20 · Deutsch
 
-#### 3. Annick De Houwer: In einer Befragung von 1.899 Familien hatten Kinder gute Chancen, die Minderheitensprache zu sprechen, wenn beide Eltern sie zu Hause nutzten und höchstens ein Elternteil die Mehrheitssprache sprach. „Eine Person – eine Sprache“ war weder notwendig noch ausreichend; als Befragung zeigt die Studie Zusammenhänge, keine Ursachen.
+### Mias Turm
 
-- Belastbarkeit: Einzelstudie
-- Einstufung: B · Forschung
-- Quelle: De Houwer 2007 · Applied Psycholinguistics 28(3), 411–424
-- URL: https://doi.org/10.1017/S0142716407070221
+> Ein Turm, mitten im Satz.
 
-#### 4. François Grosjean: Er nennt es einen Mythos, dass Zweisprachigkeit den Spracherwerb von Kindern verzögert, und sieht den entscheidenden Faktor im Bedarf: Das Kind muss merken, dass es beide Sprachen im Alltag braucht. Das BIÖG schreibt auf einer Seite, in den ersten Lebensjahren eigneten sich Kinder auch mehrere Sprachen in den gleichen zeitlichen Entwicklungsschritten an wie ein einsprachiges Kind; auf einer anderen, vor allem beim gleichzeitigen Erwerb könne die Sprachentwicklung zunächst auch etwas verzögert sein, zum Beispiel mit kleinerem Wortschatz und einfacherem Satzbau bis ins frühe Schulalter; das sei normal und gebe sich in der Regel nach einer Weile. Macht ihr euch Sorgen, sprecht mit der Kinderarztpraxis.
+(Eine Ecke vom Esstisch. Eine kleine Hand hält ein Bild mit einem sehr hohen Turm aus Bauklötzen hoch. Eine große Hand zeigt mit Stäbchen darauf und hält mitten in der Luft inne, an der Gabel der anderen hängt eine Nudel.)
 
-- Belastbarkeit: Meinung
-- Einstufung: C · Fachpublikation
-- Quelle: Grosjean: „Myths about bilingualism“ (eigene Webseite, Englisch, ohne einzelne Studien)
-- URL: https://www.francoisgrosjean.ch/myths_en.html
+Donnerstagabend, die Nudeln sind gerade auf den Tisch gekommen. Mia platzt seit Schulschluss fast vor Neuigkeiten und reißt beide Arme hoch:
 
-#### 5. Annick De Houwer (HaBilNet): Nach HaBilNet meint „harmonische zweisprachige Entwicklung“ das Wohlbefinden von Kindern und Familien in einer zweisprachigen Umgebung. Das Netzwerk will Zweisprachigkeit fördern und ist keine neutrale Übersicht.
+> Mia: „Papa! Heute hab ich mit Leo einen Turm gebaut, sooo hoch, und dann ist er umgekippt!“  
+> Tao: „用中文说。“ (Sag das auf Chinesisch.)  
 
-- Belastbarkeit: Meinung
-- Einstufung: C · Fachpublikation
-- Quelle: HaBilNet · „For families“ (Englisch)
-- URL: https://www.habilnet.org/for-families/
+Ihr Mund steht noch offen, die Arme sind noch oben. Sie überlegt und findet ein Wort:
 
-#### 6. Bildungsministerium der VR China: Die Leitlinie für 3- bis 6-Jährige wünscht Kindern eine freie, entspannte Gesprächsumgebung und hält frühes Zeichenlernen durch mechanisches Auswendiglernen und Drill für nicht passend. Sie beschreibt Kindergartenkinder in China, nicht Chinesisch als Familiensprache im Ausland.
+> Mia: „……塔。“ (… Turm.)  
 
-- Belastbarkeit: Offizielle Empfehlung
-- Einstufung: A · Amtlich
-- Quelle: Leitlinie „Lernen und Entwicklung von Kindern von 3 bis 6 Jahren“, Bereich Sprache · Erlass 教基二〔2012〕4号 · 09.10.2012
-- URL: http://www.moe.gov.cn/srcsite/A06/s3327/201210/t20121009_143254.html
+Dann schaut sie in ihre Nudeln.
 
-### Lesenotizen zu bekannten Autorinnen und Autoren
+Tao meint es nicht böse. Am Wochenende beim Videoanruf hat die Oma in China gefragt, wie es in der Schule ist. Mia hat auf den Bildschirm geschaut, dann zu Papa, „奶奶好“ gesagt (Hallo, Oma) und ist weggerannt. Die Oma hat gelacht: halb so wild. Tao hat gesehen, wie seine Mutter vor dem Auflegen noch ein paar Sekunden gewartet hat. Er denkt zehn Jahre voraus: Wer übersetzt dann?
 
-_Lesenotizen sind redaktionelle Zusammenfassungen der Sicht einer Autorin oder eines Autors. Sie sind keine offizielle Leitlinie und kein geprüfter Forschungsbeleg. Beim Zitieren immer Autor und Buch nennen._
+Franziska kann nur ein paar Wörter Chinesisch. Leise sagt sie: „Lass sie doch erst mal erzählen.“ Sie sieht etwas anderes: Den ganzen Tag hat Mia darauf gebrannt, vom Turm zu erzählen, und wird nach dem ersten Satz ausgebremst. Und eines sagt sie nicht: Gleich reden die beiden Chinesisch, und sie sitzt wieder daneben, lächelt mit und weiß nicht, worüber.
 
-#### François Grosjean (Psycholinguist, Universität Neuenburg) — „Bilingual: Life and Reality“, Harvard University Press 2010 – wir lesen seine eigene Seite „Mythen über Zweisprachigkeit“
+### Sie erzählt auf Deutsch, du fragst auf Chinesisch
 
-- Er nennt es einen Mythos, dass Zweisprachigkeit den Spracherwerb von Kindern verzögert.
-- Die Familiensprache schadet der Schulsprache nach seiner Darstellung nicht; sie kann eine Grundlage für die andere Sprache sein.
-- Entscheidend ist für ihn der Bedarf: Das Kind muss merken, dass es beide Sprachen im Alltag braucht. „Eine Person – eine Sprache“ scheitert oft daran; besser sei, wenn zu Hause möglichst alle die schwächere Sprache benutzen.
-- Grenzen: Wir haben seine Webseite gelesen, nicht das Buch. Die Seite fasst zusammen und nennt dort keine einzelnen Studien. Das BIÖG schreibt auf einer Seite, in den ersten Lebensjahren eigneten sich Kinder auch mehrere Sprachen in den gleichen zeitlichen Entwicklungsschritten an wie ein einsprachiges Kind; auf einer anderen, vor allem beim gleichzeitigen Erwerb könne die Sprachentwicklung zunächst auch etwas verzögert sein, zum Beispiel mit kleinerem Wortschatz und einfacherem Satzbau bis ins frühe Schulalter; das sei normal und gebe sich in der Regel nach einer Weile. Macht ihr euch Sorgen, sprecht mit der Kinderarztpraxis. Die Aussagen stehen hier nebeneinander.
-- Gelesen haben wir: [Grosjean: „Myths about bilingualism“ (eigene Webseite, Englisch)](https://www.francoisgrosjean.ch/myths_en.html)
+> Nicht stoppen, auf Chinesisch weiterfragen.
 
-#### Annick De Houwer (Sprachwissenschaftlerin, Leiterin von HaBilNet) — Netzwerk „Harmonious Bilingualism“ (HaBilNet) – wir lesen die Seite für Familien
+Der Trick ist ganz einfach: Was auch immer sie auf Deutsch erzählt, lass sie ausreden. Dann frag auf Chinesisch etwas, das sie unbedingt beantworten will.
 
-- Sie schreibt: Bei zweisprachig aufwachsenden Kleinkindern gibt es keine allgemeine Sprachverzögerung; mindestens eine Sprache entwickelt sich altersgemäß.
-- Aufmerksam werden sollte man, wenn ein Kind mit anderthalb Jahren in keiner Sprache Wörter sagt oder bald nach dem zweiten Geburtstag in keiner Sprache kleine Sätze bildet. Die Zweisprachigkeit ist dafür nach ihrer Darstellung nie der Grund.
-- „Harmonische Zweisprachigkeit“ meint bei ihr das Wohlbefinden der Familie mit ihren Sprachen – nicht nur, wie gut das Kind spricht.
-- Grenzen: Das sind Texte eines Netzwerks, das Zweisprachigkeit fördern will – keine neutrale Übersicht. Wir haben die Webseite gelesen, nicht ihre Bücher. Ihre eigene Befragungsstudie von 2007 steht oben bei den Belegen.
-- Gelesen haben wir: [HaBilNet: „For families“ (Englisch)](https://www.habilnet.org/for-families/)
-- Gelesen haben wir: [HaBilNet: „What is HaBilNet?“ (Englisch)](https://www.habilnet.org/what-is-habilnet/)
+Wenn sie ein Stück erzählt hat: 
 
-### Belege und Quellen
+- zh: “塔？有多高？比你还高吗？”
+- de: „Ein Turm? Wie hoch? Höher als du?“
+- en: “A tower? How tall? Taller than you?”
 
-#### 1. Befragung von 1.899 Familien, in denen mindestens ein Elternteil eine andere als die Mehrheitssprache sprach (Kinder 6 bis 10 Jahre): Alle Kinder sprachen die Mehrheitssprache, die Minderheitensprache aber nicht alle. Gute Chancen hatte es, wenn beide Eltern zu Hause die Minderheitensprache nutzten und höchstens ein Elternteil die Mehrheitssprache sprach. „Eine Person – eine Sprache“ war weder notwendig noch ausreichend. Befragungsstudie: ein Zusammenhang, kein Ursachennachweis.
+Geht auch bei allem anderen: 
 
-- Einstufung: B · Forschung
-- Quelle: De Houwer 2007 · Applied Psycholinguistics 28(3), 411–424 · Abstract, Sätze 3, 6 und 7 (Wortlaut laut Crossref-Eintrag)
-- URL: https://doi.org/10.1017/S0142716407070221
-- Verifiziert: ja (Seite geprüft am 2026-10-10)
+- zh: “后来呢？快给我讲讲！”
+- de: „Und dann? Erzähl!“
+- en: “And then? Tell me!”
 
-### Drei Fragen an euch
+Du fragst nach dem, was sie gerade erzählt, nicht nach ihrer Sprache. Wer antworten will, kramt manchmal auch nach chinesischen Wörtern. Was sie nicht findet, sagst du beiläufig einmal und redest weiter: „对，倒了！“ (Genau, umgefallen!) Nachsprechen muss sie nicht.
 
-1. Wofür soll Chinesisch bei euch da sein – zum Verstehen, zum Sprechen oder zum Lesen und Schreiben –, und habt ihr dieses Ziel einmal zu zweit ausgesprochen?
-2. Wo braucht euer Kind Chinesisch heute schon wirklich, etwa bei Anrufen mit den Großeltern, und wie oft passiert das?
-3. Wie reagiert ihr, wenn euer Kind auf Deutsch antwortet – und wie fühlt sich der andere mit dieser Reaktion?
+Antwortet sie trotzdem auf Deutsch? Das ist ganz normal. Du bleibst beim Chinesischen. Die Geschichte läuft weiter, das Chinesische auch.
 
-### Je nach eurer Lage
+Ein müdes „Mhm“ ist auch in Ordnung. Fällt dir der Turm später wieder ein, frag: „那个塔后来呢？“ (Und was wurde aus dem Turm?) Schon ist die Geschichte wieder da.
 
-- Wenn bei euch: Ihr streitet vor allem darüber, ob ihr eine chinesische Antwort einfordern sollt. → dann zuerst: Lest zuerst die erste Streitfrage mit dem BIÖG-Hinweis zum Antworten, danach die drei Fragen an euch.
-- Wenn bei euch: Ihr macht euch Sorgen um die Sprachentwicklung eures Kindes. → dann zuerst: Sprecht mit der Kinderärztin oder dem Kinderarzt; was das BIÖG dazu schreibt, steht in den Belegen.
-- Wenn bei euch: Ihr seid euch noch nicht einig, welches Ziel Chinesisch bei euch haben soll. → dann zuerst: Beantwortet zuerst die Fragen eins und zwei, bevor ihr eine Methode wählt.
+**Und in anderen Momenten?**
 
-### Fragen für das Gespräch zu zweit
+- Ein Wort fehlt: Wer Klassendienst hat, heißt auf Chinesisch zhírìshēng (值日生). Warst du heute dran? / 哦，这个中文叫“值日生”。今天轮到你啦？
+- „Ich will nicht“: Okay, red du Deutsch. Ich bleib beim Chinesischen. Wenn du was nicht verstehst, frag. / 行，你说德语。我还说中文，听不懂你就问。
+- „Lass sie ausreden“: Gut, sie erzählt erst zu Ende. Dann frag ich sie was auf Chinesisch. / 好，等她讲完，我再用中文问。
+- Ein Fehler: Genau, viel höher als du! / 对，比你高好多！
+- Oma fragt nach: (Zur Oma) Mama, sie versteht dich. Frag sie, was sie heute gegessen hat, das kriegt sie hin. / 妈，她听得懂。您问她今天吃了啥，她答得上。
+- Draußen: Wie soll ich mit dir reden, wenn andere dabei sind? Wir machen was aus. / 在外面你想我怎么跟你说？咱们定个暗号。
 
-1. Welche Verbindung möchten wir durch Chinesisch ermöglichen — und welches Ziel ist im Moment realistisch?
-2. Welche echte Gelegenheit schaffen wir dafür, und wer übernimmt sie?
-3. Wie reagieren wir, wenn unser Kind auf Deutsch antwortet, damit das Gespräch weitergehen kann?
+### Wer daneben sitzt
 
-### Vorbereitetes Beispiel-Gespräch (keine Live-KI, kein Beleg)
+> Auch wer nichts versteht, sitzt mit am Tisch.
 
-- Frage: Ich spreche Chinesisch mit unserer Tochter (5), sie antwortet immer auf Deutsch. Mein Mann meint, ich soll sie nicht drängen. Soll ich darauf bestehen, dass sie Chinesisch antwortet?
-- Antwort: Zum „Bestehen“ sagen die hier gesammelten Quellen nichts. Was das BIÖG schreibt: Auch wenn das Kind phasenweise nur Deutsch spricht, sollten Eltern immer in ihrer eigenen, gewohnten Sprache antworten und sprechen – Sie können also beim Chinesischen bleiben, ohne das Gespräch zu unterbrechen. Vor allem im Schulalter, so das BIÖG, droht die Muttersprache zu verkümmern; das Kind braucht Gelegenheiten, beide Sprachen sinnvoll zu nutzen. Eine Befragung von 1.899 Familien fand: Die Minderheitensprache hielt sich eher, wenn beide Eltern sie zu Hause nutzten. Ihr Mann spricht einen anderen Punkt an – dass Reden nicht zur Prüfung wird. Beides lässt sich verbinden: Sie bleiben beim Chinesischen, und gemeinsam suchen Sie eine Situation, in der Ihre Tochter Chinesisch wirklich braucht, etwa das Telefonat mit den Großeltern. Das ist eine Sammlung öffentlicher Hinweise, keine Beratung für Ihr Kind.
+Reden Vater und Tochter Chinesisch, sitzt die Mutter daneben, lächelt mit, fragt am Ende „Was?“, und es heißt „Ach, nichts“. Ein-, zweimal macht das nichts. Passiert das jeden Tag, wird sie zum Gast am eigenen Tisch. Und manchmal fragt sie sich: Reden die über mich? Forschung dazu haben wir nicht gefunden. Unsere Meinung: Sie muss nicht auf die Übersetzung warten, sie darf sich einfach einmischen.
 
-## English
+Wenn sie mitreden will: 
 
-### The question
+- zh: “你们笑什么？给我也说说。”
+- de: „Was ist so lustig? Lasst mich mitlachen!“
+- en: “What’s so funny? Let me in on it.”
 
-Chinese at home
+Die Lösung ist nicht weniger Chinesisch, sondern ein Platz für die Mutter. Die schönste Rolle für sie: Schülerin, und die Lehrerin heißt Mia.
 
-> “I speak Chinese, our child answers in German. Do I have to correct it — or can the conversation simply go on?”
+Wenn sie fertig erzählt hat: 
 
-### Introduction
+- zh: “米娅，教教妈妈：‘塔’怎么说？”
+- de: „Mia, bring Mama mal was bei: Was heißt ‚Turm‘ auf Chinesisch?“
+- en: “Mia, teach Mum: how do you say tower in Chinese?”
 
-For one parent, Chinese holds the closeness to grandparents and to their own history. The other worries about pressure and wants conversations to stay easy. It helps to say these concerns out loud before looking for a language rule.
+Trifft Mama den Ton nicht gleich: Das macht gar nichts. Siebenjährige tun nichts lieber, als Erwachsene zu verbessern, und dabei sagt Mia das Wort gleich noch einmal, sehr stolz.
 
-### The scene
+Wer Chinesisch spricht, ist auch gefragt: ab und zu einen Satz übersetzen, statt sie raten zu lassen. Macht vorher ein Zeichen aus. Zweimal auf den Tisch klopfen heißt zum Beispiel: „Übersetz mal.“
 
-Just past eight: Lia (5) is in bed, having just told the story of the hedgehog in her picture book who slept through the winter – in German, with both arms spread wide.
+Und ihr beide: Sagt euch an einem ruhigen Abend in je einem Satz, wovor ihr Angst habt.
 
-Lan sits down on the edge of the bed and says in Chinese: “Waipo is calling tomorrow. Will you tell her about the hedgehog?” Lia pulls the blanket up to her chin, thinks, and answers: “But German is faster.” She isn't being cheeky, she is tired.
+Papa zu Mama: 
 
-Tobias is standing in the doorway with the laundry basket and asks quietly: “What did you just say?” Lan translates, and for a moment nobody speaks, because both of them are asking themselves the same thing: which language does this evening belong to?
+- zh: “我不是考她，是怕她的中文慢慢丢了。这事得你帮我。”
+- de: „Ich will sie nicht abfragen. Ich will nur nicht, dass sie ihr Chinesisch nach und nach verliert. Dabei musst du mir helfen.“
+- en: “I’m not testing her. I’m just afraid her Chinese will slip away. I need your help with this.”
 
-### What this is really about
+Mama zu Papa: 
 
-> What is open is less whether Chinese matters than how it reaches the child in German everyday life: through fixed rules, through real need, or through conversation without exam pressure.
+- zh: “我不是反对中文，是怕她以后什么都不跟我们讲了。”
+- de: „Ich hab nichts gegen Chinesisch. Ich hab nur Angst, dass sie uns irgendwann gar nichts mehr erzählt.“
+- en: “I’m not against Chinese. I’m just afraid one day she won’t tell us anything.”
 
-### Two perspectives (no winner)
+### Chinesisch, und an wem es hängt
 
-_The points below are editorial conversation prompts (grade D), not statements of fact, and not a claim about parents of any origin or culture._
+> Nicht an einer Person allein.
 
-#### Perspective A — Wants to protect: Connection, family stories and belonging
+In vielen solchen Familien bleibt das Chinesische an einer Person hängen: vorlesen, zum Chinesischkurs bringen, die Nachrichten der Lehrerin lesen, an den Anruf bei Oma erinnern. Wer damit lange allein ist, dem rutscht irgendwann ein schroffes „Sag das auf Chinesisch!“ heraus.
 
-- I want our child to be able to talk to the Chinese-speaking people in our family directly. [Grade D · Conversation prompt]
-- When hardly any Chinese comes back, I am sometimes sad. That is my feeling — not yet a judgement about our child. [Grade D · Conversation prompt]
+Chinesisch mit ihr reden kann meist nur, wer es selbst spricht. Vieles drumherum geht auch ohne:
 
-#### Perspective B — Wants to protect: The joy of speaking, and room for the child’s own voice
+**An wem hängt gerade das Chinesische?**
 
-- I want to be able to listen without every conversation turning into a language test. [Grade D · Conversation prompt]
-- I would like us to explain our expectations and also ask what our child enjoys. [Grade D · Conversation prompt]
+- Gutenachtgeschichten auf Chinesisch
+- Chinesischschule am Wochenende: anmelden, hinfahren
+- Der Lehrerin auf WeChat antworten, an Hausaufgaben denken
+- Videoanruf mit Oma ausmachen und daran erinnern
+- Chinesische Bücher und Lieder besorgen
+- Bei chinesischen Cartoons danebensitzen
+- Jeden Tag ein Wort von ihr lernen
 
-### Shared goal
+Sucht euch heute Abend je eine Sache aus. Fahren, danebensitzen, ein Wort lernen: Das geht auch ohne Chinesisch.
 
-- Give value to both languages and to the people connected with them.
-- Choose a goal you can reach: understanding, speaking and reading do not all have to be the same priority.
-- Share out the everyday language work visibly, instead of expecting it from one parent only.
+Nur ein Erwachsener im Haus? Die Liste lohnt trotzdem: Was kann die Oma, die Chinesischlehrerin oder eine befreundete chinesische Familie übernehmen?
 
-### When each position holds
+Kommt Oma für länger, hilft [Wenn Oma mithilft](/szenen/grosseltern/).
 
-#### 1. A fixed language situation — or switching freely?
+### „Sprich nicht Chinesisch“
 
-- A (holds if): A recurring situation can fit if the people involved enjoy it and reliably have time for it, for example a story or a phone call.
-- B (holds if): A more open approach can fit if the conversation and what it is about need room first. Talk about how Chinese still appears regularly.
+> Oft ist es keine Faulheit. Erst fragen, was draußen passiert ist.
 
-#### 2. A course — or everyday language?
+Irgendwann in der zweiten Klasse ruft Tao am Schultor nach ihr. Mia kommt mit gesenktem Kopf und flüstert: „Sprich nicht Chinesisch.“ Das versetzt ihm einen Stich.
 
-- A (holds if): A course can be an option if the interest, the goal and the time fit. Clarify beforehand what exactly you expect from it.
-- B (holds if): A small everyday rhythm can be a start if a course does not fit right now. The right form follows from your daily life, not from a ranking of methods.
+Jetzt keine Argumente. Will ein Kind plötzlich nicht mehr, ist das oft keine Faulheit, und gegen Papa geht es nicht unbedingt. Findet erst heraus, ob jemand nachgeäfft hat, wie sie spricht, oder sich lustig gemacht hat.
 
-### Official guidelines
+Wenn ihr unter euch seid: 
 
-_The entries below come from official bodies and support only the single piece of information stated in each entry._
+- zh: “是不是有人笑过你说中文？跟我说说好不好？”
+- de: „Hat jemand gelacht, als du Chinesisch gesprochen hast? Magst du mir davon erzählen?“
+- en: “Did someone laugh at you for speaking Chinese? Will you tell me about it?”
 
-The German pages are written for multilingual families. The Chinese guideline describes language development for kindergarten-age children in China – it says nothing about Chinese as a family language abroad. They sit side by side here so you can see what each one actually says.
+Hat jemand sie nachgeäfft, einen Spitznamen erfunden oder über ihr Aussehen gespottet: Schreibt auf, wann und was genau, und wendet euch an die Klassenlehrerin und, falls es sie gibt, an die Schulsozialarbeit. Das ist kein harmloser Spaß.
 
-#### 1. Children can learn several languages. The condition BIÖG names: the child receives affection and enough language input in both languages.
+Will sie draußen erst mal kein Chinesisch, macht etwas aus: am Schultor Deutsch, zu Hause Chinesisch. Wer ihr diesen Wunsch erfüllt, gibt das Chinesische noch lange nicht auf.
 
-- Body: BIÖG – German Federal Institute for Public Health (Germany)
-- Source: BIÖG · Children in multilingual families · page dated 26 Feb 2026
-- URL: https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sprachentwicklung/mehrsprachigkeit/
-- Verified: yes (page checked 2026-10-10)
+### Und wenn es nicht so glatt läuft?
 
-#### 2. Especially in the first years: as a mother or father, always speak to your child in the language you yourself command with confidence – as a rule your own mother tongue. The family needs clear “language rules”, kept as consistently as possible. Especially at school age there is often a risk that the mother tongue withers; even if the child speaks only German for a phase, parents should always answer in their own, familiar language. Mixing languages is normal in certain developmental phases. If you are worried, talk to your paediatrician.
+> Vergessen, gereizt, ausgewichen: Es geht trotzdem weiter.
 
-- Body: BIÖG – everyday tip for multilingual families (Germany)
-- Source: BIÖG · Everyday tip “If your child grows up multilingual” · page dated 17 Jul 2026
-- URL: https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/mehrsprachigkeit-unterstuetzen/
-- Verified: yes (page checked 2026-10-10)
+**Ich habe wieder „auf Chinesisch!“ gerufen.** Gleich hinterherschieben:
 
-#### 3. Language ability develops through exchange and use; children need a free, relaxed setting for talking, and adults should have enough time every day to talk with the child. One goal listed for ages 5 to 6: speaking the language of one's own ethnic group or region and Standard Chinese, with correct, clear pronunciation. Making young children learn characters early through rote memorisation and drill does not fit how they learn, the guideline says.
+Direkt nach dem Unterbrechen: 
 
-- Body: Ministry of Education of China (China)
-- Source: Guideline “Learning and Development of Children Aged 3–6”, language section · decree 教基二〔2012〕4号 · 9 Oct 2012 (wording in the attachment on that page)
-- URL: http://www.moe.gov.cn/srcsite/A06/s3327/201210/t20121009_143254.html
-- Verified: yes (page checked 2026-10-10)
+- zh: “刚才打断你了。你接着讲，那个塔后来呢？”
+- de: „Ich hab dich unterbrochen. Erzähl weiter: Was war dann mit dem Turm?“
+- en: “I cut you off. Carry on: what happened to the tower?”
 
-### Schools of thought side by side
+**Jetzt sagt sie gar nichts.** Nicht nachbohren. Erzähl auf Chinesisch etwas aus deiner Kindheit, einfach so, ohne sie hinterher abzufragen.
 
-#### 1. One parent – one language
+**Er fühlt sich im Stich gelassen.** „Lass sie erst erzählen“ klingt für ihn, als wärst du gegen Chinesisch. Vielleicht besser: „Erst erzählt sie, dann fragst du auf Chinesisch.“
 
-- Core claim: Each parent consistently speaks their own language with the child, following clear language rules kept as consistently as possible.
-- Fits whom: Families in which both parents each speak a different language confidently and both talk a lot with the child every day.
+**Sie fühlt sich außen vor.** Sag es gleich: „Übersetzt mir kurz.“ Wer Chinesisch spricht, übersetzt einen Satz, dann geht es weiter.
 
-#### 2. The weaker language for everyone at home
+**Nur ein Erwachsener ist da.** Der Videoanruf hilft: Lass sie erst der Oma vom Turm erzählen.
 
-- Core claim: At home, as far as possible everyone speaks the language that is weaker outside; the child picks up German outside the family anyway.
-- Representative book: Grosjean: “Bilingual: Life and Reality” (Harvard University Press, 2010) – we only read his web page
-- Fits whom: Families in which both adults can and want to speak Chinese at home.
+### „Oma, der Turm!“
 
-#### 3. Joy in speaking first
+> Das Handy lehnt an der Nudelschüssel.
 
-- Core claim: The child should want to talk: conversations do not turn into language tests, and German answers or mixed sentences are not corrected every time.
-- Fits whom: Families in which conversations in Chinese quickly become a struggle, or in which keeping things light matters more than correcting.
+Sonntag. Das Handy lehnt an der Nudelschüssel, auf dem Bildschirm winkt die Oma. Mia hält ihr Bild vor die Kamera:
 
-### Real disputes (not adjudicated)
+> Mia: „奶奶！塔！比我高！“ (Oma! Turm! Höher als ich!)  
+> Oma: „哎哟！后来呢？“ (Oh! Und dann?)  
 
-#### 1. Insist on an answer in Chinese – or let the conversation run on?
+Mia überlegt und breitet die Arme aus:
 
-- One side: Some worry that Chinese will fade if the child rarely answers in it, and want to insist gently.
-- The other side: Others worry that the child will stop wanting to talk once every conversation becomes a language test, and want to listen first.
-- BIÖG writes: even if the child speaks only German for a phase, parents should keep answering and speaking in their own familiar language. Whether to ask for an answer in Chinese is not addressed on that page.
+> Mia: „倒了！“ (Umgefallen!)  
 
-#### 2. Keep the languages apart – or allow mixing?
+Die Oma lacht so, dass das Bild wackelt. Franziska spricht nach: „Dào le.“ Mia fährt herum: „Nicht dào! Dǎo!“ Mama versucht es noch einmal. Fast. Mia ist zufrieden und beschließt, den Unterricht morgen fortzusetzen.
 
-- One side: Some rely on clear rules: separate the languages by person or situation and keep to that as consistently as possible.
-- The other side: Others rely on relaxation: mixing is fine as long as the child enjoys speaking.
-- BIÖG names both: clear, consistently kept language rules, and the statement that mixing languages is normal in certain developmental phases.
+(Derselbe Tisch. Das Handy lehnt an der Nudelschüssel, auf dem Bildschirm winkt eine alte Hand. Die kleine Hand hält das Bild mit dem Turm dicht vor den Bildschirm. Stäbchen und Gabel sind abgelegt, die großen Hände ruhen auf dem Tisch.)
 
-#### 3. What is Chinese for – understanding, speaking, or reading and writing?
+### Sie antwortet auf Deutsch: Was hilft?
 
-- One side: Some want characters early, so that reading and writing do not become a steep climb later.
-- The other side: Others start with conversation and stories and let the written language come later.
-- The Chinese guideline for ages 3 to 6 says that making young children learn characters early through rote memorisation and drill does not fit how they learn. It describes kindergarten children in China and says nothing about Chinese as a family language abroad.
+> Ein paar kleine Studien mit Kleinkindern. Zu Schulkindern haben wir nichts gefunden.
 
-### Claims by well-known authors, with evidence strength
+Häufige Reaktionen: einfach auf Chinesisch weiterreden, den Satz auf Chinesisch wiederholen („Ach, der Turm ist umgefallen!“) oder nachraten („Meinst du, der Turm ist umgefallen?“). Manche tun auch, als verstünden sie nicht („Hä?“), oder wechseln selbst ins Deutsche. Eine Rangliste gibt die Forschung nicht her.
 
-_Each claim is one author's one-sentence position. The strength tag only says what the claim rests on; "opinion" and "practitioner experience" are not evidence._
+Dass Sich-dumm-Stellen am besten hilft, wird gern mit der Beobachtung eines Zweijährigen begründet; das war nur eine Vermutung. [6] Fünf Kinder in Montreal, etwas über zwei, wiederholten nach einem „Hä?“ meist einfach, was sie gesagt hatten. [7] In einer unbegutachteten Masterarbeit (sechs spanisch-englische Kinder) wechselten sie im nächsten Satz in etwa zwei von drei Fällen in die Sprache der Erwachsenen zurück, wenn man sich dumm stellte, nachriet oder den Satz in dieser Sprache wiederholte; redete man nur weiter, in etwa einem von drei. [8] In einer anderen kleinen Studie mischten gut Zweijährige mehr, wenn die Person aus dem Forschungsteam, die mit ihnen spielte, mehr mischte. [9]
 
-#### 1. BIÖG – German Federal Institute for Public Health: Children can learn several languages, provided they receive affection and enough language input in both of them.
+Alles Zwei- und Dreijährige, wenige Kinder. Eine niederländische Studie mit 3- bis 6-Jährigen sah 50 Familien etwa ein Jahr später wieder: Wie die Eltern auf gemischtes Sprechen reagierten, hing nicht damit zusammen, wie viele Wörter die Kinder in dieser Sprache sagen konnten; gemessen wurde nur der Wortschatz, nicht, ob sie gern reden. [10] Welche Reaktion dafür sorgt, dass Kinder Jahre später noch Chinesisch sprechen, dazu haben wir nichts gefunden, zu Schulkindern auch nicht.
 
-- Evidence strength: Official guidance
-- Grade: A · Official
-- Source: BIÖG · Children in multilingual families · page dated 26 Feb 2026
-- URL: https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sprachentwicklung/mehrsprachigkeit/
+**Unser Rat für heute Abend ist nur unsere Einschätzung:** lieber weiterfragen als sich dumm stellen, damit sie weitererzählen will. Ehrlich gesagt: In der Masterarbeit wechselten die Kinder viel seltener zurück, wenn die Eltern nur weiterredeten. [8] Wollt ihr wissen, was bei euch klappt, notiert eine Woche lang, wie ihr reagiert habt und ob ihr nächster Satz länger oder kürzer wurde oder ganz ausblieb.
 
-#### 2. BIÖG – German Federal Institute for Public Health: Especially in the first years, parents should always speak to the child in the language they command confidently, and keep answering in their own language even when the child speaks only German for a phase. If you are worried about your child's language development, talk to your paediatrician.
+### Fangen zweisprachige Kinder später an zu sprechen?
 
-- Evidence strength: Official guidance
-- Grade: A · Official
-- Source: BIÖG · Everyday tip “If your child grows up multilingual” · page dated 17 Jul 2026
-- URL: https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/mehrsprachigkeit-unterstuetzen/
+> Sie fangen nicht später an; der Wortschatz kann anfangs kleiner sein. Wer sich sorgt, lässt trotzdem prüfen.
 
-#### 3. Annick De Houwer: In a survey of 1,899 families, children had good chances of speaking the minority language where both parents used it at home and at most one parent spoke the majority language. “One parent – one language” was neither necessary nor sufficient; as a survey, the study shows associations, not causes.
+Die Elternseite des Bundesinstituts für Öffentliche Gesundheit schreibt: Mehrsprachige Kinder lernen ihre Sprachen in denselben Etappen und etwa im selben Alter wie einsprachige, nur der Wortschatz kann anfangs in der einen Sprache größer sein als in der anderen. Voraussetzung ist, dass das Kind in beiden Sprachen genug Zuwendung und Anregung bekommt. [11] Eine Studie verglich 31 zweisprachige und 30 einsprachige Kinder: Mit 13 und 20 Monaten sagten sie insgesamt gleich viele Wörter. [12] Die Alltagstipps desselben Instituts sind vorsichtiger: Beim gleichzeitigen Erwerb kann es anfangs etwas langsamer gehen, mit kleinerem Wortschatz und einfacheren Sätzen, mitunter bis ins frühe Schulalter; das gibt sich meist nach einer Weile. [13]
 
-- Evidence strength: Single study
-- Grade: B · Research
-- Source: De Houwer 2007 · Applied Psycholinguistics 28(3), 411–424
-- URL: https://doi.org/10.1017/S0142716407070221
+Und „Mit Chinesisch zu Hause leidet das Deutsch“? Auf lange Sicht nicht, am Anfang ein wenig; untersucht wurde allerdings Englisch als Umgebungssprache, nicht Deutsch. In den USA lagen Kinder aus zweisprachigen Familien zwischen zweieinhalb und fünf beim englischen Wortschatz im Schnitt ein halbes bis ein Jahr zurück, je nachdem, wie viel zu Hause Englisch gesprochen wurde; [14] in einer australischen Langzeitstudie war der englische Wortschatz mit 5 kleiner, mit 10 gab es bei Wortschatz und Leistungen keinen Unterschied mehr. [15]
 
-#### 4. François Grosjean: He calls it a myth that bilingualism delays language acquisition in children, and names need as the critical factor: the child has to notice that both languages are needed in daily life. On one page BIÖG writes that in the first years of life children acquire several languages in the same developmental steps over time as a monolingual child; on another, that especially when languages are acquired at the same time, language development may at first also be somewhat delayed, for example with a smaller vocabulary and simpler sentences into the early school years; this is normal and usually passes after a while. If you are worried, talk to your paediatrician.
+**Aber wartet nicht ab, nur weil „bei Zweisprachigen alles später kommt“.** Macht euch eine ihrer Sprachen auch nur ein wenig Sorgen, fragt in der Kinderarztpraxis. [13] Ein Faltblatt aus der Hochschule Bremen, das auf der Seite des niedersächsischen Sozialamts steht, nennt als frühes Warnzeichen, wenn ein Kind mit zwei Jahren in keiner Sprache zwei Wörter verbindet; und wegen einer Sprachstörung eine Sprache zu streichen, sei falsch. [16]
 
-- Evidence strength: Opinion
-- Grade: C · Professional publication
-- Source: Grosjean: “Myths about bilingualism” (his own web page, English, no individual studies listed)
-- URL: https://www.francoisgrosjean.ch/myths_en.html
+Für kleinere Kinder, die gerade erst sprechen lernen: [Zwei Jahre und das Reden](/szenen/sprechen/).
 
-#### 5. Annick De Houwer (HaBilNet): According to HaBilNet, “harmonious bilingual development” means the well-being of children and families in a bilingual setting. The network aims to promote bilingualism and is not a neutral overview.
+### Muss es „eine Person, eine Sprache“ sein?
 
-- Evidence strength: Opinion
-- Grade: C · Professional publication
-- Source: HaBilNet · “For families” (English)
-- URL: https://www.habilnet.org/for-families/
+> Ein Weg von mehreren, ohne Garantie.
 
-#### 6. Ministry of Education of China: The guideline for ages 3 to 6 wants children to have a free, relaxed setting for talking, and says that making young children learn characters early through rote memorisation and drill does not fit how they learn. It describes kindergarten children in China, not Chinese as a family language abroad.
+**Unsere Meinung:** Wichtiger, als sie zu chinesischen Antworten zu drängen, ist, dass die chinesisch sprechende Person selbst beim Chinesischen bleibt. Eine Befragung von 1899 Familien in Flandern: Sprach eine Person nur die Minderheitensprache und die andere die Umgebungssprache, sprach in 74 % der Familien mindestens ein Kind die Minderheitensprache; mischte die Person selbst die Umgebungssprache dazu, nur in 36 %. [17] Die Zahlen stammen aus einem einmaligen Fragebogen; sie heißen nicht, dass ihr mit einer Umstellung sicher von 36 auf 74 kommt.
 
-- Evidence strength: Official guidance
-- Grade: A · Official
-- Source: Guideline “Learning and Development of Children Aged 3–6”, language section · decree 教基二〔2012〕4号 · 9 Oct 2012
-- URL: http://www.moe.gov.cn/srcsite/A06/s3327/201210/t20121009_143254.html
+In einer niederländischen Studie mit Zwei- bis Vierjährigen verschwanden die Unterschiede zwischen den Aufteilungen größtenteils, sobald man berücksichtigte, wie viel die Kinder tatsächlich hörten. [18]
 
-### Reading notes from well-known authors
+Und Mischen? Das ist in bestimmten Phasen normal, schreibt das Bundesinstitut auf seiner Elternseite; es rät aber auch zu klaren Sprachregeln zu Hause statt willkürlichem Wechsel. [13] Für diese Familie: Papa spricht mit Mia möglichst immer Chinesisch, Mama Deutsch, miteinander reden die Großen Deutsch. Unsere Meinung: Das kann so bleiben, nur hängt das Chinesische dann vor allem an Papa.
 
-_Reading notes are editorial summaries of one author's view. They are not official guidance and not verified research evidence. Always name the author and the book when citing._
+### Wie viel hören, wie viel sprechen? Und Cartoons?
 
-#### François Grosjean (psycholinguist, University of Neuchâtel) — "Bilingual: Life and Reality", Harvard University Press 2010 – we read his own web page on myths about bilingualism
+> Täglich hören und selbst sprechen; Cartoons allein reichen nicht.
 
-- He calls it a myth that bilingualism delays children's language acquisition.
-- In his account the home language does not harm the school language; it can serve as a base for acquiring the other one.
-- For him the critical factor is need: the child must sense that both languages are needed in daily life. “One person – one language” often breaks down there; he suggests that, where possible, everyone at home uses the weaker language.
-- Limits: We read his web page, not the book. The page summarises and does not cite individual studies there. On one page BIÖG writes that in the first years of life children acquire several languages in the same developmental steps over time as a monolingual child; on another, that especially when languages are acquired at the same time, language development may at first also be somewhat delayed, for example with a smaller vocabulary and simpler sentences into the early school years; this is normal and usually passes after a while. If you are worried, talk to your paediatrician. The statements are shown side by side here.
-- What we read: [Grosjean: “Myths about bilingualism” (own website)](https://www.francoisgrosjean.ch/myths_en.html)
+Viele Studien zeigen: Mit der Sprachentwicklung hängt enger zusammen, wie abwechslungsreich Erwachsene reden (verschiedene Wörter, reichere Sätze), als wie viel sie reden. [19] Und je mehr ein Kind in einer Sprache selbst spricht, desto schneller lernt es, sich darin auszudrücken. [20] Lasst ihr sie vom Turm erzählen, bekommt sie genau so eine Gelegenheit.
 
-#### Annick De Houwer (linguist, director of HaBilNet) — Harmonious Bilingualism Network (HaBilNet) – we read its page for families
+Gut, das vorher zu wissen: In einer US-Studie hatten 6- bis 8-Jährige mit Mandarin und Englisch keinen größeren Mandarin-Wortschatz als 3- bis 5-Jährige, im Englischen aber schon, obwohl zu Hause viel Chinesisch gesprochen wurde. [21] In Interviews mit chinesischen Familien in Deutschland war der Schulstart oft der Wendepunkt: Deutsch läuft immer besser, „nur Chinesisch“ und Schriftzeichen stoßen auf Widerstand. [22] Wird es jetzt mühsam, meinen wir: Gebt nicht gleich euch die Schuld.
 
-- She writes that there is no overall language delay in young bilingual children; at least one language develops at the level expected for the child's age.
-- Reasons to pay attention: no words in any language by one and a half, or no little sentences in any language soon after the second birthday. In her account the bilingual setting is never the cause.
-- “Harmonious bilingualism” in her sense is about how well the family feels with its languages – not only how well the child speaks.
-- Limits: These are texts from a network that aims to support bilingualism – not a neutral review. We read the website, not her books. Her own 2007 survey study is listed in the evidence above.
-- What we read: [HaBilNet: “For families”](https://www.habilnet.org/for-families/)
-- What we read: [HaBilNet: “What is HaBilNet?”](https://www.habilnet.org/what-is-habilnet/)
+Cartoons? Sprachen Menschen leibhaftig Mandarin mit neun Monate alten Babys, konnten diese die chinesischen Laute weiter unterscheiden; mit demselben als Video klappte das nicht. [23] Ein- bis Anderthalbjährige lernten durch eine Wörter-DVD nicht mehr Wörter als ohne. [24] Und bei Schulkindern chinesischer Herkunft hing ihr Chinesisch nicht erkennbar davon ab, wie viel sie chinesische Medien nutzten. [25] Als Gesprächsstoff taugt es: danach der Oma auf Chinesisch davon erzählen.
 
-### Evidence and sources
+Chinesischschule? Studien mit ausgelosten Gruppen haben wir dazu nicht gefunden. Unter 258 chinesischstämmigen Kindern in den USA hatten die mit chinesischen Nachmittagsangeboten einen größeren Wortschatz und kannten mehr Zeichen; [25] in einer kanadischen Studie hing die Wochenendschule mit besserem Lesen und Schreiben zusammen, mit dem Sprechen kaum; nur ein Zusammenhang. [26] Wie viele Zeichen sie kennen „muss“? Für Kinder im Ausland haben wir keine belastbare Zahl gefunden. Der Lehrplan in China gilt für Kinder, die den ganzen Tag von Chinesisch umgeben sind; messt sie nicht daran.
 
-#### 1. Survey of 1,899 families in which at least one parent spoke a language other than the majority language (children aged 6 to 10): all children spoke the majority language, but not all spoke the minority language. Chances were high where both parents used the minority language at home and at most one parent spoke the majority language. “One parent – one language” was neither necessary nor sufficient. Survey study: an association, not proof of cause.
+### Verschiedene Sprachen: Entfremdet man sich?
 
-- Grade: B · Research
-- Source: De Houwer 2007 · Applied Psycholinguistics 28(3), 411–424 · abstract, sentences 3, 6 and 7 (wording as in the Crossref record)
-- URL: https://doi.org/10.1017/S0142716407070221
-- Verified: yes (page checked 2026-10-10)
+> Nähe und Reden gehen oft zusammen.
 
-### Three self-check questions
+Bei gut 620 Jugendlichen asiatischer und lateinamerikanischer Herkunft in den USA fühlten sich die, die mit den Eltern in verschiedenen Sprachen redeten, ihnen tatsächlich etwas weniger nah und redeten weniger. Über zwei Jahre ließ sich an der Sprache aber nicht ablesen, ob das Verhältnis besser oder schlechter wurde; eher ließ sich am Verhältnis ablesen, wie sich die Sprache entwickelte. [27] Und bei etwa Vierzehnjährigen mit Migrationsgeschichte in Deutschland und England hatten nur dort, wo es ohnehin herzlich zuging, die mit mehr Familiensprache auch weniger Verhaltensprobleme. [28] Alles Zusammenhänge, keine Ursachen.
 
-1. What is Chinese for in your family – understanding, speaking, or reading and writing – and have the two of you ever said that goal out loud to each other?
-2. Where does your child really need Chinese today, for example on calls with the grandparents, and how often does that happen?
-3. How do you each react when your child answers in German – and how does the other one feel about that reaction?
+Unsere Lesart: Erst muss sie euch gern etwas erzählen, dann kann auch das Chinesische wachsen. An einem ruhigen Abend ein paar Fragen:
 
-### Depending on your situation
+- Welche Sprachen wurden bei dir zu Hause gesprochen? Gibt es eine, die du heute nicht mehr gut kannst und vermisst?
+- Was soll sie in zehn Jahren auf Chinesisch können: mit Oma plaudern, eine Speisekarte verstehen, ein Buch lesen?
+- Wie ist es für dich, wenn sie dir auf Deutsch antwortet?
+- Und wenn die beiden Chinesisch reden und du daneben sitzt? Was würde helfen?
 
-- If at your place: Your biggest argument is whether to insist on an answer in Chinese. → then start with: Start with the first dispute and the BIÖG note on answering, then work through the three questions for the two of you.
-- If at your place: You are worried about your child's language development. → then start with: Talk to your paediatrician; what BIÖG writes about this is in the evidence section.
-- If at your place: You have not yet agreed what goal Chinese should have at home. → then start with: Answer questions one and two first, before you choose a method.
+### Was man so hört: Stimmt das?
 
-### Questions for the couple
+> Sieben Sätze, die man oft hört. Erst raten.
 
-1. What connection do we want Chinese to make possible — and which goal is realistic at the moment?
-2. What real occasion do we create for it, and who takes it on?
-3. How do we respond when our child answers in German, so that the conversation can go on?
+- „Zwei Sprachen, dann spricht sie später.“ → **Halb richtig**: Sie fangen nicht später an: Mit 13 und 20 Monaten sagten zweisprachige Kinder gleich viele Wörter wie einsprachige. [12] Die offiziellen Alltagstipps sagen aber auch: Anfangs kann es etwas langsamer gehen, mit kleinerem Wortschatz und einfacheren Sätzen, mitunter bis ins frühe Schulalter; das ist normal. [13] Zu bedenken: Auch ein zweisprachiges Kind, das spät anfängt, gehört untersucht: Verbindet es mit zwei Jahren in keiner Sprache zwei Wörter, fragt in der Praxis. [16]
+- „Wer zu Hause Chinesisch spricht, kann schlechter Deutsch.“ → **Halb richtig**: Vor der Schule kann der Wortschatz der Umgebungssprache ein halbes bis ein Jahr hinterherhinken, je nachdem, wie viel davon zu Hause vorkommt; [14] mit 10 war in Australien kein Unterschied mehr zu sehen. [15] Zu bedenken: Das heißt nicht, dass wenig Deutsch egal wäre. Untersucht wurde Englisch.
+- „Mischt sie die Sprachen, ist sie durcheinander.“ → **Stimmt nicht**: In bestimmten Phasen ist Mischen normal. In einer kleinen Studie (fünf Kinder) trennten schon Zweijährige ihre Sprachen. [30] Und oft wechseln Kinder, um sich genauer auszudrücken. [29] Zu bedenken: Die offiziellen Tipps raten trotzdem zu klaren Sprachregeln statt willkürlichem Wechsel. [13]
+- „Eine Person, eine Sprache, sonst klappt’s nicht.“ → **Stimmt nicht**: Befragung von 1899 Familien: Bei „eine Person, eine Sprache“ sprach in 74 % ein Kind die Minderheitensprache, sprachen beide Eltern nur diese, waren es 97 %. [17] Entscheidend ist, wie viel das Kind hört. [18] Zu bedenken: Schlecht ist „eine Person, eine Sprache“ deshalb nicht.
+- „Antwortet sie auf Deutsch, tu, als verstündest du nicht.“ → **Halb richtig**: Nur fünf Kinder, etwas über zwei: Nach „Hä?“ wiederholten sie meist einfach. [7] In einer Masterarbeit half es manchmal. [8] Zu bedenken: Zu Schulkindern haben wir keine Studie gefunden.
+- „Chinesisch kann sie später noch lernen.“ → **Halb richtig**: Lernen kann sie es später. Aber jetzt selbst zu reden lohnt sich: Unter Studierenden, die Spanisch lernten, hatten die, die als Kind nur zugehört hatten, eine bessere Aussprache, aber keine bessere Grammatik; wer als Kind gesprochen hatte, war auch in der Grammatik besser. [31] Zu bedenken: Verpasst heißt nicht verloren.
+- „Chinesische Cartoons, dann lernt sie es.“ → **Stimmt nicht**: Im Versuch brachte das Video Babys nicht, was echte Menschen brachten; [23] bei Schulkindern sagte die Nutzung chinesischer Medien nichts über ihr Chinesisch voraus. [25] Zu bedenken: Schädlich sind Cartoons deshalb nicht. Danach darüber reden lohnt sich.
 
-### Pre-written demo Q&A (not a live AI, not evidence)
+### Was Schulen und Ämter sagen
 
-- Question: I speak Chinese with our daughter (5); she always answers in German. My husband says I shouldn't push her. Should I insist that she answers in Chinese?
-- Answer: The sources collected here say nothing about “insisting”. What BIÖG does say: even if the child speaks only German for a phase, parents should always answer and speak in their own, familiar language – so you can stay with Chinese without interrupting the conversation. BIÖG also writes that, especially at school age, the mother tongue is at risk of withering; the child needs chances to use both languages meaningfully. A survey of 1,899 families found the minority language was more likely to last where both parents used it at home. Your husband raises a different point – that talking should not turn into a test. The two fit together: you stay with Chinese, and together you look for a situation where your daughter really needs Chinese, such as a call with her grandparents. This is a collection of public guidance, not advice for your child.
+> Die Familiensprache gilt als Ressource; mancherorts gibt es Chinesisch in der Schule.
+
+Im gemeinsamen Kita-Rahmen der Länder heißt es: „Mehrsprachigkeit gilt als Ressource des Kindes und dessen Familie und ist wertzuschätzen und zu unterstützen.“ [32]
+
+Manche Länder bieten zusätzlich zum Unterricht herkunftssprachlichen Unterricht an. In NRW sind es meist fünf Wochenstunden; Grundschulen brauchen dafür dauerhaft mindestens 15 Kinder. [33] In Dortmund steht Chinesisch im Schuljahr 2026/27 neu auf dem Plan. [34] Anderswo: Schule oder Schulamt fragen.
+
+### Worin sich zwei Ratgeber unterscheiden
+
+> Viel reden oder erst auffangen? Beides.
+
+- Thirty Million Words · 父母的语言: Aufgreifen, was das Kind gerade sieht, viel reden, sich abwechseln.
+- So sag ich’s meinem Kind · 如何说孩子才会听: Fühlt sich ein Kind gut, verhält es sich auch gut: erst auffangen.
+
+**Viel reden oder erst auffangen?** Suskind rät: aufgreifen, was das Kind beschäftigt, viel reden, sich abwechseln. [35] Faber und Mazlish raten, zuerst das Gefühl aufzufangen. [36] Für diese Familie: Will sie nicht, erst auffangen, dann auf Chinesisch weiterreden. Beide Bücher behandeln Zweisprachigkeit nicht eigens. Wie man die Sprachen aufteilt: Das Bundesinstitut rät, dass jeder die Sprache spricht, die er am besten kann, [13] Pearson (Sprachwissenschaft) rät eher dazu, zu Hause möglichst die Minderheitensprache zu sprechen, hier also Chinesisch. [37] Unsere Meinung: Diese Familie kann bleiben, wie sie ist, Deutsch kommt ja aus Schule und Alltag; der Preis ist, dass das Chinesische vor allem an Papa hängt. Wer mehr will: Mama lernt ein paar Sätze mit.
+
+- Thirty Million Words · 父母的语言 (https://parenting.aiimmigrant.de/books/p20/): Mehr reden. Über das reden, was sie gerade ansieht. Nicht eigens für zweisprachige Familien.
+- So sag ich’s meinem Kind · 如何说孩子才会听 (https://parenting.aiimmigrant.de/books/p09/): Wenn sie nicht will. Erst das „Ich will nicht“ auffangen, dann über die Sprache reden.
+
+### Wann ihr euch Rat holen solltet
+
+> Sorge ums Sprechen? In der Kinderarztpraxis fragen.
+
+Macht euch eine ihrer Sprachen Sorgen, fragt in der Kinderarztpraxis; [13] beim Gehör ebenso, wenn nötig, überweist die Praxis. [2] Wird sie ausgegrenzt, hilft die Schulsozialarbeit oder Schulpsychologie; in Berlin gibt es eine Antidiskriminierungsstelle für Schulen. [38] Bei öffentlichen Schulen berät die Antidiskriminierungsstelle des Bundes nicht [39]; in anderen Ländern helfen örtliche Antidiskriminierungsberatungen (Karte auf der Website der Bundesstelle). [40]
+
+- Notruf (In Deutschland): 112 · Bei Verletzungen, Atemnot, Schlaganfall-Zeichen · rund um die Uhr · Deutsch
+- Polizei (In Deutschland): 110 · Akute Gefahr · rund um die Uhr · Deutsch
+- Elterntelefon (In Deutschland): 0800 111 0 550 · Für Eltern · nur Mo, Mi, Fr 9–17 · Di, Do 9–19 · Deutsch
+- Kinder- und Jugendtelefon (In Deutschland): 116 111 · Für Kinder und Jugendliche, anonym · nur Mo–Sa 14–20 · Deutsch
+- Rettungsdienst (Nummern in China): 120 · Bei Verletzungen oder Atemnot · rund um die Uhr · Chinesisch
+- Polizei (Nummern in China): 110 · Akute Gefahr · rund um die Uhr · Chinesisch
+- Psychologische Hotline (Nummern in China): 12356 · Wenn jemand reden möchte · Chinesisch
+
+### Quellen
+
+1. Verein: Nummer gegen Kummer: Kinder- und Jugendtelefon 116 111 https://www.nummergegenkummer.de/kinder-und-jugendberatung/kinder-und-jugendtelefon/ (geprüft am 2026-12-26)
+2. Amt: BIÖG: Hörstörungen, beim geringsten Zweifel abklären https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/hoervermoegen/hoerstoerungen/ (geprüft am 2026-12-26)
+3. Amt: US-Behörde CDC: Kann ein Kind etwas nicht mehr, mit dem Arzt sprechen (Englisch, Seite für bis 5-Jährige) https://www.cdc.gov/act-early/milestones/5-years.html (geprüft am 2026-12-26)
+4. Amt: NHS: Selektiver Mutismus (Englisch) https://www.nhs.uk/mental-health/conditions/selective-mutism/ (geprüft am 2026-12-26)
+5. Institut: IQWiG: Schlaganfall, Zeichen und Notruf https://www.gesundheitsinformation.de/schlaganfall.html (geprüft am 2026-12-26)
+6. Studie: Lanza 1992: ein zweijähriges Kind, Norwegisch und Englisch, nur Zusammenfassung https://doi.org/10.1017/s0305000900011600 (geprüft am 2026-12-26)
+7. Studie: Nicoladis, Genesee 1998: fünf Kinder, etwas über zwei, in Montreal, Volltext https://doi.org/10.1177/136700699800200104 (geprüft am 2026-12-26)
+8. Studie: Brooksbank 2017: Masterarbeit, 6 Kinder, nicht begutachtet, Volltext https://ruor.uottawa.ca/bitstreams/8bbed18d-6acb-4f30-ac0f-4032f65c4661/download (geprüft am 2026-12-26)
+9. Studie: Comeau u. a. 2003: 6 Kinder um zweieinhalb, nur Zusammenfassung https://doi.org/10.1177/13670069030070020101 (geprüft am 2026-12-26)
+10. Studie: Verhoeven u. a. 2026: 86 Familien in den Niederlanden, nach etwa einem Jahr 50, nur Zusammenfassung https://doi.org/10.1177/13670069261496421 (geprüft am 2026-12-26)
+11. Amt: BIÖG: Kinder in mehrsprachigen Familien https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sprachentwicklung/mehrsprachigkeit/ (geprüft am 2026-12-26)
+12. Studie: De Houwer u. a. 2014: 31 zwei- und 30 einsprachige Kinder, 13 und 20 Monate https://doi.org/10.1017/s0142716412000744 (geprüft am 2026-12-26)
+13. Amt: BIÖG: Alltagstipps für mehrsprachige Familien https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/mehrsprachigkeit-unterstuetzen/ (geprüft am 2026-12-26)
+14. Studie: Hoff u. a. 2017: Englisch-Wortschatz in zweisprachigen US-Familien, nur Zusammenfassung https://doi.org/10.1016/j.jpeds.2017.06.071 (geprüft am 2026-12-26)
+15. Studie: Armstrong u. a. 2025: australische Kinder bis 10, nur Zusammenfassung https://doi.org/10.1080/13670050.2025.2453185 (geprüft am 2026-12-26)
+16. Amt: Faltblatt auf der Seite des niedersächsischen Sozialamts: Warnzeichen der Sprachentwicklung https://soziales.niedersachsen.de/download/215169 (geprüft am 2026-12-26)
+17. Studie: De Houwer 2007: Befragung von 1899 Familien in Flandern, Zusammenfassung und Sekundärangaben https://doi.org/10.1017/S0142716407070221 (geprüft am 2026-12-26)
+18. Studie: Verhagen u. a. 2022: 136 zweisprachige Familien in den Niederlanden, Volltext https://doi.org/10.1017/S0142716422000297 (geprüft am 2026-12-26)
+19. Studie: Anderson u. a. 2021, Child Development, Metaanalyse, nur Zusammenfassung https://doi.org/10.1111/cdev.13508 (geprüft am 2026-12-26)
+20. Studie: Ribot u. a. 2018: 47 spanisch-englische Kleinkinder, nur Zusammenfassung https://doi.org/10.1111/cdev.12770 (geprüft am 2026-12-26)
+21. Studie: Sheng u. a. 2011: Wortschatz Mandarin-englischer Kinder, nur Zusammenfassung https://doi.org/10.1017/s1366728910000647 (geprüft am 2026-12-26)
+22. Studie: Yin Yu 2026: Interviews mit chinesischen Familien in Deutschland, wenige Haushalte, nur Zusammenfassung https://doi.org/10.1080/14790718.2025.2611343 (geprüft am 2026-12-26)
+23. Studie: Kuhl u. a. 2003, PNAS, randomisiert https://doi.org/10.1073/pnas.1532872100 (geprüft am 2026-12-26)
+24. Studie: DeLoache u. a. 2010, Psychological Science, randomisiert https://doi.org/10.1177/0956797610384145 (geprüft am 2026-12-26)
+25. Studie: Chen u. a. 2018: 258 chinesischstämmige Kinder in den USA, zwei Jahre, nur Zusammenfassung https://doi.org/10.1080/13670050.2018.1547680 (geprüft am 2026-12-26)
+26. Studie: Makarova 2026: Wochenendschulen in Kanada, 70 Kinder, nur Zusammenfassung https://doi.org/10.3389/feduc.2026.1772909 (geprüft am 2026-12-26)
+27. Studie: Tseng, Fuligni 2000: gut 620 US-Jugendliche, zwei Jahre, nur Zusammenfassung https://doi.org/10.1111/j.1741-3737.2000.00465.x (geprüft am 2026-12-26)
+28. Studie: Kilpi-Jakonen u. a. 2023: etwa 14-Jährige mit Migrationsgeschichte in vier Ländern, nur Zusammenfassung https://doi.org/10.1007/s10964-023-01807-5 (geprüft am 2026-12-26)
+29. Studie: Tulloch, Hoff 2023: 34 Kinder wechseln oft, um sich klar auszudrücken, nur Zusammenfassung https://doi.org/10.1017/S0305000922000307 (geprüft am 2026-12-26)
+30. Studie: Genesee u. a. 1995: fünf Zweijährige trennen ihre Sprachen, nur Zusammenfassung https://doi.org/10.1017/s0305000900009971 (geprüft am 2026-12-26)
+31. Studie: Au u. a. 2002, 2008: Studierende, die als Kinder nur zugehört oder gesprochen hatten, je etwa 15, nur Zusammenfassung https://doi.org/10.1016/j.jml.2007.11.001 (geprüft am 2026-12-26)
+32. Amt: Gemeinsamer Rahmen der Länder für die frühe Bildung in Kindertageseinrichtungen (JMK/KMK) https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2004/2004_06_03-Fruehe-Bildung-Kindertageseinrichtungen.pdf (geprüft am 2026-12-26)
+33. Gesetz: NRW: Erlass zum Herkunftssprachlichen Unterricht, BASS 13-61 Nr. 2 https://bass.schule.nrw/Inhalt/16253.htm (geprüft am 2026-12-26)
+34. Amt: Stadt Dortmund: Unterrichtszeiten Herkunftssprachlicher Unterricht 2026/27 https://www.dortmund.de/dortmund/projekte/rathaus/verwaltung/schule/unterrichtszeiten-hsu-sj-2025_26_stand_24.09.2026.pdf (geprüft am 2026-12-26)
+35. Interview: Podcast der Universität Chicago: Suskind über viel Reden und Abwechseln (Englisch) https://news.uchicago.edu/podcasts/big-brains/how-talk-builds-babies-brains (geprüft am 2026-12-26)
+36. Buch: Faber, Mazlish, „So sag ich’s meinem Kind“, Leseprobe https://oberstebrink.de/wp-content/uploads/2024/02/9783963040337_lp.pdf (geprüft am 2026-12-26)
+37. Artikel: B. Z. Pearson 2010 über „eine Person, eine Sprache“ (Englisch, Volltext) https://www.umass.edu/aae/Pearson2010_linguist_magazine_OPOL.pdf (geprüft am 2026-12-26)
+38. Amt: Antidiskriminierungsstelle für Berliner Schulen https://www.berlin.de/sen/bjf/service/qualitaets-und-beschwerdemanagement/diskriminierung/ (geprüft am 2026-12-26)
+39. Amt: Antidiskriminierungsstelle des Bundes: wobei sie nicht helfen kann https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/jetzt-kontakt-aufnehmen/jetzt-kontakt-aufnehmen-node.html (geprüft am 2026-12-26)
+40. Amt: Antidiskriminierungsstelle des Bundes: Karte der Beratungsstellen https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/andere_beratungsstellen_finden_advd/beratungsstellenlandkarte_advd_node.html (geprüft am 2026-12-26)
+
+## English: Chinese at home
+
+### “Say it in Chinese!”
+
+- Dad fears: In ten years she can’t really talk with Nainai.
+- Mum fears: Stop her mid-story and soon she won’t tell us things.
+- You probably agree on this: You both want her to keep wanting to tell you things.
+- What it is really about: Whether to make her switch to Chinese mid-story.
+- One small step for tonight: Telling it in German? Let her.
+  - Just said “in Chinese!”? No harm, ask how tall: “塔？有多高？” (Tǎ? Yǒu duō gāo?)
+  - No Chinese? One word, point at the picture:  “塔 (tǎ)? Show me!”
+
+- Mia pours it out in German. What do you say?
+- Mia, 7
+- Papa! Heute hab ich mit Leo einen Turm gebaut, sooo hoch, und dann ist er umgekippt!
+- Dad! Leo and I built a tower today, this high, and then it fell over!
+- 塔。
+- tǎ = tower. That’s all she finds.
+- Der 塔 war höher als ich! Leo musste auf einen Stuhl!
+- 塔 (tǎ) = tower. It was taller than me, Leo needed a chair!
+- Und dann hat der 塔 gewackelt, und bumm, 倒了!
+- Then it wobbled, and boom. 倒了 (dǎo le) = fell over
+- 塔……比我很高！然后……倒了！
+- Tǎ bǐ wǒ hěn gāo … dǎo le: taller than me … fell over.
+- The story stops. She hunts for Chinese and finds one word.
+- You ask in Chinese; she carries on and takes a word with her.
+- Another one. Ask again?
+- Not quite right, but it’s her own Chinese.
+- Everyone says mm when tired. One question brings the story back.
+- “In Chinese!”
+- “塔? 多高?”
+- Tǎ? Duō gāo?
+- “Mm-hm.”
+- The bubble is a picture, not a result. What research knows is below.
+
+Two adults at the table, one sentence, and their daughter stares into her noodles. This page doesn’t decide whether to insist on Chinese. It shows how to pick up her story so that Chinese gets in and the telling doesn’t stop. Zhou Tao, Franziska and seven-year-old Mia are made up; dinners like this happen a lot. Tao speaks Chinese with Mia, Franziska German, and the two grown-ups talk German together. If it’s the mother who speaks Chinese at yours, read it the other way round. Sentences with a small number have a source; the rest is everyday experience or our view.
+
+### Take these seriously
+
+1. She’s laughed at or bullied for speaking Chinese or for how she looks: listen first, then tell her class teacher. She can call 116 111 herself. [1]
+2. She often doesn’t respond when called: have her hearing checked soon. [2] She can no longer do or say things she used to: see a paediatrician soon. [3]
+3. She can’t speak to certain people, or in certain situations, for more than a month (two in a new setting): don’t write it off as shyness, ask a paediatrician. [4]
+4. Sudden slurred speech or no words, a drooping mouth, a weak arm or leg: call 112 at once, 120 in China. [5]
+
+- Notruf (In Germany): 112 · Injured, struggling to breathe, signs of a stroke · 24 hours · German
+- Polizei (In Germany): 110 · Immediate danger · 24 hours · German
+- Elterntelefon (In Germany): 0800 111 0 550 · For parents · only Mon, Wed, Fri 9–17, Tue, Thu 9–19 · German
+- Kinder- und Jugendtelefon (In Germany): 116 111 · For children and teenagers, anonymous · only Mon–Sat 14–20 · German
+
+### Mia’s tower
+
+> A tower, halfway through the sentence.
+
+(A corner of the dinner table. A small hand holds up a drawing of a very tall tower of blocks. One big hand has stopped in mid-air, chopsticks pointing at it; a noodle hangs motionless from the other one’s fork.)
+
+Thursday evening, the noodles have just hit the table. Mia has been carrying something around since school, and both arms shoot up:
+
+> Mia: „Papa! Heute hab ich mit Leo einen Turm gebaut, sooo hoch, und dann ist er umgekippt!“ (Dad! Leo and I built a tower today, sooo high, and then it fell over!)  
+> Tao: “用中文说。” (Say it in Chinese.)  
+
+Her mouth is still open, her arms still up. She thinks, and finds one word:
+
+> Mia: “……塔。” (… Tower.)  
+
+Then she looks into her noodles.
+
+Tao isn’t trying to make things hard. At the weekend, on a video call, Nainai in China asked how school was going. Mia looked at the screen, then at Dad, said “奶奶好” (hello, Nainai) and ran off. Nainai laughed and said it didn’t matter. Tao saw his mum wait a few seconds more before hanging up. He’s thinking ten years ahead: who will translate then?
+
+Franziska only knows a few words of Chinese. Quietly she says: „Lass sie doch erst mal erzählen.“ (Let her tell it first.) She sees something else: the child waited all day for this tower and was stopped at the first sentence. And one thing she doesn’t say: in a moment the two of them will talk Chinese and she’ll sit alongside again, smiling along, not knowing what about.
+
+### She tells it in German, you ask in Chinese
+
+> Don’t stop her. Ask on in Chinese.
+
+The trick is small: whatever she’s telling in German, let her finish. When it’s your turn, speak Chinese and ask something she wants to answer.
+
+When she’s told a bit: 
+
+- zh: “塔？有多高？比你还高吗？”
+- de: „Ein Turm? Wie hoch? Höher als du?“
+- en: “A tower? How tall? Taller than you?”
+
+Works for anything else too: 
+
+- zh: “后来呢？快给我讲讲！”
+- de: „Und dann? Erzähl!“
+- en: “And then? Tell me!”
+
+You’re asking about what she’s telling, not about which language she’s using. Wanting to answer, she may reach for a Chinese word. Any she can’t find, say once in passing and carry on: “对，倒了！” (Yes, it fell!) She doesn’t need to repeat it.
+
+Still answering in German? Very common. Your next sentence is still in Chinese. The story keeps going, and so does the Chinese.
+
+“Mm” isn’t wrong either. Tired people say mm. If it comes to you later, ask “那个塔后来呢？” (So what happened to the tower?) and the story is back.
+
+**Other moments**
+
+- a missing word: The classroom helper is called zhírìshēng (值日生) in Chinese. Was it your turn today? / Wer Klassendienst hat, heißt auf Chinesisch zhírìshēng (值日生). Warst du heute dran?
+- “I don’t want to”: Okay, you speak German. I’ll stick with Chinese, ask if something’s unclear. / Okay, red du Deutsch. Ich bleib beim Chinesischen. Wenn du was nicht verstehst, frag.
+- “Let her finish”: Fine, let her finish. Then I’ll ask her something in Chinese. / Gut, sie erzählt erst zu Ende. Dann frag ich sie was auf Chinesisch.
+- a mistake: Yes, way taller than you! / Genau, viel höher als du!
+- Nainai asks: (To Nainai) Mum, she understands. Ask her what she ate today, she can manage that. / (Zur Oma) Mama, sie versteht dich. Frag sie, was sie heute gegessen hat, das kriegt sie hin.
+- out and about: How should I talk to you when others are around? Let’s agree on something. / Wie soll ich mit dir reden, wenn andere dabei sind? Wir machen was aus.
+
+### The one sitting beside them
+
+> Whoever doesn’t understand is at the table too.
+
+Dad and daughter talk Chinese, Mum holds her bowl, smiles along, asks “Was?” at the end, and hears “Oh, nothing”. Once or twice is fine. Every day, and she’s a guest at her own table. Sometimes a thought creeps in: are they talking about me? We found no research on this; our view is that she needn’t wait for a translation, she can just cut in.
+
+When she wants in: 
+
+- zh: “你们笑什么？给我也说说。”
+- de: „Was ist so lustig? Lasst mich mitlachen!“
+- en: “What’s so funny? Let me in on it.”
+
+The answer isn’t less Chinese, it’s a place for her. The best one is as the pupil, with Mia as teacher.
+
+When she’s finished: 
+
+- zh: “米娅，教教妈妈：‘塔’怎么说？”
+- de: „Mia, bring Mama mal was bei: Was heißt ‚Turm‘ auf Chinesisch?“
+- en: “Mia, teach Mum: how do you say tower in Chinese?”
+
+Mum gets the tone wrong: even better. Seven-year-olds love nothing more than correcting adults, and in correcting her, Mia says the word again, very pleased with herself.
+
+The Chinese speaker does something too: translate a sentence now and then instead of leaving her to guess. Agree a sign beforehand, say two taps on the table for “translate that one”.
+
+And the two of you, when nobody’s hungry: one sentence each about what you’re afraid of.
+
+Dad to Mum: 
+
+- zh: “我不是考她，是怕她的中文慢慢丢了。这事得你帮我。”
+- de: „Ich will sie nicht abfragen. Ich will nur nicht, dass sie ihr Chinesisch nach und nach verliert. Dabei musst du mir helfen.“
+- en: “I’m not testing her. I’m just afraid her Chinese will slip away. I need your help with this.”
+
+Mum to Dad: 
+
+- zh: “我不是反对中文，是怕她以后什么都不跟我们讲了。”
+- de: „Ich hab nichts gegen Chinesisch. Ich hab nur Angst, dass sie uns irgendwann gar nichts mehr erzählt.“
+- en: “I’m not against Chinese. I’m just afraid one day she won’t tell us anything.”
+
+### Chinese, and who carries it alone
+
+> Not all on one person.
+
+In many families like this, Chinese is one person’s job: reading stories, taking her to Chinese class, reading the teacher’s messages, remembering the call with Nainai. Carried alone long enough, it shrinks to a curt “Say it in Chinese!”.
+
+Usually only the Chinese speaker can do the talking. A lot around it can be done without Chinese:
+
+**Who carries the Chinese right now?**
+
+- Bedtime stories in Chinese
+- Weekend Chinese school: sign up, drive her
+- Message the teacher on WeChat, remember homework
+- Set up the call with Nainai and remind
+- Get Chinese books and songs
+- Sit with her during Chinese cartoons
+- Learn one word from her a day
+
+Each of you takes one tonight. Driving, sitting alongside, learning a word: none of that needs Chinese.
+
+Only one adult at home? The list is still worth a look: what could Nainai, the Chinese teacher or a Chinese family you know help carry?
+
+When Nainai comes to stay, see [When grandma helps out](/en/szenen/grosseltern/).
+
+### “Don’t speak Chinese”
+
+> Often it isn’t laziness. First ask what happened out there.
+
+One day in Year 2, Tao calls to her at the school gate. Mia comes over, head down, and whispers: „Sprich nicht Chinesisch.“ (Don’t speak Chinese.) His heart sinks.
+
+No arguments yet. When a child suddenly won’t, it often isn’t laziness, and it isn’t necessarily about Dad. Find out first whether someone mimicked how it sounds or made fun of her.
+
+When it’s just the two of you: 
+
+- zh: “是不是有人笑过你说中文？跟我说说好不好？”
+- de: „Hat jemand gelacht, als du Chinesisch gesprochen hast? Magst du mir davon erzählen?“
+- en: “Did someone laugh at you for speaking Chinese? Will you tell me about it?”
+
+If there really was mimicking, a nickname or mockery of her looks: write down the date and the words, and tell her class teacher and the school social worker, if there is one. That isn’t harmless teasing.
+
+If she doesn’t want it outside for now, make a deal: German at the school gate, Chinese at home. Respecting that doesn’t mean giving up Chinese.
+
+### And if it doesn’t go smoothly?
+
+> Forgot, snapped, ducked out: you can still pick it up.
+
+**I said “in Chinese!” again.** Follow it straight away:
+
+Right after cutting her off: 
+
+- zh: “刚才打断你了。你接着讲，那个塔后来呢？”
+- de: „Ich hab dich unterbrochen. Erzähl weiter: Was war dann mit dem Turm?“
+- en: “I cut you off. Carry on: what happened to the tower?”
+
+**Now she won’t say anything.** Don’t dig. Tell her something in Chinese from when you were little, just like that, no quiz at the end.
+
+**Dad feels let down.** “Let her tell it first” sounds to him like “no Chinese”. Better: “She tells it first, then you ask in Chinese.”
+
+**Mum feels left out.** Say it straight: “Translate that for me.” The Chinese speaker translates one line, then carry on.
+
+**Only one adult is home.** The video call helps: let her tell Nainai about the tower first.
+
+### “Nainai, the tower!”
+
+> The phone leans against the noodle bowl.
+
+Sunday. The phone leans against the noodle bowl; on the screen Nainai is waving. Mia holds her drawing up to the camera:
+
+> Mia: “奶奶！塔！比我高！” (Nainai! Tower! Taller than me!)  
+> Nainai: “哎哟！后来呢？” (Oh! And then?)  
+
+Mia thinks, and throws her arms wide:
+
+> Mia: “倒了！” (It fell!)  
+
+Nainai laughs so much the picture wobbles. Franziska joins in: “Dào le.” Mia spins round: “Not dào! Dǎo!” Mum tries again: nearly. Mia is pleased and decides to carry on the lessons tomorrow.
+
+(The same table. A phone leans against the noodle bowl; on the screen an old hand is waving. The small hand holds the drawing of the tower right up to the screen. Chopsticks and fork are down; the big hands rest on the table.)
+
+### She answers in German: what helps?
+
+> A few small studies with toddlers. For school-age children we found nothing.
+
+Common reactions: just carry on in Chinese, say it back in Chinese (“Oh, the tower fell!”) or guess (“You mean the tower fell?”). Some also act as if they don’t understand (“Huh?”), or switch to German themselves. Research gives no ranking.
+
+The idea that playing dumb works best is often backed by watching one two-year-old; it was only a hypothesis. [6] Five children just over two in Montreal, after “Huh?”, mostly just repeated what they’d said. [7] In an unreviewed master’s thesis (six Spanish–English children), after playing dumb, guessing or saying it back in their language, the next sentence switched back about two times in three; after just carrying on, about one in three. [8] In another small study, two-year-olds mixed more when the research assistant playing with them mixed more. [9]
+
+These were all two- and three-year-olds, and few of them. A Dutch study of 3- to 6-year-olds saw 50 families again about a year later: how parents answered mixed talk had no link with how many words their children could say in that language; it measured vocabulary only, not whether they wanted to talk. [10] On which reaction keeps a child speaking Chinese years later we found no research, nor on school-age children.
+
+**Tonight’s step is our judgement:** you ask on so she wants to keep telling. To be honest: in that thesis, children switched back much less often when parents simply carried on. [8] If you want to know what works at home, note for a week how you reacted and whether her next sentence got longer, shorter or didn’t come.
+
+### Do two languages make her talk later?
+
+> No later start; vocabulary may be smaller at first. If you’re worried, still get it checked.
+
+The parents’ page of Germany’s public health institute says multilingual children learn their languages on the same timetable as children with one, though vocabulary may at first differ from language to language, provided the child gets enough attention and talk in both. [11] One study compared 31 bilingual and 30 monolingual children: at 13 and 20 months they said as many words overall. [12] The same institute’s everyday-tips page is more cautious: learning two at once can be a bit slower at first, with smaller vocabulary and simpler sentences, sometimes into the early school years; it usually evens out after a while. [13]
+
+And “Chinese at home will hurt her German”? Not in the long run; a little early on, though these studies looked at English as the school language, not German. In the US, children from two-language homes were on average six months to a year behind in English vocabulary between two and a half and five, depending on how much English was spoken at home; [14] in an Australian study that followed them, English vocabulary was lower at 5, with no difference in vocabulary or school results at 10. [15]
+
+**But don’t wait just because “bilinguals are always later”.** If any of her languages worries you even slightly, ask a paediatrician. [13] A leaflet from a Bremen university, posted on Lower Saxony’s social services site, names as an early warning sign a two-year-old who doesn’t yet put two words together in any language, and says that dropping a language because of a disorder is wrong. [16]
+
+For younger ones just starting to talk: [Two and talking](/en/szenen/sprechen/).
+
+### Does it have to be one person, one language?
+
+> One way among several, with no guarantee.
+
+**Our view:** it matters more that the Chinese speaker keeps to Chinese than that she is pushed to answer in it. A survey of 1,899 families in Flanders: where one parent spoke only the minority language and the other the local one, at least one child spoke the minority language in 74% of families; where that parent mixed in the local language themselves, only in 36%. [17] Parents filled it in once themselves; it doesn’t mean changing how you do it would surely take you from 36 to 74.
+
+In a Dutch study of two- to four-year-olds, most of the differences between the splits disappeared once how much the children actually heard was taken into account. [18]
+
+And mixing? It’s normal at some stages, says the official page, though it also advises clear language rules at home rather than switching at random. [13] For this family: Dad keeps to Chinese with Mia as far as he can, Mum speaks German, and the grown-ups talk German together. Our view: that can stay; it just means Chinese rests mostly on Dad.
+
+### How much hearing and talking? Do cartoons count?
+
+> Hearing and talking every day; cartoons alone aren’t enough.
+
+Across many studies, children’s language goes more with how varied adults’ talk is (different words, richer sentences) than with sheer amount. [19] And the more a child speaks a language, the faster what she can say in it grows. [20] Letting her tell the tower is exactly that chance.
+
+Good to know in advance: in one US study, Mandarin–English children aged 6–8 had no bigger Mandarin vocabulary than those aged 3–5, though their English had grown, even with plenty of Chinese at home. [21] In interviews with Chinese families in Germany, starting school was often the turning point: German gets easier and easier, while “Chinese only” and characters meet resistance. [22] If it gets hard now, our view: don’t start by blaming yourselves.
+
+Cartoons? Nine-month-old babies who heard Mandarin from real people kept hearing its sounds; the same on video didn’t do that. [23] One-year-olds who watched a word DVD learned no more words than those who didn’t. [24] And among school-age Chinese American children, how much they used Chinese media didn’t predict their Chinese. [25] It can be something to talk about: afterwards, tell Nainai about it in Chinese.
+
+Chinese school? We found no randomised trials of it. Among 258 Chinese American children, those in Chinese after-school activities had bigger vocabularies and knew more characters; [25] in a Canadian study, weekend school went with better reading and writing, not much with speaking; only a link. [26] How many characters “should” she know? We found no solid figure for children abroad. China’s curriculum is for children surrounded by Chinese all day; don’t measure her against it.
+
+### Different languages: do you drift apart?
+
+> Closeness and talking tend to go together.
+
+Among more than 620 Asian American and Latino teenagers, those who spoke different languages with their parents were indeed a bit less close and talked less. But over two years, language use didn’t predict whether the relationship got better or worse; rather, the relationship predicted how language use changed. [27] Among migrant children of about fourteen in Germany and England, more of the family language went with fewer behaviour problems only in families that were already warm. [28] All links, not causes.
+
+Our reading: first she needs to like telling you things, then Chinese has room to grow. On a quiet evening, a few questions:
+
+- Which languages were spoken where you grew up? Is there one you can’t use well any more and miss?
+- In ten years, what do you most hope she can do in Chinese: chat with Nainai, read a menu, read a book?
+- What is it like for you when she answers you in German?
+- And when the two of them speak Chinese and you sit alongside? What would help?
+
+### Is that true?
+
+> Seven things people say. Guess first.
+
+- “Two languages make children talk late.” → **Half true**: No later start: at 13 and 20 months bilingual children said as many words as monolingual ones. [12] But Germany’s official tips page also says it can be a bit slower at first, with fewer words and simpler sentences, sometimes into the early school years, and that this is normal. [13] Bear in mind: A late-talking bilingual child still needs checking: if at two she isn’t putting two words together in any language, ask a paediatrician. [16]
+- “Chinese at home will hurt her German.” → **Half true**: Before school, vocabulary in the school language can lag six months to a year, depending on how much of it is used at home; [14] in Australia, at 10 no difference was left. [15] Bear in mind: It doesn’t mean very little contact with the school language is fine. The studies looked at English.
+- “Mixing means she’s confused.” → **Doesn’t hold up**: Mixing is normal at some stages. In a small study of five children, two-year-olds already kept their languages apart. [30] And children often switch to be clearer. [29] Bear in mind: The official page still advises clear language rules rather than switching at random. [13]
+- “It has to be one person, one language.” → **Doesn’t hold up**: In a survey of 1,899 families, a child spoke the minority language in 74% with one person, one language, and in 97% where both parents used only it. [17] What counts is how much she hears. [18] Bear in mind: That doesn’t make one person, one language bad.
+- “If she answers in German, pretend you don’t understand.” → **Half true**: Just five children aged about two: after “Huh?” they mostly repeated themselves. [7] In one master’s thesis it sometimes helped. [8] Bear in mind: We found no study of school-age children.
+- “She can learn Chinese later.” → **Half true**: She can learn it later. But speaking now is worth it: among students learning Spanish, those who had only overheard it as children had better accents but no better grammar; those who had spoken it as children did better on grammar too. [31] Bear in mind: Missed doesn’t mean lost.
+- “Just put Chinese cartoons on.” → **Doesn’t hold up**: In the experiment, video didn’t do for babies what real people did; [23] for school-age children, Chinese media use didn’t predict their Chinese. [25] Bear in mind: That doesn’t make cartoons harmful. Talking about them afterwards is worth it.
+
+### What schools and officials say
+
+> The home language counts as a resource; some places teach Chinese.
+
+The German states’ shared framework for nurseries calls multilingualism a resource of the child and family, to be valued and supported. [32]
+
+Some states offer home-language classes on top of school. In North Rhine-Westphalia usually five lessons a week, in primary school once there are 15 pupils on a lasting basis; [33] in Dortmund, Chinese is new on the 2026/27 timetable. [34] Elsewhere, ask the school or the education office.
+
+### Where the books differ
+
+> Talk lots, or catch the feeling first? Both.
+
+- Thirty Million Words · 父母的语言: Pick up what the child is looking at, talk lots, take turns.
+- How to Talk So Kids Will Listen & Listen So Kids Will Talk · 如何说孩子才会听: Children who feel right behave right: catch the feeling first.
+
+**Talk lots, or catch it first?** Suskind advises picking up what the child is busy with, talking lots and taking turns. [35] Faber and Mazlish catch the feeling first. [36] For this family: if she doesn’t want to, catch that, then carry on in Chinese. Neither book is about bilingualism. As for how to split languages: the official page advises each parent to use their own strong one, [13] while the linguist Pearson leans to speaking the minority language at home as much as possible, here Chinese. [37] Our view: this family can stay as it is, since German comes with school and daily life; the price is that Chinese rests mostly on Dad. To add a bit more, Mum could pick up a few phrases.
+
+- Thirty Million Words · 父母的语言 (https://parenting.aiimmigrant.de/en/books/p20/): To talk more. Talk about what she’s looking at. Not specifically bilingual.
+- How to Talk So Kids Will Listen & Listen So Kids Will Talk · 如何说孩子才会听 (https://parenting.aiimmigrant.de/en/books/p09/): When she won’t. Catch the “I don’t want to” first, then talk about which language.
+
+### When to ask someone
+
+> Worried about her talking? Ask a paediatrician.
+
+If any of her languages worries you, ask a paediatrician; [13] the same for hearing, and see specialists if needed. [2] If she’s being picked on, go to the school social worker or school psychologist; Berlin has an anti-discrimination office for schools. [38] The Federal Anti-Discrimination Agency doesn’t take state-school cases [39]; in other states use a local anti-discrimination advice centre (there is a map on the agency’s website). [40]
+
+- Notruf (In Germany): 112 · Injured, struggling to breathe, signs of a stroke · 24 hours · German
+- Polizei (In Germany): 110 · Immediate danger · 24 hours · German
+- Elterntelefon (In Germany): 0800 111 0 550 · For parents · only Mon, Wed, Fri 9–17, Tue, Thu 9–19 · German
+- Kinder- und Jugendtelefon (In Germany): 116 111 · For children and teenagers, anonymous · only Mon–Sat 14–20 · German
+- Ambulance (Numbers in China): 120 · Injured or struggling to breathe · 24 hours · Chinese
+- Police (Numbers in China): 110 · Immediate danger · 24 hours · Chinese
+- Psychological support line (Numbers in China): 12356 · Someone to talk to · Chinese
+
+### Sources
+
+1. Charity: Nummer gegen Kummer: helpline for children and teenagers 116 111 (German) https://www.nummergegenkummer.de/kinder-und-jugendberatung/kinder-und-jugendtelefon/ (checked 2026-12-26)
+2. Official: BIÖG: hearing problems, get checked at the slightest doubt (German) https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/hoervermoegen/hoerstoerungen/ (checked 2026-12-26)
+3. Official: US CDC milestones page: talk to a doctor if a child loses skills (page for children up to 5) https://www.cdc.gov/act-early/milestones/5-years.html (checked 2026-12-26)
+4. Official: NHS: selective mutism https://www.nhs.uk/mental-health/conditions/selective-mutism/ (checked 2026-12-26)
+5. Institute: IQWiG: stroke signs and emergency call (German) https://www.gesundheitsinformation.de/schlaganfall.html (checked 2026-12-26)
+6. Study: Lanza 1992: one two-year-old, Norwegian and English, abstract only https://doi.org/10.1017/s0305000900011600 (checked 2026-12-26)
+7. Study: Nicoladis and Genesee 1998: five children just over two in Montreal, full text https://doi.org/10.1177/136700699800200104 (checked 2026-12-26)
+8. Study: Brooksbank 2017: master’s thesis, 6 children, not peer reviewed, full text https://ruor.uottawa.ca/bitstreams/8bbed18d-6acb-4f30-ac0f-4032f65c4661/download (checked 2026-12-26)
+9. Study: Comeau et al. 2003: 6 children of about two and a half, abstract only https://doi.org/10.1177/13670069030070020101 (checked 2026-12-26)
+10. Study: Verhoeven et al. 2026: 86 Dutch families, 50 again about a year later, abstract only https://doi.org/10.1177/13670069261496421 (checked 2026-12-26)
+11. Official: BIÖG: children in multilingual families (German) https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sprachentwicklung/mehrsprachigkeit/ (checked 2026-12-26)
+12. Study: De Houwer et al. 2014: 31 bilingual and 30 monolingual children, 13 and 20 months https://doi.org/10.1017/s0142716412000744 (checked 2026-12-26)
+13. Official: BIÖG: everyday tips for multilingual families (German) https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/mehrsprachigkeit-unterstuetzen/ (checked 2026-12-26)
+14. Study: Hoff et al. 2017: English vocabulary in US two-language homes, abstract only https://doi.org/10.1016/j.jpeds.2017.06.071 (checked 2026-12-26)
+15. Study: Armstrong et al. 2025: Australian children followed to 10, abstract only https://doi.org/10.1080/13670050.2025.2453185 (checked 2026-12-26)
+16. Official: Leaflet on Lower Saxony’s social services site: warning signs (German) https://soziales.niedersachsen.de/download/215169 (checked 2026-12-26)
+17. Study: De Houwer 2007: survey of 1,899 Flemish families, abstract and secondary reports https://doi.org/10.1017/S0142716407070221 (checked 2026-12-26)
+18. Study: Verhagen et al. 2022: 136 bilingual Dutch families, full text https://doi.org/10.1017/S0142716422000297 (checked 2026-12-26)
+19. Study: Anderson et al. 2021, Child Development, meta-analysis, abstract only https://doi.org/10.1111/cdev.13508 (checked 2026-12-26)
+20. Study: Ribot et al. 2018: 47 Spanish–English toddlers, abstract only https://doi.org/10.1111/cdev.12770 (checked 2026-12-26)
+21. Study: Sheng et al. 2011: vocabulary of Mandarin–English children, abstract only https://doi.org/10.1017/s1366728910000647 (checked 2026-12-26)
+22. Study: Yin Yu 2026: interviews with Chinese families in Germany, a few households, abstract only https://doi.org/10.1080/14790718.2025.2611343 (checked 2026-12-26)
+23. Study: Kuhl et al. 2003, PNAS, randomised https://doi.org/10.1073/pnas.1532872100 (checked 2026-12-26)
+24. Study: DeLoache et al. 2010, Psychological Science, randomised https://doi.org/10.1177/0956797610384145 (checked 2026-12-26)
+25. Study: Chen et al. 2018: 258 Chinese American children over two years, abstract only https://doi.org/10.1080/13670050.2018.1547680 (checked 2026-12-26)
+26. Study: Makarova 2026: weekend schools in Canada, 70 children, abstract only https://doi.org/10.3389/feduc.2026.1772909 (checked 2026-12-26)
+27. Study: Tseng and Fuligni 2000: 620+ US teenagers over two years, abstract only https://doi.org/10.1111/j.1741-3737.2000.00465.x (checked 2026-12-26)
+28. Study: Kilpi-Jakonen et al. 2023: migrant 14-year-olds in four countries, abstract only https://doi.org/10.1007/s10964-023-01807-5 (checked 2026-12-26)
+29. Study: Tulloch and Hoff 2023: 34 children often switch to be clearer, abstract only https://doi.org/10.1017/S0305000922000307 (checked 2026-12-26)
+30. Study: Genesee et al. 1995: five two-year-olds keep languages apart, abstract only https://doi.org/10.1017/s0305000900009971 (checked 2026-12-26)
+31. Study: Au et al. 2002, 2008: students who overheard or spoke it as children, about 15 per group, abstract only https://doi.org/10.1016/j.jml.2007.11.001 (checked 2026-12-26)
+32. Official: German states’ shared framework for early education (German) https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2004/2004_06_03-Fruehe-Bildung-Kindertageseinrichtungen.pdf (checked 2026-12-26)
+33. Law: North Rhine-Westphalia: decree on home-language teaching (German) https://bass.schule.nrw/Inhalt/16253.htm (checked 2026-12-26)
+34. Official: City of Dortmund: home-language class timetable 2026/27 (German) https://www.dortmund.de/dortmund/projekte/rathaus/verwaltung/schule/unterrichtszeiten-hsu-sj-2025_26_stand_24.09.2026.pdf (checked 2026-12-26)
+35. Interview: University of Chicago podcast: Suskind on talking and taking turns https://news.uchicago.edu/podcasts/big-brains/how-talk-builds-babies-brains (checked 2026-12-26)
+36. Book: Faber and Mazlish, German sample chapter https://oberstebrink.de/wp-content/uploads/2024/02/9783963040337_lp.pdf (checked 2026-12-26)
+37. Article: B. Z. Pearson 2010 on “one person, one language” (full text) https://www.umass.edu/aae/Pearson2010_linguist_magazine_OPOL.pdf (checked 2026-12-26)
+38. Official: Anti-discrimination office for Berlin schools (German) https://www.berlin.de/sen/bjf/service/qualitaets-und-beschwerdemanagement/diskriminierung/ (checked 2026-12-26)
+39. Official: Federal Anti-Discrimination Agency: what it cannot help with (German) https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/jetzt-kontakt-aufnehmen/jetzt-kontakt-aufnehmen-node.html (checked 2026-12-26)
+40. Official: Federal Anti-Discrimination Agency: map of local advice centres (German) https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/andere_beratungsstellen_finden_advd/beratungsstellenlandkarte_advd_node.html (checked 2026-12-26)

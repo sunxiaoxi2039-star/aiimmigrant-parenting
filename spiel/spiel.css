@@ -1,0 +1,267 @@
+/* 和孩子一起玩（/spiel/）。颜色、字、页头页脚照站里那一套（consensus.css、rund.css）；手机先排，宽屏再分两栏。
+   改完跑 node src/spiel/bauen.mjs，这份会原样抄到 public/spiel/spiel.css。 */
+@font-face { font-family: "Manrope"; font-weight: 400; font-display: swap; src: url("fonts/manrope-400.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-weight: 700; font-display: swap; src: url("fonts/manrope-700.woff2") format("woff2"); }
+@font-face { font-family: "Rund L"; font-weight: 800; font-display: swap; src: url("fonts/rund-latin.woff2") format("woff2"); }
+@font-face { font-family: "T spiel"; font-weight: 800; font-display: swap; src: url("fonts/t-spiel.woff2") format("woff2"); unicode-range: U+2014, U+2018-201D, U+2026, U+2E80-9FFF, U+FF00-FFEF; } /* 标题里的中文字：optik/schrift.py 切的 */
+
+:root {
+  color-scheme: light;
+  --paper: #edf5f8; --deep: #dfedf3; --card: #fffdf8; --ink: #22303a; --soft: #3f4f5a; --quiet: #4b5b66;
+  --line: #cbdae1; --copper: #cf3529; --copper2: #b3261b; --teal: #1f6f8b; --teal2: #14566e; --cream: #fffdf8; --tint: #dcebf1;
+  --sans: "Manrope", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --serif: "Rund L", "T spiel", "Yuanti SC", "PingFang SC", "Noto Sans SC", system-ui, sans-serif; /* 标题：首页那种圆体 */
+}
+html[lang="zh-Hans"] { --serif: "T spiel", "Rund L", "Yuanti SC", "PingFang SC", "Noto Sans SC", sans-serif; }
+html[lang="zh-Hans"] :is(h1, h2) { font-feature-settings: "halt"; }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; min-width: 320px; background: linear-gradient(rgb(252 252 253/.74) 0 0),url(/optik/wand.webp) 0 0/330px var(--paper); color: var(--ink); font: 400 17px/1.65 var(--sans); overflow-wrap: break-word; -webkit-font-smoothing: antialiased; }
+html[lang="de"] body, html[lang="en"] body { line-height: 1.55; }
+html[lang="de"] main { hyphens: auto; }
+img, svg { max-width: 100%; }
+img { display: block; height: auto; }
+h1, h2, h3, p, ol, ul, figure { margin: 0; padding: 0; }
+ol, ul { list-style: none; }
+html[lang="zh-Hans"] :is(h1, h2, h3, h4) { word-break: keep-all; overflow-wrap: anywhere; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 800; line-height: 1.28; letter-spacing: 0; text-wrap: balance; hyphens: manual; }
+a { color: var(--teal2); text-underline-offset: .22em; text-decoration-thickness: 1px; }
+button { font: inherit; color: inherit; cursor: pointer; touch-action: manipulation; }
+:focus-visible { outline: 3px solid var(--copper); outline-offset: 3px; border-radius: 6px; }
+[hidden] { display: none !important; }
+
+/* 页头页脚：和站里别的页同一个样子 */
+.top { display: grid; grid-template-columns: auto auto; grid-template-areas: "logo lang" "menu menu"; grid-template-rows: 44px 44px; align-items: center; justify-content: space-between; padding: 0 10px 0 20px; max-width: 1040px; margin: 0 auto; }
+.logo { grid-area: logo; display: grid; grid-template-columns: auto 1fr; column-gap: 9px; align-items: center; min-height: 44px; color: var(--ink); text-decoration: none; }
+.logo svg { width: 30px; height: 30px; grid-row: 1 / 3; color: var(--copper); }
+.logo strong { font: 800 17px/1.1 "Rund L", sans-serif; letter-spacing: .06em; grid-row: 1 / 3; }
+.logo small { display: none; } /* 手机上和别的页一样，只留站名 */
+.lang { grid-area: lang; justify-self: end; display: flex; }
+/* 全站同一条导航：手机上第二行，电脑上并进第一行 */
+.menu { grid-area: menu; align-self: stretch; display: flex; justify-content: space-between; margin: 0 10px 0 -8px; box-shadow: inset 0 1px 0 var(--line); }
+.menu a { position: relative; display: grid; place-items: center; min-width: 44px; min-height: 44px; padding: 0 8px; font-size: 15px; color: var(--soft); text-decoration: none; white-space: nowrap; }
+.menu a[aria-current] { color: var(--ink); font-weight: 700; }
+.menu a[aria-current]::after { content: ""; position: absolute; left: 8px; right: 8px; bottom: 6px; height: 2px; border-radius: 2px; background: var(--copper); }
+@media (max-width: 339px) { .menu a { padding: 0 4px; font-size: 14px; } }
+.lang a { position: relative; display: grid; place-items: center; min-width: 44px; height: 44px; font-size: 15px; color: var(--quiet); text-decoration: none; }
+.lang a[aria-current="true"] { color: var(--ink); font-weight: 700; }
+.lang a[aria-current="true"]::after { content: ""; position: absolute; left: 10px; right: 10px; bottom: 8px; height: 2px; border-radius: 2px; background: var(--copper); }
+
+main { max-width: 640px; margin: 0 auto; padding: 3px 20px 34px; }
+.kicker { font-weight: 700; font-size: 15px; color: var(--copper2); letter-spacing: .02em; }
+h1 { font-size: min(31px, 8vw); margin-top: 2px; }
+.lead { margin-top: 6px; color: var(--soft); }
+/* 开头：一块缝着鲸鱼的亚麻布标，旁边是小标题和「刚输了棋」；标题自己占一行，不跟谁抢。电脑上那块布标放大，挨着黄卡片，一样高 */
+.auftakt { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "wal kopf" "titel titel" "heute heute"; column-gap: 12px; align-items: center; }
+.auftakt > h1 { grid-area: titel; }
+.auftakt > .heute { grid-area: heute; }
+.wal { grid-area: wal; position: relative; display: block; width: 74px; height: 57px; border-radius: 10px; background: #efe9dc url(/optik/x-spielen.webp) 43% 37% / 128%; box-shadow: 0 1px 1px rgba(34, 48, 58, .16), 0 4px 9px rgba(34, 48, 58, .16); }
+.wal::before { content: ""; position: absolute; inset: 3.5px; border: 1.5px dashed var(--copper); border-radius: 7px; pointer-events: none; }
+.kopfzeile { grid-area: kopf; display: flex; flex-direction: column; align-items: flex-start; }
+.sofort { display: inline-flex; align-items: center; min-height: 44px; margin: -10px 0 -9px; font-size: 15px; font-weight: 700; color: var(--teal2); }
+#verlieren { scroll-margin-top: 10px; }
+
+/* 大卡片和大按钮 */
+.karte { margin-top: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+/* 木窗：里头是游戏真截图，外头套咱们家的窗框和窗台，大图小图同一种。木头和书架那块一样 */
+.fenster { --b: 11px; position: relative; display: block; margin: 12px 13px 0; padding: var(--b); border-radius: 5px; background: url(/optik/regal-brett.webp) 0 0 / auto var(--b) repeat-x, url(/optik/regal-brett.webp) -150px 100% / auto var(--b) repeat-x, url(/optik/regal-seite.webp) 0 0 / var(--b) auto repeat-y, url(/optik/regal-seite.webp) 100% -120px / var(--b) auto repeat-y, #ac7c49; box-shadow: inset 0 1px 0 rgba(255, 240, 210, .6), inset 0 0 0 1px rgba(72, 42, 8, .16), 0 1px 1px rgba(60, 34, 4, .3), 0 7px 14px -5px rgba(60, 34, 4, .5); }
+.fenster img { width: 100%; object-fit: cover; }
+.fenster::after { content: ""; position: absolute; inset: var(--b); box-shadow: inset 0 0 0 1px rgba(72, 42, 8, .5), inset 0 4px 7px rgba(40, 22, 4, .5), 0 0 0 1px rgba(255, 240, 210, .3); pointer-events: none; }
+.fenster::before { content: ""; position: absolute; left: -7px; right: -7px; bottom: calc(var(--b) * -.7); height: var(--b); border-radius: 3px; background: linear-gradient(rgba(255, 240, 210, .45), transparent 3px, rgba(72, 42, 8, .22)), url(/optik/regal-brett.webp) -60px 0 / auto var(--b); box-shadow: 0 1px 1px rgba(60, 34, 4, .35), 0 6px 8px -3px rgba(60, 34, 4, .5); }
+.karte .fenster img { aspect-ratio: 3 / 2; }
+.karte .fenster + .in { padding-top: 20px; }
+.hinweis { margin-top: 6px; }
+.karte > .in { padding: 14px 16px 16px; }
+.karte h2 { font-size: 21px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.chips li { padding: 2px 10px; border-radius: 999px; background: var(--tint); font-size: 14px; line-height: 1.55; color: var(--soft); }
+.knopf { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; margin: 12px 8px 0 0; padding: 6px 22px; border: 0; border-radius: 24px; font: 700 16px/1.3 var(--sans); text-align: center; text-decoration: none; }
+.knopf.haupt { background: var(--copper2); color: var(--cream); }
+.knopf.zwei { background: var(--teal2); color: var(--cream); }
+.knopf.leise { background: var(--card); color: var(--teal2); border: 1.5px solid var(--teal); }
+@media (hover: hover) { .knopf:hover { filter: brightness(1.08); } }
+.knopf:active { filter: brightness(.94); }
+.klein { margin-top: 10px; font-size: 14.5px; line-height: 1.55; color: var(--quiet); }
+
+.schritte { margin-top: 12px; counter-reset: s; }
+.schritte li { position: relative; padding: 9px 0 9px 38px; border-top: 1px solid var(--line); line-height: 1.5; }
+.schritte li::before { counter-increment: s; content: counter(s); position: absolute; left: 0; top: 9px; width: 26px; height: 26px; border-radius: 50%; background: var(--teal); color: var(--cream); font: 700 14px/26px var(--sans); text-align: center; }
+.punktbild { margin: 8px 0 0; width: 100%; max-width: 358px; border-radius: 12px; border: 1px solid var(--line); }
+.brettbild { margin: 14px auto 0; width: min(100%, 320px); }
+.brettbild img { border-radius: 14px; width: 100%; }
+figcaption { margin-top: 6px; font-size: 14.5px; line-height: 1.5; color: var(--quiet); text-align: center; }
+
+/* 今晚这十分钟：第一屏，先说纸和硬币，不用屏幕 */
+.heute { position: relative; margin-top: 12px; padding: 18px 20px 14px; border-radius: 14px; background: #efd56e url(/optik/filz-klein.webp) 50% 30% / 330px; box-shadow: 0 1px 1px rgba(34, 48, 58, .12), 0 8px 22px rgba(34, 48, 58, .13); line-height: 1.45; }
+.heute::before { content: ""; position: absolute; inset: 7px; border: 2.5px dashed var(--copper); border-radius: 9px; pointer-events: none; }
+.heute-kopf { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.heute h2 { font-size: 23px; }
+.heute .unter { margin-top: 2px; font-size: 14px; }
+.brettklein { flex: none; width: 66px; height: 66px; }
+.heute ol { margin-top: 6px; }
+.heute li { padding: 8px 0 0; border-top: 1px solid rgba(34, 48, 58, .2); line-height: 1.45; }
+.heute b { display: inline-block; margin-right: 6px; color: #9d1f15; }
+.heute a { color: var(--ink); text-decoration-color: rgba(34, 48, 58, .5); }
+.heute .weiter { display: block; width: fit-content; min-height: 44px; padding: 11px 0 9px; font-weight: 700; color: #9d1f15; }
+.heute .dann { display: block; min-height: 44px; padding: 10px 0 2px; font-size: 15px; }
+.heute .achtung { margin-top: 2px; padding: 8px 11px 0; border: 2px solid var(--copper); border-radius: 12px; background: var(--card); color: var(--ink); font-size: 13.5px; line-height: 1.45; }
+.heute .achtung p + p { margin-top: 4px; font-weight: 700; }
+.heute .achtung a { color: var(--teal2); }
+.heute .achtung > a { display: inline-block; min-height: 44px; padding: 12px 0; font-weight: 700; }
+.heute .achtung a.tel { position: relative; white-space: nowrap; }
+.heute .achtung a.tel::before { content: ""; position: absolute; inset: -11px -4px; }
+.eigen { margin-top: 6px; }
+
+.alter { margin-top: 12px; padding: 12px 14px; border-radius: 14px; background: var(--deep); font-size: 16px; }
+.alter b { display: block; }
+
+/* 另外三个小世界 */
+h2.abschnitt { margin-top: 34px; font-size: 24px; }
+.welten { display: grid; gap: 12px; margin-top: 12px; }
+.klein-karte { display: grid; grid-template-columns: 116px 1fr; gap: 12px; align-items: start; padding: 10px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; scroll-margin-top: 12px; }
+.klein-karte .fenster { --b: 7px; margin: 2px 0 0 2px; }
+.klein-karte .fenster::before { left: -4px; right: -4px; }
+.klein-karte .fenster img { aspect-ratio: 1; }
+.klein-karte h3 { font-size: 18px; }
+.klein-karte p { font-size: 15px; line-height: 1.45; color: var(--soft); margin-top: 2px; }
+.klein-karte .knopf { width: auto; display: inline-flex; min-height: 48px; margin-top: 8px; padding: 4px 26px; font-size: 16px; }
+#w04 { scroll-margin-top: 10px; }
+
+/* 给爸妈 */
+.eltern { margin-top: 38px; border-top: 2px solid var(--ink); padding-top: 14px; }
+.eltern > h2 { font-size: 27px; }
+.eltern h3 { margin-top: 28px; font-size: 21px; }
+.senden { margin-top: 10px; }
+.punkte { margin-top: 10px; }
+.punkte li { padding: 10px 0; border-top: 1px solid var(--line); }
+.punkte b { display: block; }
+.zitat { margin-top: 10px; padding: 10px 14px; border-left: 3px solid var(--teal); background: var(--card); border-radius: 0 12px 12px 0; font-size: 15.5px; }
+.quelle { display: inline-block; font-size: 14px; padding: 11px 0; }
+.ehrlich { margin-top: 16px; padding: 14px 16px; border-radius: 16px; background: var(--deep); }
+.ehrlich h4 { margin: 0; font: 700 17px/1.45 var(--sans); }
+.ehrlich p { margin-top: 10px; font-size: 16px; }
+.intro { margin-top: 8px; }
+.sicher { margin-top: 12px; padding: 12px 14px; border: 2px solid var(--copper); border-radius: 14px; background: var(--card); font-size: 16px; }
+.sicher b { display: block; color: var(--copper2); }
+.sicher a.tel { position: relative; font-weight: 700; white-space: nowrap; }
+.sicher a.tel::before { content: ""; position: absolute; inset: -11px -4px; } /* 电话号码点的地方放大，和站里题页一样 */
+.szene { margin-top: 12px; padding: 12px 14px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; }
+.szene h4 { margin: 0; font: 700 18px/1.4 var(--sans); }
+.satz { margin-top: 8px; padding: 10px 12px; border-radius: 12px; }
+.satz.sag { background: var(--tint); }
+.satz.nie { background: transparent; border: 1px dashed var(--line); }
+.satz .wer { display: block; font-size: 13px; font-weight: 700; letter-spacing: .03em; color: var(--quiet); }
+.satz.nie .wer { color: var(--copper2); }
+.satz p { font-size: 18px; line-height: 1.45; }
+.satz.nie p { font-size: 16.5px; color: var(--soft); }
+.satz p + p { margin-top: 6px; font-size: 16px; color: var(--soft); }
+.satz .zeile { display: flex; gap: 8px; align-items: flex-start; justify-content: space-between; }
+.kopieren { flex: none; min-width: 72px; min-height: 44px; padding: 4px 12px; border: 1px solid var(--teal); border-radius: 22px; background: var(--card); color: var(--teal2); font-size: 14px; font-weight: 700; }
+.liste { margin-top: 10px; }
+.liste li { padding: 10px 0; border-top: 1px solid var(--line); }
+.liste a { display: inline-block; min-height: 44px; padding: 10px 0; font-weight: 700; }
+.zahlen { margin-top: 14px; padding: 12px 14px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); }
+.zahlen h4 { margin: 0; font: 700 17px/1.4 var(--sans); }
+.zahlen p { margin-top: 4px; font-size: 16px; }
+.zahlen ul { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 0 16px; }
+.zahlen a { display: inline-block; min-height: 44px; padding: 11px 0; font-size: 14px; }
+
+/* 纸上吃子棋 */
+.papier { margin-top: 36px; border-top: 2px solid var(--ink); padding-top: 14px; }
+.papier h2 { font-size: 24px; }
+/* 棋盘是块木板：五道竖线正好压在板缝上（那张木纹六块板，放大到 120%，板缝就落在 10、30、50、70、90） */
+.brettpapier, .brettklein { background: linear-gradient(rgba(255, 238, 205, .28) 0 0), url(/optik/regal-wand.webp) 0 0 / 120% 120%; box-shadow: inset 0 1px 0 rgba(255, 244, 220, .7), inset 0 0 0 1px rgba(110, 68, 22, .28), 0 3px 0 #a9793f, 0 4px 2px rgba(60, 34, 4, .3), 0 10px 16px -5px rgba(60, 34, 4, .4); }
+.brettklein { border-radius: 6px; }
+.brettpapier { width: min(100%, 300px); margin: 14px auto 6px; display: block; border-radius: 8px; }
+.brettpapier path, .brettklein path { stroke: #5f3f1e; }
+:is(.brettpapier, .brettklein) circle:is([fill="#22303a"], [fill="#fff"]) { filter: drop-shadow(0 .9px .7px rgba(52, 28, 4, .55)); }
+.spielfeld .stand { margin-top: 10px; text-align: center; font-weight: 700; min-height: 1.6em; }
+.spielfeld .stand.sieg { color: var(--copper2); font-size: 20px; }
+.spielfeld .neu { display: flex; width: fit-content; margin: 4px auto 0; padding: 0 28px; }
+.spielfeld svg.aktiv { width: min(100%, 340px); touch-action: manipulation; }
+.spielfeld svg.aktiv circle.punkt { fill: transparent; cursor: pointer; outline: none; -webkit-tap-highlight-color: transparent; }
+.spielfeld svg.aktiv circle.punkt:focus { outline: none; }
+.spielfeld svg.aktiv circle.punkt:focus-visible { stroke: var(--copper); stroke-width: 1.6; }
+
+.regeln { margin-top: 12px; counter-reset: r; }
+.regeln li { position: relative; padding: 8px 0 8px 34px; border-top: 1px solid var(--line); line-height: 1.5; }
+.regeln li::before { counter-increment: r; content: counter(r) "."; position: absolute; left: 4px; font-weight: 700; color: var(--teal2); }
+.bogen-druck { display: none; }
+
+.rad { margin-top: 36px; border-top: 2px solid var(--ink); padding-top: 14px; scroll-margin-top: 10px; }
+.rad h2 { font-size: 24px; }
+.radbild { display: block; width: min(100%, 300px); margin: 14px auto 0; overflow: visible; }
+.radbild text { font: 700 13px var(--sans); }
+.radspiel .knopf { display: flex; width: fit-content; max-width: 300px; margin-left: auto; margin-right: auto; }
+.radspiel .wer { margin-top: 12px; text-align: center; font: 600 20px/1.45 var(--serif); min-height: 2.9em; }
+.radnamen { margin-top: 6px; }
+.radnamen legend { font-size: 14px; font-weight: 700; color: var(--quiet); padding: 0; }
+.radnamen fieldset, .radnamen { border: 0; padding: 0; }
+.radnamen .felder { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+.radnamen input { width: 100%; min-height: 48px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--ink); font: 400 17px/1.3 var(--sans); }
+.radnamen .unten { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.radnamen .unten button { min-height: 44px; padding: 6px 16px; border: 1px solid var(--teal); border-radius: 22px; background: var(--card); color: var(--teal2); font-weight: 700; font-size: 14.5px; }
+
+.verbunden { margin-top: 34px; }
+.verbunden h2 { font-size: 22px; }
+.verbunden a { display: block; min-height: 48px; padding: 12px 0; border-top: 1px solid var(--line); line-height: 1.45; }
+.gelesen { margin-top: 18px; font-size: 13.5px; color: var(--quiet); }
+
+footer { border-top: 1px solid var(--line); background: var(--deep); }
+footer .w { max-width: 640px; margin: 0 auto; padding: 22px 20px 26px; }
+footer .write { display: flex; flex-wrap: wrap; gap: 0 12px; }
+footer .write a { font-weight: 700; display: inline-block; min-height: 44px; padding: 8px 0; margin-top: -8px; }
+footer .links { display: flex; flex-wrap: wrap; gap: 0 18px; margin-top: 6px; }
+footer .links a { display: inline-block; min-width: 44px; min-height: 44px; padding: 10px 0; }
+footer .fine { margin-top: 8px; font-size: 15px; color: var(--quiet); }
+footer .modell a { padding: 11px 0; }
+
+/* 手机上页头多了一行导航：图收扁一点，两个大按钮还在第一屏 */
+@media (max-width: 599px) { .karte .fenster img { aspect-ratio: 16 / 9; } }
+
+/* 小手机（高 700 以下）：图矮一点，大按钮进第一屏 */
+@media (max-height: 700px) and (max-width: 599px) {
+  .lead { font-size: 15.5px; line-height: 1.5; }
+  .karte .fenster img { aspect-ratio: 12 / 5; }
+  .karte { margin-top: 10px; }
+  h1 { font-size: min(28px, 7.6vw); }
+  .karte h2 { font-size: 19px; }
+}
+
+@media (min-width: 900px) {
+  .top { grid-template-columns: auto 1fr auto; grid-template-areas: "logo menu lang"; grid-template-rows: 60px; gap: 0 16px; }
+  .menu { justify-content: center; gap: 0 8px; margin: 0; box-shadow: none; }
+  .logo { column-gap: 12px; grid-template-columns: auto auto 1fr; } .logo svg { width: 34px; height: 34px; } .logo strong { font-size: 19px; }
+  .logo small { display: block; grid-column: 3; grid-row: 1 / 3; align-self: center; padding-left: 12px; border-left: 1px solid var(--line2, #a9bdc8); font-size: 15px; }
+  main { max-width: 1040px; }
+  .erster { display: grid; grid-template-columns: 1.15fr 1fr; gap: 20px; align-items: start; }
+  .erster .karte { margin-top: 18px; }
+  h1 { font-size: 42px; max-width: 16em; }
+  .auftakt { grid-template-columns: minmax(0, 640px) minmax(0, 1fr); grid-template-areas: "kopf ." "titel ." "heute wal"; column-gap: 26px; align-items: stretch; }
+  .kopfzeile { flex-direction: row; align-items: center; justify-content: space-between; }
+  .sofort { margin: 0; }
+  .wal { width: auto; height: auto; margin-top: 12px; border-radius: 14px; background-position: 43% 50%; background-size: cover; box-shadow: 0 1px 1px rgba(34, 48, 58, .12), 0 8px 22px rgba(34, 48, 58, .13); }
+  .wal::before { inset: 7px; border-width: 2.5px; border-radius: 9px; }
+  .welten { grid-template-columns: repeat(3, 1fr); }
+  .klein-karte { display: block; }
+  .klein-karte .fenster { --b: 9px; margin: 3px 4px 16px; }
+  .klein-karte .fenster img { aspect-ratio: 4 / 3; }
+  .eltern, .papier, .rad, .verbunden, .gelesen { max-width: 640px; }
+}
+
+/* 打印：只出纸上吃子棋那一张，中德两种话并排 */
+@media print {
+  @page { margin: 12mm; }
+  body { background: #fff; font-size: 12pt; }
+  body > :not(main), main > :not(.papier) { display: none !important; }
+  .papier { border: 0; margin: 0; padding: 0; max-width: none; }
+  .papier > :not(.bogen-druck) { display: none !important; }
+  .bogen-druck { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; }
+  .bogen-druck svg { grid-column: 1 / 3; width: 96mm; height: 96mm; justify-self: center; background: none; border: 1px solid #cbdae1; box-shadow: none; }
+  .bogen-druck svg path { stroke: #3f4f5a; }
+  .bogen-druck h2 { font-size: 15pt; }
+  .bogen-druck .regeln li { font-size: 9.5pt; padding: 1.5mm 0 1.5mm 6mm; }
+  .achtung-druck { font-size: 9pt; margin-top: 2mm; border: 1pt solid #a45323; padding: 1.5mm 2.5mm; }
+}
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
