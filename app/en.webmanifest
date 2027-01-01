@@ -1,0 +1,30 @@
+{
+ "id": "/en/",
+ "name": "Parenting: raising kids between two cultures",
+ "short_name": "Parenting",
+ "description": "What parents argue about, and a line for tonight.",
+ "lang": "en",
+ "start_url": "/en/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#edf5f8",
+ "theme_color": "#edf5f8",
+ "icons": [
+  {
+   "src": "/app/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/app/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/app/icon-512-rund.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

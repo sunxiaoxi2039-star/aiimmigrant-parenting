@@ -9,9 +9,6 @@
     const SPEED=2.2;   // 米/秒
     /* wrap＝走路朝向;turn＝停下回头时额外转身(只管画面,不改走路方向);inner＝模型自身朝向修正 */
     const wrap=new THREE.Group(),turn=new THREE.Group(),inner=new THREE.Group();inner.rotation.y=-Math.PI/2;turn.add(inner);wrap.add(turn);scene.add(wrap);
-    /* 占位兔:GLB 没到之前先放一个白色胶囊,1 m 高 */
-    const ph=new THREE.Mesh(new THREE.CapsuleGeometry(.26,.45,6,12),new THREE.MeshStandardMaterial({color:0xFFFFFF}));
-    ph.position.y=.5;ph.castShadow=true;wrap.add(ph);
     const S={x:L.spawn.x,z:L.spawn.z,y:G.heightAt(L.spawn.x,L.spawn.z),yaw:Math.PI,moving:false,mixer:null,act:{},mode:'idle'};
     wrap.rotation.y=S.yaw;   // 朝 -z(往远处)
     o.loadBunny&&o.loadBunny((gltf,clips)=>{
@@ -20,7 +17,7 @@
       const box=new THREE.Box3().setFromObject(g),h=box.max.y-box.min.y,sc=BUNNY_H/h;
       g.scale.setScalar(sc);g.position.set(-(box.min.x+box.max.x)/2*sc,-box.min.y*sc,-(box.min.z+box.max.z)/2*sc);
       g.traverse(m=>{if(m.isMesh){m.castShadow=true;m.receiveShadow=true;}});
-      inner.add(g);wrap.remove(ph);
+      inner.add(g);
       if(clips.idle){
         S.mixer=new THREE.AnimationMixer(g);
         S.addClip=(k,c)=>{const a=S.mixer.clipAction(c);if(k==='jump'){a.setLoop(THREE.LoopOnce);a.clampWhenFinished=true;}S.act[k]=a;};

@@ -28,7 +28,7 @@
 - 你们多半都同意：三个大人都在护着朵朵。
 - 真正在争的：怎么护：先瞒一点，还是先说清。
 - 今晚先试一小步：
-  - 她问“太姥姥呢？”：两个人都这么说： “太姥姥死了。她的身体不动了，不会再回来。我们很想她。” (说完停下，等她问： “你想问什么，什么时候都行。”)
+  - 她问“太姥姥呢？”：两个人都这么说： “太姥姥死了。她的身体不动了，不会再回来。我们很想她。” (停一停，再告诉她： “你想问什么，什么时候都行。”)
   - 要是她说也想去找太姥姥：可能是想她。先问： “你想去找太姥姥呀，是想她了吗？你觉得怎么才能到她那儿？” 她说想死或怎么死，或做了危险动作：今天就找医生，不等（下班后 116117）；眼前有危险或拿不准打 112（中国 120、110）。
   - 对哭着的那个：转过头说： “想哭就哭，今晚孩子归我。”
 
@@ -50,14 +50,16 @@
 - 写的字不会发出去，关掉页面就没了。想留着，就存成一张图。
 - 什么都不放，坐一会儿也行。
 
-要是你正在哭，看最上面那几句就够了。往下是她可能问的话、你们两个人怎么互相接手、葬礼和请假，最后是几句常听到的话和几本书。心怡、约纳斯和四岁的朵朵是编的，这样的晚上可是真的。带小数字的句子，点开就是出处。热线号码和时间照各家官网；别的没带数字的，是过日子的经验，或者我们自己的看法。
+孩子问“太姥姥去哪儿了”，你自己还在哭。这里有今晚照着念就行的几句，还有她接着可能问的。正哭得厉害，念最上面那几句就够。她说“我也想去找太姥姥”：看[文末“要紧的时候”](#sofort)。
+
+*心怡、约纳斯和朵朵是编的，这样的晚上是真的。小数字点开是出处，没有数字的是经验或我们的看法。热线号码和时间照各家官网。*
 
 ### 她说“我也想去找太姥姥”
 
-1. 先别急着解释，也别慌。难过的孩子有时会脱口说自己也想死，这可能是因为她太想太姥姥了，想离她近一点。别惊慌，认真听。 [1]蹲下来问：“你想去找太姥姥呀，是想她了吗？你觉得怎么才能到她那儿？”
+1. 先别急着解释，也别慌。难过的孩子有时会脱口说自己也想死，这可能是因为她太想太姥姥了，想离她近一点。别惊慌，认真听。 [6]蹲下来问：“你想去找太姥姥呀，是想她了吗？你觉得怎么才能到她那儿？”
 2. 她说坐飞机、去抱抱她：是想她，也还没懂回不来。说清楚：“坐飞机也见不到她了。死了就回不来。我们一起想她。”
 3. 她说到想死（哪怕没说怎么死），或者做了危险动作：看住她，今天就打电话找医生，不等（下班后打 116117）；眼前有危险或拿不准打 112（在中国打 120、110）。
-4. 反复、一直说想去陪太姥姥：找儿科医生，请他转给儿童心理科或精神科。 [2]夜里想找人商量：0800 111 0 111（德语）；人在中国打 12356。
+4. 反复、一直说想去陪太姥姥：找儿科医生，请他转给儿童心理科或精神科。 [1]夜里想找人商量：0800 111 0 111（德语）；人在中国打 12356。
 
 - Notruf (在德国)：112 · 眼前有危险：人受伤、没反应，或者正要做危险的事 · 全天 · 德语
 - 下班后的值班医生 (在德国)：116117 · 她说想死或说到怎么死，诊所又关门了 · 全天 · 德语
@@ -79,7 +81,9 @@
 
 > 姥姥：“我妈今天早上走了。”  
 
-太姥姥把心怡带到六岁。心怡靠着冰箱蹲下去，哭出了声。四岁的朵朵拿着蜡笔走过来，看看屏幕，又看看妈妈：
+太姥姥把心怡带到六岁。心怡靠着冰箱蹲下去，哭出了声。
+
+四岁的朵朵拿着蜡笔走过来，看看屏幕，又看看妈妈：
 
 > 朵朵：“太姥姥去哪儿了？”  
 
@@ -87,17 +91,23 @@
 
 > 姥姥：“就说去很远的地方了。别吓着孩子。”  
 
-姥姥最怕孩子吓着、夜里做噩梦，那个字她自己也说不出口。心怡照着说了。朵朵想了想：
+姥姥怕孩子吓着、夜里做噩梦，“死”字她自己也说不出口。
+
+心怡照着说了。朵朵想了想：
 
 > 朵朵：“那她什么时候回来？”  
 
-没人答得上来。约纳斯在朵朵旁边蹲下，张了张嘴。那句话他知道怎么说：„Uroma ist gestorben.“（太姥姥死了。）说出来会不会太硬，他拿不准；妻子在哭，岳母在屏幕里看着他。他又把嘴闭上了。
+没人答得上来。爸爸约纳斯在朵朵旁边蹲下，张了张嘴。那句话他知道怎么说：“太姥姥死了。” („Uroma ist gestorben.“) 
+
+会不会太硬，他拿不准。妻子在哭，岳母在屏幕里看着他。他又把嘴闭上了。
 
 朵朵把蜡笔放下：
 
 > 朵朵：“那我也想去找太姥姥。”  
 
-心怡哭得更厉害了。约纳斯心想：再不说清楚，她要一直等下去。心怡看他一滴眼泪都没掉，心想：他不知道那是把我带大的人。
+心怡哭得更厉害了。约纳斯心想：再不说清楚，朵朵要一直等下去。
+
+心怡看他一滴眼泪都没掉，心想：他不知道那是把我带大的人。
 
 两个人都在替朵朵着想。约纳斯没哭，是怕一哭就说不出话。姥姥说那句话的时候，自己早上刚没了妈妈。
 
@@ -123,13 +133,17 @@
 
 再给她一件想太姥姥时能做的事：看照片、画张画、一起包一次饺子。
 
-**她说想死（没说怎么死也算）、说到怎么死，或做了危险动作：**今天就打，不等。找儿科医生，下班后打 116117；眼前有危险或拿不准打 112（在中国打 120、110）。大人想找人商量：0800 111 0 111（德语）；孩子自己能打 [116 111](tel:116111)（德语，周一至周六 14–20 点）；在中国打 12356。**一直反复说：**请儿科医生转给儿童心理科或精神科。 [2]
+**她说想死（没说怎么死也算）、说到怎么死，或做了危险动作：**今天就打，不等。找儿科医生，下班后打 116117；眼前有危险或拿不准打 112（在中国打 120、110）。
+
+大人想找人商量：0800 111 0 111（德语）；孩子自己能打 [116 111](tel:116111)（德语，周一至周六 14–20 点）；在中国打 12356。
+
+**一直反复说：**请儿科医生转给儿童心理科或精神科。 [1]
 
 ### 今晚，怎么跟她说
 
 > 说实话，说短的，然后等她问。
 
-一个人说，另一个坐在她另一边。说不下去了，就换人。
+一人一边挨着她坐，一个人说。说不下去了，就换人。
 
 1. 坐到地上，和她一样高。先说出了什么事。 “太姥姥死了。”
 2. 用她听得懂的话，讲什么叫死。 “她的身体不动了：不喘气，不会疼，也不会再回来。”
@@ -137,13 +151,17 @@
 4. 停下，等她。问什么答什么，不用一次说完。 “你想问什么，什么时候都行。”
 5. 家里信什么，这之后再说。 “我们家相信……”
 
-**别用“睡着了”“走了”“去很远的地方了”。**香港教育局、德国医保和英国儿童心理治疗师协会都劝别用：怕孩子当真，怕睡觉、觉得被丢下。 [3] [4]德语里的 „eingeschlafen“（睡着了）、„auf Reise gegangen“（出远门了）也一样。 [5]
+**别用“睡着了”“走了”“去很远的地方了”。**香港教育局、德国医保和英国儿童心理治疗师协会都劝别用：孩子会当真，会怕睡觉、觉得自己被丢下。 [2] [3]
 
-**从身体讲起，孩子听得懂。**研究里，学过身体怎样让人活着的学龄前孩子，对死亡懂得明显多了。 [6]
+德语里的“睡着了” („eingeschlafen“) 、“出远门了” („auf Reise gegangen“) 也一样。 [4]
 
-**这几天作息照旧。**吃饭、睡觉、上幼儿园，能照原样就照原样。 [1]
+**从身体讲起，孩子听得懂。**有研究先教学龄前的孩子：身体是怎么让人活着的。学过的孩子，对死亡懂得明显多了。 [5]
 
-**两边信的不一样？**„Sie ist im Himmel“（她在天上）、“她看着咱们呢”、清明去扫墓，可以并排放。先把“身体不动了、不回来了”说清楚，再说“妈妈家这么信，爸爸家那么信”。
+**这几天作息照旧。**吃饭、睡觉、上幼儿园，能照原样就照原样。 [6]
+
+**两边信的不一样？**清明去扫墓、“她看着咱们呢”、“她在天上” („Sie ist im Himmel“) ，都可以留着。
+
+先把“身体不动了、不回来了”说清楚，再说“妈妈家这么信，爸爸家那么信”。
 
 **只有你一个人？**照样这几句。哭得说不出话，就抱着她坐一会儿，能说了再说。
 
@@ -157,7 +175,7 @@
 - de: „Nein. Von nichts, was du machst, denkst oder sagst, stirbt jemand.“
 - en: “No. Nothing you do, think or say can make someone die.”
 
-小一点的孩子常以为是自己害的。她不问，也可以主动说这一句。 [2] [4]
+小一点的孩子常以为是自己害的。她不问，也可以主动说这一句。 [1] [3]
 
 “你也会死吗？”：
 
@@ -189,13 +207,15 @@
 
 > 两个人都在护着她，护的地方不一样。
 
-心怡和姥姥怕吓着她，这一点没错：那就抱着她说，说完停一停。约纳斯怕她空等，这一点也没错。**两个人都说对了一半。**
+心怡和姥姥怕吓着朵朵，这没错：那就抱着她说，说完停一停。
 
-那天夜里约纳斯才说：他五岁时爷爷死了，大人告诉他 „Opa ist eingeschlafen“（爷爷睡着了）。他好几个星期不敢闭眼。
+约纳斯怕她空等，这也没错。**两边都说对了一半。**
+
+那天夜里约纳斯才说：他五岁时爷爷死了，大人告诉他“爷爷睡着了” („Opa ist eingeschlafen“) 。他好几个星期不敢闭眼。
 
 心怡这边，没了的是把她带大的人。她自己哭着，还得想孩子怎么办。
 
-对刚没了姥姥的那个：
+对刚失去亲人的那个：
 
 - zh: “想哭就哭，今晚孩子归我。想回去，咱们现在就查票。”
 - de: „Tut mir so leid wegen deiner Oma. Um die Kleine kümmer ich mich heute. Willst du hinfliegen? Dann gucken wir gleich nach Flügen.“
@@ -219,15 +239,19 @@
 - de: „Heute ist für dich schon schwer genug. Die schweren Fragen beantworten wir. Wenn du magst, erzählst du ihr später von Uroma, ja?“
 - en: “Today is hard enough for you. We’ll take the hard questions. When you’re ready, will you tell her about Great-Grandma?”
 
-**哭也好，不哭也好，都是难过。**今天先别拿这个说对方，也别当场纠正谁跟孩子的说法（“不能这么讲”），明天再对一对。（这是我们的经验，不是研究。）
+**哭也好，不哭也好，都是难过。**今天别拿这个说对方。对方跟孩子怎么讲的，也别当场纠正，明天再对一对。（这是我们的经验，不是研究。）
 
 (傍晚的窗台上，一盏亮起的灯、一副老花镜、一只糖罐；一只小手和一只大手并排搭在窗台边。)
 
 ### 葬礼、请假，和往后的日子
 
-> 告别、奔丧、记住她，和大人自己。
+> 告别、请假、记住她，还有妈妈一个人飞回去。
 
-**带不带她去告别？**可以带，也可以不带。不带，她可能觉得自己被撇下了。 [7]带的话，先讲清会看到什么，让她做一件小事（放一朵花、一张画），托一个她熟的大人只陪她，想走就走。 [1]她害怕，别硬带，在家点蜡烛、看照片也是告别。 [2]
+**带不带她去告别？**可以带，也可以不带。不带，她可能觉得自己被撇下了。 [7]
+
+带的话，先讲清会看到什么，让她做一件小事（放一朵花、一张画）。托一个她熟的大人只陪她，想走就走。 [6]
+
+她害怕，别硬带，在家点蜡烛、看照片也是告别。 [1]
 
 有人烧纸：
 
@@ -257,7 +281,11 @@
 - de: „Ich fliege zu Laolao. Dort sagen wir alle zusammen Tschüss. Uroma besuchen kann niemand mehr, sie ist tot. In sieben Tagen bin ich wieder da. Mal jeden Tag einen Kreis in den Kalender.“
 - en: “I’m flying to Laolao’s. We’ll all say goodbye together. Nobody can visit Great-Grandma any more; she has died. I’ll be back in seven days. Draw a circle on the calendar each day.”
 
-**请假：**德国法律只说短时间因私缺勤照发工资，没写亲人去世放几天；劳动合同或集体合同可以另定，也可能把这一条缩小或排除。 [8]比如德国各州公务部门雇员的合同：配偶、子女、父母去世给两个工作日，里面没写祖父母、外祖父母：是条文没写到，不是说带大你的人不算数。别的急事，雇主最多可以给三个工作日，不是必须。 [9]问人事，看合同，实在没有就请年假。
+**请假：**德国法律只说短时间因私缺勤照发工资，没写亲人去世放几天。劳动合同或集体合同可以另定，也可能把这一条缩小或排除。 [8]
+
+比如德国各州公务部门雇员的合同：配偶、子女、父母去世，给两个工作日。祖父母、外祖父母没写，是条文没写到，不是说带大你的人不算数。别的急事，雇主最多可以给三个工作日，不是必须。 [9]
+
+问人事，看合同，实在没有就请年假。
 
 **人在中国上班：**丧假期间工资照发， [10]可全国性的老规定只列父母、配偶、子女；单位和地方可能更宽。 [11]
 
@@ -269,22 +297,22 @@
 
 > 六句常听到的话，一句一句看。
 
-- “孩子小，不懂，先别告诉她。” → **站不住**：英国的研究里，有的孩子四五岁就懂了几个关键点。瞒着她，她也看得出家里出事了，只会更糊涂。 [4] [12] 要留神：“死了就再也回不来”，多数孩子到五到七岁才稳。 [13]
-- “就说去很远的地方了。” → **站不住**：想护着她，没错。可香港教育局、德国医保和英国儿童心理治疗师协会都劝别用委婉话：孩子会当真，怕睡觉、觉得被丢下。 [3] [4] 要留神：后果没人做过试验。说过一次不算闯祸，改口就行：“太姥姥不是出远门，她死了。”
-- “太姥姥变成星星了。” → **没人查过**：星星、天上这类说法对孩子有什么影响，没查到研究。慕尼黑的手册说，信教的家庭，天上一类的画面可以给安慰。 [1]我们的看法：先说清“身体不动了，不会回来”，再讲星星。 [1] 要留神：没人查过，不等于讲星星是骗人。
-- “别当着孩子哭。” → **站不住**：看见你哭、知道你也难受，不会伤到她。 [4] 要留神：可别让她变成哄大人的那个。 [1]
-- “她还在玩，说明不难过。” → **站不住**：慕尼黑给家长的手册管这叫“跳水坑”：孩子在难过里跳进去，又跳出来。 [1] 要留神：能玩，也不等于什么事都没有。
-- “小孩去葬礼会做噩梦。” → **没人查过**：噩梦这一条，没查到数据。慕尼黑的手册说孩子有权告别；美国儿童青少年精神医学会说，害怕的孩子别硬带。 [2] [1] 要留神：害怕的话，在家点蜡烛、看照片，也是告别。
+- “孩子小，不懂，先别告诉她。” → **站不住**：英国的研究里，有的孩子四五岁就懂了几个关键点。瞒着她，她也看得出家里出事了，只会更糊涂。 [3] [12] 要留神：“死了就再也回不来”，多数孩子到五到七岁才完全明白。 [13]
+- “就说去很远的地方了。” → **站不住**：想护着她，没错。可香港教育局、德国医保和英国儿童心理治疗师协会都劝别用委婉话：孩子会当真，怕睡觉、觉得被丢下。 [2] [3] 要留神：后果没人做过试验。说过一次不算闯祸，改口就行：“太姥姥不是出远门，她死了。”
+- “太姥姥变成星星了。” → **没人查过**：星星、天上这类说法对孩子有什么影响，没查到研究。慕尼黑的手册说，信教的家庭，天上一类的画面可以给安慰。 [6]我们的看法：先说清“身体不动了，不会回来”，再讲星星。 [6] 要留神：没人查过，不等于讲星星是骗人。
+- “别当着孩子哭。” → **站不住**：看见你哭、知道你也难受，不会伤到她。 [3] 要留神：可别让她变成哄大人的那个。 [6]
+- “她还在玩，说明不难过。” → **站不住**：慕尼黑给家长的手册管这叫“跳水坑”：孩子在难过里跳进去，又跳出来。 [6] 要留神：能玩，也不等于什么事都没有。
+- “小孩去葬礼会做噩梦。” → **没人查过**：噩梦这一条，没查到数据。慕尼黑的手册说孩子有权告别；美国儿童青少年精神医学会说，害怕的孩子别硬带。 [1] [6] 要留神：害怕的话，在家点蜡烛、看照片，也是告别。
 
 ### 可以挨着看的几本书
 
 > 几本可以挨着看的书。
 
-**《懷念的味道》**（香港教育局，网上免费，繁体字）：一个男孩的外婆病重离世，大人直说“外婆已经死了”，用金鱼讲身体停了。写给 5–9 岁，四岁挑着读。 [3]
+**《懷念的味道》**（香港教育局，网上免费，繁体字）：一个男孩的外婆病重离世，大人直说“外婆已经死了”，用一条死了的金鱼讲身体停了。写给 5–9 岁，四岁挑着读。 [2]
 
 **《獾的礼物》**（德文版 Leb wohl, lieber Dachs）：朋友们靠着记住獾教给他们的本事，慢慢好起来。书里说獾走进了长长的隧道，读完补一句：“獾死了，身体不动了。” [14]
 
-**Ente, Tod und Tulpe**（鸭子、死神和郁金香，德文原版）：死神陪着鸭子聊死后会怎样，书里不给定论。适合愿意一起想的家长。 [15]
+**鸭子、死神和郁金香**（德文原版 Ente, Tod und Tulpe）：死神陪着鸭子聊死后会怎样，书里不给定论。适合愿意一起想的家长。 [15]
 
 绘本里的画面归画面，事实先说清。
 
@@ -292,11 +320,21 @@
 
 > 撑不住，或者放心不下：找谁。
 
-难过不是病。 [1]孩子的反应多半几天到几个星期里会轻下来（出处说的是 5–9 岁） [3]；大人的难过常常要几个月才慢慢轻。 [16]很厉害或者一直不轻，找人帮。
+难过不是病。 [6]
 
-有这些情况，要看儿科医生：很久没缓过来、什么都提不起劲、睡不着或不肯吃、长时间怕一个人、退回更小时候的样子。 [2]
+孩子的反应，多半几天到几个星期会轻下来（出处说的是 5–9 岁）。 [2]大人的难过，常常要几个月才慢慢轻。 [16]
 
-她说想死（没说怎么死也算）、说到怎么死，或者做了危险动作：看住她，今天就找医生，不等（下班后 116117）；眼前有危险或拿不准打 112（在中国打 120、110）。大人自己不想活、怕会伤害自己：马上打 112（在中国打 120、110），别一个人待着。 [17]撑不住想找人说话：0800 111 0 111（德语；在中国打 12356）。半年以上还几乎没法过日子：找心理治疗。 [16]
+很厉害，或者一直不轻，就找人帮。
+
+有这些情况，要看儿科医生：很久没缓过来、什么都提不起劲、睡不着或不肯吃、长时间怕一个人、退回更小时候的样子。 [1]
+
+她说想死（没说怎么死也算）、说到怎么死，或者做了危险动作：看住她，今天就找医生，不等（下班后 116117）；眼前有危险或拿不准打 112（在中国打 120、110）。
+
+大人自己不想活、怕会伤害自己：马上打 112（在中国打 120、110），别一个人待着。 [17]
+
+撑不住想找人说话：0800 111 0 111（德语；在中国打 12356）。
+
+半年以上还几乎没法过日子：找心理治疗。 [16]
 
 电话接通以后，第一句：
 
@@ -319,12 +357,12 @@
 
 ### 出处
 
-1. 官方：慕尼黑市给丧亲家庭的手册《Mit Verlust und Abschied achtsam umgehen》（2025 年 7 月版，德文），读了相关几页 https://info.muenchen.de/soz/pub/pdf/457_trauer.pdf (核对于 2026-12-26)
-2. 机构：美国儿童青少年精神医学会：孩子和哀伤（2023 年 9 月更新） https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Children-And-Grief-008.aspx (核对于 2026-12-26)
-3. 官方：香港教育局绘本《懷念的味道》，书后《给家长及老师的话》（给 5–9 岁） https://www.edb.gov.hk/attachment/tc/student-parents/crisis-management/about-crisis-management/bereavement-counselling-picture-book.pdf (核对于 2026-12-26)
-4. 机构：英国儿童心理治疗师协会给家长的丧亲传单（英文） https://londonwaitingroom.nhs.uk/media/804/download?attachment= (核对于 2026-12-26)
-5. 机构：德国法定医保 Barmer：孩子的哀伤（2026 年更新，德文） https://www.barmer.de/gesundheit-verstehen/psyche/trauer/kinder-1492490 (核对于 2026-12-26)
-6. 研究：Slaughter、Lyons 2003，Cognitive Psychology。60 名学龄前孩子，40 名学了身体怎样维持生命，只读了摘要 https://doi.org/10.1016/s0010-0285%2802%2900504-2 (核对于 2026-12-26)
+1. 机构：美国儿童青少年精神医学会：孩子和哀伤（2023 年 9 月更新） https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Children-And-Grief-008.aspx (核对于 2026-12-26)
+2. 官方：香港教育局绘本《懷念的味道》，书后《给家长及老师的话》（给 5–9 岁） https://www.edb.gov.hk/attachment/tc/student-parents/crisis-management/about-crisis-management/bereavement-counselling-picture-book.pdf (核对于 2026-12-26)
+3. 机构：英国儿童心理治疗师协会给家长的丧亲传单（英文） https://londonwaitingroom.nhs.uk/media/804/download?attachment= (核对于 2026-12-26)
+4. 机构：德国法定医保 Barmer：孩子的哀伤（2026 年更新，德文） https://www.barmer.de/gesundheit-verstehen/psyche/trauer/kinder-1492490 (核对于 2026-12-26)
+5. 研究：Slaughter、Lyons 2003，Cognitive Psychology。60 名学龄前孩子，40 名学了身体怎样维持生命，只读了摘要 https://doi.org/10.1016/s0010-0285%2802%2900504-2 (核对于 2026-12-26)
+6. 官方：慕尼黑市给丧亲家庭的手册《Mit Verlust und Abschied achtsam umgehen》（2025 年 7 月版，德文），读了相关几页 https://info.muenchen.de/soz/pub/pdf/457_trauer.pdf (核对于 2026-12-26)
 7. 官方：英国 NHS：孩子与丧亲 https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/children-and-bereavement/ (核对于 2026-12-26)
 8. 法律：《德国民法典》第 616 条（暂时无法上班仍有工资） https://dejure.org/gesetze/BGB/616.html (核对于 2026-12-26)
 9. 法律：德国各州公务部门集体合同 TV-L 第 29 条 https://www.gesetze-bayern.de/Content/Document/TV_L-29 (核对于 2026-12-26)
@@ -346,7 +384,7 @@
 - Da seid ihr euch wohl einig: Drei Erwachsene wollen Duoduo schützen.
 - Worum es wirklich geht: Uneinig sind sie nur beim Wie: erst schonen oder gleich offen sagen?
 - Ein Schritt für heute Abend: 
-  - Sie fragt nach Uroma: Sagt beide dasselbe: „Uroma ist gestorben. Ihr Körper bewegt sich nicht mehr, sie kommt nicht wieder. Wir vermissen sie.“ (Dann wartet auf ihre Fragen: „Du kannst mich immer alles fragen.“)
+  - Sie fragt nach Uroma: Sagt beide dasselbe: „Uroma ist gestorben. Ihr Körper bewegt sich nicht mehr, sie kommt nicht wieder. Wir vermissen sie.“ (Macht eine Pause, dann sagt: „Du kannst mich immer alles fragen.“)
   - Falls sie auch zu Uroma will: Kann Sehnsucht sein. Frag: „Du möchtest zu Uroma? Vermisst du sie? Wie kommt man da hin, was denkst du?“ Sagt sie, dass oder wie sie sterben will, oder tut Gefährliches: heute zum Arzt (sonst 116117), akut oder im Zweifel 112 (China 120, 110).
   - Zu der, die weint dreh dich um: „Tut mir so leid. Um die Kleine kümmer ich mich heute.“
 
@@ -368,14 +406,16 @@
 - Was du schreibst, wird nirgends hingeschickt und ist weg, wenn du die Seite schließt. Zum Behalten als Bild speichern.
 - Nichts hinlegen und nur kurz sitzen geht auch.
 
-Wenn du gerade weinst, reicht, was ganz oben steht. Danach kommen ihre möglichen Fragen, wie ihr euch abwechselt, Beerdigung und freie Tage, am Schluss Sätze, die man oft hört, und ein paar Bücher. Xinyi, Jonas und die vierjährige Duoduo sind erfunden, solche Abende gibt es wirklich. Sätze mit kleiner Zahl führen zur Quelle. Nummern und Zeiten stehen so auf den offiziellen Seiten; was keine Zahl trägt, ist Erfahrung oder unsere Meinung.
+Dein Kind fragt, wo Uroma jetzt ist, und du weinst selbst noch. Hier stehen Sätze für heute Abend und Antworten auf das, was sie vielleicht als Nächstes fragt. Wenn gerade nichts mehr geht, reichen die Sätze auf der grünen Karte oben. Sagt sie „Ich will auch zu Uroma“: siehe [„Wenn’s ernst wird“ am Ende](#sofort).
+
+*Xinyi, Jonas und Duoduo sind erfunden, solche Abende nicht. Die kleinen Zahlen führen zur Quelle. Ohne Zahl ist es Erfahrung oder unsere Meinung. Nummern und Zeiten der Hotlines stehen so auf deren eigenen Seiten.*
 
 ### Sie sagt: „Ich will auch zu Uroma“
 
-1. Erklär noch nichts und erschrick nicht. Manchmal sagen trauernde Kinder plötzlich, dass sie selbst sterben wollen. Das kann Sehnsucht nach dem Menschen sein; hör genau hin. [1] Hock dich hin und frag: „Du möchtest zu Uroma? Vermisst du sie? Wie kommt man da hin, was denkst du?“
+1. Erklär noch nichts und erschrick nicht. Manchmal sagen trauernde Kinder plötzlich, dass sie selbst sterben wollen. Das kann Sehnsucht nach dem Menschen sein; hör genau hin. [6] Hock dich hin und frag: „Du möchtest zu Uroma? Vermisst du sie? Wie kommt man da hin, was denkst du?“
 2. Sagt sie „mit dem Flugzeug“ oder „sie drücken“: Sie vermisst sie und versteht noch nicht, dass niemand zurückkommt. Sag es klar: „Auch mit dem Flugzeug können wir nicht zu ihr. Wer tot ist, kommt nicht zurück. Wir denken zusammen an sie.“
 3. Sagt sie, dass sie sterben will (auch ohne zu sagen, wie), oder hat sie schon etwas Gefährliches getan: Bleib bei ihr und ruf noch heute beim Arzt an, warte nicht (nach der Sprechstunde 116117). Bei akuter Gefahr oder im Zweifel 112 (in China 120 oder 110).
-4. Sagt sie immer wieder, dass sie zu Uroma will: Kinderarztpraxis, mit Überweisung zur Kinderpsychologie oder -psychiatrie. [2] Nachts jemanden zum Reden: 0800 111 0 111; in China 12356.
+4. Sagt sie immer wieder, dass sie zu Uroma will: Kinderarztpraxis, mit Überweisung zur Kinderpsychologie oder -psychiatrie. [1] Nachts jemanden zum Reden: 0800 111 0 111; in China 12356.
 
 - Notruf (In Deutschland): 112 · Akute Gefahr: verletzt, keine Reaktion oder gerade etwas Gefährliches · rund um die Uhr · Deutsch
 - Ärztlicher Bereitschaftsdienst (In Deutschland): 116117 · Sie sagt, dass oder wie sie sterben will, und die Praxis hat zu · rund um die Uhr · Deutsch
@@ -397,27 +437,35 @@ Xinyis Handy klingelt, ein Videoanruf von ihrer Mutter. Die Augen auf dem Bildsc
 
 > Laolao: „Meine Mama ist heute Morgen gestorben.“ (我妈今天早上走了。)  
 
-Uroma hat Xinyi großgezogen, bis sie sechs war. Xinyi rutscht am Kühlschrank herunter und weint laut. Die vierjährige Duoduo kommt mit einem Wachsmalstift, schaut auf den Bildschirm, dann zu Mama:
+Uroma hat Xinyi großgezogen, bis sie sechs war. Xinyi rutscht am Kühlschrank herunter und weint laut.
+
+Die vierjährige Duoduo kommt mit einem Wachsmalstift, schaut auf den Bildschirm, dann zu Mama:
 
 > Duoduo: „Wo ist Uroma jetzt?“ (太姥姥去哪儿了？)  
 
-Laolao wischt sich übers Gesicht:
+Laolao, die Oma, wischt sich übers Gesicht:
 
 > Laolao: „Sag, sie ist ganz weit weg. Mach dem Kind keine Angst.“ (就说去很远的地方了。别吓着孩子。)  
 
-Laolao fürchtet, das Kind erschrickt und träumt schlecht, und das Wort bringt sie selbst nicht über die Lippen. Xinyi sagt es so. Duoduo überlegt:
+Laolao hat Angst, dass das Kind erschrickt und schlecht träumt. Und das Wort „tot“ bringt sie selbst nicht über die Lippen.
+
+Xinyi sagt es so weiter. Duoduo überlegt:
 
 > Duoduo: „Wann kommt sie wieder?“ (那她什么时候回来？)  
 
-Darauf hat niemand eine Antwort. Jonas hockt sich neben sie und macht den Mund auf. Er wüsste, wie man es sagt: Uroma ist gestorben. Ob das nicht zu hart ist, weiß er nicht. Seine Frau weint, und seine Schwiegermutter schaut vom Bildschirm herüber. Er macht den Mund wieder zu.
+Darauf hat niemand eine Antwort. Papa Jonas hockt sich neben Duoduo und macht den Mund auf. Er wüsste, wie man es sagt: Uroma ist gestorben.
+
+Aber ist das nicht zu hart? Seine Frau weint, und seine Schwiegermutter schaut vom Bildschirm herüber. Er macht den Mund wieder zu.
 
 Duoduo legt den Stift weg:
 
 > Duoduo: „Dann will ich auch zu Uroma.“ (那我也想去找太姥姥。)  
 
-Xinyi weint noch mehr. Jonas denkt: Wenn wir es nicht sagen, wartet sie ewig. Xinyi sieht, dass er nicht weint, und denkt: Er weiß nicht, dass das die Frau ist, die mich großgezogen hat.
+Xinyi weint noch mehr. Jonas denkt: Wenn wir es nicht sagen, wartet Duoduo ewig.
 
-Beide sorgen sich um Duoduo. Jonas weint nicht, weil er sonst kein Wort mehr herausbrächte. Und Laolaos Satz kommt von jemandem, der heute Morgen die eigene Mutter verloren hat.
+Xinyi sieht, dass er nicht weint, und denkt: Er weiß gar nicht, dass diese Frau mich großgezogen hat.
+
+Beide sorgen sich um Duoduo. Jonas weint nicht, weil er sonst kein Wort mehr herausbrächte. Und Laolao hat an diesem Morgen ihre eigene Mutter verloren.
 
 ### „Ich will auch zu Uroma“
 
@@ -441,13 +489,17 @@ Wenn du zugehört hast:
 
 Gib ihr etwas, das sie tun kann, wenn sie Uroma vermisst: Fotos anschauen, ein Bild malen, zusammen Jiaozi machen.
 
-**Sagt sie, dass sie sterben will (auch ohne zu sagen, wie), spricht sie darüber, wie, oder tut sie etwas Gefährliches:** Ruf noch heute an, warte nicht: Kinderarztpraxis, danach 116117; bei akuter Gefahr oder im Zweifel 112 (in China 120 oder 110). Für dich zum Reden: 0800 111 0 111; für Kinder selbst [116 111](tel:116111), Mo–Sa 14–20 Uhr; in China 12356. **Sagt sie es immer wieder:** Überweisung zur Kinderpsychologie oder -psychiatrie. [2]
+**Sagt sie, dass sie sterben will (auch ohne zu sagen, wie), spricht sie darüber, wie, oder tut sie etwas Gefährliches:** Ruf noch heute an, warte nicht: Kinderarztpraxis, nach der Sprechstunde 116117; bei akuter Gefahr oder im Zweifel 112 (in China 120 oder 110).
+
+Wenn du selbst reden willst: 0800 111 0 111; für Kinder selbst [116 111](tel:116111), Mo–Sa 14–20 Uhr; in China 12356.
+
+**Sagt sie es immer wieder:** Überweisung zur Kinderpsychologie oder -psychiatrie. [1]
 
 ### Heute Abend: so sagt ihr es
 
 > Ehrlich, kurz, und dann auf ihre Fragen warten.
 
-Einer redet, der andere sitzt auf ihrer anderen Seite. Wenn die Stimme wegbleibt, wechselt ihr.
+Setzt euch links und rechts neben sie, einer redet. Wenn ihm die Stimme wegbleibt, macht der andere weiter.
 
 1. Setzt euch auf den Boden, auf ihre Höhe. Erst: was passiert ist. „Uroma ist gestorben.“
 2. Erklär „tot“ mit Dingen, die sie spüren kann. „Ihr Körper bewegt sich nicht mehr: Sie atmet nicht, ihr tut nichts mehr weh, und sie kommt nicht wieder.“
@@ -455,13 +507,17 @@ Einer redet, der andere sitzt auf ihrer anderen Seite. Wenn die Stimme wegbleibt
 4. Dann Pause. Antworte auf das, was sie fragt, nicht alles auf einmal. „Du kannst mich immer alles fragen.“
 5. Was ihr glaubt, kommt danach. „Bei uns glaubt man …“
 
-**Sag nicht „eingeschlafen“, „auf Reise gegangen“ oder „ganz weit weg“.** Das Bildungsbüro in Hongkong, die Barmer und britische Kinderpsychotherapeuten raten davon ab: Kinder nehmen es wörtlich, bekommen Angst vorm Schlafen oder fühlen sich verlassen. [3] [4] Die Barmer nennt genau „eingeschlafen“ und „auf Reise gegangen“. [5] Für das chinesische „走了“ (gegangen) gilt dasselbe.
+**Sag nicht „eingeschlafen“, „auf Reise gegangen“ oder „ganz weit weg“.** Das Bildungsbüro in Hongkong, die Barmer und britische Kinderpsychotherapeuten raten davon ab: Kinder nehmen es wörtlich, bekommen Angst vorm Schlafen oder fühlen sich verlassen. [2] [3]
 
-**Mit dem Körper erklären hilft.** In einer Studie verstanden Vorschulkinder, die gelernt hatten, wie der Körper am Leben bleibt, den Tod deutlich besser. [6]
+Die Barmer nennt genau „eingeschlafen“ und „auf Reise gegangen“. [4] Für das chinesische „走了“ (gegangen) gilt dasselbe.
 
-**Der Alltag bleibt, wie er ist.** Essen, Schlafen, Kita: in diesen Tagen möglichst nichts Großes ändern. [1]
+**Mit dem Körper erklären hilft.** In einer Studie verstanden Vorschulkinder, die gelernt hatten, wie der Körper am Leben bleibt, den Tod deutlich besser. [5]
 
-**Ihr glaubt Verschiedenes?** „Sie ist im Himmel“, „她看着咱们呢“ (sie sieht uns) und der Grabbesuch beim Qingming-Fest dürfen nebeneinanderstehen. Erst klar: Ihr Körper bewegt sich nicht mehr, sie kommt nicht wieder. Dann: „In Mamas Familie glaubt man das, in Papas Familie jenes.“
+**Der Alltag bleibt, wie er ist.** Essen, Schlafen, Kita: in diesen Tagen möglichst nichts Großes ändern. [6]
+
+**Ihr glaubt Verschiedenes?** „Sie ist im Himmel“, „Sie schaut auf uns“ (她看着咱们呢) und der Grabbesuch beim Qingming-Fest vertragen sich gut.
+
+Sagt aber zuerst klar: Ihr Körper bewegt sich nicht mehr, sie kommt nicht wieder. Dann: „In Mamas Familie glaubt man das, in Papas Familie jenes.“
 
 **Du bist allein mit ihr?** Dieselben Sätze. Wenn dir vor Weinen die Worte fehlen, halt sie im Arm, bis es wieder geht.
 
@@ -475,7 +531,7 @@ Einer redet, der andere sitzt auf ihrer anderen Seite. Wenn die Stimme wegbleibt
 - de: „Nein. Von nichts, was du machst, denkst oder sagst, stirbt jemand.“
 - en: “No. Nothing you do, think or say can make someone die.”
 
-Kleinere Kinder glauben oft, sie seien schuld. Sag den Satz ruhig, auch wenn sie nicht fragt. [2] [4]
+Kleinere Kinder glauben oft, sie seien schuld. Sag den Satz ruhig, auch wenn sie nicht fragt. [1] [3]
 
 „Stirbst du auch?“: 
 
@@ -507,7 +563,9 @@ Kleinere Kinder glauben oft, sie seien schuld. Sag den Satz ruhig, auch wenn sie
 
 > Beide wollen sie schützen, nur vor Verschiedenem.
 
-Xinyi und Laolao wollen ihr keine Angst machen, zu Recht: also haltet sie dabei im Arm und lasst Pausen. Jonas will nicht, dass sie wartet, auch zu Recht. **Beide haben zur Hälfte recht.**
+Xinyi und Laolao wollen Duoduo keine Angst machen, zu Recht: Nehmt sie beim Reden in den Arm und macht Pausen.
+
+Jonas will nicht, dass sie umsonst wartet, auch zu Recht. **Beide Seiten haben zur Hälfte recht.**
 
 Erst in der Nacht erzählt Jonas: Als er fünf war, starb sein Opa, und man sagte ihm, Opa sei eingeschlafen. Wochenlang hat er sich nicht getraut, die Augen zuzumachen.
 
@@ -519,7 +577,7 @@ Zu der, die ihre Oma verloren hat:
 - de: „Tut mir so leid wegen deiner Oma. Um die Kleine kümmer ich mich heute. Willst du hinfliegen? Dann gucken wir gleich nach Flügen.“
 - en: “I’m so sorry about your gran. I’ve got the little one tonight. Do you want to fly over? Let’s look at flights now.”
 
-Wer weint, sagt zum Kind: 
+Zum Kind, für die, die weint: 
 
 - zh: “妈妈哭是想太姥姥，不是因为你。我在。”
 - de: „Mama weint, weil ihr Uroma so fehlt. Du hast nichts falsch gemacht. Ich bin da.“
@@ -537,15 +595,19 @@ Am Telefon mit Laolao, vorher absprechen:
 - de: „Heute ist für dich schon schwer genug. Die schweren Fragen beantworten wir. Wenn du magst, erzählst du ihr später von Uroma, ja?“
 - en: “Today is hard enough for you. We’ll take the hard questions. When you’re ready, will you tell her about Great-Grandma?”
 
-**Weinen oder nicht, beides ist Trauer.** Heute kommentiert das keiner, und niemand verbessert gerade, wie der andere es dem Kind sagt („So sagt man das nicht“). Über Worte redet ihr morgen. (So unsere Erfahrung, eine Studie ist das nicht.)
+**Weinen oder nicht, beides ist Trauer.** Macht euch das heute nicht zum Vorwurf. Und verbessert den anderen nicht vor dem Kind („So sagt man das nicht“), darüber redet ihr morgen. (Das ist unsere Erfahrung, keine Studie.)
 
 (Auf der Fensterbank im Abendlicht eine brennende Lampe, eine Lesebrille und ein Glas Bonbons; eine kleine und eine große Hand liegen nebeneinander auf der Kante.)
 
 ### Beerdigung, freie Tage und die Zeit danach
 
-> Abschied, Reise nach China, Erinnern, und ihr selbst.
+> Abschied, freie Tage, Erinnern, und wenn Mama allein fliegt.
 
-**Nehmt ihr sie zum Abschied mit?** Beides geht. Bleibt sie weg, fühlt sie sich vielleicht ausgeschlossen. [7] Geht sie mit, erzählt vorher, was sie sehen wird, gebt ihr etwas Kleines zu tun (eine Blume oder ein Bild hinlegen) und bittet jemanden, den sie kennt, nur für sie da zu sein und mit ihr rauszugehen, wann sie will. [1] Hat sie Angst, zwingt sie nicht; eine Kerze und Fotos zu Hause sind auch ein Abschied. [2]
+**Nehmt ihr sie zum Abschied mit?** Beides geht. Bleibt sie weg, fühlt sie sich vielleicht ausgeschlossen. [7]
+
+Geht sie mit, erzählt vorher, was sie sehen wird, und gebt ihr etwas Kleines zu tun (eine Blume oder ein Bild hinlegen). Bittet jemanden, den sie kennt, nur für sie da zu sein und mit ihr rauszugehen, wann sie will. [6]
+
+Hat sie Angst, zwingt sie nicht; eine Kerze und Fotos zu Hause sind auch ein Abschied. [1]
 
 Wenn Papiergeld verbrannt wird: 
 
@@ -575,7 +637,11 @@ Vor dem Abflug:
 - de: „Ich fliege zu Laolao. Dort sagen wir alle zusammen Tschüss. Uroma besuchen kann niemand mehr, sie ist tot. In sieben Tagen bin ich wieder da. Mal jeden Tag einen Kreis in den Kalender.“
 - en: “I’m flying to Laolao’s. We’ll all say goodbye together. Nobody can visit Great-Grandma any more; she has died. I’ll be back in seven days. Draw a circle on the calendar each day.”
 
-**Freie Tage:** Das Gesetz sagt nur, dass man bei kurzer, unverschuldeter Verhinderung sein Geld weiter bekommt; wie viele Tage beim Tod eines Angehörigen, steht dort nicht, Arbeits- oder Tarifverträge können das anders regeln, auch enger oder ganz ausschließen. [8] Beispiel öffentlicher Dienst der Länder (TV-L): zwei Arbeitstage beim Tod von Ehe- oder eingetragenem Lebenspartner, Kind oder Eltern, Großeltern stehen nicht drin, das ist eine Lücke in der Regel und sagt nichts darüber, wie nah sie dir war. Für anderes Dringendes kann der Arbeitgeber bis zu drei Tage geben, muss aber nicht. [9] Fragt in der Personalabteilung, schaut in den Vertrag, notfalls Urlaub.
+**Freie Tage:** Das Gesetz sagt nur, dass man bei kurzer, unverschuldeter Verhinderung sein Geld weiter bekommt. Wie viele Tage beim Tod eines Angehörigen, steht dort nicht. Arbeits- oder Tarifverträge können das anders regeln, auch enger fassen oder ganz ausschließen. [8]
+
+Beispiel öffentlicher Dienst der Länder (TV-L): zwei Arbeitstage beim Tod von Ehe- oder eingetragenem Lebenspartner, Kind oder Eltern. Großeltern stehen nicht drin. Das ist eine Lücke in der Regel und sagt nichts darüber, wie nah sie dir war. Für anderes Dringendes kann der Arbeitgeber bis zu drei Tage geben, muss aber nicht. [9]
+
+Fragt in der Personalabteilung, schaut in den Vertrag. Notfalls nehmt ihr Urlaub.
 
 **Wer in China arbeitet:** Der Trauerurlaub wird bezahlt, [10] doch die alte landesweite Regel nennt nur Eltern, Ehepartner und Kinder; Betriebe und Orte können großzügiger sein. [11]
 
@@ -587,18 +653,18 @@ Vor dem Abflug:
 
 > Sechs Sätze, die man oft hört, einzeln geprüft.
 
-- „Sie ist zu klein, sag es ihr noch nicht.“ → **Stimmt nicht**: In einer britischen Studie verstanden Kinder wichtige Punkte schon mit vier oder fünf. Verschweigt ihr es, merkt sie trotzdem, dass etwas los ist, und ist nur verwirrter. [4] [12] Zu bedenken: Dass Totsein für immer ist, sitzt bei den meisten erst mit fünf bis sieben. [13]
-- „Sag, sie ist ganz weit weg.“ → **Stimmt nicht**: Sie schützen zu wollen, ist richtig. Aber die Barmer, britische Kinderpsychotherapeuten und das Bildungsbüro in Hongkong raten von Umschreibungen ab: Kinder nehmen sie wörtlich, bekommen Angst vorm Schlafen oder fühlen sich verlassen. [3] [4] Zu bedenken: Versuche dazu gibt es nicht. Einmal gesagt ist kein Drama: „Uroma ist nicht verreist, sie ist gestorben.“
-- „Uroma ist jetzt ein Stern.“ → **Nie geprüft**: Ob Stern- und Himmelsbilder helfen oder verwirren, haben wir nicht untersucht gefunden. Das Münchner Handbuch sagt: Wer religiös ist, dem können solche Bilder Halt geben. [1] Unsere Meinung: Erst klar: Ihr Körper bewegt sich nicht mehr, sie kommt nicht wieder. Dann der Stern. [1] Zu bedenken: Nie geprüft heißt nicht: gelogen.
-- „Wein nicht vor dem Kind.“ → **Stimmt nicht**: Dich weinen zu sehen und zu wissen, dass es dir auch schwerfällt, schadet ihr nicht. [4] Zu bedenken: Nur soll sie nicht zur Trösterin der Großen werden. [1]
-- „Sie spielt ja, so schlimm ist es nicht.“ → **Stimmt nicht**: Das Münchner Handbuch nennt Kinder „Pfützenspringer“: Sie hüpfen in die Trauer hinein und wieder heraus. [1] Zu bedenken: Spielen heißt nicht, dass alles gut ist.
-- „Von der Beerdigung bekommt sie Albträume.“ → **Nie geprüft**: Zu Albträumen haben wir keine Zahlen gefunden. Laut Münchner Handbuch haben Kinder ein Recht, Abschied zu nehmen; die US-Kinderpsychiater sagen: Ein Kind, das Angst hat, nicht zwingen. [2] [1] Zu bedenken: Hat sie Angst, ist eine Kerze und ein Fotoalbum zu Hause auch ein Abschied.
+- „Sie ist zu klein, sag es ihr noch nicht.“ → **Stimmt nicht**: In einer britischen Studie verstanden Kinder wichtige Punkte schon mit vier oder fünf. Verschweigt ihr es, merkt sie trotzdem, dass etwas los ist, und ist nur verwirrter. [3] [12] Zu bedenken: Dass Totsein für immer ist, sitzt bei den meisten erst mit fünf bis sieben. [13]
+- „Sag, sie ist ganz weit weg.“ → **Stimmt nicht**: Sie schützen zu wollen, ist richtig. Aber die Barmer, britische Kinderpsychotherapeuten und das Bildungsbüro in Hongkong raten von Umschreibungen ab: Kinder nehmen sie wörtlich, bekommen Angst vorm Schlafen oder fühlen sich verlassen. [2] [3] Zu bedenken: Versuche dazu gibt es nicht. Einmal gesagt ist kein Drama: „Uroma ist nicht verreist, sie ist gestorben.“
+- „Uroma ist jetzt ein Stern.“ → **Nie geprüft**: Ob Stern- und Himmelsbilder Kindern helfen oder sie verwirren: Dazu haben wir keine Studie gefunden. Das Münchner Handbuch sagt: Wer religiös ist, dem können solche Bilder Halt geben. [6] Unsere Meinung: Erst klar: Ihr Körper bewegt sich nicht mehr, sie kommt nicht wieder. Dann der Stern. [6] Zu bedenken: Nie geprüft heißt nicht: gelogen.
+- „Wein nicht vor dem Kind.“ → **Stimmt nicht**: Dich weinen zu sehen und zu wissen, dass es dir auch schwerfällt, schadet ihr nicht. [3] Zu bedenken: Nur soll sie nicht zur Trösterin der Großen werden. [6]
+- „Sie spielt ja, so schlimm ist es nicht.“ → **Stimmt nicht**: Das Münchner Handbuch nennt Kinder „Pfützenspringer“: Sie hüpfen in die Trauer hinein und wieder heraus. [6] Zu bedenken: Spielen heißt nicht, dass alles gut ist.
+- „Von der Beerdigung bekommt sie Albträume.“ → **Nie geprüft**: Zu Albträumen haben wir keine Zahlen gefunden. Laut Münchner Handbuch haben Kinder ein Recht, Abschied zu nehmen; die US-Kinderpsychiater sagen: Ein Kind, das Angst hat, nicht zwingen. [1] [6] Zu bedenken: Hat sie Angst, sind eine Kerze und ein Fotoalbum zu Hause auch ein Abschied.
 
 ### Bücher zum Zusammen-Anschauen
 
 > Bücher zum Zusammen-Anschauen.
 
-**„Der Geschmack der Erinnerung“** (懷念的味道, Bildungsbüro Hongkong, kostenlos im Netz, Chinesisch): Ein Junge verliert seine Oma nach einer Krankheit; die Erwachsenen sagen klar, dass sie gestorben ist, und erklären es mit einem toten Goldfisch. Für 5 bis 9, mit vier eben in Auszügen. [3]
+**„Der Geschmack der Erinnerung“** (懷念的味道, Bildungsbüro Hongkong, kostenlos im Netz, Chinesisch): Ein Junge verliert seine Oma nach einer Krankheit; die Erwachsenen sagen klar, dass sie gestorben ist, und erklären es mit einem toten Goldfisch. Für 5 bis 9, mit vier sucht ihr einzelne Seiten aus. [2]
 
 **Leb wohl, lieber Dachs** (Susan Varley): Die Freunde halten sich an das, was der Dachs ihnen beigebracht hat. Im Buch verschwindet er durch einen langen Tunnel; sagt danach dazu: „Der Dachs ist tot, sein Körper bewegt sich nicht mehr.“ [14]
 
@@ -610,11 +676,21 @@ Bilder sind Bilder; was passiert ist, sagt ihr zuerst klar.
 
 > Wenn es zu viel wird oder ihr euch Sorgen macht.
 
-Trauer ist keine Krankheit. [1] Bei Kindern legt sich vieles nach Tagen oder Wochen (die Quelle meint 5- bis 9-Jährige) [3]; bei Erwachsenen lässt der Schmerz meist erst über Monate nach. [16] Ist es sehr heftig oder hört nicht auf, holt Hilfe.
+Trauer ist keine Krankheit. [6]
 
-Zeichen für die Kinderarztpraxis: Sie kommt lange nicht zurecht, nichts macht ihr Freude, sie schläft oder isst nicht, will sehr lange nicht allein sein oder fällt für längere Zeit in Kleinkindverhalten zurück. [2]
+Bei Kindern legt sich vieles nach Tagen oder Wochen (die Quelle meint 5- bis 9-Jährige). [2] Bei Erwachsenen lässt der Schmerz meist erst über Monate nach. [16]
 
-Sagt sie, dass oder wie sie sterben will, oder tut sie etwas Gefährliches: Bleib bei ihr, noch heute zum Arzt, nicht warten (nach der Sprechstunde 116117); bei akuter Gefahr oder im Zweifel 112 (in China 120 oder 110). Wollt ihr selbst nicht mehr leben oder habt Angst, euch etwas anzutun: sofort 112 (in China 120 oder 110), bleibt nicht allein. [17] Zum Reden, wenn ihr nicht mehr könnt: 0800 111 0 111 (in China 12356). Kommst du nach mehr als einem halben Jahr noch kaum durch den Alltag: Psychotherapie. [16]
+Ist es sehr heftig oder hört nicht auf, holt Hilfe.
+
+Zeichen für die Kinderarztpraxis: Sie kommt lange nicht zurecht, nichts macht ihr Freude, sie schläft oder isst nicht, will sehr lange nicht allein sein oder fällt für längere Zeit in Kleinkindverhalten zurück. [1]
+
+Sagt sie, dass oder wie sie sterben will, oder tut sie etwas Gefährliches: Bleib bei ihr, noch heute zum Arzt, nicht warten (nach der Sprechstunde 116117); bei akuter Gefahr oder im Zweifel 112 (in China 120 oder 110).
+
+Wollt ihr selbst nicht mehr leben oder habt Angst, euch etwas anzutun: sofort 112 (in China 120 oder 110), bleibt nicht allein. [17]
+
+Zum Reden, wenn ihr nicht mehr könnt: 0800 111 0 111 (in China 12356).
+
+Kommst du nach mehr als einem halben Jahr noch kaum durch den Alltag: Psychotherapie. [16]
 
 Der erste Satz am Telefon: 
 
@@ -637,12 +713,12 @@ Wenn Deutsch schwerfällt:
 
 ### Quellen
 
-1. Amtlich: Landeshauptstadt München, Stand Juli 2025: Mit Verlust und Abschied achtsam umgehen – Unterstützung und Anregungen für trauernde Familien https://info.muenchen.de/soz/pub/pdf/457_trauer.pdf (geprüft am 2026-12-26)
-2. Einrichtung: American Academy of Child and Adolescent Psychiatry: Grief and Children (Stand September 2023) https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Children-And-Grief-008.aspx (geprüft am 2026-12-26)
-3. Amtlich: Bildungsbüro Hongkong: Bilderbuch „Der Geschmack der Erinnerung“ mit Hinweisen für Eltern (für 5- bis 9-Jährige, Chinesisch) https://www.edb.gov.hk/attachment/tc/student-parents/crisis-management/about-crisis-management/bereavement-counselling-picture-book.pdf (geprüft am 2026-12-26)
-4. Einrichtung: Association of Child Psychotherapists (Großbritannien): Faltblatt zum Trauern für Eltern https://londonwaitingroom.nhs.uk/media/804/download?attachment= (geprüft am 2026-12-26)
-5. Einrichtung: Barmer: Wie Kinder trauern (Stand 2026) https://www.barmer.de/gesundheit-verstehen/psyche/trauer/kinder-1492490 (geprüft am 2026-12-26)
-6. Studie: Slaughter und Lyons 2003, Cognitive Psychology. 60 Vorschulkinder, 40 davon lernten, wie der Körper am Leben bleibt, nur Abstract https://doi.org/10.1016/s0010-0285%2802%2900504-2 (geprüft am 2026-12-26)
+1. Einrichtung: American Academy of Child and Adolescent Psychiatry: Grief and Children (Stand September 2023) https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Children-And-Grief-008.aspx (geprüft am 2026-12-26)
+2. Amtlich: Bildungsbüro Hongkong: Bilderbuch „Der Geschmack der Erinnerung“ mit Hinweisen für Eltern (für 5- bis 9-Jährige, Chinesisch) https://www.edb.gov.hk/attachment/tc/student-parents/crisis-management/about-crisis-management/bereavement-counselling-picture-book.pdf (geprüft am 2026-12-26)
+3. Einrichtung: Association of Child Psychotherapists (Großbritannien): Faltblatt zum Trauern für Eltern https://londonwaitingroom.nhs.uk/media/804/download?attachment= (geprüft am 2026-12-26)
+4. Einrichtung: Barmer: Wie Kinder trauern (Stand 2026) https://www.barmer.de/gesundheit-verstehen/psyche/trauer/kinder-1492490 (geprüft am 2026-12-26)
+5. Studie: Slaughter und Lyons 2003, Cognitive Psychology. 60 Vorschulkinder, 40 davon lernten, wie der Körper am Leben bleibt, nur Abstract https://doi.org/10.1016/s0010-0285%2802%2900504-2 (geprüft am 2026-12-26)
+6. Amtlich: Landeshauptstadt München, Stand Juli 2025: Mit Verlust und Abschied achtsam umgehen – Unterstützung und Anregungen für trauernde Familien https://info.muenchen.de/soz/pub/pdf/457_trauer.pdf (geprüft am 2026-12-26)
 7. Amtlich: NHS (Großbritannien): Kinder und Trauer https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/children-and-bereavement/ (geprüft am 2026-12-26)
 8. Recht: § 616 BGB, vorübergehende Verhinderung https://dejure.org/gesetze/BGB/616.html (geprüft am 2026-12-26)
 9. Recht: TV-L § 29, Tarifvertrag der Länder https://www.gesetze-bayern.de/Content/Document/TV_L-29 (geprüft am 2026-12-26)
@@ -664,7 +740,7 @@ Wenn Deutsch schwerfällt:
 - You probably agree on this: Three grown-ups are trying to protect Duoduo.
 - What it is really about: The question is how: soften it first, or say it plainly.
 - One small step for tonight: 
-  - She asks where she is: You both say: “Great-Grandma has died. Her body doesn’t move any more, and she won’t come back. We miss her.” (Then wait for her: “You can ask me anything, any time.”)
+  - She asks where she is: You both say: “Great-Grandma has died. Her body doesn’t move any more, and she won’t come back. We miss her.” (Pause, then tell her: “You can ask me anything, any time.”)
   - If she wants to go too: Maybe longing. Ask: “You want to go to Great-Grandma? Do you miss her? How do you think you get there?” Says she wants to die or how, or acts on it: doctor today (or 116117); danger or unsure: 112 (China 120, 110).
   - To the one crying turn and say: “I’m so sorry. I’ve got the little one tonight.”
 
@@ -686,14 +762,16 @@ Wenn Deutsch schwerfällt:
 - What you write isn’t sent anywhere and is gone when you close the page. To keep it, save it as a picture.
 - Putting nothing there and just sitting a while is fine too.
 
-If you’re crying, the lines at the top are enough. After that: what she may ask, how you two can take turns, the funeral and time off, and at the end things people often say and a few books. Xinyi, Jonas and four-year-old Duoduo are made up; evenings like this are real. Sentences with a small number lead to the source. Numbers and opening hours are as the official pages give them; anything without a number is experience or our own view.
+Your child asks where Great-Grandma is now, and you’re still crying yourself. Here are lines for tonight, and answers for what she may ask next. If it’s all too much right now, the lines at the very top are enough. If she says “I want to go to Great-Grandma too”, see [“If it’s serious” at the end](#sofort).
+
+*Xinyi, Jonas and Duoduo are made up; evenings like this aren’t. The small numbers take you to the source. No number means it’s experience or our own view. Helpline numbers and hours are as their own pages give them.*
 
 ### She says, “I want to go to Great-Grandma too”
 
-1. Don’t explain yet, and don’t panic. Grieving children sometimes suddenly say they want to die too. This can be longing for the person; listen carefully. [1] Get down and ask: “You want to go to Great-Grandma? Do you miss her? How do you think you get there?”
+1. Don’t explain yet, and don’t panic. Grieving children sometimes suddenly say they want to die too. This can be longing for the person; listen carefully. [6] Get down and ask: “You want to go to Great-Grandma? Do you miss her? How do you think you get there?”
 2. If she says “on a plane” or “to hug her”, she misses her and doesn’t yet understand that the dead don’t come back. Say it clearly: “Even a plane can’t take us to her. Someone who has died doesn’t come back. We can think of her together.”
 3. If she says she wants to die (even without saying how), or has already done something dangerous: stay with her and ring a doctor today, don’t wait (after hours, 116117 in Germany). In immediate danger, or if you’re unsure, ring 112 (120 or 110 in China).
-4. If she keeps on saying she wants to go to her: see a paediatrician and ask for a referral to child psychology or psychiatry. [2] Someone to talk to at night: 0800 111 0 111 (in German); in China 12356.
+4. If she keeps on saying she wants to go to her: see a paediatrician and ask for a referral to child psychology or psychiatry. [1] Someone to talk to at night: 0800 111 0 111 (in German); in China 12356.
 
 - Emergency (In Germany): 112 · Immediate danger: hurt, not responding, or doing something dangerous · 24 hours · German
 - Out-of-hours doctor (In Germany): 116117 · She says she wants to die, or how, and the surgery is closed · 24 hours · German
@@ -707,7 +785,7 @@ When it’s too much: 0800 111 0 111, day and night, in German. In China: 12356 
 
 ### Wednesday evening, a video call
 
-> One phone call, and the words “far, far away”.
+> One phone call, and the words “gone far away”.
 
 (An empty wicker chair with a knitted blanket over it; on the little table a phone glows, showing nothing but a waving hand.)
 
@@ -715,27 +793,35 @@ Xinyi’s phone rings: a video call from her mother. The eyes on the screen are 
 
 > Laolao: “My mum died this morning.” (我妈今天早上走了。)  
 
-Great-Grandma brought Xinyi up until she was six. Xinyi slides down against the fridge and cries out loud. Four-year-old Duoduo comes over holding a crayon, looks at the screen, then at Mum:
+Great-Grandma brought Xinyi up until she was six. Xinyi slides down against the fridge and cries out loud.
+
+Four-year-old Duoduo comes over holding a crayon, looks at the screen, then at Mum:
 
 > Duoduo: “Where is Great-Grandma now?” (太姥姥去哪儿了？)  
 
-Laolao wipes her face:
+Laolao, Duoduo’s gran, wipes her face:
 
 > Laolao: “Just say she’s gone far away. Don’t frighten the child.” (就说去很远的地方了。别吓着孩子。)  
 
-Laolao is afraid the child will be frightened and have bad dreams, and she can’t get the word out herself. Xinyi says it that way. Duoduo thinks:
+Laolao is afraid the child will be frightened and have bad dreams, and she can’t get the word “dead” out herself.
+
+Xinyi says it that way. Duoduo thinks:
 
 > Duoduo: “So when is she coming back?” (那她什么时候回来？)  
 
-Nobody has an answer. Jonas crouches beside her and opens his mouth. He knows how it’s said: „Uroma ist gestorben.“ (Great-Grandma has died.) Whether that’s too blunt, he isn’t sure. His wife is crying, and his mother-in-law is watching from the screen. He closes his mouth again.
+Nobody has an answer. Dad Jonas crouches beside Duoduo and opens his mouth. He knows how to say it: “Great-Grandma has died.” („Uroma ist gestorben.“) 
+
+But is that too blunt? His wife is crying, and his mother-in-law is watching from the screen. He closes his mouth again.
 
 Duoduo puts the crayon down:
 
 > Duoduo: “Then I want to go to Great-Grandma too.” (那我也想去找太姥姥。)  
 
-Xinyi cries harder. Jonas thinks: if we don’t tell her, she’ll wait for ever. Xinyi sees that he isn’t crying and thinks: he doesn’t know that’s the woman who brought me up.
+Xinyi cries harder. Jonas thinks: if we don’t tell her, Duoduo will wait for ever.
 
-Both are worried about Duoduo. Jonas isn’t crying because if he did, he couldn’t get a word out. And Laolao’s sentence comes from someone who lost her own mother this morning.
+Xinyi sees that he isn’t crying and thinks: he doesn’t even know this woman brought me up.
+
+Both are worried about Duoduo. Jonas isn’t crying because if he did, he couldn’t get a word out. And Laolao lost her own mother that morning.
 
 ### “I want to go to Great-Grandma too”
 
@@ -759,13 +845,17 @@ When you’ve listened:
 
 Give her something to do when she misses her: look at photos, draw a picture, make dumplings together.
 
-**If she says she wants to die (even without saying how), talks about how, or does something dangerous:** ring today, don’t wait: the paediatrician, or 116117 after hours; in immediate danger or if unsure 112 (120 or 110 in China). For you, someone to talk to: 0800 111 0 111 (in German); children can ring [116 111](tel:116111) themselves, Mon–Sat 2–8 pm; in China 12356. **If she keeps saying it:** ask for a referral to child psychology or psychiatry. [2]
+**If she says she wants to die (even without saying how), talks about how, or does something dangerous:** ring today, don’t wait: the paediatrician, or 116117 after hours; in immediate danger or if unsure 112 (120 or 110 in China).
+
+For you, someone to talk to: 0800 111 0 111 (in German); children can ring [116 111](tel:116111) themselves, Mon–Sat 2–8 pm; in China 12356.
+
+**If she keeps saying it:** ask for a referral to child psychology or psychiatry. [1]
 
 ### Tonight: how to tell her
 
 > Honest, short, then wait for her questions.
 
-One of you talks, the other sits on her other side. If your voice goes, swap.
+Sit down either side of her; one of you talks. If their voice goes, the other takes over.
 
 1. Sit on the floor, at her height. First, what has happened. “Great-Grandma has died.”
 2. Explain “dead” with things she can feel. “Her body doesn’t move any more: she doesn’t breathe, nothing hurts her, and she won’t come back.”
@@ -773,13 +863,17 @@ One of you talks, the other sits on her other side. If your voice goes, swap.
 4. Then pause. Answer what she asks, not everything at once. “You can ask me anything, any time.”
 5. What your family believes comes after that. “In our family we believe …”
 
-**Don’t say “fallen asleep”, “gone on a journey” or “gone far away”.** Hong Kong’s education bureau, a German health insurer and British child psychotherapists advise against it: children take it literally, fear going to sleep or feel left behind. [3] [4] The insurer, Barmer, names „eingeschlafen“ and „auf Reise gegangen“ in particular. [5] The same goes for the Chinese “走了” (gone).
+**Don’t say “fallen asleep”, “gone on a journey” or “gone far away”.** Hong Kong’s education bureau, a German health insurer and British child psychotherapists advise against it: children take it literally, fear going to sleep or feel left behind. [2] [3]
 
-**Explaining through the body helps.** In one study, preschoolers who had learnt how the body stays alive understood death much better. [6]
+The insurer, Barmer, names “fallen asleep” („eingeschlafen“)  and “gone on a journey” („auf Reise gegangen“)  in particular. [4] The same goes for the Chinese “走了” (gone).
 
-**Keep the days as they are.** Meals, sleep, nursery: change as little as you can for now. [1]
+**Explaining through the body helps.** In one study, preschoolers who had learnt how the body stays alive understood death much better. [5]
 
-**You believe different things?** “She’s in heaven”, “她看着咱们呢” (she’s watching over us) and visiting the grave at the Qingming festival can all stand side by side. First be clear: her body doesn’t move any more, she won’t come back. Then: “Mum’s family believes this, Dad’s family believes that.”
+**Keep the days as they are.** Meals, sleep, nursery: change as little as you can for now. [6]
+
+**You believe different things?** “She’s in heaven”, “She’s watching over us” (她看着咱们呢) and visiting the grave at the Qingming festival can all go together.
+
+First be clear, though: her body doesn’t move any more, she won’t come back. Then: “Mum’s family believes this, Dad’s family believes that.”
 
 **On your own with her?** The same sentences. If you’re crying too hard to speak, hold her until you can.
 
@@ -793,7 +887,7 @@ One of you talks, the other sits on her other side. If your voice goes, swap.
 - de: „Nein. Von nichts, was du machst, denkst oder sagst, stirbt jemand.“
 - en: “No. Nothing you do, think or say can make someone die.”
 
-Younger children often believe it was their fault. You can say this even if she doesn’t ask. [2] [4]
+Younger children often believe it was their fault. You can say this even if she doesn’t ask. [1] [3]
 
 “Will you die too?”: 
 
@@ -825,7 +919,9 @@ Younger children often believe it was their fault. You can say this even if she 
 
 > Both want to protect her, from different things.
 
-Xinyi and Laolao don’t want her to be frightened, and they’re right: so hold her while you say it, and pause. Jonas doesn’t want her waiting, and he’s right too. **Each of them is half right.**
+Xinyi and Laolao don’t want Duoduo to be frightened, and they’re right: so hold her while you say it, and pause.
+
+Jonas doesn’t want her waiting for nothing, and he’s right too. **Each side is half right.**
 
 Only that night does Jonas say it: when he was five his grandfather died, and he was told Grandpa had fallen asleep. For weeks he didn’t dare close his eyes.
 
@@ -855,15 +951,19 @@ On the phone to Laolao, agree beforehand:
 - de: „Heute ist für dich schon schwer genug. Die schweren Fragen beantworten wir. Wenn du magst, erzählst du ihr später von Uroma, ja?“
 - en: “Today is hard enough for you. We’ll take the hard questions. When you’re ready, will you tell her about Great-Grandma?”
 
-**Crying or not, it’s all grief.** Neither of you comments on that today, and nobody corrects how the other puts it to the child (“You can’t say that”). Words can wait till tomorrow. (Our experience, not research.)
+**Crying or not, it’s all grief.** Don’t hold it against each other today. And don’t correct the other in front of the child (“You can’t say that”); talk about that tomorrow. (Our experience, not research.)
 
 (On the windowsill in the evening light: a lit lamp, a pair of reading glasses and a jar of sweets; a small hand and a big one rest side by side on the edge.)
 
 ### The funeral, time off, and afterwards
 
-> The funeral, the flight to China, remembering, and you.
+> Saying goodbye, time off, remembering, and when Mum flies alone.
 
-**Take her to say goodbye?** Either is fine. Left out, she may feel excluded. [7] If she comes, tell her first what she’ll see, give her something small to do (lay a flower or a drawing), and ask someone she knows to be there just for her and take her out whenever she likes. [1] If she’s frightened, don’t make her; a candle and photos at home are a goodbye too. [2]
+**Take her to say goodbye?** Either is fine. Left out, she may feel excluded. [7]
+
+If she comes, tell her first what she’ll see, and give her something small to do (lay a flower or a drawing). Ask someone she knows to be there just for her and take her out whenever she likes. [6]
+
+If she’s frightened, don’t make her; a candle and photos at home are a goodbye too. [1]
 
 When paper is burnt: 
 
@@ -893,7 +993,11 @@ Before the flight:
 - de: „Ich fliege zu Laolao. Dort sagen wir alle zusammen Tschüss. Uroma besuchen kann niemand mehr, sie ist tot. In sieben Tagen bin ich wieder da. Mal jeden Tag einen Kreis in den Kalender.“
 - en: “I’m flying to Laolao’s. We’ll all say goodbye together. Nobody can visit Great-Grandma any more; she has died. I’ll be back in seven days. Draw a circle on the calendar each day.”
 
-**Time off in Germany:** the law only says you keep your pay for a short absence that isn’t your fault; it names no number of days for a death; your contract or collective agreement can change this, including narrowing or excluding it. [8] Public employees of the federal states, for example, get two working days for a spouse or registered partner, child or parent; grandparents aren’t listed, a gap in the rule that says nothing about how close she was, and the employer may give up to three days for other urgent matters but doesn’t have to. [9] Ask HR, check your contract, or take leave.
+**Time off in Germany:** the law only says you keep your pay for a short absence that isn’t your fault. It names no number of days for a death. Your contract or collective agreement can change this, including narrowing or excluding it. [8]
+
+Public employees of the federal states, for example, get two working days for a spouse or registered partner, child or parent. Grandparents aren’t listed; that’s a gap in the rule and says nothing about how close she was. The employer may give up to three days for other urgent matters but doesn’t have to. [9]
+
+Ask HR, check your contract, or take leave.
 
 **If you work in China:** bereavement leave is paid, [10] but the old national rule lists only parents, spouse and children; employers and local rules may give more. [11]
 
@@ -905,18 +1009,18 @@ Before the flight:
 
 > Six things people often say, one by one.
 
-- “She’s too little, don’t tell her yet.” → **Doesn’t hold up**: In a British study, some children grasped key points at four or five. Keep it from her and she still notices something is wrong, and is only more bewildered. [4] [12] Bear in mind: That death is for ever is usually only firm by five to seven. [13]
-- “Say she’s gone far away.” → **Doesn’t hold up**: Wanting to protect her is right. But a German health insurer, British child psychotherapists and Hong Kong’s education bureau advise against euphemisms: children take them literally, fear going to sleep or feel abandoned. [3] [4] Bear in mind: No experiment has tested it. Saying it once does no great harm: “Great-Grandma hasn’t gone on a trip. She has died.”
-- “Great-Grandma is a star now.” → **Never checked**: We found no study of what star and heaven pictures do to children. The Munich handbook says that for religious families such images can give comfort. [1] Our view: first be clear: her body doesn’t move, she won’t come back. Then the star. [1] Bear in mind: Never checked doesn’t mean it’s a lie.
-- “Don’t cry in front of her.” → **Doesn’t hold up**: Seeing you cry and knowing you’re struggling too does her no harm. [4] Bear in mind: Just don’t let her become the grown-ups’ comforter. [1]
-- “She’s playing, so she can’t be that upset.” → **Doesn’t hold up**: The Munich handbook calls children “puddle jumpers”: they hop into grief and out again. [1] Bear in mind: Playing doesn’t mean everything is fine.
-- “A funeral will give her nightmares.” → **Never checked**: We found no figures on nightmares. The Munich handbook says children have a right to say goodbye; American child psychiatrists say a frightened child shouldn’t be made to go. [2] [1] Bear in mind: If she’s scared, a candle and photos at home are a goodbye too.
+- “She’s too little, don’t tell her yet.” → **Doesn’t hold up**: In a British study, some children grasped key points at four or five. Keep it from her and she still notices something is wrong, and is only more bewildered. [3] [12] Bear in mind: That death is for ever is usually only firm by five to seven. [13]
+- “Say she’s gone far away.” → **Doesn’t hold up**: Wanting to protect her is right. But a German health insurer, British child psychotherapists and Hong Kong’s education bureau advise against euphemisms: children take them literally, fear going to sleep or feel abandoned. [2] [3] Bear in mind: No experiment has tested it. Saying it once does no great harm: “Great-Grandma hasn’t gone on a trip. She has died.”
+- “Great-Grandma is a star now.” → **Never checked**: We found no study of what star and heaven pictures do to children. The Munich handbook says that for religious families such images can give comfort. [6] Our view: first be clear: her body doesn’t move, she won’t come back. Then the star. [6] Bear in mind: Never checked doesn’t mean it’s a lie.
+- “Don’t cry in front of her.” → **Doesn’t hold up**: Seeing you cry and knowing you’re struggling too does her no harm. [3] Bear in mind: Just don’t let her become the grown-ups’ comforter. [6]
+- “She’s playing, so she can’t be that upset.” → **Doesn’t hold up**: The Munich handbook calls children “puddle jumpers”: they hop into grief and out again. [6] Bear in mind: Playing doesn’t mean everything is fine.
+- “A funeral will give her nightmares.” → **Never checked**: We found no figures on nightmares. The Munich handbook says children have a right to say goodbye; American child psychiatrists say a frightened child shouldn’t be made to go. [1] [6] Bear in mind: If she’s scared, a candle and photos at home are a goodbye too.
 
 ### Books to look at together
 
 > Books to look at together.
 
-**“The Taste of Missing Someone”** (懷念的味道, Hong Kong Education Bureau, free online, in Chinese): a boy’s gran dies after an illness; the grown-ups say plainly that she has died and explain it with a dead goldfish. For ages 5 to 9; at four, pick pages. [3]
+**“The Taste of Missing Someone”** (懷念的味道, Hong Kong Education Bureau, free online, in Chinese): a boy’s gran dies after an illness; the grown-ups say plainly that she has died and explain it with a dead goldfish. For ages 5 to 9; at four, pick pages. [2]
 
 **Badger’s Parting Gifts** (Susan Varley): his friends hold on to what Badger taught them. In the book he goes down a long tunnel; add afterwards, “Badger has died; his body doesn’t move any more.” [14]
 
@@ -928,11 +1032,21 @@ Pictures are pictures; say what has happened clearly first.
 
 > When it’s too much, or you’re worried.
 
-Grief isn’t an illness. [1] In children much of it eases within days or weeks (the source means ages 5 to 9) [3]; adults usually need months. [16] If it is very intense or doesn’t ease, get help.
+Grief isn’t an illness. [6]
 
-Signs for the paediatrician: she isn’t coping for a long time, nothing interests her, she isn’t sleeping or eating, won’t be alone for weeks on end, or acts much younger for a long while. [2]
+In children much of it eases within days or weeks (the source means ages 5 to 9). [2] Adults usually need months. [16]
 
-If she says she wants to die or how, or does something dangerous: stay with her and see a doctor today, don’t wait (after hours 116117 in Germany); in immediate danger or if unsure ring 112 (120 or 110 in China). If you don’t want to be alive or fear you might harm yourself: ring 112 now (120 or 110 in China) and don’t stay alone. [17] If you can’t cope and need to talk: 0800 111 0 111 (in China 12356). If after more than six months you can still barely get through the day: psychotherapy. [16]
+If it is very intense or doesn’t ease, get help.
+
+Signs for the paediatrician: she isn’t coping for a long time, nothing interests her, she isn’t sleeping or eating, won’t be alone for weeks on end, or acts much younger for a long while. [1]
+
+If she says she wants to die or how, or does something dangerous: stay with her and see a doctor today, don’t wait (after hours 116117 in Germany); in immediate danger or if unsure ring 112 (120 or 110 in China).
+
+If you don’t want to be alive or fear you might harm yourself: ring 112 now (120 or 110 in China) and don’t stay alone. [17]
+
+If you can’t cope and need to talk: 0800 111 0 111 (in China 12356).
+
+If after more than six months you can still barely get through the day: psychotherapy. [16]
 
 Your first sentence on the phone: 
 
@@ -955,12 +1069,12 @@ If German is hard:
 
 ### Sources
 
-1. Official: City of Munich, July 2025: “Mit Verlust und Abschied achtsam umgehen”, handbook for bereaved families (in German), relevant pages https://info.muenchen.de/soz/pub/pdf/457_trauer.pdf (checked 2026-12-26)
-2. Organisation: American Academy of Child and Adolescent Psychiatry: Grief and Children (updated September 2023) https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Children-And-Grief-008.aspx (checked 2026-12-26)
-3. Official: Hong Kong Education Bureau picture book “The Taste of Missing Someone”, with notes for parents (ages 5–9, in Chinese) https://www.edb.gov.hk/attachment/tc/student-parents/crisis-management/about-crisis-management/bereavement-counselling-picture-book.pdf (checked 2026-12-26)
-4. Organisation: Association of Child Psychotherapists (UK): bereavement leaflet for parents https://londonwaitingroom.nhs.uk/media/804/download?attachment= (checked 2026-12-26)
-5. Organisation: Barmer health insurer: how children grieve (updated 2026, in German) https://www.barmer.de/gesundheit-verstehen/psyche/trauer/kinder-1492490 (checked 2026-12-26)
-6. Study: Slaughter and Lyons 2003, Cognitive Psychology. 60 preschoolers, 40 of them taught how the body stays alive, abstract only https://doi.org/10.1016/s0010-0285%2802%2900504-2 (checked 2026-12-26)
+1. Organisation: American Academy of Child and Adolescent Psychiatry: Grief and Children (updated September 2023) https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Children-And-Grief-008.aspx (checked 2026-12-26)
+2. Official: Hong Kong Education Bureau picture book “The Taste of Missing Someone”, with notes for parents (ages 5–9, in Chinese) https://www.edb.gov.hk/attachment/tc/student-parents/crisis-management/about-crisis-management/bereavement-counselling-picture-book.pdf (checked 2026-12-26)
+3. Organisation: Association of Child Psychotherapists (UK): bereavement leaflet for parents https://londonwaitingroom.nhs.uk/media/804/download?attachment= (checked 2026-12-26)
+4. Organisation: Barmer health insurer: how children grieve (updated 2026, in German) https://www.barmer.de/gesundheit-verstehen/psyche/trauer/kinder-1492490 (checked 2026-12-26)
+5. Study: Slaughter and Lyons 2003, Cognitive Psychology. 60 preschoolers, 40 of them taught how the body stays alive, abstract only https://doi.org/10.1016/s0010-0285%2802%2900504-2 (checked 2026-12-26)
+6. Official: City of Munich, July 2025: “Mit Verlust und Abschied achtsam umgehen”, handbook for bereaved families (in German), relevant pages https://info.muenchen.de/soz/pub/pdf/457_trauer.pdf (checked 2026-12-26)
 7. Official: NHS: children and bereavement https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/children-and-bereavement/ (checked 2026-12-26)
 8. Law: German Civil Code, section 616 (brief absence with pay) https://dejure.org/gesetze/BGB/616.html (checked 2026-12-26)
 9. Law: German federal-state public sector agreement TV-L, section 29 https://www.gesetze-bayern.de/Content/Document/TV_L-29 (checked 2026-12-26)

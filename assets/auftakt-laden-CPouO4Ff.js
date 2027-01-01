@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/auftakt-C5Is_9Q1.js","assets/jsx-runtime-B-hcVAMW.js","assets/auftakt-MtsdV7RC.css"])))=>i.map(i=>d[i]);
-import{i as e}from"./jsx-runtime-B-hcVAMW.js";import{t}from"./index-CbGV-mrg.js";var n=e({Auftakt:()=>r,fetchAuftakt:()=>a}),r=()=>null,i=null,a=()=>i??=t(()=>import(`./auftakt-C5Is_9Q1.js`).then(e=>{r=e.default}),__vite__mapDeps([0,1,2])).catch(()=>{i=null});export{n,r as t};

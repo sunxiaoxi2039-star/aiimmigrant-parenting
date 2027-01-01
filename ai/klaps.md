@@ -31,7 +31,7 @@
   - 刚才动手的是你：拽回来是对的。先看伤，再说： “刚才我打了你。是我不对，不是你的错。” (一个人带，他安全时： “我到隔壁一分钟，马上回来。”)
   - 在旁边看见的是你：别当着他吵。晚上说： “今天的事，我们说五分钟？”
 
-- 按住它，跟着呼吸，让手慢慢放下来。
+- 按住，跟着呼吸，让这只手慢慢放下来。
 - 吸气…
 - 慢慢呼…
 - 停在这儿也行。再按住，接着落。
@@ -48,17 +48,23 @@
 - 一个人带：把他放在安全的地方，到隔壁房间待两分钟，别出家门。
 - 一只大人的手举在桌子上方。画里没有孩子。
 
-过马路时他挣开了手。车刹住了，他被一把拽回来，接着屁股上挨了一下。这一篇先说打完以后怎么办，再说两个大人怎么说这件事，最后讲两国法律和研究。德国连体罚都不许，中国不许对孩子实施家庭暴力，两国官方给家长的话都是别打。所以打不打，不是见仁见智：别打。Tobias、陈悦和五岁的诺亚是编的，这样的下午不是。儿子女儿都一样用。带小数字的句子，点开就是出处；不带的，是过日子的经验，或者我们自己的看法。
+过马路时他挣开了手。车刹住了，他被一把拽回来，接着屁股上挨了一下。打完以后怎么办，这里先说：看伤、认错，都有能照着说的话。再说两个大人怎么谈，最后是两国的法律和研究。两国官方给家长的话都是别打，我们也这么说。
+
+*Tobias、陈悦和诺亚是编的，这样的下午不是。儿子女儿都一样用。小数字点开是出处，没有数字的是经验或我们的看法。*
 
 ### 先看他伤着没有
 
-1. **马上打 112（在中国打 120）：**叫不醒、没反应、没有正常呼吸、抽搐。照电话里说的做。 [1] [2]
-2. **打到头后有这些，也马上打：**昏过去过（哪怕一下）、吐了（哪怕一次）或越来越恶心、特别困或迷糊、认不出人、看东西重影模糊、说话走路不对劲、瞳孔一大一小、头痛越来越重（小的可能一直哭）、耳鼻流血或流水、听东西不对、手脚发麻或没力气、头骨凹下去或伤口里扎着东西、车祸那样的高速撞击、 [3]不肯吃喝、样子和平时不一样。 [4] [5]
-3. **使劲摇过他（抱着轻轻摇哄睡不算）：**哪怕外表看不出什么，也马上送最近的医院。 [6] [7]
-4. **今天就让医生看（晚上、周末打 116 117）：**脸或肚子挨了打，用东西打的，身上有伤；拿不准也打 116 117 问。脸上挨打也算打到头：走路不稳、吐、嗜睡，马上打 112。 [4]肚子：脸色发白、哭个不停、肚子鼓起或瘪进去、蜷着腿不肯动，马上打 112（在中国 120）。 [8]
-5. **胳膊：**拽过手腕以后，他护着那只胳膊不肯用、一动就疼，可能是手肘脱位，当天看医生，别自己掰。 [9]
-6. **打到头、看着没事：今天也让医生看（晚上、周末打 116 117）。** [4]医生看过让回家的：接下来三天（72 小时）别让他一个人，夜里看两三次，呼吸稳不稳、叫不叫得醒；一有上面的表现就打 112。 [5]
-7. **怕自己还会再动手：**先让他待在安全的地方（离开马路、炉子、水、阳台），自己走开一小会儿（别出家门）；现在就打 TelefonSeelsorge 0800 111 0 111（德语），夜里也有人接；人在中国打 12356。 [10]
+1. **马上打 112（在中国打 120）：**叫不醒、没反应、没有正常呼吸、抽搐。照电话里说的做。 [30] [31]
+2. **打到头后有这些，也马上打：**昏过去过（哪怕一下）、吐了（哪怕一次）或越来越恶心、特别困或迷糊、认不出人、看东西重影模糊、说话走路不对劲、瞳孔一大一小、头痛越来越重（小的可能一直哭）、耳鼻流血或流水、听东西不对、手脚发麻或没力气、头骨凹下去或伤口里扎着东西、车祸那样的高速撞击、 [32]不肯吃喝、样子和平时不一样。 [33] [34]
+3. **使劲摇过他（抱着轻轻摇哄睡不算）：**哪怕外表看不出什么，也马上送最近的医院。 [35] [36]
+4. **今天就让医生看（晚上、周末打 116 117）：**脸或肚子挨了打，用东西打的，身上有伤；拿不准也打 116 117 问。
+
+脸上挨打也算打到头：走路不稳、吐、嗜睡，马上打 112。 [33]
+
+肚子：脸色发白、哭个不停、肚子鼓起或瘪进去、蜷着腿不肯动，马上打 112（在中国 120）。 [37]
+5. **胳膊：**拽过手腕以后，他护着那只胳膊不肯用、一动就疼，可能是手肘脱位，当天看医生，别自己掰。 [38]
+6. **打到头、看着没事：今天也让医生看（晚上、周末打 116 117）。** [33]医生看过让回家的：接下来三天（72 小时）别让他一个人，夜里看两三次，呼吸稳不稳、叫不叫得醒；一有上面的表现就打 112。 [34]
+7. **怕自己还会再动手：**先让他待在安全的地方（离开马路、炉子、水、阳台），自己走开一小会儿（别出家门）；现在就打 TelefonSeelsorge 0800 111 0 111（德语），夜里也有人接；人在中国打 12356。 [1]
 8. **对方正在打、你拦不住：**打 110 或 112。
 
 - Notruf (在德国)：112 · 没意识、没呼吸、喘不上气 · 全天 · 德语
@@ -79,17 +85,25 @@
 
 (马路边的斑马线旁，一只大手紧紧攥住一只小手腕；马路沿上掉着一只小鞋。)
 
-星期六，Tobias 带诺亚去买面包。诺亚五岁，看见对面的狗，手一挣就往马路上跑。一辆车刹住了。Tobias 一把攥住他的手腕拽回来，小鞋掉了一只。接着，屁股上一下。
+星期六，爸爸 Tobias 带诺亚去买面包。诺亚五岁，看见对面的狗，手一挣就往马路上跑。一辆车刹住了。
 
-诺亚愣了两秒，哇地哭了。回到家，陈悦看见他手腕上红了一圈。
+Tobias 一把攥住他的手腕拽回来，小鞋掉了一只。接着，屁股上一下。
 
-> 陈悦：„Hast du ihn gehauen?“（你打他了？）  
-> Tobias：„War doch nur ein Klaps. Er wäre fast überfahren worden!“（就打了一下。他差点被车撞！）  
-> 陈悦：„Das geht gar nicht.“（这绝对不行。）  
+诺亚愣了两秒，哇地哭了。回到家，妈妈陈悦看见他手腕上红了一圈。
 
-晚上视频，姥爷听说了，摆摆手：“男孩子，不打不成器。”过一会儿爷爷打电话来：„Ein Klaps hat noch keinem geschadet.“（打一下又打不坏谁。）两个爷爷难得想到一块儿。陈悦没接话。她小时候挨过尺子，发过誓不打孩子。
+> 陈悦：“你打他了？” („Hast du ihn gehauen?“)  
+> Tobias：“就打了一下。他差点被车撞！” („War doch nur ein Klaps. Er wäre fast überfahren worden!“)  
+> 陈悦：“这绝对不行。” („Das geht gar nicht.“)  
 
-**Tobias 那句“就打了一下”，是说自己不是坏爸爸。陈悦那句“绝对不行”，是因为她记得挨打时有多怕。两个人都在说自己小时候。**
+晚上视频，姥爷听说了，摆摆手：“男孩子，不打不成器。”
+
+过一会儿爷爷打电话来：“打一下又打不坏谁。” („Ein Klaps hat noch keinem geschadet.“) 两位老人难得想到一块儿。
+
+陈悦没接话。她小时候挨过尺子，发过誓不打孩子。
+
+**两个人都在说自己小时候。**
+
+Tobias 那句“就打了一下”，是说自己不是坏爸爸。陈悦那句“绝对不行”，是因为她记得挨打时有多怕。
 
 ### 打完以后的十分钟
 
@@ -97,7 +111,9 @@
 
 **把他从马路上拽回来是对的。**危险眼前，抓住他、抱开他，是在护着他。后面那一下不是。
 
-“这一下会不会伤到他？”专门研究“只打过一次”的，我们没查到。要紧的是打完以后：看伤、认错，别让它变成习惯。
+“这一下会不会伤到他？”专门研究“只打过一次”的，我们没查到。
+
+要紧的是打完以后：看伤、认错，别让它变成习惯。
 
 1. 自己先停一下：手放下，呼一口长气。火还高就先走开一分钟：先看他在安全的地方，走之前说一声。 “我到隔壁一分钟，马上回来。”
 2. 蹲到他的高度，看看哪儿红了、肿了、疼不疼。打到头、脸、肚子，或者他不对劲，看上面那一块。 “哪儿疼？给我看看。”
@@ -114,7 +130,7 @@
 
 ### 两个大人：别在他面前定罪
 
-> 两个人都在说自己小时候。
+> 等他睡了再谈：先说怕什么，再定下次怎么办。
 
 当着诺亚，不争谁对。陈悦可以只说一句“我来”，让 Tobias 去喝口水。等诺亚睡了，再谈。
 
@@ -142,7 +158,7 @@
 开口这一句：
 
 - zh: “今天路上的事，说五分钟好吗？我不是要判谁错。”
-- de: „Reden wir fünf Minuten über heute? Ich will nicht richten.“
+- de: „Reden wir fünf Minuten über heute? Es geht nicht darum, wer schuld ist.“
 - en: “Can we talk about today for five minutes? I’m not judging.”
 
 他说“就一下，至于吗”：
@@ -153,9 +169,9 @@
 
 打的那个觉得被当成坏人，可以说：
 
-- zh: “你那样看我，我觉得自己像个坏人。我知道不对。你也看见我怕了吗？”
-- de: „Wenn du mich so ansiehst, fühl ich mich wie ein Schläger. Ich weiß, es war falsch. Siehst du auch meine Angst?“
-- en: “When you look at me like that, I feel like a bully. I know it was wrong. Do you see I was scared too?”
+- zh: “你那样看我，我觉得自己像个坏人。我知道不对。可我当时也吓坏了。”
+- de: „Wenn du mich so ansiehst, fühl ich mich wie ein Schläger. Ich weiß, es war falsch. Aber ich hatte auch solche Angst.“
+- en: “When you look at me like that, I feel like a bully. I know it was wrong. But I was so scared too.”
 
 1. 打了的那个先说：当时怕什么。 “我怕他被车撞，然后打了他。以后我不想这样。”
 2. 看见的那个说自己怕什么，不说对方是什么人。 “我小时候很怕大人。我不想他也那样怕我们。”
@@ -203,12 +219,12 @@
 
 诺亚洗完澡，坐在床边。Tobias 把手摊开，手心朝上放在桌上。
 
-> Tobias：„Ich hab dich heute gehauen. Das war falsch. Dafür kannst du nichts.“（今天我打了你。是我不对，不是你的错。）  
+> Tobias：“今天我打了你。是我不对，不是你的错。” („Ich hab dich heute gehauen. Das war falsch. Dafür kannst du nichts.“)  
 
 诺亚看了看那只手，半天没动。后来伸出两根手指，搭在爸爸手心里。
 
-> 诺亚：„Und der Hund?“（那只狗呢？）  
-> Tobias：„Den gucken wir uns morgen an. An der Hand.“（明天咱们去看。牵着手看。）  
+> 诺亚：“那只狗呢？” („Und der Hund?“)  
+> Tobias：“明天咱们去看。牵着手看。” („Den gucken wir uns morgen an. An der Hand.“)  
 
 (桌上一只摊开的大手，手心朝上；一只小手的两根手指轻轻搭在上面。)
 
@@ -216,9 +232,17 @@
 
 > 怕自己再动手，今天就打。
 
-打过一次，怕还会有下一次，或者已经有过好几次：这是可以求助的事，打电话不等于报案。德国：0800 111 0 111，夜里也有人接。人在中国：12356。 [10]
+打过一次，怕还会有下一次，或者已经有过好几次：这是可以求助的事，打电话不等于报案。
 
-怕自己下回还动手，也可以找当地的儿童保护中心（Kinderschutz-Zentrum）：保密、可以匿名、通常免费。只有当他们有理由认为孩子有危险时，才会请青少年局介入，并告诉你。 [11]要是家里经常动手，或者也打你：女性可以打 116 016，有中文口译；话费单上没有，手机里的通话记录要自己删。 [12] [13]男性打 0800 123 99 00（德语，周一到周四 8–20 点，周五 8–15 点）。 [14]
+德国：0800 111 0 111，夜里也有人接。人在中国：12356。 [1]
+
+怕自己下回还动手，也可以找当地的儿童保护中心（Kinderschutz-Zentrum）：保密、可以匿名、通常免费。
+
+只有当他们有理由认为孩子有危险时，才会请青少年局介入，并告诉你。 [2]
+
+要是家里经常动手，或者也打你：女性可以打 116 016，有中文口译；话费单上没有，手机里的通话记录要自己删。 [3] [4]
+
+男性打 0800 123 99 00（德语，周一到周四 8–20 点，周五 8–15 点）。 [5]
 
 - TelefonSeelsorge (在德国)：0800 111 0 111 · 夜里也有人接，什么都可以说。免费，不用报名字。占线就换 0800 111 0 222 或者 116 123 · 全天 · 德语
 - 受暴妇女求助热线 (在德国)：116 016 · 女性遭受暴力时（比如伴侣动手）。匿名、免费，家人朋友也可以打 · 全天 · 德语，可要中文口译
@@ -233,98 +257,150 @@
 
 > 德国连体罚都不许，中国不许家庭暴力。青少年局先帮忙。
 
-**德国法律, 民法典（BGB）第 1631 条第 2 款** [15]
+**德国法律, 民法典（BGB）第 1631 条第 2 款** [6]
 
 > Das Kind hat ein Recht auf Pflege und Erziehung unter Ausschluss von Gewalt, körperlichen Bestrafungen, seelischen Verletzungen und anderen entwürdigenden Maßnahmen.
 
 译文：孩子有权得到照料和教育，其中不得有暴力、体罚、精神上的伤害，以及其他有损尊严的做法。
 
-**中国法律, 反家庭暴力法 第十二条** [16]
+**中国法律, 反家庭暴力法 第十二条** [7]
 
 > 未成年人的监护人应当以文明的方式进行家庭教育，依法履行监护和教育职责，不得实施家庭暴力。
 
-**中国法律, 未成年人保护法 第十七条** [17]
+**中国法律, 未成年人保护法 第十七条** [8]
 
 > 未成年人的父母或者其他监护人不得实施下列行为：（一）虐待、遗弃、非法送养未成年人或者对未成年人实施家庭暴力
 
-**两国写法不一样。**德国连体罚都明文排除。中国法律里，爸妈不得对孩子实施家庭暴力，反家暴法说的家庭暴力包括殴打 [16]；爸妈的监护职责里也有“合理管教”，可同一部未成年人保护法紧接着就禁止家庭暴力 [17]。“体罚”两个字的禁令，是写给学校、幼儿园老师的 [17]。轻轻打一下算不算家庭暴力，法条没写明，我们也没查到官方解释。官方给爸妈的话倒很清楚：教育部的指南写“幼儿做错事时要冷静处理，不厉声斥责，更不能打骂” [18]，最高法写“不打不成器”绝不可以成为虐待的借口 [19]。
+**两国写法不一样。**
 
-**打过一次，青少年局（Jugendamt）会不会把孩子带走？**联邦家庭部网站上的一份家长小册子这样说德国那次修法：“不是要请检察官进儿童房。”（说的是民法那次修改；刑法照样适用。） [20]法律的顺序是先帮忙：青少年局知道有重要迹象说明孩子可能有危险，要评估风险；觉得帮得上、有必要，就必须向爸妈提供帮助。 [21]把孩子和家里分开是最后的办法：只有别的办法、包括公共帮助都挡不住危险时才可以。 [22]
+德国连体罚都明文排除。
 
-跟爸妈住在德国的孩子，青少年局只有两种情况能先接走：一是孩子自己开口要求保护；二是情况紧急，并且爸妈不反对，或者等不及家庭法院决定。爸妈反对的，青少年局要么马上把孩子交还（它认为没有危险，或爸妈肯而且能排除危险），要么请法院决定。 [23]
+中国法律里，爸妈不得对孩子实施家庭暴力，反家暴法说的家庭暴力包括殴打。 [7]爸妈的监护职责里也有“合理管教”，可同一部未成年人保护法紧接着就禁止家庭暴力。 [8]
 
-法律里没有“打一下就带走”这一条；可也没人能打包票。别因为怕这个，该看医生的时候拖着不去。怕自己下回还动手，可以自己开口问：法律本来就要求给爸妈帮助，包括怎么不动手解决家里的冲突 [24]；教育咨询处（Erziehungsberatung）就是给爸妈开的。 [25]
+“体罚”两个字的禁令，是写给学校、幼儿园老师的。 [8]
+
+轻轻打一下算不算家庭暴力，法条没写明，我们也没查到官方解释。
+
+官方给爸妈的话倒很清楚。教育部的指南写“幼儿做错事时要冷静处理，不厉声斥责，更不能打骂”。 [9]最高法写“不打不成器”绝不可以成为虐待的借口。 [10]
+
+**打过一次，青少年局（Jugendamt）会不会把孩子带走？**
+
+联邦家庭部网站上的一份家长小册子这样说德国那次修法：“不是要请检察官进儿童房。”（说的是民法那次修改；刑法照样适用。） [11]
+
+法律的顺序是先帮忙：青少年局知道有重要迹象说明孩子可能有危险，要评估风险；觉得帮得上、有必要，就必须向爸妈提供帮助。 [12]
+
+把孩子和家里分开是最后的办法：只有别的办法、包括公共帮助都挡不住危险时才可以。 [13]
+
+跟爸妈住在德国的孩子，青少年局只有两种情况能先接走：
+
+一是孩子自己开口要求保护；
+
+二是情况紧急，并且爸妈不反对，或者等不及家庭法院决定。
+
+爸妈反对的，青少年局要么马上把孩子交还（它认为没有危险，或爸妈肯而且能排除危险），要么请法院决定。 [14]
+
+法律里没有“打一下就带走”这一条；可也没人能打包票。
+
+别因为怕这个，该看医生的时候拖着不去。
+
+怕自己下回还动手，可以自己开口问：法律本来就要求给爸妈帮助，包括怎么不动手解决家里的冲突 [15]；教育咨询处（Erziehungsberatung）就是给爸妈开的。 [16]
 
 ### 研究说到哪一步
 
 > 打和更多问题连在一起，没看到好处。
 
-**很多研究看到同一个方向：打和后来更多问题连在一起，没看到好处。**一项汇总（约 16 万个孩子，只算打屁股、打手脚）：17 类结果里 13 类有关联，全是坏的那一头。 [26]另一篇只看追踪研究（69 项）：体罚以后，打人、对着干这类问题增多，没有看到变好的。 [27]世界卫生组织的说法：伤身心、问题行为越来越多、没有任何好结果。 [28]
+**很多研究看到同一个方向：打和后来更多问题连在一起，没看到好处。**
 
-**别说过头。**这些多是观察研究，说不了某个孩子一定会怎样。把孩子原来的脾气和表现考虑进去以后，另一项汇总看到的关联很小，作者认为影响有限。 [29]专门看“只打过一次”的研究，没查到。所以不能说打一下就毁了他，也不能说打一下没事。
+一项汇总（约 16 万个孩子，只算打屁股、打手脚）：17 类结果里 13 类有关联，全是坏的那一头。 [17]
 
-**打了当场就听话？**2002 年的一篇旧汇总看到更听话；2016 年这项里，当场顶撞没有显著差别（只有 5 项小研究）。 [26]也有汇总认为，别的办法不灵时当后备，打屁股不比其他管教差 [30]。这不是放行：长远看没见到好处，在德国也不合法。美国儿科学会的看法：短期作用很小，长期没用。 [31]
+另一篇只看追踪研究（69 项）：体罚以后，打人、对着干这类问题增多，没有看到变好的。 [18]
 
-**抱抱能抵掉吗？**美国 3279 对母子：一岁、三岁时挨打屁股，和后来更爱动手有关，妈妈的温情没有改变这层关联 [32]。另一篇综述里，只有一项追踪看到温情能缓一些，其他几项没看到。 [27]抱他、认错照样要做，只是别指望它把打抵消掉。中国 702 个家庭，连测五年（每年一次）：爸爸、妈妈的体罚，都预测孩子之后问题行为增多。 [33]六国研究里，打得少的国家关联反而更强；在每个国家，都是打得越多，孩子攻击和焦虑越多。 [34]
+世界卫生组织的说法：伤身心、问题行为越来越多、没有任何好结果。 [19]
 
-**能改吗？**能。346 项随机试验的汇总（其中 60 项量了打骂）：爸妈上过育儿课后，打骂减少，刚结束时减得最多，两年内还留着一部分（多是爸妈自己报的）。 [35]
+**别说过头。**这些多是观察研究，说不了某个孩子一定会怎样。
 
-**道歉呢？**只查到青少年研究：认错、顾到对方感受的道歉，比辩解式的道歉更容易被原谅。 [36]对五岁孩子、打完以后管不管用，没查到。“停下、走开一分钟”管不管用，也没查到对照研究。两样我们照样建议，这是经验。
+把孩子原来的脾气和表现考虑进去以后，另一项汇总看到的关联很小，作者认为影响有限。 [20]
 
-**德国人的看法在变：**觉得“打屁股一下”合适的，2020 年 42.7%，2024 到 2025 年 30.9%。 [37]
+专门看“只打过一次”的研究，没查到。所以不能说打一下就毁了他，也不能说打一下没事。
+
+**打了当场就听话？**
+
+2002 年的一篇旧汇总看到更听话；2016 年这项里，当场顶撞没有显著差别（只有 5 项小研究）。 [17]
+
+也有汇总认为，别的办法不灵时当后备，打屁股不比其他管教差 [21]。
+
+这不是放行：长远看没见到好处，在德国也不合法。美国儿科学会的看法：短期作用很小，长期没用。 [22]
+
+**抱抱能抵掉吗？**
+
+美国 3279 对母子：一岁、三岁时挨打屁股，和后来更爱动手有关，妈妈的温情没有改变这层关联 [23]。
+
+另一篇综述里，只有一项追踪看到温情能缓一些，其他几项没看到。 [18]抱他、认错照样要做，只是别指望它把打抵消掉。
+
+中国 702 个家庭，连测五年（每年一次）：爸爸、妈妈的体罚，都预测孩子之后问题行为增多。 [24]
+
+一项六国研究里，打得少的国家关联反而更强；在每个国家，都是打得越多，孩子攻击和焦虑越多。 [25]
+
+**能改吗？**能。346 项随机试验的汇总（其中 60 项量了打骂）：爸妈上过育儿课后，打骂减少，刚结束时减得最多，两年内还留着一部分（多是爸妈自己报的）。 [26]
+
+**道歉呢？**只查到青少年研究：认错、顾到对方感受的道歉，比辩解式的道歉更容易被原谅。 [27]
+
+对五岁孩子、打完以后管不管用，没查到。“停下、走开一分钟”管不管用，也没查到对照研究。两样我们照样建议，这是经验。
+
+**德国人的看法在变：**觉得“打屁股一下”合适的，2020 年 42.7%，2024 到 2025 年 30.9%。 [28]
 
 ### 七句常听到的话
 
 > 七句话，没有一句能让打变得没问题。
 
-- “打一下又打不坏。” → **站不住**：群体上看，打和后来更多问题连在一起，没看到好处。 [26] [28] [26] 要留神：这不是说挨过一下的孩子都受了伤；只打过一次会怎样，没查到研究。
-- “我小时候也挨过，不也好好的。” → **只对一半**：很多人确实过得好：研究讲的是风险，不是注定。可是“好好的”证明不了打有用。 [27] [27] 要留神：一项德国调查里，挨过打的人有 47% 反对打孩子。 [38]
-- “不打不成器。” → **站不住**：追踪研究没看到打带来好结果。 [27]中国最高法写明：“不打不成器”绝不可以成为虐待的借口。 [19] [19] 要留神：不是说讲这话的老人在虐待孩子。
-- “打完抱抱就好了。” → **只对一半**：温情对孩子好，可一项大追踪里，温情没有改变挨打和后来更爱动手之间的关联。 [32] [32] 要留神：抱抱当然要抱：认错、抱他，都是在修。
-- “中国家长都打，跟德国不一样。” → **站不住**：不是都打。一项六国研究（不含德国）里，北京妈妈自己说的打得第二少（北京只问了 50 对母子，孩子 6–17 岁）；打得少的国家，关联反而更强；每个国家都是打得越多，孩子攻击和焦虑越多。 [34]中国的追踪研究也看到体罚以后问题行为增多 [33]；教育部对爸妈说不能打骂。 [18] [34] 要留神：这说不了哪国的爸妈更好。
-- “只打屁股、手心，又没打脸，不算。” → **站不住**：在德国，体罚一律排除，打屁股也算。 [15]研究量的正是打屁股、打手脚。 [26] [15] 要留神：中国法条对轻轻一下没写明。
-- “不打他记不住，打了马上就听话。” → **站不住**：打了能让他记住，没有研究支持。当场更听话只见于旧汇总，2016 年那项没看到显著差别。 [26]长远：追踪研究看到的是反过来。 [27] [26] 要留神：当场停住也许会；长远没见到好处，在德国也不合法。
+- “打一下又打不坏。” → **站不住**：群体上看，打和后来更多问题连在一起，没看到好处。 [17] [19] [17] 要留神：这不是说挨过一下的孩子都受了伤；只打过一次会怎样，没查到研究。
+- “我小时候也挨过，不也好好的。” → **只对一半**：很多人确实过得好：研究讲的是风险，不是注定。可是“好好的”证明不了打有用。 [18] [18] 要留神：一项德国调查里，挨过打的人有 47% 反对打孩子。 [29]
+- “不打不成器。” → **站不住**：追踪研究没看到打带来好结果。 [18]中国最高法写明：“不打不成器”绝不可以成为虐待的借口。 [10] [10] 要留神：不是说讲这话的老人在虐待孩子。
+- “打完抱抱就好了。” → **只对一半**：温情对孩子好，可一项大追踪里，温情没有改变挨打和后来更爱动手之间的关联。 [23] [23] 要留神：抱抱当然要抱：认错、抱他，都是在修。
+- “中国家长都打，跟德国不一样。” → **站不住**：不是都打。一项六国研究（不含德国）里，北京妈妈自己说的打得第二少（北京只问了 50 对母子，孩子 6–17 岁）；打得少的国家，关联反而更强；每个国家都是打得越多，孩子攻击和焦虑越多。 [25]中国的追踪研究也看到体罚以后问题行为增多 [24]；教育部对爸妈说不能打骂。 [9] [25] 要留神：这说不了哪国的爸妈更好。
+- “只打屁股、手心，又没打脸，不算。” → **站不住**：在德国，体罚一律排除，打屁股也算。 [6]研究量的正是打屁股、打手脚。 [17] [6] 要留神：中国法条对轻轻一下没写明。
+- “不打他记不住，打了马上就听话。” → **站不住**：打了能让他记住，没有研究支持。当场更听话只见于旧汇总，2016 年那项没看到显著差别。 [17]长远：追踪研究看到的是反过来。 [18] [17] 要留神：当场停住也许会；长远没见到好处，在德国也不合法。
 
 ### 出处
 
-1. 官方：BIÖG：紧急情况 https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/notfallsituationen/ (核对于 2026-12-26)
-2. 官方：中国国家卫健委：院前急救 120（PDF） https://www.nhc.gov.cn/wjw/c100221/202201/26ea3c97e82d466f9aa2b4a9901ae187/files/cd0981051e7a43c393a64abac3e7fe14.pdf (核对于 2026-12-24)
-3. 官方：英国 NHS：头部受伤，什么情况打急救电话（英文） https://www.nhs.uk/conditions/head-injury-and-concussion/ (核对于 2026-12-26)
-4. 官方：IQWiG（德国卫生信息网）：脑震荡（德文），2026-09-02 更新 https://www.gesundheitsinformation.de/gehirnerschuetterung.html (核对于 2026-12-26)
-5. 官方：儿科医生协会（BVKJ）：儿童撞到头以后的家长须知（德文 PDF） https://www.kinderaerzte-im-netz.de/media/68594d8eb49d38aadcdcc283/source/gehirnerschutterung-pdf..pdf (核对于 2026-12-26)
-6. 官方：巴伐利亚州 LGL：摇晃伤 https://www.lgl.bayern.de/gesundheit/praevention/kindergesundheit/schuetteltrauma/index.htm (核对于 2026-12-24)
-7. 官方：国家早期干预中心（NZFH）：摇晃的危险（德文） https://www.elternsein.info/schuetteln/gefahr-schuetteln/ (核对于 2026-12-26)
-8. 官方：BIÖG：什么时候必须看医生（含肚子疼的警示） https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/ (核对于 2026-12-26)
-9. 官方：苏黎世儿童医院急诊：家长须知，牵拉肘（Pronation douloureuse，德文 PDF） https://www.kispi.uzh.ch/sites/default/files/d3-documents/kd00272629.pdf (核对于 2026-12-26)
-10. 官方：国家卫生健康委：关于应用“12356”全国统一心理援助热线电话号码的通知，2024 年 12 月 https://www.gov.cn/zhengce/zhengceku/202412/content_6994470.htm (核对于 2026-12-26)
-11. 官方：德国儿童保护中心联邦工作组：Kinderschutz-Zentren（德文） https://www.kinderschutz-zentren.org/kinderschutz-zentren/ (核对于 2026-12-26)
-12. 官方：对妇女暴力求助电话：中文页 https://www.hilfetelefon.de/das-hilfetelefon/beratung/beratung-in-18-sprachen/chinesisch/ (核对于 2026-12-26)
-13. 官方：对妇女暴力求助电话：电话咨询（德文） https://www.hilfetelefon.de/das-hilfetelefon/beratung/telefon-beratung/ (核对于 2026-12-26)
-14. 官方：巴伐利亚州政府新闻稿：男性暴力求助电话 0800 123 99 00 和现行接听时间（德语） https://www.bayern.de/beratungs-und-hilfsangebote-stehen-auch-zum-jahreswechsel-zur-verfuegung-gewaltschutz/ (核对于 2026-12-26)
-15. 法律：德国民法典第 1631 条（buzer.de 全文） https://www.buzer.de/1631_BGB.htm (核对于 2026-12-26)
-16. 法律：中华人民共和国反家庭暴力法，第十二条 http://www.npc.gov.cn/zgrdw/npc/xinwen/2015-12/28/content_1957457.htm (核对于 2026-12-26)
-17. 法律：中华人民共和国未成年人保护法，第十七、二十七条 http://www.npc.gov.cn/c2/c30834/202010/t20201017_308279.html (核对于 2026-12-26)
-18. 官方：教育部《3—6岁儿童学习与发展指南》（2012，附件） http://www.moe.gov.cn/srcsite/A06/s3327/201210/W020261120502917064739.doc (核对于 2026-12-26)
-19. 官方：最高人民法院：防范和惩治家庭内部侵害未成年人典型案例（2026-05-26） https://www.court.gov.cn/zixun/xiangqing/501141.html (核对于 2026-12-26)
-20. 官方：德国联邦家庭部网站：家长小册子 „Mit Respekt geht’s besser“（2009 年第 4 版，德文 PDF） https://www.bmbfsfj.bund.de/resource/blob/95186/c1775ff13f433d8256a4a77098ad6c49/prm-6990-flyer-mit-respekt-geht-s-besse-data.pdf (核对于 2026-12-26)
-21. 法律：德国社会法典第八编 §8a（buzer.de 全文） https://www.buzer.de/8a_SGB_VIII.htm (核对于 2026-12-26)
-22. 法律：德国民法典 §1666a（buzer.de 全文） https://www.buzer.de/1666a_BGB.htm (核对于 2026-12-26)
-23. 法律：德国社会法典第八编 §42（buzer.de 全文） https://www.buzer.de/42_SGB_VIII.htm (核对于 2026-12-26)
-24. 法律：德国社会法典第八编 §16（官网） https://www.gesetze-im-internet.de/sgb_8/__16.html (核对于 2026-12-26)
-25. 法律：德国社会法典第八编 §28（官网） https://www.gesetze-im-internet.de/sgb_8/__28.html (核对于 2026-12-26)
-26. 研究：Gershoff、Grogan-Kaylor 2016，Journal of Family Psychology，元分析（全文） https://doi.org/10.1037/fam0000191 (核对于 2026-12-26)
-27. 研究：Heilmann 等 2021，The Lancet，叙述性综述（全文） https://doi.org/10.1016/S0140-6736(21)00582-1 (核对于 2026-12-26)
-28. 官方：世界卫生组织：体罚与健康（实况报道，2026-05-11，英文） https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (核对于 2026-12-26)
-29. 研究：Ferguson 2013，Clinical Psychology Review，追踪研究元分析（摘要） https://doi.org/10.1016/j.cpr.2012.11.002 (核对于 2026-12-26)
-30. 研究：Larzelere、Kuhn 2005，Clinical Child and Family Psychology Review，元分析（摘要） https://doi.org/10.1007/s10567-005-2340-z (核对于 2026-12-26)
-31. 官方：美国儿科学会 2018 政策声明（Pediatrics，摘要） https://doi.org/10.1542/peds.2018-3112 (核对于 2026-12-26)
-32. 研究：Lee 等 2013，Developmental Psychology，追踪研究（摘要） https://doi.org/10.1037/a0031630 (核对于 2026-12-26)
-33. 研究：Wang、Liu 2018，Child Development，中国追踪研究（摘要） https://doi.org/10.1111/cdev.12724 (核对于 2026-12-26)
-34. 研究：Lansford 等 2005，Child Development，6 国（摘要） https://doi.org/10.1111/j.1467-8624.2005.00847.x (核对于 2026-12-26)
-35. 研究：Backhaus 等 2023，eClinicalMedicine，随机试验元分析（摘要） https://doi.org/10.1016/j.eclinm.2023.102003 (核对于 2026-12-26)
-36. 研究：Robichaud 等 2025，Journal of Research on Adolescence（摘要） https://doi.org/10.1111/jora.70024 (核对于 2026-12-26)
-37. 调查：乌尔姆大学医院与德国 UNICEF 2025：教育中的暴力（概要，德文） https://www.uniklinik-ulm.de/fileadmin/default/Presse/News/News_2025/Faktenblatt_Gewalt_in_der_Erziehung_2025.pdf (核对于 2026-12-26)
-38. 研究：Witt 等 2017，Journal of Interpersonal Violence，德国代表性样本（摘要） https://doi.org/10.1177/0886260517731784 (核对于 2026-12-26)
+1. 官方：国家卫生健康委：关于应用“12356”全国统一心理援助热线电话号码的通知，2024 年 12 月 https://www.gov.cn/zhengce/zhengceku/202412/content_6994470.htm (核对于 2026-12-26)
+2. 官方：德国儿童保护中心联邦工作组：Kinderschutz-Zentren（德文） https://www.kinderschutz-zentren.org/kinderschutz-zentren/ (核对于 2026-12-26)
+3. 官方：对妇女暴力求助电话：中文页 https://www.hilfetelefon.de/das-hilfetelefon/beratung/beratung-in-18-sprachen/chinesisch/ (核对于 2026-12-26)
+4. 官方：对妇女暴力求助电话：电话咨询（德文） https://www.hilfetelefon.de/das-hilfetelefon/beratung/telefon-beratung/ (核对于 2026-12-26)
+5. 官方：巴伐利亚州政府新闻稿：男性暴力求助电话 0800 123 99 00 和现行接听时间（德语） https://www.bayern.de/beratungs-und-hilfsangebote-stehen-auch-zum-jahreswechsel-zur-verfuegung-gewaltschutz/ (核对于 2026-12-26)
+6. 法律：德国民法典第 1631 条（buzer.de 全文） https://www.buzer.de/1631_BGB.htm (核对于 2026-12-26)
+7. 法律：中华人民共和国反家庭暴力法，第十二条 http://www.npc.gov.cn/zgrdw/npc/xinwen/2015-12/28/content_1957457.htm (核对于 2026-12-26)
+8. 法律：中华人民共和国未成年人保护法，第十七、二十七条 http://www.npc.gov.cn/c2/c30834/202010/t20201017_308279.html (核对于 2026-12-26)
+9. 官方：教育部《3—6岁儿童学习与发展指南》（2012，附件） http://www.moe.gov.cn/srcsite/A06/s3327/201210/W020261120502917064739.doc (核对于 2026-12-26)
+10. 官方：最高人民法院：防范和惩治家庭内部侵害未成年人典型案例（2026-05-26） https://www.court.gov.cn/zixun/xiangqing/501141.html (核对于 2026-12-26)
+11. 官方：德国联邦家庭部网站：家长小册子 „Mit Respekt geht’s besser“（2009 年第 4 版，德文 PDF） https://www.bmbfsfj.bund.de/resource/blob/95186/c1775ff13f433d8256a4a77098ad6c49/prm-6990-flyer-mit-respekt-geht-s-besse-data.pdf (核对于 2026-12-26)
+12. 法律：德国社会法典第八编 §8a（buzer.de 全文） https://www.buzer.de/8a_SGB_VIII.htm (核对于 2026-12-26)
+13. 法律：德国民法典 §1666a（buzer.de 全文） https://www.buzer.de/1666a_BGB.htm (核对于 2026-12-26)
+14. 法律：德国社会法典第八编 §42（buzer.de 全文） https://www.buzer.de/42_SGB_VIII.htm (核对于 2026-12-26)
+15. 法律：德国社会法典第八编 §16（官网） https://www.gesetze-im-internet.de/sgb_8/__16.html (核对于 2026-12-26)
+16. 法律：德国社会法典第八编 §28（官网） https://www.gesetze-im-internet.de/sgb_8/__28.html (核对于 2026-12-26)
+17. 研究：Gershoff、Grogan-Kaylor 2016，Journal of Family Psychology，元分析（全文） https://doi.org/10.1037/fam0000191 (核对于 2026-12-26)
+18. 研究：Heilmann 等 2021，The Lancet，叙述性综述（全文） https://doi.org/10.1016/S0140-6736(21)00582-1 (核对于 2026-12-26)
+19. 官方：世界卫生组织：体罚与健康（实况报道，2026-05-11，英文） https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (核对于 2026-12-26)
+20. 研究：Ferguson 2013，Clinical Psychology Review，追踪研究元分析（摘要） https://doi.org/10.1016/j.cpr.2012.11.002 (核对于 2026-12-26)
+21. 研究：Larzelere、Kuhn 2005，Clinical Child and Family Psychology Review，元分析（摘要） https://doi.org/10.1007/s10567-005-2340-z (核对于 2026-12-26)
+22. 官方：美国儿科学会 2018 政策声明（Pediatrics，摘要） https://doi.org/10.1542/peds.2018-3112 (核对于 2026-12-26)
+23. 研究：Lee 等 2013，Developmental Psychology，追踪研究（摘要） https://doi.org/10.1037/a0031630 (核对于 2026-12-26)
+24. 研究：Wang、Liu 2018，Child Development，中国追踪研究（摘要） https://doi.org/10.1111/cdev.12724 (核对于 2026-12-26)
+25. 研究：Lansford 等 2005，Child Development，6 国（摘要） https://doi.org/10.1111/j.1467-8624.2005.00847.x (核对于 2026-12-26)
+26. 研究：Backhaus 等 2023，eClinicalMedicine，随机试验元分析（摘要） https://doi.org/10.1016/j.eclinm.2023.102003 (核对于 2026-12-26)
+27. 研究：Robichaud 等 2025，Journal of Research on Adolescence（摘要） https://doi.org/10.1111/jora.70024 (核对于 2026-12-26)
+28. 调查：乌尔姆大学医院与德国 UNICEF 2025：教育中的暴力（概要，德文） https://www.uniklinik-ulm.de/fileadmin/default/Presse/News/News_2025/Faktenblatt_Gewalt_in_der_Erziehung_2025.pdf (核对于 2026-12-26)
+29. 研究：Witt 等 2017，Journal of Interpersonal Violence，德国代表性样本（摘要） https://doi.org/10.1177/0886260517731784 (核对于 2026-12-26)
+30. 官方：BIÖG：紧急情况 https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/notfallsituationen/ (核对于 2026-12-26)
+31. 官方：中国国家卫健委：院前急救 120（PDF） https://www.nhc.gov.cn/wjw/c100221/202201/26ea3c97e82d466f9aa2b4a9901ae187/files/cd0981051e7a43c393a64abac3e7fe14.pdf (核对于 2026-12-24)
+32. 官方：英国 NHS：头部受伤，什么情况打急救电话（英文） https://www.nhs.uk/conditions/head-injury-and-concussion/ (核对于 2026-12-26)
+33. 官方：IQWiG（德国卫生信息网）：脑震荡（德文），2026-09-02 更新 https://www.gesundheitsinformation.de/gehirnerschuetterung.html (核对于 2026-12-26)
+34. 官方：儿科医生协会（BVKJ）：儿童撞到头以后的家长须知（德文 PDF） https://www.kinderaerzte-im-netz.de/media/68594d8eb49d38aadcdcc283/source/gehirnerschutterung-pdf..pdf (核对于 2026-12-26)
+35. 官方：巴伐利亚州 LGL：摇晃伤 https://www.lgl.bayern.de/gesundheit/praevention/kindergesundheit/schuetteltrauma/index.htm (核对于 2026-12-24)
+36. 官方：国家早期干预中心（NZFH）：摇晃的危险（德文） https://www.elternsein.info/schuetteln/gefahr-schuetteln/ (核对于 2026-12-26)
+37. 官方：BIÖG：什么时候必须看医生（含肚子疼的警示） https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/ (核对于 2026-12-26)
+38. 官方：苏黎世儿童医院急诊：家长须知，牵拉肘（Pronation douloureuse，德文 PDF） https://www.kispi.uzh.ch/sites/default/files/d3-documents/kd00272629.pdf (核对于 2026-12-26)
 
 ## Deutsch: Nur ein Klaps
 
@@ -338,7 +414,7 @@
   - Dir ist es gerade passiert: Zurückreißen war richtig. Erst schauen, dann: „Ich hab dich gerade gehauen. Das war falsch. Dafür kannst du nichts.“ (Allein, er ist sicher: „Ich geh kurz nach nebenan, bin gleich wieder da.“)
   - Du hast es gesehen: Nicht vor ihm. Heute Abend: „Reden wir fünf Minuten über heute?“
 
-- Drück drauf, bis sie unten liegt.
+- Drück drauf, bis die Hand unten liegt.
 - Einatmen …
 - Langsam aus …
 - Pause ist okay. Nochmal halten.
@@ -355,17 +431,23 @@
 - Bist du allein: Bring ihn an einen sicheren Ort und geh zwei Minuten ins Nebenzimmer – nicht aus der Wohnung.
 - Eine erhobene Erwachsenenhand über einem Tisch. Kein Kind im Bild.
 
-An der Straße reißt er sich los. Das Auto bremst, er wird zurückgerissen – und dann ein Klaps auf den Po. Hier steht zuerst, was man danach macht, dann, wie ihr zwei darüber redet, und zuletzt, was Gesetz und Forschung sagen. In Deutschland ist jede körperliche Strafe verboten, in China häusliche Gewalt; beide Staaten sagen Eltern: nicht schlagen. Ob man schlagen darf, ist darum für uns keine Ansichtssache. Tobias, Chen Yue und der fünfjährige Noah sind erfunden, solche Nachmittage nicht. Gilt für Töchter genauso. Eine kleine Zahl hinter einem Satz führt zur Quelle. Ohne Zahl ist es Erfahrung aus dem Alltag oder unsere eigene Meinung.
+An der Straße reißt er sich los. Ein Auto bremst, er wird zurückgerissen, und dann kriegt er einen Klaps auf den Po. Hier steht zuerst, was du danach tun und sagen kannst. Dann, wie ihr zwei darüber redet, und zuletzt, was Gesetz und Forschung sagen. Beide Staaten sagen Eltern: nicht schlagen. Das sagen wir auch.
+
+*Tobias, Chen Yue und Noah sind erfunden, solche Nachmittage nicht. Gilt für Töchter genauso. Die kleinen Zahlen führen zur Quelle. Ohne Zahl ist es Erfahrung oder unsere Meinung.*
 
 ### Zuerst: Ist er verletzt?
 
-1. **Sofort 112 (in China 120):** nicht zu wecken, reagiert nicht, atmet nicht normal, krampft. Tun, was man euch am Telefon sagt. [1] [2]
-2. **Nach einem Schlag auf den Kopf auch sofort:** war er bewusstlos (auch kurz), erbricht er (auch nur einmal) oder wird ihm immer übler, ist er sehr müde oder verwirrt, erkennt er euch nicht, sieht er doppelt, spricht oder geht er anders, sind die Pupillen ungleich, wird das Kopfweh schlimmer (Kleine schreien oft ohne Pause), kommt Blut oder Flüssigkeit aus Ohr oder Nase, hört er schlecht, ist ein Arm oder Bein neu taub oder schwach, ist eine Delle im Schädel oder steckt etwas in der Wunde, war es ein Aufprall mit hohem Tempo (etwa Autounfall), [3] will er nichts trinken oder ist er nicht wie sonst. [4] [5]
-3. **Geschüttelt:** auch wenn ihr nichts seht, sofort in die nächste Klinik. [6] [7]
-4. **Heute noch zum Arzt (abends und am Wochenende: 116 117):** ins Gesicht oder in den Bauch getroffen, mit einem Gegenstand geschlagen oder verletzt; bist du unsicher, ruf auch dort an. Ein Schlag ins Gesicht ist auch ein Kopftreffer: unsicherer Gang, Erbrechen, Schläfrigkeit → sofort 112. [4] Bauch: blass, anhaltendes Schreien, stark gewölbt oder eingezogen, Beine angezogen: sofort 112 (in China 120). [8]
-5. **Arm:** Am Handgelenk gerissen, und jetzt schont er den Arm oder weint beim Bewegen: Der Ellenbogen kann ausgerenkt sein. Noch heute zum Arzt, nicht selbst ziehen oder drehen. [9]
-6. **Kopf getroffen, und er wirkt gut: trotzdem heute ärztlich ansehen lassen (abends und am Wochenende: 116 117).** [4] Schickt die Ärztin ihn heim: die nächsten drei Tage (72 Stunden) nicht allein lassen und nachts zwei-, dreimal schauen, ob er ruhig atmet und sich wecken lässt; bei Warnzeichen 112. [5]
-7. **Du hast Angst, dass du wieder zuschlägst:** Bring ihn an einen sicheren Ort (weg von Straße, Herd, Wasser, Balkon) und geh kurz in ein anderes Zimmer. Ruf jetzt die TelefonSeelsorge an, 0800 111 0 111, auch nachts. In China: 12356. [10]
+1. **Sofort 112 (in China 120):** nicht zu wecken, reagiert nicht, atmet nicht normal, krampft. Tun, was man euch am Telefon sagt. [30] [31]
+2. **Nach einem Schlag auf den Kopf auch sofort:** war er bewusstlos (auch kurz), erbricht er (auch nur einmal) oder wird ihm immer übler, ist er sehr müde oder verwirrt, erkennt er euch nicht, sieht er doppelt, spricht oder geht er anders, sind die Pupillen ungleich, wird das Kopfweh schlimmer (Kleine schreien oft ohne Pause), kommt Blut oder Flüssigkeit aus Ohr oder Nase, hört er schlecht, ist ein Arm oder Bein neu taub oder schwach, ist eine Delle im Schädel oder steckt etwas in der Wunde, war es ein Aufprall mit hohem Tempo (etwa Autounfall), [32] will er nichts trinken oder ist er nicht wie sonst. [33] [34]
+3. **Geschüttelt:** auch wenn ihr nichts seht, sofort in die nächste Klinik. [35] [36]
+4. **Heute noch zum Arzt (abends und am Wochenende: 116 117):** ins Gesicht oder in den Bauch getroffen, mit einem Gegenstand geschlagen oder verletzt; bist du unsicher, ruf auch dort an.
+
+Ein Schlag ins Gesicht ist auch ein Kopftreffer: unsicherer Gang, Erbrechen, Schläfrigkeit → sofort 112. [33]
+
+Bauch: blass, anhaltendes Schreien, stark gewölbt oder eingezogen, Beine angezogen: sofort 112 (in China 120). [37]
+5. **Arm:** Am Handgelenk gerissen, und jetzt schont er den Arm oder weint beim Bewegen: Der Ellenbogen kann ausgerenkt sein. Noch heute zum Arzt, nicht selbst ziehen oder drehen. [38]
+6. **Kopf getroffen, und er wirkt gut: trotzdem heute ärztlich ansehen lassen (abends und am Wochenende: 116 117).** [33] Schickt die Ärztin ihn heim: die nächsten drei Tage (72 Stunden) nicht allein lassen und nachts zwei-, dreimal schauen, ob er ruhig atmet und sich wecken lässt; bei Warnzeichen 112. [34]
+7. **Du hast Angst, dass du wieder zuschlägst:** Bring ihn an einen sicheren Ort (weg von Straße, Herd, Wasser, Balkon) und geh kurz in ein anderes Zimmer. Ruf jetzt die TelefonSeelsorge an, 0800 111 0 111, auch nachts. In China: 12356. [1]
 8. **Der andere schlägt gerade, und du kommst nicht dazwischen:** 110 oder 112.
 
 - Notruf (In Deutschland): 112 · bewusstlos, atmet nicht, bekommt keine Luft · rund um die Uhr · Deutsch
@@ -386,17 +468,25 @@ Du hast Angst, wieder zuzuschlagen? 0800 111 0 111, auch nachts. In China: 12356
 
 (Am Straßenrand neben einem Zebrastreifen hält eine große Hand ein kleines Handgelenk fest umfasst; auf der Bordsteinkante liegt ein Kinderschuh.)
 
-Samstag, Tobias holt mit Noah Brötchen. Noah ist fünf, sieht drüben einen Hund, reißt sich los und rennt auf die Straße. Ein Auto bremst. Tobias packt ihn am Handgelenk und zerrt ihn zurück, ein Schuh bleibt liegen. Dann: ein Klaps auf den Po.
+Samstag, Tobias holt mit seinem Sohn Noah Brötchen. Noah ist fünf, sieht drüben einen Hund, reißt sich los und rennt auf die Straße. Ein Auto bremst.
 
-Noah steht zwei Sekunden still und heult los. Zu Hause sieht Chen Yue den roten Ring um sein Handgelenk.
+Tobias packt ihn am Handgelenk und zerrt ihn zurück, ein Schuh bleibt liegen. Dann: ein Klaps auf den Po.
+
+Noah steht zwei Sekunden still und heult los. Zu Hause sieht seine Mutter Chen Yue den roten Ring um sein Handgelenk.
 
 > Chen Yue: „Hast du ihn gehauen?“  
 > Tobias: „War doch nur ein Klaps. Er wäre fast überfahren worden!“  
 > Chen Yue: „Das geht gar nicht.“  
 
-Abends im Videoanruf winkt Chen Yues Vater ab: „Ohne Schläge wird aus einem Jungen nichts.“ (Auf Chinesisch ein Sprichwort.) Dann ruft Tobias' Vater an: „Ein Klaps hat noch keinem geschadet.“ Selten sind sich die beiden Opas so einig. Chen Yue sagt nichts. Sie wurde als Kind mit dem Lineal geschlagen und hat sich geschworen, ihr Kind nie zu schlagen.
+Abends im Videoanruf winkt Chen Yues Vater ab: „Ohne Schläge wird aus einem Jungen nichts.“ (Auf Chinesisch ein Sprichwort.)
 
-**Mit „war doch nur ein Klaps“ meint Tobias: Ich bin kein schlechter Vater. Chen Yue sagt „geht gar nicht“, weil sie noch weiß, wie viel Angst sie beim Geschlagenwerden hatte. Beide reden von ihrer eigenen Kindheit.**
+Dann ruft Tobias' Vater an: „Ein Klaps hat noch keinem geschadet.“ Selten sind sich die beiden Opas so einig.
+
+Chen Yue sagt nichts. Sie wurde als Kind mit dem Lineal geschlagen und hat sich geschworen, ihr Kind nie zu schlagen.
+
+**Beide reden von ihrer eigenen Kindheit.**
+
+Mit „war doch nur ein Klaps“ meint Tobias: Ich bin kein schlechter Vater. Chen Yue sagt „geht gar nicht“, weil sie noch weiß, wie viel Angst sie hatte, wenn sie geschlagen wurde.
 
 ### Die zehn Minuten danach
 
@@ -404,7 +494,9 @@ Abends im Videoanruf winkt Chen Yues Vater ab: „Ohne Schläge wird aus einem J
 
 **Ihn von der Straße zu reißen, war richtig.** Bei Gefahr festhalten und wegziehen heißt, ihn zu schützen. Der Klaps danach nicht.
 
-„Hat ihm das geschadet?“ Eine Studie zu einem einzigen Klaps haben wir nicht gefunden. Wichtig ist, was danach kommt: nach Verletzungen schauen, es zugeben, keine Gewohnheit daraus werden lassen.
+„Hat ihm das geschadet?“ Eine Studie zu einem einzigen Klaps haben wir nicht gefunden.
+
+Wichtig ist, was danach kommt: nach Verletzungen schauen, es zugeben, keine Gewohnheit daraus werden lassen.
 
 1. Erst selbst bremsen: Hand runter, lang ausatmen. Kocht es noch, geh kurz raus. Vorher: Er ist drinnen und sicher, und du sagst ihm Bescheid. „Ich geh kurz nach nebenan, bin gleich wieder da.“
 2. Geh auf seine Höhe und schau, was rot oder dick ist und was wehtut. Kopf, Gesicht, Bauch, oder ist er komisch: dann lies oben „Ist er verletzt?“. „Wo tut's weh? Zeig mal.“
@@ -421,7 +513,7 @@ Er schiebt dich weg:
 
 ### Ihr zwei: kein Urteil vor seinen Augen
 
-> Beide reden von ihrer eigenen Kindheit.
+> Reden, wenn er schläft: erst über die Angst, dann übers nächste Mal.
 
 Vor Noah wird nicht gestritten, wer recht hat. Chen Yue kann einfach sagen „ich mach das kurz“, und Tobias holt sich ein Wasser. Geredet wird, wenn Noah schläft.
 
@@ -449,7 +541,7 @@ Statt „mir ist die Hand ausgerutscht“:
 So fängst du an: 
 
 - zh: “今天路上的事，说五分钟好吗？我不是要判谁错。”
-- de: „Reden wir fünf Minuten über heute? Ich will nicht richten.“
+- de: „Reden wir fünf Minuten über heute? Es geht nicht darum, wer schuld ist.“
 - en: “Can we talk about today for five minutes? I’m not judging.”
 
 „War doch nur ein Klaps, muss das sein?“: 
@@ -460,9 +552,9 @@ So fängst du an:
 
 Du fühlst dich angeklagt: 
 
-- zh: “你那样看我，我觉得自己像个坏人。我知道不对。你也看见我怕了吗？”
-- de: „Wenn du mich so ansiehst, fühl ich mich wie ein Schläger. Ich weiß, es war falsch. Siehst du auch meine Angst?“
-- en: “When you look at me like that, I feel like a bully. I know it was wrong. Do you see I was scared too?”
+- zh: “你那样看我，我觉得自己像个坏人。我知道不对。可我当时也吓坏了。”
+- de: „Wenn du mich so ansiehst, fühl ich mich wie ein Schläger. Ich weiß, es war falsch. Aber ich hatte auch solche Angst.“
+- en: “When you look at me like that, I feel like a bully. I know it was wrong. But I was so scared too.”
 
 1. Wer geschlagen hat, sagt zuerst, wovor er Angst hatte. „Ich hatte Angst, er wird überfahren. Dann hab ich ihn gehauen. Das will ich nicht mehr.“
 2. Wer zugesehen hat, sagt die eigene Angst und nicht, was der andere für einer ist. „Ich hab Angst, dass er sich vor uns fürchtet, so wie ich mich als Kind gefürchtet habe.“
@@ -523,9 +615,17 @@ Noah schaut die Hand lange an. Dann legt er zwei Finger hinein.
 
 > Angst, wieder zuzuschlagen? Heute anrufen.
 
-Es ist passiert und du fürchtest, dass es wieder passiert, oder es ist schon öfter passiert: Dafür gibt es Hilfe, und ein Anruf ist keine Anzeige. In Deutschland: 0800 111 0 111, auch nachts. In China: 12356. [10]
+Es ist passiert und du fürchtest, dass es wieder passiert, oder es ist schon öfter passiert: Dafür gibt es Hilfe, und ein Anruf ist keine Anzeige.
 
-Habt ihr Angst, wieder zuzuschlagen, helfen auch die Kinderschutz-Zentren vor Ort: vertraulich, auf Wunsch anonym, meist kostenlos. Nur bei begründetem Verdacht, dass das Kind gefährdet ist, sagen sie euch, dass das Jugendamt dazukommen muss. [11] Wird zu Hause öfter geschlagen oder wirst auch du geschlagen: Frauen erreichen die 116 016, mit Dolmetscherin auch auf Chinesisch; der Anruf steht nicht auf der Rechnung, die Anrufliste im Handy selbst löschen. [12] [13] Männer: 0800 123 99 00 (auf Deutsch, Mo–Do 8–20, Fr 8–15 Uhr). [14]
+In Deutschland: 0800 111 0 111, auch nachts. In China: 12356. [1]
+
+Habt ihr Angst, wieder zuzuschlagen, helfen auch die Kinderschutz-Zentren vor Ort: vertraulich, auf Wunsch anonym, meist kostenlos.
+
+Nur bei begründetem Verdacht, dass das Kind gefährdet ist, sagen sie euch, dass das Jugendamt dazukommen muss. [2]
+
+Wird zu Hause öfter geschlagen oder wirst auch du geschlagen: Frauen erreichen die 116 016, mit Dolmetscherin auch auf Chinesisch; der Anruf steht nicht auf der Rechnung, die Anrufliste im Handy selbst löschen. [3] [4]
+
+Männer: 0800 123 99 00 (auf Deutsch, Mo–Do 8–20, Fr 8–15 Uhr). [5]
 
 - TelefonSeelsorge (In Deutschland): 0800 111 0 111 · auch nachts, über alles. Kostenlos, ohne Namen. Besetzt: 0800 111 0 222 oder 116 123 · rund um die Uhr · Deutsch
 - Hilfetelefon Gewalt gegen Frauen (In Deutschland): 116 016 · Frauen, die Gewalt erleben. Anonym und kostenlos; auch Angehörige und Freunde dürfen anrufen · rund um die Uhr · Deutsch, auf Wunsch mit Dolmetscherin auf Chinesisch
@@ -540,100 +640,148 @@ Habt ihr Angst, wieder zuzuschlagen, helfen auch die Kinderschutz-Zentren vor Or
 
 > Deutschland verbietet jede körperliche Strafe, China häusliche Gewalt. Das Jugendamt hilft zuerst.
 
-**Deutsches Recht, Bürgerliches Gesetzbuch (BGB) § 1631 Absatz 2** [15]
+**Deutsches Recht, Bürgerliches Gesetzbuch (BGB) § 1631 Absatz 2** [6]
 
 > Das Kind hat ein Recht auf Pflege und Erziehung unter Ausschluss von Gewalt, körperlichen Bestrafungen, seelischen Verletzungen und anderen entwürdigenden Maßnahmen.
 
-**Chinesisches Recht, Gesetz gegen häusliche Gewalt, § 12** [16]
+**Chinesisches Recht, Gesetz gegen häusliche Gewalt, § 12** [7]
 
 > 未成年人的监护人应当以文明的方式进行家庭教育，依法履行监护和教育职责，不得实施家庭暴力。
 
 Übersetzung: Wer ein Kind erzieht, soll es auf zivilisierte Weise tun, seine Aufsichts- und Erziehungspflicht nach dem Gesetz erfüllen und darf keine häusliche Gewalt ausüben.
 
-**Chinesisches Recht, Jugendschutzgesetz Chinas, § 17** [17]
+**Chinesisches Recht, Jugendschutzgesetz Chinas, § 17** [8]
 
 > 未成年人的父母或者其他监护人不得实施下列行为：（一）虐待、遗弃、非法送养未成年人或者对未成年人实施家庭暴力
 
 Übersetzung: Eltern und andere Sorgeberechtigte dürfen nicht: (1) Kinder misshandeln, aussetzen, illegal zur Adoption geben oder häusliche Gewalt gegen sie ausüben.
 
-**Die beiden Länder schreiben es verschieden.** Deutschland schließt sogar körperliche Strafen ausdrücklich aus. In China dürfen Eltern keine häusliche Gewalt gegen ihr Kind ausüben, und dazu zählt das Gesetz ausdrücklich Schläge [16]. Zu den Pflichten der Eltern gehört zwar „angemessene Erziehung zur Disziplin“, aber dasselbe Jugendschutzgesetz verbietet gleich danach häusliche Gewalt [17]; das Verbot von „Körperstrafe“ (体罚) steht dort bei Lehrkräften in Schule und Kindergarten [17]. Ob schon ein leichter Klaps häusliche Gewalt ist, sagt der Wortlaut nicht, und eine amtliche Auslegung haben wir nicht gefunden. Was Behörden Eltern sagen, ist klar: Das Erziehungsministerium schreibt, auch wenn ein Kind etwas falsch macht, dürfe man es nicht schlagen oder beschimpfen [18]; das Oberste Volksgericht: „Ohne Schläge wird nichts aus ihm“ darf nie eine Ausrede für Misshandlung sein. [19]
+**Die beiden Länder schreiben es verschieden.**
 
-**Nimmt euch das Jugendamt nach einem Klaps das Kind weg?** Eine Elternbroschüre auf der Website des Familienministeriums sagt zum Gesetz: „Es geht nicht darum, den Staatsanwalt ins Kinderzimmer zu holen.“ (Gemeint ist die Änderung im BGB; das Strafrecht gilt daneben.) [20] Zuerst kommt die Hilfe: Erfährt das Amt ernste Hinweise, dass ein Kind in Gefahr ist, muss es das prüfen und euch Hilfe anbieten, wenn sie passt und nötig ist. [21] Ein Kind von der Familie zu trennen, ist das letzte Mittel: nur wenn nichts anderes, auch keine öffentliche Hilfe, die Gefahr abwendet. [22]
+Deutschland schließt sogar körperliche Strafen ausdrücklich aus.
 
-Lebt euer Kind mit euch in Deutschland, darf das Amt es nur in zwei Fällen sofort mitnehmen: wenn es selbst darum bittet, oder bei dringender Gefahr, wenn ihr nicht widersprecht oder das Familiengericht nicht rechtzeitig entscheiden kann. Widersprecht ihr, muss das Amt das Kind sofort zurückgeben (wenn keine Gefahr besteht oder ihr sie beseitigen wollt und könnt) oder das Gericht entscheiden lassen. [23]
+In China dürfen Eltern keine häusliche Gewalt gegen ihr Kind ausüben, und dazu zählt das Gesetz ausdrücklich Schläge [7]. Zu den Pflichten der Eltern gehört zwar „angemessene Erziehung zur Disziplin“, aber dasselbe Jugendschutzgesetz verbietet gleich danach häusliche Gewalt. [8]
 
-Ein „Klaps, und das Kind ist weg“ steht in keinem Gesetz; versprechen, dass nie etwas passiert, kann trotzdem niemand. Schiebt aus Angst davor keinen Arztbesuch auf. Habt ihr Angst, wieder zuzuschlagen, dürft ihr selbst fragen: Eltern sollen Angebote bekommen, Konflikte ohne Gewalt zu lösen [24], und die Erziehungsberatung ist genau dafür da. [25]
+Das Verbot von „Körperstrafe“ (体罚) steht dort bei Lehrkräften in Schule und Kindergarten [8].
+
+Ob schon ein leichter Klaps häusliche Gewalt ist, sagt der Wortlaut nicht, und eine amtliche Auslegung haben wir nicht gefunden.
+
+Was Behörden Eltern sagen, ist klar: Das Erziehungsministerium schreibt, auch wenn ein Kind etwas falsch macht, dürfe man es nicht schlagen oder beschimpfen [9]; das Oberste Volksgericht: „Ohne Schläge wird nichts aus ihm“ darf nie eine Ausrede für Misshandlung sein. [10]
+
+**Nimmt euch das Jugendamt nach einem Klaps das Kind weg?**
+
+Eine Elternbroschüre auf der Website des Familienministeriums sagt zum Gesetz: „Es geht nicht darum, den Staatsanwalt ins Kinderzimmer zu holen.“ (Gemeint ist die Änderung im BGB; das Strafrecht gilt daneben.) [11]
+
+Zuerst kommt die Hilfe: Erfährt das Amt ernste Hinweise, dass ein Kind in Gefahr ist, muss es das prüfen und euch Hilfe anbieten, wenn sie passt und nötig ist. [12]
+
+Ein Kind von der Familie zu trennen, ist das letzte Mittel: nur wenn nichts anderes, auch keine öffentliche Hilfe, die Gefahr abwendet. [13]
+
+Lebt euer Kind mit euch in Deutschland, darf das Amt es nur in zwei Fällen sofort mitnehmen: wenn es selbst darum bittet, oder bei dringender Gefahr, wenn ihr nicht widersprecht oder das Familiengericht nicht rechtzeitig entscheiden kann.
+
+Widersprecht ihr, muss das Amt das Kind sofort zurückgeben (wenn keine Gefahr besteht oder ihr sie beseitigen wollt und könnt) oder das Gericht entscheiden lassen. [14]
+
+„Ein Klaps, und das Kind ist weg“ steht in keinem Gesetz. Versprechen, dass nie etwas passiert, kann trotzdem niemand.
+
+Schiebt aus Angst davor keinen Arztbesuch auf.
+
+Habt ihr Angst, wieder zuzuschlagen, dürft ihr selbst fragen: Eltern sollen Angebote bekommen, Konflikte ohne Gewalt zu lösen [15], und die Erziehungsberatung ist genau dafür da. [16]
 
 ### Wie weit die Forschung reicht
 
 > Schlagen hängt mit mehr Problemen zusammen, ein Nutzen zeigt sich nicht.
 
-**Viele Studien zeigen dieselbe Richtung: Schlagen hängt mit mehr Problemen später zusammen, ein Nutzen war nicht zu sehen.** Eine Auswertung mit rund 160 000 Kindern (nur Klaps auf Po, Hand oder Bein): In 13 von 17 Ergebnisbereichen gab es einen Zusammenhang, alle in die schlechte Richtung. [26] Eine Übersicht nur über Längsschnittstudien (69): Nach Körperstrafen nehmen Probleme wie Hauen und Trotzen zu, besser wurde nichts. [27] Die WHO sagt: Es schadet Körper und Seele, verstärkt Verhaltensprobleme und bringt nichts Gutes. [28]
+**Viele Studien zeigen dieselbe Richtung: Schlagen hängt mit mehr Problemen später zusammen, ein Nutzen war nicht zu sehen.**
 
-**Nicht übertreiben.** Das sind meist Beobachtungen, sie sagen nichts darüber, was aus einem einzelnen Kind wird. Rechnet man heraus, wie das Kind vorher war, fand eine andere Auswertung nur kleine Zusammenhänge und hält die Wirkung für gering. [29] Zu einem einzigen Mal fanden wir keine Studie. Also weder „ein Klaps zerstört das Kind“ noch „ein Klaps ist nichts“.
+Eine Auswertung mit rund 160 000 Kindern (nur Klaps auf Po, Hand oder Bein): In 13 von 17 Ergebnisbereichen gab es einen Zusammenhang, alle in die schlechte Richtung. [17]
 
-**Hört er danach sofort?** Eine Auswertung von 2002 sah mehr Gehorsam; in der von 2016 gab es beim sofortigen Gehorchen keinen deutlichen Unterschied (nur 5 kleine Studien). [26] Eine andere hält den Klaps, wenn anderes nicht hilft, für nicht schlechter als andere Maßnahmen. [30] Ein Freibrief ist das nicht: Auf Dauer zeigt sich kein Nutzen, und in Deutschland ist auch dieser Klaps verboten. Die amerikanischen Kinderärzte: kurzfristig kaum wirksam, langfristig gar nicht. [31]
+Eine Übersicht nur über Längsschnittstudien (69): Nach Körperstrafen nehmen Probleme wie Hauen und Trotzen zu, besser wurde nichts. [18]
 
-**Macht Trösten es wett?** 3279 Mütter und Kinder in den USA: Ein Klaps mit einem und mit drei Jahren hing mit mehr Aggression später zusammen, und die Wärme der Mutter änderte daran nichts. [32] In einer Übersicht sah nur eine Studie, dass Wärme etwas abfedert, andere nicht. [27] Trösten und Entschuldigen bleiben trotzdem richtig. 702 Familien in China, fünf Jahre lang jährlich befragt: Körperstrafen von Vater wie Mutter sagten mehr Verhaltensprobleme voraus. [33] In der Sechs-Länder-Studie war der Zusammenhang dort sogar stärker, wo seltener geschlagen wurde; in jedem Land ging mehr Schlagen mit mehr Aggression und Angst einher. [34]
+Die WHO sagt: Es schadet Körper und Seele, verstärkt Verhaltensprobleme und bringt nichts Gutes. [19]
 
-**Kann man das ändern?** Ja. 346 randomisierte Versuche (60 davon maßen Schläge und Beschimpfen): Nach Elternkursen wurde weniger geschlagen und geschimpft, am deutlichsten direkt danach, ein Teil hielt bis zu zwei Jahre (meist von den Eltern selbst berichtet). [35]
+**Nicht übertreiben.** Das sind meist Beobachtungen, sie sagen nichts darüber, was aus einem einzelnen Kind wird.
 
-**Und das Entschuldigen?** Studien gibt es nur mit Jugendlichen: Eine Entschuldigung, die die eigene Schuld nennt und auf das Gegenüber schaut, wird leichter verziehen als eine, die sich rechtfertigt. [36] Ob das bei einem Fünfjährigen nach einem Klaps hilft, fanden wir nicht, und zum „kurz rausgehen“ auch keine Vergleichsstudie. Wir raten trotzdem zu beidem; das ist Erfahrung.
+Rechnet man heraus, wie das Kind vorher war, fand eine andere Auswertung nur kleine Zusammenhänge und hält die Wirkung für gering. [20]
 
-**Die Deutschen denken heute anders:** 2020 fanden 42,7 Prozent einen Klaps auf den Po angebracht, 2024/2025 noch 30,9 Prozent. [37]
+Zu einem einzigen Mal fanden wir keine Studie. Also weder „ein Klaps zerstört das Kind“ noch „ein Klaps ist nichts“.
+
+**Hört er danach sofort?**
+
+Eine Auswertung von 2002 sah mehr Gehorsam; in der von 2016 gab es beim sofortigen Gehorchen keinen deutlichen Unterschied (nur 5 kleine Studien). [17]
+
+Eine andere hält den Klaps, wenn anderes nicht hilft, für nicht schlechter als andere Maßnahmen. [21]
+
+Ein Freibrief ist das nicht: Auf Dauer zeigt sich kein Nutzen, und in Deutschland ist auch dieser Klaps verboten. Die amerikanischen Kinderärzte: kurzfristig kaum wirksam, langfristig gar nicht. [22]
+
+**Macht Trösten es wett?**
+
+3279 Mütter und Kinder in den USA: Ein Klaps mit einem und mit drei Jahren hing mit mehr Aggression später zusammen, und die Wärme der Mutter änderte daran nichts. [23]
+
+In einer Übersicht sah nur eine Studie, dass Wärme etwas abfedert, andere nicht. [18] Trösten und Entschuldigen bleiben trotzdem richtig.
+
+702 Familien in China, fünf Jahre lang jährlich befragt: Körperstrafen von Vater wie Mutter sagten mehr Verhaltensprobleme voraus. [24]
+
+In einer Sechs-Länder-Studie war der Zusammenhang dort sogar stärker, wo seltener geschlagen wurde; in jedem Land ging mehr Schlagen mit mehr Aggression und Angst einher. [25]
+
+**Kann man das ändern?** Ja. 346 randomisierte Versuche (60 davon maßen Schläge und Beschimpfen): Nach Elternkursen wurde weniger geschlagen und geschimpft, am deutlichsten direkt danach, ein Teil hielt bis zu zwei Jahre (meist von den Eltern selbst berichtet). [26]
+
+**Und das Entschuldigen?** Studien gibt es nur mit Jugendlichen: Eine Entschuldigung, die die eigene Schuld nennt und auf das Gegenüber schaut, wird leichter verziehen als eine, die sich rechtfertigt. [27]
+
+Ob das bei einem Fünfjährigen nach einem Klaps hilft, fanden wir nicht, und zum „kurz rausgehen“ auch keine Vergleichsstudie. Wir raten trotzdem zu beidem; das ist Erfahrung.
+
+**Die Deutschen denken heute anders:** 2020 fanden 42,7 Prozent einen Klaps auf den Po angebracht, 2024/2025 noch 30,9 Prozent. [28]
 
 ### Sieben Sätze, die man oft hört
 
 > Sieben Sätze. Keiner macht Schlagen in Ordnung.
 
-- „Ein Klaps hat noch keinem geschadet.“ → **Stimmt nicht**: Im Durchschnitt hängt Schlagen mit mehr Problemen zusammen, ein Nutzen war nicht zu sehen. [26] [28] [26] Zu bedenken: Das heißt nicht, dass jedes Kind mit einem Klaps Schaden nimmt; zu einem einzigen Mal fanden wir keine Studie.
-- „Ich hab auch mal einen gekriegt, und aus mir ist was geworden.“ → **Halb richtig**: Vielen geht es wirklich gut: Studien zeigen ein Risiko, kein Schicksal. Dass aus einem was geworden ist, beweist aber nicht, dass Schläge geholfen haben. [27] [27] Zu bedenken: In einer deutschen Befragung lehnten 47 Prozent derer, die selbst geschlagen wurden, Körperstrafen ab. [38]
-- „Ohne Schläge wird aus einem Jungen nichts.“ → **Stimmt nicht**: Langzeitstudien fanden nichts Gutes, das aus Schlägen folgt. [27] Chinas Oberstes Volksgericht: Dieser Spruch darf nie eine Ausrede für Misshandlung sein. [19] [19] Zu bedenken: Das heißt nicht, dass Großeltern, die so reden, ihre Enkel misshandeln.
-- „Hinterher in den Arm nehmen, dann ist alles wieder gut.“ → **Halb richtig**: Wärme tut Kindern gut, in einer großen Längsschnittstudie änderte sie aber nichts am Zusammenhang zwischen Klaps und späterer Aggression. [32] [32] Zu bedenken: In den Arm nehmen ist trotzdem richtig: Entschuldigen und halten heißt reparieren.
-- „In China hauen alle Eltern, das ist was anderes.“ → **Stimmt nicht**: Nicht alle schlagen. In einer Sechs-Länder-Studie (ohne Deutschland) berichteten Mütter in Peking am zweitseltensten von Körperstrafen (in Peking nur 50 Paare, Kinder 6 bis 17); wo seltener geschlagen wurde, war der Zusammenhang sogar stärker, und überall ging mehr Schlagen mit mehr Aggression und Angst einher. [34] Auch eine chinesische Längsschnittstudie fand nach Körperstrafen mehr Verhaltensprobleme [33], und das Erziehungsministerium sagt Eltern: nicht schlagen. [18] [34] Zu bedenken: Wer die besseren Eltern sind, sagt das nicht.
-- „War ja nur auf den Po, nicht ins Gesicht.“ → **Stimmt nicht**: In Deutschland ist jede körperliche Strafe ausgeschlossen, auch der Klaps auf den Po. [15] Und genau den haben die Studien gemessen. [26] [15] Zu bedenken: Ob ein leichter Klaps in China unter das Gesetz fällt, steht nicht ausdrücklich drin.
-- „Ohne Klaps merkt er sich das nicht.“ → **Stimmt nicht**: Dass er durch Schläge besser lernt, ist nicht belegt. Mehr Gehorsam im Moment sah nur die ältere Auswertung, die von 2016 keinen deutlichen Unterschied. [26] Auf Dauer zeigen Langzeitstudien das Gegenteil. [27] [26] Zu bedenken: Im Moment vielleicht; auf Dauer zeigt sich kein Nutzen, und in Deutschland ist es verboten.
+- „Ein Klaps hat noch keinem geschadet.“ → **Stimmt nicht**: Im Durchschnitt hängt Schlagen mit mehr Problemen zusammen, ein Nutzen war nicht zu sehen. [17] [19] [17] Zu bedenken: Das heißt nicht, dass jedes Kind mit einem Klaps Schaden nimmt; zu einem einzigen Mal fanden wir keine Studie.
+- „Ich hab auch mal einen gekriegt, und aus mir ist was geworden.“ → **Halb richtig**: Vielen geht es wirklich gut: Studien zeigen ein Risiko, kein Schicksal. Dass aus einem was geworden ist, beweist aber nicht, dass Schläge geholfen haben. [18] [18] Zu bedenken: In einer deutschen Befragung lehnten 47 Prozent derer, die selbst geschlagen wurden, Körperstrafen ab. [29]
+- „Ohne Schläge wird aus einem Jungen nichts.“ → **Stimmt nicht**: Langzeitstudien fanden nichts Gutes, das aus Schlägen folgt. [18] Chinas Oberstes Volksgericht: Dieser Spruch darf nie eine Ausrede für Misshandlung sein. [10] [10] Zu bedenken: Das heißt nicht, dass Großeltern, die so reden, ihre Enkel misshandeln.
+- „Hinterher in den Arm nehmen, dann ist alles wieder gut.“ → **Halb richtig**: Wärme tut Kindern gut, in einer großen Längsschnittstudie änderte sie aber nichts am Zusammenhang zwischen Klaps und späterer Aggression. [23] [23] Zu bedenken: In den Arm nehmen ist trotzdem richtig: Entschuldigen und halten heißt reparieren.
+- „In China hauen alle Eltern, das ist was anderes.“ → **Stimmt nicht**: Nicht alle schlagen. In einer Sechs-Länder-Studie (ohne Deutschland) berichteten Mütter in Peking am zweitseltensten von Körperstrafen (in Peking nur 50 Paare, Kinder 6 bis 17); wo seltener geschlagen wurde, war der Zusammenhang sogar stärker, und überall ging mehr Schlagen mit mehr Aggression und Angst einher. [25] Auch eine chinesische Längsschnittstudie fand nach Körperstrafen mehr Verhaltensprobleme [24], und das Erziehungsministerium sagt Eltern: nicht schlagen. [9] [25] Zu bedenken: Wer die besseren Eltern sind, sagt das nicht.
+- „War ja nur auf den Po, nicht ins Gesicht.“ → **Stimmt nicht**: In Deutschland ist jede körperliche Strafe ausgeschlossen, auch der Klaps auf den Po. [6] Und genau den haben die Studien gemessen. [17] [6] Zu bedenken: Ob ein leichter Klaps in China unter das Gesetz fällt, steht nicht ausdrücklich drin.
+- „Ohne Klaps merkt er sich das nicht.“ → **Stimmt nicht**: Dass er durch Schläge besser lernt, ist nicht belegt. Mehr Gehorsam im Moment sah nur die ältere Auswertung, die von 2016 keinen deutlichen Unterschied. [17] Auf Dauer zeigen Langzeitstudien das Gegenteil. [18] [17] Zu bedenken: Im Moment vielleicht; auf Dauer zeigt sich kein Nutzen, und in Deutschland ist es verboten.
 
 ### Quellen
 
-1. Amtlich: BIÖG: Notfallsituationen https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/notfallsituationen/ (geprüft am 2026-12-26)
-2. Amtlich: Nationale Gesundheitskommission der VR China: Rettungsdienst 120 (PDF, Chinesisch) https://www.nhc.gov.cn/wjw/c100221/202201/26ea3c97e82d466f9aa2b4a9901ae187/files/cd0981051e7a43c393a64abac3e7fe14.pdf (geprüft am 2026-12-24)
-3. Amtlich: NHS: Kopfverletzung, wann den Notruf wählen (englisch) https://www.nhs.uk/conditions/head-injury-and-concussion/ (geprüft am 2026-12-26)
-4. Amtlich: IQWiG, gesundheitsinformation.de: Gehirnerschütterung, Stand 02.09.2026 https://www.gesundheitsinformation.de/gehirnerschuetterung.html (geprüft am 2026-12-26)
-5. Amtlich: BVKJ: Elternbogen nach Kopfverletzung (PDF) https://www.kinderaerzte-im-netz.de/media/68594d8eb49d38aadcdcc283/source/gehirnerschutterung-pdf..pdf (geprüft am 2026-12-26)
-6. Amtlich: LGL Bayern: Schütteltrauma https://www.lgl.bayern.de/gesundheit/praevention/kindergesundheit/schuetteltrauma/index.htm (geprüft am 2026-12-24)
-7. Amtlich: Nationales Zentrum Frühe Hilfen (NZFH): Gefahr Schütteltrauma https://www.elternsein.info/schuetteln/gefahr-schuetteln/ (geprüft am 2026-12-26)
-8. Amtlich: BIÖG: Wann ein Arztbesuch zwingend ist https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/ (geprüft am 2026-12-26)
-9. Amtlich: Kinderspital Zürich, Notfallstation: Elterninformation Pronation douloureuse (PDF) https://www.kispi.uzh.ch/sites/default/files/d3-documents/kd00272629.pdf (geprüft am 2026-12-26)
-10. Amtlich: Nationale Gesundheitskommission der VR China: Krisennummer 12356, Mitteilung vom Dezember 2024 (Chinesisch) https://www.gov.cn/zhengce/zhengceku/202412/content_6994470.htm (geprüft am 2026-12-26)
-11. Amtlich: Die Kinderschutz-Zentren https://www.kinderschutz-zentren.org/kinderschutz-zentren/ (geprüft am 2026-12-26)
-12. Amtlich: Hilfetelefon Gewalt gegen Frauen: chinesische Seite https://www.hilfetelefon.de/das-hilfetelefon/beratung/beratung-in-18-sprachen/chinesisch/ (geprüft am 2026-12-26)
-13. Amtlich: Hilfetelefon Gewalt gegen Frauen: Telefonberatung https://www.hilfetelefon.de/das-hilfetelefon/beratung/telefon-beratung/ (geprüft am 2026-12-26)
-14. Amt: Bayerische Staatsregierung: Pressemitteilung mit Nummer und Sprechzeiten des Hilfetelefons „Gewalt an Männern“ https://www.bayern.de/beratungs-und-hilfsangebote-stehen-auch-zum-jahreswechsel-zur-verfuegung-gewaltschutz/ (geprüft am 2026-12-26)
-15. Gesetz: Bürgerliches Gesetzbuch § 1631 (Volltext bei buzer.de) https://www.buzer.de/1631_BGB.htm (geprüft am 2026-12-26)
-16. Gesetz: Gesetz der VR China gegen häusliche Gewalt, § 12 (Chinesisch) http://www.npc.gov.cn/zgrdw/npc/xinwen/2015-12/28/content_1957457.htm (geprüft am 2026-12-26)
-17. Gesetz: Jugendschutzgesetz der VR China, §§ 17 und 27 http://www.npc.gov.cn/c2/c30834/202010/t20201017_308279.html (geprüft am 2026-12-26)
-18. Amtlich: Chinas Erziehungsministerium: Leitfaden für 3 bis 6 Jahre (2012, chinesisch) http://www.moe.gov.cn/srcsite/A06/s3327/201210/W020261120502917064739.doc (geprüft am 2026-12-26)
-19. Amtlich: Chinas Oberstes Volksgericht: Musterfälle zum Schutz Minderjähriger (26.5.2026, chinesisch) https://www.court.gov.cn/zixun/xiangqing/501141.html (geprüft am 2026-12-26)
-20. Amtlich: Familienministerium (Website): Elternbroschüre „Mit Respekt geht’s besser“, 4. Auflage 2009 (PDF) https://www.bmbfsfj.bund.de/resource/blob/95186/c1775ff13f433d8256a4a77098ad6c49/prm-6990-flyer-mit-respekt-geht-s-besse-data.pdf (geprüft am 2026-12-26)
-21. Gesetz: § 8a SGB VIII (Volltext bei buzer.de) https://www.buzer.de/8a_SGB_VIII.htm (geprüft am 2026-12-26)
-22. Gesetz: § 1666a BGB (Volltext bei buzer.de) https://www.buzer.de/1666a_BGB.htm (geprüft am 2026-12-26)
-23. Gesetz: § 42 SGB VIII (Volltext bei buzer.de) https://www.buzer.de/42_SGB_VIII.htm (geprüft am 2026-12-26)
-24. Gesetz: § 16 SGB VIII (gesetze-im-internet.de) https://www.gesetze-im-internet.de/sgb_8/__16.html (geprüft am 2026-12-26)
-25. Gesetz: § 28 SGB VIII (gesetze-im-internet.de) https://www.gesetze-im-internet.de/sgb_8/__28.html (geprüft am 2026-12-26)
-26. Studie: Gershoff und Grogan-Kaylor 2016, Journal of Family Psychology, Metaanalyse (Volltext) https://doi.org/10.1037/fam0000191 (geprüft am 2026-12-26)
-27. Studie: Heilmann u. a. 2021, The Lancet, Übersichtsarbeit (Volltext) https://doi.org/10.1016/S0140-6736(21)00582-1 (geprüft am 2026-12-26)
-28. Amtlich: WHO: Körperstrafen und Gesundheit (Faktenblatt, 11.5.2026, englisch) https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (geprüft am 2026-12-26)
-29. Studie: Ferguson 2013, Clinical Psychology Review, Metaanalyse von Längsschnittstudien (Zusammenfassung) https://doi.org/10.1016/j.cpr.2012.11.002 (geprüft am 2026-12-26)
-30. Studie: Larzelere und Kuhn 2005, Clinical Child and Family Psychology Review, Metaanalyse (Zusammenfassung) https://doi.org/10.1007/s10567-005-2340-z (geprüft am 2026-12-26)
-31. Amtlich: American Academy of Pediatrics, Positionspapier 2018 (Zusammenfassung) https://doi.org/10.1542/peds.2018-3112 (geprüft am 2026-12-26)
-32. Studie: Lee u. a. 2013, Developmental Psychology, Längsschnitt (Zusammenfassung) https://doi.org/10.1037/a0031630 (geprüft am 2026-12-26)
-33. Studie: Wang und Liu 2018, Child Development, Längsschnitt in China (Zusammenfassung) https://doi.org/10.1111/cdev.12724 (geprüft am 2026-12-26)
-34. Studie: Lansford u. a. 2005, Child Development, 6 Länder (Zusammenfassung) https://doi.org/10.1111/j.1467-8624.2005.00847.x (geprüft am 2026-12-26)
-35. Studie: Backhaus u. a. 2023, eClinicalMedicine, Metaanalyse randomisierter Studien (Zusammenfassung) https://doi.org/10.1016/j.eclinm.2023.102003 (geprüft am 2026-12-26)
-36. Studie: Robichaud u. a. 2025, Journal of Research on Adolescence (Zusammenfassung) https://doi.org/10.1111/jora.70024 (geprüft am 2026-12-26)
-37. Umfrage: Universitätsklinikum Ulm und UNICEF Deutschland 2025: Faktenblatt Gewalt in der Erziehung https://www.uniklinik-ulm.de/fileadmin/default/Presse/News/News_2025/Faktenblatt_Gewalt_in_der_Erziehung_2025.pdf (geprüft am 2026-12-26)
-38. Studie: Witt u. a. 2017, Journal of Interpersonal Violence, repräsentative Stichprobe (Zusammenfassung) https://doi.org/10.1177/0886260517731784 (geprüft am 2026-12-26)
+1. Amtlich: Nationale Gesundheitskommission der VR China: Krisennummer 12356, Mitteilung vom Dezember 2024 (Chinesisch) https://www.gov.cn/zhengce/zhengceku/202412/content_6994470.htm (geprüft am 2026-12-26)
+2. Amtlich: Die Kinderschutz-Zentren https://www.kinderschutz-zentren.org/kinderschutz-zentren/ (geprüft am 2026-12-26)
+3. Amtlich: Hilfetelefon Gewalt gegen Frauen: chinesische Seite https://www.hilfetelefon.de/das-hilfetelefon/beratung/beratung-in-18-sprachen/chinesisch/ (geprüft am 2026-12-26)
+4. Amtlich: Hilfetelefon Gewalt gegen Frauen: Telefonberatung https://www.hilfetelefon.de/das-hilfetelefon/beratung/telefon-beratung/ (geprüft am 2026-12-26)
+5. Amt: Bayerische Staatsregierung: Pressemitteilung mit Nummer und Sprechzeiten des Hilfetelefons „Gewalt an Männern“ https://www.bayern.de/beratungs-und-hilfsangebote-stehen-auch-zum-jahreswechsel-zur-verfuegung-gewaltschutz/ (geprüft am 2026-12-26)
+6. Gesetz: Bürgerliches Gesetzbuch § 1631 (Volltext bei buzer.de) https://www.buzer.de/1631_BGB.htm (geprüft am 2026-12-26)
+7. Gesetz: Gesetz der VR China gegen häusliche Gewalt, § 12 (Chinesisch) http://www.npc.gov.cn/zgrdw/npc/xinwen/2015-12/28/content_1957457.htm (geprüft am 2026-12-26)
+8. Gesetz: Jugendschutzgesetz der VR China, §§ 17 und 27 http://www.npc.gov.cn/c2/c30834/202010/t20201017_308279.html (geprüft am 2026-12-26)
+9. Amtlich: Chinas Erziehungsministerium: Leitfaden für 3 bis 6 Jahre (2012, chinesisch) http://www.moe.gov.cn/srcsite/A06/s3327/201210/W020261120502917064739.doc (geprüft am 2026-12-26)
+10. Amtlich: Chinas Oberstes Volksgericht: Musterfälle zum Schutz Minderjähriger (26.5.2026, chinesisch) https://www.court.gov.cn/zixun/xiangqing/501141.html (geprüft am 2026-12-26)
+11. Amtlich: Familienministerium (Website): Elternbroschüre „Mit Respekt geht’s besser“, 4. Auflage 2009 (PDF) https://www.bmbfsfj.bund.de/resource/blob/95186/c1775ff13f433d8256a4a77098ad6c49/prm-6990-flyer-mit-respekt-geht-s-besse-data.pdf (geprüft am 2026-12-26)
+12. Gesetz: § 8a SGB VIII (Volltext bei buzer.de) https://www.buzer.de/8a_SGB_VIII.htm (geprüft am 2026-12-26)
+13. Gesetz: § 1666a BGB (Volltext bei buzer.de) https://www.buzer.de/1666a_BGB.htm (geprüft am 2026-12-26)
+14. Gesetz: § 42 SGB VIII (Volltext bei buzer.de) https://www.buzer.de/42_SGB_VIII.htm (geprüft am 2026-12-26)
+15. Gesetz: § 16 SGB VIII (gesetze-im-internet.de) https://www.gesetze-im-internet.de/sgb_8/__16.html (geprüft am 2026-12-26)
+16. Gesetz: § 28 SGB VIII (gesetze-im-internet.de) https://www.gesetze-im-internet.de/sgb_8/__28.html (geprüft am 2026-12-26)
+17. Studie: Gershoff und Grogan-Kaylor 2016, Journal of Family Psychology, Metaanalyse (Volltext) https://doi.org/10.1037/fam0000191 (geprüft am 2026-12-26)
+18. Studie: Heilmann u. a. 2021, The Lancet, Übersichtsarbeit (Volltext) https://doi.org/10.1016/S0140-6736(21)00582-1 (geprüft am 2026-12-26)
+19. Amtlich: WHO: Körperstrafen und Gesundheit (Faktenblatt, 11.5.2026, englisch) https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (geprüft am 2026-12-26)
+20. Studie: Ferguson 2013, Clinical Psychology Review, Metaanalyse von Längsschnittstudien (Zusammenfassung) https://doi.org/10.1016/j.cpr.2012.11.002 (geprüft am 2026-12-26)
+21. Studie: Larzelere und Kuhn 2005, Clinical Child and Family Psychology Review, Metaanalyse (Zusammenfassung) https://doi.org/10.1007/s10567-005-2340-z (geprüft am 2026-12-26)
+22. Amtlich: American Academy of Pediatrics, Positionspapier 2018 (Zusammenfassung) https://doi.org/10.1542/peds.2018-3112 (geprüft am 2026-12-26)
+23. Studie: Lee u. a. 2013, Developmental Psychology, Längsschnitt (Zusammenfassung) https://doi.org/10.1037/a0031630 (geprüft am 2026-12-26)
+24. Studie: Wang und Liu 2018, Child Development, Längsschnitt in China (Zusammenfassung) https://doi.org/10.1111/cdev.12724 (geprüft am 2026-12-26)
+25. Studie: Lansford u. a. 2005, Child Development, 6 Länder (Zusammenfassung) https://doi.org/10.1111/j.1467-8624.2005.00847.x (geprüft am 2026-12-26)
+26. Studie: Backhaus u. a. 2023, eClinicalMedicine, Metaanalyse randomisierter Studien (Zusammenfassung) https://doi.org/10.1016/j.eclinm.2023.102003 (geprüft am 2026-12-26)
+27. Studie: Robichaud u. a. 2025, Journal of Research on Adolescence (Zusammenfassung) https://doi.org/10.1111/jora.70024 (geprüft am 2026-12-26)
+28. Umfrage: Universitätsklinikum Ulm und UNICEF Deutschland 2025: Faktenblatt Gewalt in der Erziehung https://www.uniklinik-ulm.de/fileadmin/default/Presse/News/News_2025/Faktenblatt_Gewalt_in_der_Erziehung_2025.pdf (geprüft am 2026-12-26)
+29. Studie: Witt u. a. 2017, Journal of Interpersonal Violence, repräsentative Stichprobe (Zusammenfassung) https://doi.org/10.1177/0886260517731784 (geprüft am 2026-12-26)
+30. Amtlich: BIÖG: Notfallsituationen https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/notfallsituationen/ (geprüft am 2026-12-26)
+31. Amtlich: Nationale Gesundheitskommission der VR China: Rettungsdienst 120 (PDF, Chinesisch) https://www.nhc.gov.cn/wjw/c100221/202201/26ea3c97e82d466f9aa2b4a9901ae187/files/cd0981051e7a43c393a64abac3e7fe14.pdf (geprüft am 2026-12-24)
+32. Amtlich: NHS: Kopfverletzung, wann den Notruf wählen (englisch) https://www.nhs.uk/conditions/head-injury-and-concussion/ (geprüft am 2026-12-26)
+33. Amtlich: IQWiG, gesundheitsinformation.de: Gehirnerschütterung, Stand 02.09.2026 https://www.gesundheitsinformation.de/gehirnerschuetterung.html (geprüft am 2026-12-26)
+34. Amtlich: BVKJ: Elternbogen nach Kopfverletzung (PDF) https://www.kinderaerzte-im-netz.de/media/68594d8eb49d38aadcdcc283/source/gehirnerschutterung-pdf..pdf (geprüft am 2026-12-26)
+35. Amtlich: LGL Bayern: Schütteltrauma https://www.lgl.bayern.de/gesundheit/praevention/kindergesundheit/schuetteltrauma/index.htm (geprüft am 2026-12-24)
+36. Amtlich: Nationales Zentrum Frühe Hilfen (NZFH): Gefahr Schütteltrauma https://www.elternsein.info/schuetteln/gefahr-schuetteln/ (geprüft am 2026-12-26)
+37. Amtlich: BIÖG: Wann ein Arztbesuch zwingend ist https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/ (geprüft am 2026-12-26)
+38. Amtlich: Kinderspital Zürich, Notfallstation: Elterninformation Pronation douloureuse (PDF) https://www.kispi.uzh.ch/sites/default/files/d3-documents/kd00272629.pdf (geprüft am 2026-12-26)
 
 ## English: Only a smack
 
@@ -664,17 +812,23 @@ Ein „Klaps, und das Kind ist weg“ steht in keinem Gesetz; versprechen, dass 
 - On your own: put him somewhere safe and step into another room for two minutes – don’t leave the flat.
 - A grown-up’s raised hand above a table. No child in the picture.
 
-At the road he pulls free. A car brakes, he is yanked back – and then a smack on the bottom. This is about what to do afterwards first, then how the two of you talk about it, and last what the law and the research say. Germany bans all physical punishment, China bans family violence, and both governments tell parents not to hit. So for us, whether to hit is not a matter of opinion. Tobias, Chen Yue and five-year-old Noah are made up; afternoons like this aren’t. It works for daughters just the same. A small number after a sentence takes you to the source. Without one, it’s everyday experience or our own view.
+At the road he pulls free. A car brakes, he is yanked back, and then comes a smack on the bottom. First: what you can do and say afterwards. Then how the two of you talk about it, and last what the law and the research say. Both governments tell parents not to hit, and so do we.
+
+*Tobias, Chen Yue and Noah are made up; afternoons like this aren’t. It works for daughters just the same. The small numbers take you to the source. No number means it’s experience or our own view.*
 
 ### First: is he hurt?
 
-1. **Ring 112 at once (in China 120):** can’t be woken, not responding, not breathing normally, or having a fit. Do what they tell you on the phone. [1] [2]
-2. **After a hit on the head, also at once:** unconscious even briefly, vomits (even once) or feels sicker and sicker, very sleepy or confused, doesn’t know you, sees double, talks or walks oddly, pupils of different sizes, a headache that gets worse (little ones may cry without stopping), blood or fluid from ear or nose, trouble hearing, new numbness or weakness, a dent in the skull or something stuck in the wound, a high-speed blow (such as a car crash), [3] won’t drink, or just isn’t himself. [4] [5]
-3. **Shaken:** even if you see nothing, to the nearest hospital at once. [6] [7]
-4. **See a doctor today (evenings and weekends ring 116 117):** hit in the face or belly, hit with an object, or hurt; if in doubt, ring too. A blow to the face is a blow to the head too: unsteady walking, vomiting, sleepiness → ring 112 now. [4] Belly: pale, crying on and on, swollen or drawn in, legs pulled up: ring 112 (in China 120). [8]
-5. **Arm:** pulled by the wrist and now guarding the arm or crying when it moves: the elbow may be dislocated. See a doctor today and don’t pull or twist it yourself. [9]
-6. **Hit on the head but seems fine: still have a doctor see him today (evenings and weekends ring 116 117).** [4] Once the doctor sends him home: don’t leave him alone for the next three days (72 hours), and at night check two or three times that he is breathing calmly and can be woken; any warning sign, ring 112. [5]
-7. **Afraid you’ll hit again:** put him somewhere safe (away from the road, the cooker, water, the balcony) and step into another room for a moment. Ring TelefonSeelsorge now, 0800 111 0 111, day and night, in German. In China: 12356. [10]
+1. **Ring 112 at once (in China 120):** can’t be woken, not responding, not breathing normally, or having a fit. Do what they tell you on the phone. [30] [31]
+2. **After a hit on the head, also at once:** unconscious even briefly, vomits (even once) or feels sicker and sicker, very sleepy or confused, doesn’t know you, sees double, talks or walks oddly, pupils of different sizes, a headache that gets worse (little ones may cry without stopping), blood or fluid from ear or nose, trouble hearing, new numbness or weakness, a dent in the skull or something stuck in the wound, a high-speed blow (such as a car crash), [32] won’t drink, or just isn’t himself. [33] [34]
+3. **Shaken:** even if you see nothing, to the nearest hospital at once. [35] [36]
+4. **See a doctor today (evenings and weekends ring 116 117):** hit in the face or belly, hit with an object, or hurt; if in doubt, ring too.
+
+A blow to the face is a blow to the head too: unsteady walking, vomiting, sleepiness → ring 112 now. [33]
+
+Belly: pale, crying on and on, swollen or drawn in, legs pulled up: ring 112 (in China 120). [37]
+5. **Arm:** pulled by the wrist and now guarding the arm or crying when it moves: the elbow may be dislocated. See a doctor today and don’t pull or twist it yourself. [38]
+6. **Hit on the head but seems fine: still have a doctor see him today (evenings and weekends ring 116 117).** [33] Once the doctor sends him home: don’t leave him alone for the next three days (72 hours), and at night check two or three times that he is breathing calmly and can be woken; any warning sign, ring 112. [34]
+7. **Afraid you’ll hit again:** put him somewhere safe (away from the road, the cooker, water, the balcony) and step into another room for a moment. Ring TelefonSeelsorge now, 0800 111 0 111, day and night, in German. In China: 12356. [1]
 8. **The other adult is hitting right now and you can’t stop it:** 110 or 112.
 
 - Emergency (In Germany): 112 · unconscious, not breathing, can’t get air · round the clock · German
@@ -695,17 +849,25 @@ Afraid you’ll hit again? 0800 111 0 111, day and night, in German. In China: 1
 
 (At the roadside by a zebra crossing a big hand grips a small wrist tight; a child’s shoe lies on the kerb.)
 
-Saturday, Tobias takes Noah to get bread rolls. Noah is five; he sees a dog across the street, pulls free and runs into the road. A car brakes. Tobias grabs his wrist and yanks him back, leaving one little shoe behind. Then: a smack on the bottom.
+Saturday, Tobias takes his son Noah to get bread rolls. Noah is five; he sees a dog across the street, pulls free and runs into the road. A car brakes.
 
-Noah freezes for two seconds and bursts into tears. At home Chen Yue sees the red ring round his wrist.
+Tobias grabs his wrist and yanks him back, leaving one little shoe behind. Then: a smack on the bottom.
+
+Noah freezes for two seconds and bursts into tears. At home his mum, Chen Yue, sees the red ring round his wrist.
 
 > Chen Yue: “Did you hit him?” („Hast du ihn gehauen?“)  
-> Tobias: “It was only a smack. He nearly got run over!” („War doch nur ein Klaps.“)  
+> Tobias: “It was only a smack. He nearly got run over!” („War doch nur ein Klaps. Er wäre fast überfahren worden!“)  
 > Chen Yue: “That’s absolutely not on.” („Das geht gar nicht.“)  
 
-That evening on the video call Chen Yue’s father waves it away: “Spare the rod and you spoil the boy” (a Chinese saying). Then Tobias’s father rings: “A smack never did anyone any harm.” The two grandads have rarely agreed so much. Chen Yue says nothing. As a child she got the ruler, and swore she’d never lay a finger on hers.
+That evening on the video call Chen Yue’s father waves it away: “Spare the rod and you spoil the boy” (a Chinese saying).
 
-**When Tobias says “only a smack”, he means: I’m not a bad father. When Chen Yue says “not on”, it’s because she still remembers how frightened she was being hit. Both of them are talking about their own childhood.**
+Then Tobias’s father rings: “A smack never did anyone any harm.” The two grandads have rarely agreed so much.
+
+Chen Yue says nothing. As a child she got the ruler, and swore she’d never lay a finger on hers.
+
+**Both of them are talking about their own childhood.**
+
+When Tobias says “only a smack”, he means: I’m not a bad father. When Chen Yue says “not on”, it’s because she still remembers how frightened she was when she got hit.
 
 ### The ten minutes afterwards
 
@@ -713,7 +875,9 @@ That evening on the video call Chen Yue’s father waves it away: “Spare the r
 
 **Yanking him out of the road was right.** Holding and pulling him away from danger is protecting him. The smack afterwards wasn’t.
 
-“Did that hurt him for good?” We found no study of a single smack. What matters is what comes next: check him, own it, don’t let it become a habit.
+“Did that hurt him for good?” We found no study of a single smack.
+
+What matters is what comes next: check him, own it, don’t let it become a habit.
 
 1. Stop yourself first: hand down, one long breath out. If you’re still boiling, step out for a minute: first make sure he is safe indoors, then say so. “I’m stepping into the next room for a minute. I’ll be right back.”
 2. Get down to his level and see what’s red or swollen and what hurts. Head, face, belly, or he seems odd: see the box above. “Where does it hurt? Show me.”
@@ -730,7 +894,7 @@ He pushes you away:
 
 ### You two: no verdicts in front of him
 
-> Both are talking about their own childhood.
+> Talk once he’s asleep: first the fear, then next time.
 
 No arguing over who’s right in front of Noah. Chen Yue can just say “I’ve got this”, and Tobias goes to get some water. You talk once Noah is asleep.
 
@@ -758,7 +922,7 @@ Instead of “my hand slipped”:
 How to open: 
 
 - zh: “今天路上的事，说五分钟好吗？我不是要判谁错。”
-- de: „Reden wir fünf Minuten über heute? Ich will nicht richten.“
+- de: „Reden wir fünf Minuten über heute? Es geht nicht darum, wer schuld ist.“
 - en: “Can we talk about today for five minutes? I’m not judging.”
 
 “It was one smack, do we have to?”: 
@@ -769,9 +933,9 @@ How to open:
 
 If you feel accused: 
 
-- zh: “你那样看我，我觉得自己像个坏人。我知道不对。你也看见我怕了吗？”
-- de: „Wenn du mich so ansiehst, fühl ich mich wie ein Schläger. Ich weiß, es war falsch. Siehst du auch meine Angst?“
-- en: “When you look at me like that, I feel like a bully. I know it was wrong. Do you see I was scared too?”
+- zh: “你那样看我，我觉得自己像个坏人。我知道不对。可我当时也吓坏了。”
+- de: „Wenn du mich so ansiehst, fühl ich mich wie ein Schläger. Ich weiß, es war falsch. Aber ich hatte auch solche Angst.“
+- en: “When you look at me like that, I feel like a bully. I know it was wrong. But I was so scared too.”
 
 1. Whoever hit says first what they were afraid of. “I was afraid he’d be run over. Then I hit him. I don’t want to do that again.”
 2. Whoever watched says their own fear, not what kind of person the other one is. “I’m afraid he’ll be scared of us, the way I was of grown-ups as a child.”
@@ -819,7 +983,7 @@ Agree before you set off: hand in hand at every road. He can call it: look left,
 
 Noah sits on the edge of the bed after his bath. Tobias lays his hand open on the table, palm up.
 
-> Tobias: “I hit you today. That was wrong. It’s not your fault.” („Ich hab dich heute gehauen. Das war falsch.“)  
+> Tobias: “I hit you today. That was wrong. It’s not your fault.” („Ich hab dich heute gehauen. Das war falsch. Dafür kannst du nichts.“)  
 
 Noah looks at the hand for a long time. Then he puts two fingers in it.
 
@@ -832,9 +996,17 @@ Noah looks at the hand for a long time. Then he puts two fingers in it.
 
 > Afraid you’ll do it again? Call today.
 
-It happened and you fear it will happen again, or it has happened several times: there is help for this, and a call is not a report to anyone. In Germany: 0800 111 0 111, at night too. In China: 12356. [10]
+It happened and you fear it will happen again, or it has happened several times: there is help for this, and a call is not a report to anyone.
 
-If you’re afraid of hitting again, the child protection centres (Kinderschutz-Zentren) can help too: confidential, anonymous if you like, usually free. Only where there is good reason to think the child is at risk will they tell you the youth office has to be involved. [11] If there is often hitting at home, or you are hit too: women can ring 116 016, with a Chinese interpreter if wanted; it doesn’t show on the phone bill, but delete the call from your phone’s list yourself. [12] [13] Men: 0800 123 99 00 (in German; Mon–Thu 8–20, Fri 8–15). [14]
+In Germany: 0800 111 0 111, at night too. In China: 12356. [1]
+
+If you’re afraid of hitting again, the child protection centres (Kinderschutz-Zentren) can help too: confidential, anonymous if you like, usually free.
+
+Only where there is good reason to think the child is at risk will they tell you the youth office has to be involved. [2]
+
+If there is often hitting at home, or you are hit too: women can ring 116 016, with a Chinese interpreter if wanted; it doesn’t show on the phone bill, but delete the call from your phone’s list yourself. [3] [4]
+
+Men: 0800 123 99 00 (in German; Mon–Thu 8–20, Fri 8–15). [5]
 
 - TelefonSeelsorge (In Germany): 0800 111 0 111 · at night too, about anything. Free, no name needed. Engaged: 0800 111 0 222 or 116 123 · round the clock · German
 - Violence against women helpline (In Germany): 116 016 · Women facing violence. Anonymous and free; family and friends may ring too · 24 hours · German, Chinese interpreter on request
@@ -849,99 +1021,147 @@ If you’re afraid of hitting again, the child protection centres (Kinderschutz-
 
 > Germany bans all physical punishment, China family violence. The youth office helps first.
 
-**German law, German Civil Code (BGB), section 1631(2)** [15]
+**German law, German Civil Code (BGB), section 1631(2)** [6]
 
 > Das Kind hat ein Recht auf Pflege und Erziehung unter Ausschluss von Gewalt, körperlichen Bestrafungen, seelischen Verletzungen und anderen entwürdigenden Maßnahmen.
 
 Translation: Children have a right to care and upbringing free from violence, physical punishment, psychological injury and other degrading measures.
 
-**Chinese law, China’s Anti-Domestic Violence Law, Article 12** [16]
+**Chinese law, China’s Anti-Domestic Violence Law, Article 12** [7]
 
 > 未成年人的监护人应当以文明的方式进行家庭教育，依法履行监护和教育职责，不得实施家庭暴力。
 
 Translation: Guardians of minors shall raise them in a civilised way, carry out their duties of care and education according to law, and shall not commit domestic violence.
 
-**Chinese law, China’s Law on the Protection of Minors, Article 17** [17]
+**Chinese law, China’s Law on the Protection of Minors, Article 17** [8]
 
 > 未成年人的父母或者其他监护人不得实施下列行为：（一）虐待、遗弃、非法送养未成年人或者对未成年人实施家庭暴力
 
 Translation: Parents and other guardians must not: (1) abuse or abandon children, give them up illegally for adoption, or commit family violence against them.
 
-**The two countries word it differently.** Germany rules out even physical punishment. In China parents must not commit family violence against their child, and the law counts beating as part of it [16]. Parents’ duties do include “reasonable discipline”, but the same Law on the Protection of Minors bans family violence right after [17]; its ban on “corporal punishment” (体罚) is written for school and kindergarten staff [17]. Whether a light smack already counts as family violence, the text doesn’t say, and we found no official reading. What officials tell parents is clear: the education ministry says that even when a child does wrong, you must not hit or shout [18]; the top court says “spare the rod, spoil the child” can never excuse abuse. [19]
+**The two countries word it differently.**
 
-**Will the youth welfare office (Jugendamt) take your child after one smack?** A parents’ leaflet on the Family Ministry’s website says of the law that it “is not about bringing the public prosecutor into the child’s room”. (That refers to the change in the civil code; criminal law still applies.) [20] The law puts help first: if the office gets serious signs that a child is at risk, it must assess the risk and offer you help where it is suitable and needed. [21] Separating a child from the family is the last resort, only if the danger can’t be averted otherwise, including with public help. [22]
+Germany rules out even physical punishment.
 
-If you live in Germany, the office may take your child into care straight away in only two cases: the child asks for it, or an urgent danger demands it and you don’t object or a family court can’t decide in time. If you object, it must hand the child back at once (if there is no danger, or you are willing and able to remove it) or have the court decide. [23]
+In China parents must not commit family violence against their child, and the law counts beating as part of it [7]. Parents’ duties do include “reasonable discipline”, but the same Law on the Protection of Minors bans family violence right after. [8]
 
-No law says “one smack and the child is gone”; still, nobody can promise nothing will ever happen. Don’t put off the doctor for fear of it. If you’re afraid of hitting again, you can ask for help yourself: parents are meant to be offered ways of settling conflicts without violence [24], and family counselling (Erziehungsberatung) is there for exactly this. [25]
+Its ban on “corporal punishment” (体罚) is written for school and kindergarten staff [8].
+
+Whether a light smack already counts as family violence, the text doesn’t say, and we found no official reading.
+
+What officials tell parents is clear: the education ministry says that even when a child does wrong, you must not hit or shout [9]; the top court says “spare the rod, spoil the child” can never excuse abuse. [10]
+
+**Will the youth welfare office (Jugendamt) take your child after one smack?**
+
+A parents’ leaflet on the Family Ministry’s website says of the law that it “is not about bringing the public prosecutor into the child’s room”. (That refers to the change in the civil code; criminal law still applies.) [11]
+
+The law puts help first: if the office gets serious signs that a child is at risk, it must assess the risk and offer you help where it is suitable and needed. [12]
+
+Separating a child from the family is the last resort, only if the danger can’t be averted otherwise, including with public help. [13]
+
+If you live in Germany, the office may take your child into care straight away in only two cases: the child asks for it, or an urgent danger demands it and you don’t object or a family court can’t decide in time.
+
+If you object, it must hand the child back at once (if there is no danger, or you are willing and able to remove it) or have the court decide. [14]
+
+No law says “one smack and the child is gone”; still, nobody can promise nothing will ever happen.
+
+Don’t put off the doctor for fear of it.
+
+If you’re afraid of hitting again, you can ask for help yourself: parents are meant to be offered ways of settling conflicts without violence [15], and family counselling (Erziehungsberatung) is there for exactly this. [16]
 
 ### How far the research goes
 
 > Hitting goes with more problems; no benefit has shown up.
 
-**Many studies point the same way: hitting goes with more problems later, and no benefit has shown up.** One analysis of about 160,000 children (only smacks on bottom, hands or legs) found a link in 13 of 17 kinds of outcome, all in the bad direction. [26] A review of long-term studies only (69): after physical punishment, problems like hitting and defiance grow, and nothing got better. [27] The WHO says it harms body and mind, increases behaviour problems and has no good outcomes. [28]
+**Many studies point the same way: hitting goes with more problems later, and no benefit has shown up.**
 
-**Don’t overstate it.** These are mostly observations; they can’t say what will happen to one child. Allowing for how the child already was, another analysis found only small links and calls the effect minimal. [29] We found no study of a single time. So neither “one smack ruins a child” nor “one smack is nothing”.
+One analysis of about 160,000 children (only smacks on bottom, hands or legs) found a link in 13 of 17 kinds of outcome, all in the bad direction. [17]
 
-**Does he obey right away?** A 2002 analysis saw more obedience; in the 2016 one, immediate defiance showed no clear difference (only 5 small studies). [26] Another holds that smacking as a back-up, when other things fail, does no worse than other discipline. [30] That is no licence: over time no benefit shows, and in Germany that smack is illegal too. America’s paediatricians: barely works in the short term, not at all in the long term. [31]
+A review of long-term studies only (69): after physical punishment, problems like hitting and defiance grow, and nothing got better. [18]
 
-**Does a cuddle cancel it out?** 3,279 mothers and children in the US: smacking at one and at three went with more aggression later, and the mother’s warmth did not change that link. [32] In one review only one study found warmth softening it, others did not. [27] Cuddling and saying sorry are still right. 702 families in China, asked once a year for five years: fathers’ and mothers’ physical punishment both predicted more behaviour problems. [33] In the six-country study the link was even stronger where hitting was rarer; in every country more hitting went with more aggression and anxiety. [34]
+The WHO says it harms body and mind, increases behaviour problems and has no good outcomes. [19]
 
-**Can this change?** Yes. 346 randomised trials (60 measured hitting and shouting): after parenting courses there was less of both, most right after, and some of it lasted up to two years (mostly reported by the parents). [35]
+**Don’t overstate it.** These are mostly observations; they can’t say what will happen to one child.
 
-**And saying sorry?** Only studies with teenagers: an apology that owns up and looks at the other person is forgiven more readily than one that defends itself. [36] Whether it helps a five-year-old after a smack, we didn’t find, nor any trial of “stepping out for a minute”. We suggest both anyway; that’s experience.
+Allowing for how the child already was, another analysis found only small links and calls the effect minimal. [20]
 
-**Germans think differently now:** in 2020, 42.7 per cent thought a smack on the bottom was all right; in 2024/2025, 30.9 per cent. [37]
+We found no study of a single time. So neither “one smack ruins a child” nor “one smack is nothing”.
+
+**Does he obey right away?**
+
+A 2002 analysis saw more obedience; in the 2016 one, immediate defiance showed no clear difference (only 5 small studies). [17]
+
+Another holds that smacking as a back-up, when other things fail, does no worse than other discipline. [21]
+
+That is no licence: over time no benefit shows, and in Germany that smack is illegal too. America’s paediatricians: barely works in the short term, not at all in the long term. [22]
+
+**Does a cuddle cancel it out?**
+
+3,279 mothers and children in the US: smacking at one and at three went with more aggression later, and the mother’s warmth did not change that link. [23]
+
+In one review only one study found warmth softening it, others did not. [18] Cuddling and saying sorry are still right.
+
+702 families in China, asked once a year for five years: fathers’ and mothers’ physical punishment both predicted more behaviour problems. [24]
+
+In a six-country study the link was even stronger where hitting was rarer; in every country more hitting went with more aggression and anxiety. [25]
+
+**Can this change?** Yes. 346 randomised trials (60 measured hitting and shouting): after parenting courses there was less of both, most right after, and some of it lasted up to two years (mostly reported by the parents). [26]
+
+**And saying sorry?** Only studies with teenagers: an apology that owns up and looks at the other person is forgiven more readily than one that defends itself. [27]
+
+Whether it helps a five-year-old after a smack, we didn’t find, nor any trial of “stepping out for a minute”. We suggest both anyway; that’s experience.
+
+**Germans think differently now:** in 2020, 42.7 per cent thought a smack on the bottom was all right; in 2024/2025, 30.9 per cent. [28]
 
 ### Seven things people say
 
 > Seven sayings. None of them makes hitting all right.
 
-- “A smack never hurt anyone.” → **Doesn’t hold up**: On average hitting goes with more problems later, and no benefit has shown up. [26] [28] [26] Bear in mind: It doesn’t mean every child who got one smack is harmed; we found no study of a single time.
-- “I got smacked and I turned out fine.” → **Half true**: Many people really are fine: studies show a risk, not a fate. But turning out fine doesn’t show the smacking helped. [27] [27] Bear in mind: In a German survey, 47 per cent of those who had been hit themselves were against hitting children. [38]
-- “Spare the rod, spoil the child.” → **Doesn’t hold up**: Long-term studies found nothing good coming from hitting. [27] China’s top court: this saying must never excuse abuse. [19] [19] Bear in mind: It doesn’t mean a grandparent who says it is abusing anyone.
-- “A cuddle afterwards and it’s all fine.” → **Half true**: Warmth is good for children, but in a large long-term study it didn’t change the link between smacking and later aggression. [32] [32] Bear in mind: Cuddle him anyway: saying sorry and holding him is how you repair.
-- “Chinese parents all hit; it’s different there.” → **Doesn’t hold up**: Not all do. In a six-country study (Germany not included), Beijing mothers reported the second-lowest use (only 50 pairs in Beijing, children aged 6–17); where it was rarer the link was even stronger, and everywhere more hitting went with more aggression and anxiety. [34] A Chinese long-term study also found more behaviour problems after physical punishment [33], and China’s education ministry tells parents not to hit. [18] [34] Bear in mind: It says nothing about whose parents are better.
-- “It was only on the bottom, not the face.” → **Doesn’t hold up**: In Germany all physical punishment is ruled out, on the bottom too. [15] And that is exactly what the studies measured. [26] [15] Bear in mind: Whether a light smack counts under Chinese law isn’t spelled out.
-- “He won’t learn without a smack.” → **Doesn’t hold up**: Nothing shows a smack helps him learn. Only the older review saw more obedience in the moment; the 2016 one found no clear difference. [26] Over time, long-term studies show the opposite. [27] [26] Bear in mind: Maybe in the moment; over time no benefit shows, and in Germany it’s illegal.
+- “A smack never hurt anyone.” → **Doesn’t hold up**: On average hitting goes with more problems later, and no benefit has shown up. [17] [19] [17] Bear in mind: It doesn’t mean every child who got one smack is harmed; we found no study of a single time.
+- “I got smacked and I turned out fine.” → **Half true**: Many people really are fine: studies show a risk, not a fate. But turning out fine doesn’t show the smacking helped. [18] [18] Bear in mind: In a German survey, 47 per cent of those who had been hit themselves were against hitting children. [29]
+- “Spare the rod, spoil the child.” → **Doesn’t hold up**: Long-term studies found nothing good coming from hitting. [18] China’s top court: this saying must never excuse abuse. [10] [10] Bear in mind: It doesn’t mean a grandparent who says it is abusing anyone.
+- “A cuddle afterwards and it’s all fine.” → **Half true**: Warmth is good for children, but in a large long-term study it didn’t change the link between smacking and later aggression. [23] [23] Bear in mind: Cuddle him anyway: saying sorry and holding him is how you repair.
+- “Chinese parents all hit; it’s different there.” → **Doesn’t hold up**: Not all do. In a six-country study (Germany not included), Beijing mothers reported the second-lowest use (only 50 pairs in Beijing, children aged 6–17); where it was rarer the link was even stronger, and everywhere more hitting went with more aggression and anxiety. [25] A Chinese long-term study also found more behaviour problems after physical punishment [24], and China’s education ministry tells parents not to hit. [9] [25] Bear in mind: It says nothing about whose parents are better.
+- “It was only on the bottom, not the face.” → **Doesn’t hold up**: In Germany all physical punishment is ruled out, on the bottom too. [6] And that is exactly what the studies measured. [17] [6] Bear in mind: Whether a light smack counts under Chinese law isn’t spelled out.
+- “He won’t learn without a smack.” → **Doesn’t hold up**: Nothing shows a smack helps him learn. Only the older review saw more obedience in the moment; the 2016 one found no clear difference. [17] Over time, long-term studies show the opposite. [18] [17] Bear in mind: Maybe in the moment; over time no benefit shows, and in Germany it’s illegal.
 
 ### Sources
 
-1. Official: BIÖG: emergencies, in German https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/notfallsituationen/ (checked 2026-12-26)
-2. Official: National Health Commission of China: emergency number 120 (PDF, in Chinese) https://www.nhc.gov.cn/wjw/c100221/202201/26ea3c97e82d466f9aa2b4a9901ae187/files/cd0981051e7a43c393a64abac3e7fe14.pdf (checked 2026-12-24)
-3. Official: NHS: head injury, when to call emergency services https://www.nhs.uk/conditions/head-injury-and-concussion/ (checked 2026-12-26)
-4. Official: IQWiG, gesundheitsinformation.de: concussion (German), updated 2 September 2026 https://www.gesundheitsinformation.de/gehirnerschuetterung.html (checked 2026-12-26)
-5. Official: German paediatricians’ association (BVKJ): parent sheet after a head injury (PDF, German) https://www.kinderaerzte-im-netz.de/media/68594d8eb49d38aadcdcc283/source/gehirnerschutterung-pdf..pdf (checked 2026-12-26)
-6. Official: LGL Bavaria: shaking injuries, in German https://www.lgl.bayern.de/gesundheit/praevention/kindergesundheit/schuetteltrauma/index.htm (checked 2026-12-24)
-7. Official: German National Centre for Early Prevention (NZFH): the danger of shaking (German) https://www.elternsein.info/schuetteln/gefahr-schuetteln/ (checked 2026-12-26)
-8. Official: BIÖG: when a doctor’s visit is a must https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/ (checked 2026-12-26)
-9. Official: Zurich Children’s Hospital emergency unit: parent leaflet on pulled elbow (PDF, German) https://www.kispi.uzh.ch/sites/default/files/d3-documents/kd00272629.pdf (checked 2026-12-26)
-10. Official: National Health Commission of China: notice on the 12356 mental-health hotline, December 2024 (Chinese) https://www.gov.cn/zhengce/zhengceku/202412/content_6994470.htm (checked 2026-12-26)
-11. Official: The German child protection centres (Kinderschutz-Zentren, German) https://www.kinderschutz-zentren.org/kinderschutz-zentren/ (checked 2026-12-26)
-12. Official: Violence against women helpline: Chinese page https://www.hilfetelefon.de/das-hilfetelefon/beratung/beratung-in-18-sprachen/chinesisch/ (checked 2026-12-26)
-13. Official: Violence against women helpline: phone counselling (German) https://www.hilfetelefon.de/das-hilfetelefon/beratung/telefon-beratung/ (checked 2026-12-26)
-14. Official: Bavarian state government press release: number and current hours of the helpline for men facing violence (German) https://www.bayern.de/beratungs-und-hilfsangebote-stehen-auch-zum-jahreswechsel-zur-verfuegung-gewaltschutz/ (checked 2026-12-26)
-15. Law: German Civil Code, section 1631 (full text on buzer.de) https://www.buzer.de/1631_BGB.htm (checked 2026-12-26)
-16. Law: China’s Anti-Domestic Violence Law, Article 12 (Chinese) http://www.npc.gov.cn/zgrdw/npc/xinwen/2015-12/28/content_1957457.htm (checked 2026-12-26)
-17. Law: China’s Law on the Protection of Minors, Articles 17 and 27 http://www.npc.gov.cn/c2/c30834/202010/t20201017_308279.html (checked 2026-12-26)
-18. Official: China’s education ministry: guidelines for ages 3 to 6 (2012, Chinese) http://www.moe.gov.cn/srcsite/A06/s3327/201210/W020261120502917064739.doc (checked 2026-12-26)
-19. Official: China’s Supreme People’s Court: model cases on harm to children at home (26 May 2026, Chinese) https://www.court.gov.cn/zixun/xiangqing/501141.html (checked 2026-12-26)
-20. Official: Federal Family Ministry website: parents’ leaflet “Mit Respekt geht’s besser”, 4th edition 2009 (PDF, German) https://www.bmbfsfj.bund.de/resource/blob/95186/c1775ff13f433d8256a4a77098ad6c49/prm-6990-flyer-mit-respekt-geht-s-besse-data.pdf (checked 2026-12-26)
-21. Law: Social Code Book VIII, §8a (full text on buzer.de) https://www.buzer.de/8a_SGB_VIII.htm (checked 2026-12-26)
-22. Law: Civil Code §1666a (full text on buzer.de) https://www.buzer.de/1666a_BGB.htm (checked 2026-12-26)
-23. Law: Social Code Book VIII, §42 (full text on buzer.de) https://www.buzer.de/42_SGB_VIII.htm (checked 2026-12-26)
-24. Law: Social Code Book VIII, §16 (official site) https://www.gesetze-im-internet.de/sgb_8/__16.html (checked 2026-12-26)
-25. Law: Social Code Book VIII, §28 (official site) https://www.gesetze-im-internet.de/sgb_8/__28.html (checked 2026-12-26)
-26. Study: Gershoff and Grogan-Kaylor 2016, Journal of Family Psychology, meta-analysis (full text) https://doi.org/10.1037/fam0000191 (checked 2026-12-26)
-27. Study: Heilmann et al. 2021, The Lancet, narrative review (full text) https://doi.org/10.1016/S0140-6736(21)00582-1 (checked 2026-12-26)
-28. Official: WHO: corporal punishment and health (fact sheet, 11 May 2026) https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (checked 2026-12-26)
-29. Study: Ferguson 2013, Clinical Psychology Review, meta-analysis of long-term studies (abstract) https://doi.org/10.1016/j.cpr.2012.11.002 (checked 2026-12-26)
-30. Study: Larzelere and Kuhn 2005, Clinical Child and Family Psychology Review, meta-analysis (abstract) https://doi.org/10.1007/s10567-005-2340-z (checked 2026-12-26)
-31. Official: American Academy of Pediatrics, 2018 policy statement (abstract) https://doi.org/10.1542/peds.2018-3112 (checked 2026-12-26)
-32. Study: Lee et al. 2013, Developmental Psychology, longitudinal study (abstract) https://doi.org/10.1037/a0031630 (checked 2026-12-26)
-33. Study: Wang and Liu 2018, Child Development, long-term study in China (abstract) https://doi.org/10.1111/cdev.12724 (checked 2026-12-26)
-34. Study: Lansford et al. 2005, Child Development, 6 countries (abstract) https://doi.org/10.1111/j.1467-8624.2005.00847.x (checked 2026-12-26)
-35. Study: Backhaus et al. 2023, eClinicalMedicine, meta-analysis of randomised trials (abstract) https://doi.org/10.1016/j.eclinm.2023.102003 (checked 2026-12-26)
-36. Study: Robichaud et al. 2025, Journal of Research on Adolescence (abstract) https://doi.org/10.1111/jora.70024 (checked 2026-12-26)
-37. Survey: Ulm University Hospital and UNICEF Germany 2025: factsheet on violence in child-rearing (German) https://www.uniklinik-ulm.de/fileadmin/default/Presse/News/News_2025/Faktenblatt_Gewalt_in_der_Erziehung_2025.pdf (checked 2026-12-26)
-38. Study: Witt et al. 2017, Journal of Interpersonal Violence, representative German sample (abstract) https://doi.org/10.1177/0886260517731784 (checked 2026-12-26)
+1. Official: National Health Commission of China: notice on the 12356 mental-health hotline, December 2024 (Chinese) https://www.gov.cn/zhengce/zhengceku/202412/content_6994470.htm (checked 2026-12-26)
+2. Official: The German child protection centres (Kinderschutz-Zentren, German) https://www.kinderschutz-zentren.org/kinderschutz-zentren/ (checked 2026-12-26)
+3. Official: Violence against women helpline: Chinese page https://www.hilfetelefon.de/das-hilfetelefon/beratung/beratung-in-18-sprachen/chinesisch/ (checked 2026-12-26)
+4. Official: Violence against women helpline: phone counselling (German) https://www.hilfetelefon.de/das-hilfetelefon/beratung/telefon-beratung/ (checked 2026-12-26)
+5. Official: Bavarian state government press release: number and current hours of the helpline for men facing violence (German) https://www.bayern.de/beratungs-und-hilfsangebote-stehen-auch-zum-jahreswechsel-zur-verfuegung-gewaltschutz/ (checked 2026-12-26)
+6. Law: German Civil Code, section 1631 (full text on buzer.de) https://www.buzer.de/1631_BGB.htm (checked 2026-12-26)
+7. Law: China’s Anti-Domestic Violence Law, Article 12 (Chinese) http://www.npc.gov.cn/zgrdw/npc/xinwen/2015-12/28/content_1957457.htm (checked 2026-12-26)
+8. Law: China’s Law on the Protection of Minors, Articles 17 and 27 http://www.npc.gov.cn/c2/c30834/202010/t20201017_308279.html (checked 2026-12-26)
+9. Official: China’s education ministry: guidelines for ages 3 to 6 (2012, Chinese) http://www.moe.gov.cn/srcsite/A06/s3327/201210/W020261120502917064739.doc (checked 2026-12-26)
+10. Official: China’s Supreme People’s Court: model cases on harm to children at home (26 May 2026, Chinese) https://www.court.gov.cn/zixun/xiangqing/501141.html (checked 2026-12-26)
+11. Official: Federal Family Ministry website: parents’ leaflet “Mit Respekt geht’s besser”, 4th edition 2009 (PDF, German) https://www.bmbfsfj.bund.de/resource/blob/95186/c1775ff13f433d8256a4a77098ad6c49/prm-6990-flyer-mit-respekt-geht-s-besse-data.pdf (checked 2026-12-26)
+12. Law: Social Code Book VIII, §8a (full text on buzer.de) https://www.buzer.de/8a_SGB_VIII.htm (checked 2026-12-26)
+13. Law: Civil Code §1666a (full text on buzer.de) https://www.buzer.de/1666a_BGB.htm (checked 2026-12-26)
+14. Law: Social Code Book VIII, §42 (full text on buzer.de) https://www.buzer.de/42_SGB_VIII.htm (checked 2026-12-26)
+15. Law: Social Code Book VIII, §16 (official site) https://www.gesetze-im-internet.de/sgb_8/__16.html (checked 2026-12-26)
+16. Law: Social Code Book VIII, §28 (official site) https://www.gesetze-im-internet.de/sgb_8/__28.html (checked 2026-12-26)
+17. Study: Gershoff and Grogan-Kaylor 2016, Journal of Family Psychology, meta-analysis (full text) https://doi.org/10.1037/fam0000191 (checked 2026-12-26)
+18. Study: Heilmann et al. 2021, The Lancet, narrative review (full text) https://doi.org/10.1016/S0140-6736(21)00582-1 (checked 2026-12-26)
+19. Official: WHO: corporal punishment and health (fact sheet, 11 May 2026) https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (checked 2026-12-26)
+20. Study: Ferguson 2013, Clinical Psychology Review, meta-analysis of long-term studies (abstract) https://doi.org/10.1016/j.cpr.2012.11.002 (checked 2026-12-26)
+21. Study: Larzelere and Kuhn 2005, Clinical Child and Family Psychology Review, meta-analysis (abstract) https://doi.org/10.1007/s10567-005-2340-z (checked 2026-12-26)
+22. Official: American Academy of Pediatrics, 2018 policy statement (abstract) https://doi.org/10.1542/peds.2018-3112 (checked 2026-12-26)
+23. Study: Lee et al. 2013, Developmental Psychology, longitudinal study (abstract) https://doi.org/10.1037/a0031630 (checked 2026-12-26)
+24. Study: Wang and Liu 2018, Child Development, long-term study in China (abstract) https://doi.org/10.1111/cdev.12724 (checked 2026-12-26)
+25. Study: Lansford et al. 2005, Child Development, 6 countries (abstract) https://doi.org/10.1111/j.1467-8624.2005.00847.x (checked 2026-12-26)
+26. Study: Backhaus et al. 2023, eClinicalMedicine, meta-analysis of randomised trials (abstract) https://doi.org/10.1016/j.eclinm.2023.102003 (checked 2026-12-26)
+27. Study: Robichaud et al. 2025, Journal of Research on Adolescence (abstract) https://doi.org/10.1111/jora.70024 (checked 2026-12-26)
+28. Survey: Ulm University Hospital and UNICEF Germany 2025: factsheet on violence in child-rearing (German) https://www.uniklinik-ulm.de/fileadmin/default/Presse/News/News_2025/Faktenblatt_Gewalt_in_der_Erziehung_2025.pdf (checked 2026-12-26)
+29. Study: Witt et al. 2017, Journal of Interpersonal Violence, representative German sample (abstract) https://doi.org/10.1177/0886260517731784 (checked 2026-12-26)
+30. Official: BIÖG: emergencies, in German https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/notfallsituationen/ (checked 2026-12-26)
+31. Official: National Health Commission of China: emergency number 120 (PDF, in Chinese) https://www.nhc.gov.cn/wjw/c100221/202201/26ea3c97e82d466f9aa2b4a9901ae187/files/cd0981051e7a43c393a64abac3e7fe14.pdf (checked 2026-12-24)
+32. Official: NHS: head injury, when to call emergency services https://www.nhs.uk/conditions/head-injury-and-concussion/ (checked 2026-12-26)
+33. Official: IQWiG, gesundheitsinformation.de: concussion (German), updated 2 September 2026 https://www.gesundheitsinformation.de/gehirnerschuetterung.html (checked 2026-12-26)
+34. Official: German paediatricians’ association (BVKJ): parent sheet after a head injury (PDF, German) https://www.kinderaerzte-im-netz.de/media/68594d8eb49d38aadcdcc283/source/gehirnerschutterung-pdf..pdf (checked 2026-12-26)
+35. Official: LGL Bavaria: shaking injuries, in German https://www.lgl.bayern.de/gesundheit/praevention/kindergesundheit/schuetteltrauma/index.htm (checked 2026-12-24)
+36. Official: German National Centre for Early Prevention (NZFH): the danger of shaking (German) https://www.elternsein.info/schuetteln/gefahr-schuetteln/ (checked 2026-12-26)
+37. Official: BIÖG: when a doctor’s visit is a must https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/ (checked 2026-12-26)
+38. Official: Zurich Children’s Hospital emergency unit: parent leaflet on pulled elbow (PDF, German) https://www.kispi.uzh.ch/sites/default/files/d3-documents/kd00272629.pdf (checked 2026-12-26)

@@ -32,7 +32,7 @@
   - 她睡了，跟另一半说：  “咱俩都是怕她难受。她再提起来，先听完，别争是不是故意的。”
 
 她进门就说了这一句。按一句，看她怎么样。
-1. 不是你的错。学你是他们不对。你告诉我，做得好。 → 书包放下了。后半截这才出来。 他们笑，我也跟着笑了。其实我不想笑。
+1. 不是你的错。学你是他们不对。你跟我说就对了。 → 书包放下了。后半截这才出来。 他们笑，我也跟着笑了。其实我不想笑。
 2. 别理他们。 → 书包没放下。本想让她别在意，她可能听成：这事不值得说。 哦。
 3. 人家不是故意的。 → 书包没放下。本想把事情说小一点，她可能听成：你不信我。 ……
 
@@ -43,16 +43,40 @@
 
 三句是我们想的，哪句顺口用哪句。故事是编的。
 
-她进门一句话。一个大人说别往心里去，一个说明天就去学校。这一篇不判谁对，只帮两个大人先让她被听见，再站到同一边：今晚怎么说，明天她能回哪一句，跟老师怎么开口，学校该做什么，什么时候要找人。6 到 10 岁用得上。雅娜、陈涛和六岁的诺拉是编的，这样的下午不是。带小数字的句子，点开就是出处；不带的，是过日子的经验，或者我们自己的看法。
+孩子放学进门，说同学学她的眼睛笑她。一个大人说别往心里去，一个说明天就去学校。这里先帮你们听她讲完，再站到一边：今晚怎么说，明天她能回哪一句，怎么跟老师开口，学校该做什么，什么时候要找人。6 到 10 岁用得上。
+
+*雅娜一家是编的，这样的下午不是。小数字点开是出处；没有数字的，是过日子的经验，或者我们自己的看法。*
 
 ### 这几样等不得
 
-1. **她说“不想活了”“我不在就好了”，或者伤害自己：**当真。别让她一个人待着，危急或拿不准就打 112（在中国打 120）。 [1]可以这样问她：“你说不想活了，能跟我讲讲是什么意思吗？”直接问，不会把念头带给她。不紧急，也当天联系儿科或儿童青少年精神科。 [2]想找人说话：0800 111 0 111（德语）；在中国打 12356。
+1. **她说“不想活了”“我不在就好了”，或者伤害自己：**当真。别让她一个人待着，危急或拿不准就打 112（在中国打 120）。 [25]
+
+可以这样问她：“你说不想活了，能跟我讲讲是什么意思吗？”直接问，不会把念头带给她。
+
+不紧急，也当天联系儿科或儿童青少年精神科。 [18]
+
+想找人说话：0800 111 0 111（德语）；在中国打 12356。
 (下面几条，对得上哪条看哪条。)
-2. **撞了头：**昏过去过、很难叫醒、特别困、发懵、记不起事、头越来越疼、反复吐、抽搐、说话、看东西或听东西不清、人不对劲、瞳孔一大一小、耳鼻出血流水、伤口大出血、手脚发麻或没力气、头骨凹下去或伤口里扎着东西、车祸那样的高速撞击，小孩哭个不停哄不住、不吃不喝，从一米或五级台阶以上摔下，有一样就打 112（在中国打 120）。 [3]叫不醒但呼吸正常，让他侧躺（稳定侧卧位），一直看着呼吸；没呼吸，或只是偶尔喘一口：先吹 5 口气，再做心肺复苏。 [4]醒着的话，尽量别挪动他。只吐一次、别的都正常，也马上去医院。 [5]拿不准，也打。看着没事，也最好让医生看一下，之后 3 天别让他一个人。 [6] [7]
+2. **撞了头：**昏过去过、很难叫醒、特别困、发懵、记不起事、头越来越疼、反复吐、抽搐、说话、看东西或听东西不清、人不对劲、瞳孔一大一小、耳鼻出血流水、伤口大出血、手脚发麻或没力气、头骨凹下去或伤口里扎着东西、车祸那样的高速撞击，小孩哭个不停哄不住、不吃不喝，从一米或五级台阶以上摔下，有一样就打 112（在中国打 120）。 [26]
+
+叫不醒但呼吸正常，让他侧躺（稳定侧卧位），一直看着呼吸；
+
+没呼吸，或只是偶尔喘一口：先吹 5 口气，再做心肺复苏。 [27]
+
+醒着的话，尽量别挪动他。
+
+只吐一次、别的都正常，也马上去医院。 [28]拿不准，也打。
+
+看着没事，也最好让医生看一下，之后 3 天别让他一个人。 [29] [30]
 3. **挨了打、受了伤：**当天看医生、拍照，请学校记下来。
-4. **几个人反复针对她，被拍下来发到群里，或者学她、笑她的是老师和别的大人：**当天书面告诉班主任；动手动嘴的是大人，直接找校长。别自己去找对方孩子和家长。 [8]开头照抄：“老师好，有同学一直拿我家孩子的长相取笑她，麻烦您今天回复我。”（德语：„Guten Tag, unser Kind wird immer wieder wegen seines Aussehens ausgelacht. Bitte melden Sie sich noch heute bei uns.“）群里的东西截屏留着、别转发，请学校让人删掉，也向平台举报；有人威胁，打 110。
-5. **她不肯去上学，一到上学前就肚子疼、头疼：**这周就约学校和儿科。德国还可以约急性心理治疗。 [9]
+4. **几个人反复针对她，被拍下来发到群里，或者学她、笑她的是老师和别的大人：**当天书面告诉班主任；动手动嘴的是大人，直接找校长。别自己去找对方孩子和家长。 [2]
+
+开头照抄：“老师好，有同学一直拿我家孩子的长相取笑她，麻烦您今天回复我。”（德语：„Guten Tag, unser Kind wird immer wieder wegen seines Aussehens ausgelacht. Bitte melden Sie sich noch heute bei uns.“）
+
+群里的东西截屏留着、别转发，请学校让人删掉，也向平台举报；
+
+有人威胁，打 110。
+5. **她不肯去上学，一到上学前就肚子疼、头疼：**这周就约学校和儿科。德国还可以约急性心理治疗。 [31]
 
 - TelefonSeelsorge (在德国)：0800 111 0 111 · 大人撑不住了，或者孩子说不想活 · 全天 · 德语
 - Nummer gegen Kummer (在德国)：116 111 · 孩子自己打，免费 · 只在周一到周六 14–20 点有人接 · 德语
@@ -65,17 +89,17 @@
 
 (门厅的挂钩前，孩子背对着我们垂着两根辫子，一只大书包落在地上，带子还攥在手里。)
 
-诺拉放学回来。书包比她的背还宽。她没换鞋，就站在门口。
+六岁的诺拉放学回来。书包比她的背还宽。她没换鞋，就站在门口。
 
 > 诺拉：“他们学我眼睛。”  
 
-雅娜在厨房切黄瓜，刀没停。
+妈妈雅娜在厨房切黄瓜，刀没停。
 
-> 雅娜：„Ach, Schatz. Das haben die bestimmt nicht so gemeint.“（宝贝，人家肯定不是那个意思。）  
+> 雅娜：“宝贝，人家肯定不是那个意思。” („Ach, Schatz. Das haben die bestimmt nicht so gemeint.“)  
 
 她是想让这件事变小一点，好让诺拉别难受。诺拉点点头。书包没放下。她走进自己屋，门带上一半。
 
-陈涛坐在桌边，勺子停在半空。他什么也没说。
+爸爸陈涛坐在桌边，勺子停在半空。他什么也没说。
 
 晚上视频，雅娜顺口提了一句。屏幕那头的奶奶说：
 
@@ -84,7 +108,7 @@
 陈涛没接话。等诺拉睡着了，他才开口。
 
 > 陈涛：“明天我去学校。”  
-> 雅娜：„Tao, bist du da nicht ein bisschen empfindlich? Die sind sechs.“（你是不是太敏感了？他们才六岁。）  
+> 雅娜：“你是不是太敏感了？他们才六岁。” („Tao, bist du da nicht ein bisschen empfindlich? Die sind sechs.“)  
 
 他很久没说话。
 
@@ -92,7 +116,7 @@
 
 雅娜手里的杯子停住了。她想起下午自己那句话。
 
-> 雅娜：„Ich wollte nur, dass es für sie nicht so schlimm ist.“（我只是想让她别那么难受。）  
+> 雅娜：“我只是想让她别那么难受。” („Ich wollte nur, dass es für sie nicht so schlimm ist.“)  
 > 陈涛：“我知道。”  
 
 门开了一条缝。诺拉抱着兔子站在那儿。
@@ -107,7 +131,7 @@
 
 四步。别急着解决。
 
-1. **先接住。**别解释，也别急着说“别理他们”。蹲下来，看着她。 “不是你的错。学你是他们不对。我喜欢你的眼睛。你告诉我，做得好。”
+1. **先接住。**别解释，也别急着说“别理他们”。蹲下来，看着她。 “不是你的错。学你是他们不对。我喜欢你的眼睛。你跟我说就对了。”
 2. **等她放下书包，让她自己讲。**别问“是不是你先惹他们的”。她不说话，就陪着她不说话。 “愿意跟我讲讲吗？”
 3. **告诉她你要做什么，问她想不想一起。**别背着她去学校。 “明天我去跟老师说。你想不想一起去？”
 4. **让她挑一句明天能回的话，或者“不说话，找老师”。**你当那个同学问一句，她回一句，练一遍就够。练的时候别学那个样子。 “要是他们再来，你想说哪一句？”
@@ -142,11 +166,17 @@
 
 > 故意不故意和疼不疼，两样都可以是真的。
 
-说“不是故意的”，护的是这一头：别让一句话把她压垮。说“明天就去学校”，护的是那一头：别让她一个人扛，也别让它变成天天的事。两样都要。
+说“不是故意的”的人，怕一句话把她压垮。
+
+说“明天就去学校”的人，怕她一个人扛，也怕这种事天天来。
+
+两样她都要。
 
 **故意不故意，和她疼不疼，是两回事，两样都可以是真的。**
 
-拿和出身连在一起的长相取笑人，是种族歧视的一种，哪怕六岁的孩子不知道自己在做什么。这不等于那几个孩子是坏孩子。她今晚从大人身上学到的，是“遇到这种事，大人会怎样”。
+拿跟出身有关的长相取笑人，是种族歧视的一种，哪怕六岁的孩子不知道自己在做什么。这不等于他们是坏孩子。
+
+今晚她也在看：碰上这种事，大人会怎么做。
 
 对“不是故意的”：
 
@@ -228,9 +258,11 @@
 
 > 给班主任和校长的话，照抄就能发。
 
-**找对人：**先班主任，再校长，再州里的学校监督部门（各州叫法不同）。联邦反歧视局不管公立学校。 [10]笑她、学她的要是大人，直接找校长。
+**找对人：**先找班主任，再找校长，再往上是州里的学校监督部门（各州叫法不同）。联邦反歧视局不管公立学校。 [1]
 
-先告诉她你要去。别自己去找对方孩子和家长。 [8]
+笑她、学她的要是大人，直接找校长。
+
+先告诉她你要去。别自己去找对方孩子和家长。 [2]
 
 给班主任的第一条：
 
@@ -244,7 +276,9 @@
 - de: „Das ist jetzt das zweite Mal, ich habe die Tage notiert. Bitte schreiben Sie uns, was die Schule unternimmt.“
 - en: “This is the second time, and I’ve noted the dates. Please let us know in writing what the school will do.”
 
-记下来：哪天几点、在哪儿、谁、说了什么、做了什么、谁看见了。见面问四样：您看到、听到了什么？怎么跟全班讲，又不把她单拎出来？课间谁看着？哪天再碰头？
+**先记下来：**哪天几点、在哪儿、谁、说了什么、做了什么、谁看见了。
+
+**见面问四样：**您看到、听到了什么？怎么跟全班讲，又不把她单拎出来？课间谁看着？哪天再碰头？
 
 ### 要是学校不当回事
 
@@ -266,9 +300,15 @@
 - de: „Bitte sagen Sie uns bis Freitag schriftlich, was die Schule tut.“
 - en: “Please tell us in writing by Friday what the school will do.”
 
-**学校“有反欺凌项目”，不等于你家这件事解决了。**汇总看，这类项目平均能让受欺负的少一些，大约一成半； [11]可荷兰一个项目做了一年后，还在挨欺负的九、十岁孩子，比对照学校里受欺负的孩子更抑郁、更看低自己。 [12]所以照样盯着自己孩子。
+**学校“有反欺凌项目”，不等于你家这件事解决了。**
 
-州里也有自己的帮手：学校心理咨询，还有反歧视咨询点（反歧视局的地图上查得到）。 [13]
+汇总看，这类项目平均能让受欺负的少大约一成半。 [3]
+
+可荷兰有个项目做了一年，还在挨欺负的九、十岁孩子，比对照学校里受欺负的孩子更抑郁、更看低自己。 [4]
+
+所以你还得自己盯着。
+
+州里也有自己的帮手：学校心理咨询，还有反歧视咨询点（反歧视局的地图上查得到）。 [5]
 
 ### 第二天
 
@@ -294,50 +334,64 @@
 
 ### 研究说到哪一步
 
-> 直接量过那两句话的研究没找到；沾边的这么说。
+> 直接量过那两句话的研究没找到，沾边的有几项。
 
-**直接量过“别理他们”“人家不是故意的”这两句话的研究，我们没找到。**第一屏里她听见什么，是我们画的。沾边的研究有这些：
+**直接量过“别理他们”“人家不是故意的”这两句话的研究，我们没找到。**第一屏里她听见什么，是我们自己想的。沾边的研究有这些：
 
-故意和伤人是两回事，研究里也看得到：访谈里，少年常说好朋友拿族裔开玩笑没什么；另一组记日记的少年，本来就焦虑的，被这样取笑的那天更焦虑。朋友讲的种族笑话，和当天生气、难受连在一起。研究的是十几岁的孩子。 [14] [15]
+故意和伤人是两回事，研究里也看得到。问的都是十几岁的孩子。
 
-美国一百一十对黑人母子（孩子十五岁左右）聊一个假想的歧视场面：妈妈明确替孩子说话、又暖又接得住情绪的，女儿难过、难堪的反应少一些；对儿子，直截了当地撑腰更管用。 [16]
+访谈里，他们常说好朋友拿族裔开玩笑没什么。
 
-404 个孩子的追踪：五岁时妈妈常用不接纳的方式回应孩子的难受，孩子十岁时管情绪更吃力。说的是一般的难受，不是被取笑。 [17]
+另一组孩子记日记：本来就焦虑的，被这样取笑的那天更焦虑。朋友讲了种族笑话的那天，生气、难受也更多。 [6] [7]
 
-家里聊自己从哪儿来、以什么为荣，和孩子的自我认识、人际关系有一点好处；102 项研究汇总，效果不大。 [18]
+美国有一百一十位黑人妈妈，跟十五岁左右的孩子聊一件假想的歧视。
 
-美国疫情那阵子问华人家长和 10–18 岁的孩子：大约一半当面遇到过冲着自己的歧视，遇到得越多，心理状况越差。 [19]
+妈妈明确替孩子说话，又温和、又容得下情绪，女儿就少一些难过和难堪。对儿子，直截了当地撑腰更管用。 [8]
 
-对别的族群的偏见很早就有：113 份研究报告汇总，五到七岁是高点，八到十岁略降。 [20]
+有人跟踪了 404 个孩子。五岁时难受了，妈妈常常不接纳的，十岁时管情绪更吃力。说的是一般的难受，不是被取笑。 [9]
+
+家里会聊自己从哪儿来、以什么为荣的，孩子看自己、跟人相处都略好一点。这是 102 项研究的汇总，效果不大。 [10]
+
+疫情那阵子，有人问过美国的华人家长和 10–18 岁的孩子。大约一半当面遇到过冲着自己的歧视。遇到得越多，心理状况越差。 [11]
+
+对别的族群的偏见很早就有：113 份研究报告汇总，五到七岁是高点，八到十岁略降。 [12]
 
 ### 法条里学校该做什么
 
 > 中国的部门规章和德国两州学校法怎么写。
 
-**中国法律, 《未成年人学校保护规定》第二十一条** [21]
+**中国法律, 《未成年人学校保护规定》第二十一条** [13]
 
 > 教职工发现学生实施下列行为的，应当及时制止：……（二）以辱骂、讥讽、嘲弄、挖苦、起侮辱性绰号等方式侵犯他人人格尊严；
 
-占优势的一方蓄意或恶意这么做、造成伤害（精神上的也算）的，可以认定为欺凌。学校也不得因民族、种族等歧视学生。 [21]对欺凌应当立即制止，通知双方家长。 [22]
+占优势的一方蓄意或恶意这么做，造成了伤害（精神上的也算），可以认定为欺凌。学校也不得因民族、种族等歧视学生。 [13]
 
-**德国法律, 黑森州学校法 §3 第 3 款** [23]
+碰到欺凌，学校应当立即制止，通知双方家长。 [14]
+
+**德国法律, 黑森州学校法 §3 第 3 款** [15]
 
 > Die Schule darf keine Schülerin und keinen Schüler wegen des Geschlechts, der Abstammung, der Rasse, der Sprache, der Heimat und Herkunft, einer Behinderung, des Glaubens und der religiösen oder politischen Anschauungen benachteiligen oder bevorzugen.
 
 译文：学校不得因性别、血统、种族、语言、家乡和出身、残疾、信仰以及宗教或政治观点，亏待或偏袒任何学生。
 
-德国学校归各州管。黑森州学校法还写明，学校有义务保护学生的身心。 [23]北威州学校法写明：学生要学着不带偏见地对待出身不同的人；每所学校要有防暴力和性侵的保护方案。 [24]柏林的州反歧视法管学校等公家机构的做法，该出手没出手也算；同学之间不归它管。 [25]别的州另查。
+德国学校归各州管，别的州要另查。
+
+**黑森州**还写明，学校有义务保护学生的身心。 [15]
+
+**北威州：**学生要学着不带偏见地对待出身不同的人；每所学校要有防暴力和性侵的保护方案。 [16]
+
+**柏林**的反歧视法管学校等公家机构怎么做，该出手没出手也算；同学之间不归它管。 [17]
 
 ### 六句常听到的话
 
 > 六句常听到的话，先猜再翻。
 
-- “孩子不懂，不算歧视。” → **只对一半**：可能真不懂。可对别的族群的偏见五到七岁最强， [20] 被学的人照样难受。中国的学校规定里，嘲弄、起侮辱性绰号要制止。 [21] [21] 要留神：不等于那几个同学是坏孩子。
-- “人家不是故意的。” → **只对一半**：故意和伤人是两回事。访谈里，少年常说好朋友拿族裔开玩笑没什么；另一组记日记的少年，本来焦虑的，被这样取笑的那天更焦虑。 [14] 要留神：研究的是少年，不是六岁孩子。
-- “忍一忍就过去了。” → **还没有好证据**：没找到哪项研究说忍着会让它停。美国华人家庭里，因出身被针对得越多，心理状况越差。 [19] 家长传单也劝大人别拿“会好的”打发难受的孩子。 [2] [2] 要留神：专门查“忍”这个办法的研究，我们没找到。
-- “别理他就没事了。” → **只对一半**：几个人反复来的时候，不能只靠她不理。芬兰十来岁的学生里，大家觉得男生满不在乎能让事情停下来；女生身上没看出这一点。 [26] 要留神：只是同学的印象，证据弱。
-- “打回去就没人敢了。” → **还没有好证据**：五六岁时还手的男孩，后来照样受欺负；找朋友帮忙的男孩，后来受欺负少一些。 [27]一项问卷里，学生自己觉得还手最管用（75%），做个安全计划、告诉同伴或大人也有七成多；作者的结论是，学校应当打消“还手能制止欺凌”这种想法。 [28] [28] 要留神：推开、挡、跑开是另一回事。
-- “孩子小，看不见颜色。” → **站不住**：三个月大的婴儿就更爱看熟悉族群的脸， [29] 偏见五到七岁是高点。 [20] 美国大人常低估孩子几岁开始注意这个，越低估越想拖着不谈。 [30] [30] 要留神：爱看熟悉的脸不等于嫌弃别人；也不是每个孩子都一样。
+- “孩子不懂，不算歧视。” → **只对一半**：可能真不懂。可对别的族群的偏见五到七岁最强， [12] 被学的人照样难受。中国的学校规定里，嘲弄、起侮辱性绰号要制止。 [13] [13] 要留神：不等于那几个同学是坏孩子。
+- “人家不是故意的。” → **只对一半**：故意和伤人是两回事。访谈里，少年常说好朋友拿族裔开玩笑没什么；另一组记日记的少年，本来焦虑的，被这样取笑的那天更焦虑。 [6] 要留神：研究的是少年，不是六岁孩子。
+- “忍一忍就过去了。” → **还没有好证据**：没找到哪项研究说忍着会让它停。美国华人家庭里，因出身被针对得越多，心理状况越差。 [11] 家长传单也劝大人别拿“会好的”打发难受的孩子。 [18] [18] 要留神：美国那项调查，不是专门研究“忍”的。
+- “别理他就没事了。” → **只对一半**：几个人反复来的时候，不能只靠她不理。芬兰十来岁的学生里，大家觉得男生满不在乎能让事情停下来；女生身上没看出这一点。 [19] 要留神：只是同学的印象，证据弱。
+- “打回去就没人敢了。” → **还没有好证据**：五六岁时还手的男孩，后来照样受欺负；找朋友帮忙的男孩，后来受欺负少一些。 [20]一项问卷里，学生自己觉得还手最管用（75%），做个安全计划、告诉同伴或大人也有七成多；作者的结论是，学校应当打消“还手能制止欺凌”这种想法。 [21] [21] 要留神：推开、挡、跑开是另一回事。
+- “孩子小，看不见颜色。” → **站不住**：三个月大的婴儿就更爱看熟悉族群的脸， [22] 偏见五到七岁是高点。 [12] 美国大人常低估孩子几岁开始注意这个，越低估越想拖着不谈。 [23] [23] 要留神：爱看熟悉的脸不等于嫌弃别人；也不是每个孩子都一样。
 
 ### 几本书，几种做法
 
@@ -347,13 +401,21 @@
 - 全脑教养法实战指南 · Achtsame Kommunikation mit Kindern – Arbeitsbuch (https://parenting.aiimmigrant.de/zh/books/p18/): 再读. 帮孩子把难受的事讲成故事。（我们加一句：正哭得厉害时先抱，晚点再讲。）
 - 如何培养孩子的社会能力 · Raising a Thinking Child (https://parenting.aiimmigrant.de/zh/books/p33/): 挑着读. 用提问让孩子自己想办法。（我们加一句：一群对一个时，不能让六岁孩子自己解决。）
 
-书架外还有一本德文书《Gib mir mal die Hautfarbe》（Fajembola、Nimindé-Dundadengar），讲怎么跟孩子谈种族主义；我们只读了出版社的介绍。 [31]
+书架外还有一本德文书《Gib mir mal die Hautfarbe》（Fajembola、Nimindé-Dundadengar），讲怎么跟孩子谈种族主义；我们只读了出版社的介绍。 [24]
 
 ### 什么时候该找人
 
 > 反复被学、被笑、怕上学：找人。
 
-同一些人反复学她、笑她、推她；她怕去学校、睡不好、早上肚子疼、什么都不说了；身上有伤说不清：别等，找班主任，再找学校心理咨询或儿科医生。（这几样是我们列的。）
+这几样别等（是我们列的）：
+
+同一些人反复学她、笑她、推她。
+
+她怕去学校、睡不好、早上肚子疼、什么都不说了。
+
+身上有伤，说不清怎么来的。
+
+先找班主任，再找学校心理咨询或儿科医生。
 
 热线多半说德语。德语不顺，就请另一半或信得过的朋友帮你打。
 
@@ -366,37 +428,37 @@
 
 ### 出处
 
-1. 官方：奥地利健康门户网 gesundheit.gv.at：有人说想自杀，身边人怎么办 https://www.gesundheit.gv.at/leben/suizidpraevention/angehoerige/erste-hilfe-leisten.html (核对于 2026-12-26)
-2. 机构：给家长的传单《Kann ich dir helfen?》，乌尔姆大学医院等出（德文） https://www.uniklinik-ulm.de/fileadmin/default/Kliniken/Kinder-Jugendpsychiatrie/Flyer/kann_ich_dir_helfen.pdf (核对于 2026-12-26)
-3. 官方：英国 NHS：头部受伤，什么情况打急救电话（英文） https://www.nhs.uk/conditions/head-injury-and-concussion/ (核对于 2026-12-26)
-4. 官方：奥地利官方健康门户：儿童心肺复苏和噎住急救（德文） https://www.gesundheit.gv.at/krankheiten/erste-hilfe/wiederbelebung-kinder.html (核对于 2026-12-26)
-5. 机构：德国儿科医生协会网站：撞头以后给家长的单子（德文） https://www.kinderaerzte-im-netz.de/media/68594d8eb49d38aadcdcc283/source/gehirnerschutterung-pdf..pdf (核对于 2026-12-26)
-6. 机构：德国健康信息网 gesundheitsinformation.de（IQWiG）：头部受伤怎么急救 https://www.gesundheitsinformation.de/erste-hilfe-bei-einer-kopfverletzung.html (核对于 2026-12-26)
-7. 机构：德国健康信息网 gesundheitsinformation.de（IQWiG）：脑震荡，什么时候打 112 https://www.gesundheitsinformation.de/gehirnerschuetterung.html (核对于 2026-12-26)
-8. 官方：巴伐利亚州文教部：学校里的暴力预防，给家长的话 https://www.km.bayern.de/lernen/inhalte/gesundheit/praevention/gewaltpraevention (核对于 2026-12-26)
-9. 官方：德国联邦健康网站 gesund.bund.de：孩子和少年的心理问题找谁 https://gesund.bund.de/wege-im-gesundheitswesen/kindheit/psychische-gesundheit/anlaufstellen (核对于 2026-12-26)
-10. 官方：德国联邦反歧视局：联系页面列明哪些事不受理，公立学校在内 https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/jetzt-kontakt-aufnehmen/jetzt-kontakt-aufnehmen-node.html (核对于 2026-12-26)
-11. 研究：Gaffney 等 2021，Campbell Systematic Reviews。学校反欺凌项目评估的汇总，只读了摘要 https://doi.org/10.1002/cl2.1143 (核对于 2026-12-26)
-12. 研究：Huitsing 等 2018，Journal of Child and Family Studies。荷兰 99 所学校的 KiVa 随机试验数据，只读了摘要 https://doi.org/10.1007/s10826-018-1194-1 (核对于 2026-12-26)
-13. 官方：德国联邦反歧视局：各地反歧视咨询点地图 https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/andere_beratungsstellen_finden_advd/beratungsstellenlandkarte_advd_node.html (核对于 2026-12-26)
-14. 研究：Douglass 等 2016，Cultural Diversity and Ethnic Minority Psychology。美国 79 名少年记 21 天日记，只读了摘要 https://doi.org/10.1037/cdp0000041 (核对于 2026-12-26)
-15. 研究：Benner 等 2024，Child Development。美国 168 名少年的日记研究，只读了摘要 https://doi.org/10.1111/cdev.14095 (核对于 2026-12-26)
-16. 研究：Dunbar 等 2022，Child Development。美国一百一十对黑人母子讨论假想场景，只读了摘要 https://doi.org/10.1111/cdev.13680 (核对于 2026-12-26)
-17. 研究：Perry 等 2020，Developmental Psychology。404 个孩子从 5 岁跟到 15 岁，只读了摘要 https://doi.org/10.1037/dev0000815 (核对于 2026-12-26)
-18. 研究：Wang 等 2020，American Psychologist。102 项研究汇总，只读了摘要 https://doi.org/10.1037/amp0000464 (核对于 2026-12-26)
-19. 研究：Cheah 等 2020，Pediatrics。美国 543 位华人家长和 230 名孩子，只读了摘要 https://doi.org/10.1542/peds.2020-021816 (核对于 2026-12-26)
-20. 研究：Raabe、Beelmann 2011，Child Development。113 份报告汇总，只读了摘要 https://doi.org/10.1111/j.1467-8624.2011.01668.x (核对于 2026-12-26)
-21. 法律：教育部：未成年人学校保护规定，2021 年施行，第六、九、二十一至二十三条 https://www.gov.cn/zhengce/zhengceku/2021-06/02/content_5614946.htm (核对于 2026-12-26)
-22. 法律：中华人民共和国未成年人保护法，第三十九条 https://www.cac.gov.cn/2020-10/22/c_1604928959588622.htm (核对于 2026-12-26)
-23. 法律：黑森州学校法，§3（非官方通读本，2026 年 8 月） https://kultus.hessen.de/sites/kultus.hessen.de/files/2026-08/nichtamtliche_lesefassung_schulgesetz_stand_20260801_.pdf (核对于 2026-12-26)
-24. 法律：北威州学校法，§2 和 §42 https://bass.schule.nrw/6043.htm (核对于 2026-12-26)
-25. 法律：柏林州反歧视法（LADG），§2、§3 https://www.berlin.de/sen/lads/ladg-gesetzes-und-verordnungsblatt.pdf (核对于 2026-12-26)
-26. 研究：Salmivalli、Karhunen、Lagerspetz 1996，Aggressive Behavior。芬兰学生互相评价，只读了摘要 https://doi.org/10.1002/(SICI)1098-2337(1996)22:2%3C99::AID-AB3%3E3.0.CO;2-P (核对于 2026-12-26)
-27. 研究：Kochenderfer、Ladd 1997，Development and Psychopathology。美国 199 名 5–6 岁儿童跟一个学年，只读了摘要 https://doi.org/10.1017/s0954579497001065 (核对于 2026-12-26)
-28. 研究：Black、Weinles、Washington 2010，Youth Violence and Juvenile Justice。2615 名学生的问卷，读了摘要 https://doi.org/10.1177/1541204009349401 (核对于 2026-12-26)
-29. 研究：Kelly 等 2005，Developmental Science。新生儿和三个月婴儿看脸，只读了摘要 https://doi.org/10.1111/j.1467-7687.2005.0434a.x (核对于 2026-12-26)
-30. 研究：Sullivan 等 2021，Journal of Experimental Psychology: General。三项美国成人研究，只读了摘要 https://doi.org/10.1037/xge0000851 (核对于 2026-12-26)
-31. 书：Beltz 出版社的介绍页：Fajembola、Nimindé-Dundadengar《Gib mir mal die Hautfarbe》 https://beltz.de/sachbuecher-ratgeber/bildung-lernen-schule/gib-mir-mal-die-hautfarbe/BEL86837 (核对于 2026-12-26)
+1. 官方：德国联邦反歧视局：联系页面列明哪些事不受理，公立学校在内 https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/jetzt-kontakt-aufnehmen/jetzt-kontakt-aufnehmen-node.html (核对于 2026-12-26)
+2. 官方：巴伐利亚州文教部：学校里的暴力预防，给家长的话 https://www.km.bayern.de/lernen/inhalte/gesundheit/praevention/gewaltpraevention (核对于 2026-12-26)
+3. 研究：Gaffney 等 2021，Campbell Systematic Reviews。学校反欺凌项目评估的汇总，只读了摘要 https://doi.org/10.1002/cl2.1143 (核对于 2026-12-26)
+4. 研究：Huitsing 等 2018，Journal of Child and Family Studies。荷兰 99 所学校的 KiVa 随机试验数据，只读了摘要 https://doi.org/10.1007/s10826-018-1194-1 (核对于 2026-12-26)
+5. 官方：德国联邦反歧视局：各地反歧视咨询点地图 https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/andere_beratungsstellen_finden_advd/beratungsstellenlandkarte_advd_node.html (核对于 2026-12-26)
+6. 研究：Douglass 等 2016，Cultural Diversity and Ethnic Minority Psychology。美国 79 名少年记 21 天日记，只读了摘要 https://doi.org/10.1037/cdp0000041 (核对于 2026-12-26)
+7. 研究：Benner 等 2024，Child Development。美国 168 名少年的日记研究，只读了摘要 https://doi.org/10.1111/cdev.14095 (核对于 2026-12-26)
+8. 研究：Dunbar 等 2022，Child Development。美国一百一十对黑人母子讨论假想场景，只读了摘要 https://doi.org/10.1111/cdev.13680 (核对于 2026-12-26)
+9. 研究：Perry 等 2020，Developmental Psychology。404 个孩子从 5 岁跟到 15 岁，只读了摘要 https://doi.org/10.1037/dev0000815 (核对于 2026-12-26)
+10. 研究：Wang 等 2020，American Psychologist。102 项研究汇总，只读了摘要 https://doi.org/10.1037/amp0000464 (核对于 2026-12-26)
+11. 研究：Cheah 等 2020，Pediatrics。美国 543 位华人家长和 230 名孩子，只读了摘要 https://doi.org/10.1542/peds.2020-021816 (核对于 2026-12-26)
+12. 研究：Raabe、Beelmann 2011，Child Development。113 份报告汇总，只读了摘要 https://doi.org/10.1111/j.1467-8624.2011.01668.x (核对于 2026-12-26)
+13. 法律：教育部：未成年人学校保护规定，2021 年施行，第六、九、二十一至二十三条 https://www.gov.cn/zhengce/zhengceku/2021-06/02/content_5614946.htm (核对于 2026-12-26)
+14. 法律：中华人民共和国未成年人保护法，第三十九条 https://www.cac.gov.cn/2020-10/22/c_1604928959588622.htm (核对于 2026-12-26)
+15. 法律：黑森州学校法，§3（非官方通读本，2026 年 8 月） https://kultus.hessen.de/sites/kultus.hessen.de/files/2026-08/nichtamtliche_lesefassung_schulgesetz_stand_20260801_.pdf (核对于 2026-12-26)
+16. 法律：北威州学校法，§2 和 §42 https://bass.schule.nrw/6043.htm (核对于 2026-12-26)
+17. 法律：柏林州反歧视法（LADG），§2、§3 https://www.berlin.de/sen/lads/ladg-gesetzes-und-verordnungsblatt.pdf (核对于 2026-12-26)
+18. 机构：给家长的传单《Kann ich dir helfen?》，乌尔姆大学医院等出（德文） https://www.uniklinik-ulm.de/fileadmin/default/Kliniken/Kinder-Jugendpsychiatrie/Flyer/kann_ich_dir_helfen.pdf (核对于 2026-12-26)
+19. 研究：Salmivalli、Karhunen、Lagerspetz 1996，Aggressive Behavior。芬兰学生互相评价，只读了摘要 https://doi.org/10.1002/(SICI)1098-2337(1996)22:2%3C99::AID-AB3%3E3.0.CO;2-P (核对于 2026-12-26)
+20. 研究：Kochenderfer、Ladd 1997，Development and Psychopathology。美国 199 名 5–6 岁儿童跟一个学年，只读了摘要 https://doi.org/10.1017/s0954579497001065 (核对于 2026-12-26)
+21. 研究：Black、Weinles、Washington 2010，Youth Violence and Juvenile Justice。2615 名学生的问卷，读了摘要 https://doi.org/10.1177/1541204009349401 (核对于 2026-12-26)
+22. 研究：Kelly 等 2005，Developmental Science。新生儿和三个月婴儿看脸，只读了摘要 https://doi.org/10.1111/j.1467-7687.2005.0434a.x (核对于 2026-12-26)
+23. 研究：Sullivan 等 2021，Journal of Experimental Psychology: General。三项美国成人研究，只读了摘要 https://doi.org/10.1037/xge0000851 (核对于 2026-12-26)
+24. 书：Beltz 出版社的介绍页：Fajembola、Nimindé-Dundadengar《Gib mir mal die Hautfarbe》 https://beltz.de/sachbuecher-ratgeber/bildung-lernen-schule/gib-mir-mal-die-hautfarbe/BEL86837 (核对于 2026-12-26)
+25. 官方：奥地利健康门户网 gesundheit.gv.at：有人说想自杀，身边人怎么办 https://www.gesundheit.gv.at/leben/suizidpraevention/angehoerige/erste-hilfe-leisten.html (核对于 2026-12-26)
+26. 官方：英国 NHS：头部受伤，什么情况打急救电话（英文） https://www.nhs.uk/conditions/head-injury-and-concussion/ (核对于 2026-12-26)
+27. 官方：奥地利官方健康门户：儿童心肺复苏和噎住急救（德文） https://www.gesundheit.gv.at/krankheiten/erste-hilfe/wiederbelebung-kinder.html (核对于 2026-12-26)
+28. 机构：德国儿科医生协会网站：撞头以后给家长的单子（德文） https://www.kinderaerzte-im-netz.de/media/68594d8eb49d38aadcdcc283/source/gehirnerschutterung-pdf..pdf (核对于 2026-12-26)
+29. 机构：德国健康信息网 gesundheitsinformation.de（IQWiG）：头部受伤怎么急救 https://www.gesundheitsinformation.de/erste-hilfe-bei-einer-kopfverletzung.html (核对于 2026-12-26)
+30. 机构：德国健康信息网 gesundheitsinformation.de（IQWiG）：脑震荡，什么时候打 112 https://www.gesundheitsinformation.de/gehirnerschuetterung.html (核对于 2026-12-26)
+31. 官方：德国联邦健康网站 gesund.bund.de：孩子和少年的心理问题找谁 https://gesund.bund.de/wege-im-gesundheitswesen/kindheit/psychische-gesundheit/anlaufstellen (核对于 2026-12-26)
 
 ## Deutsch: Meine Augen nachgemacht
 
@@ -405,7 +467,7 @@
 - „War nicht so gemeint“ heißt: Lass dich davon nicht unterkriegen.
 - „Morgen gehe ich zur Schule“ heißt: Du musst das nicht allein tragen.
 - Da seid ihr euch wohl einig: Beide wollen nicht, dass es ihr wehtut, und beide wollen, dass sie sich zur Schule traut.
-- Worum es wirklich geht: „Nicht so gemeint“ soll trösten. Vielleicht hört sie: Du glaubst mir nicht. „Morgen gehe ich hin“ kommt aus Sorge. Der andere hört: zu empfindlich.
+- Worum es wirklich geht: „Nicht so gemeint“ soll trösten. Vielleicht hört sie: Du glaubst mir nicht. „Morgen gehe ich hin“ kommt aus Sorge. Der andere findet: zu empfindlich.
 - Ein Schritt für heute Abend: 
   - Gleich an der Tür: Hock dich hin: „Du bist nicht schuld. Das war gemein.“ (Ranzen unten „Magst du erzählen?“)
   - Wenn sie schläft, zu zweit:   „Wir sorgen uns beide um sie. Erst zuhören, nicht über Absicht streiten.“
@@ -422,16 +484,40 @@ Was will sie morgen sagen? Sie sucht aus.
 
 Drei Vorschläge von uns. Nimm, was passt. Die Szene ist erfunden.
 
-Sie kommt rein und sagt einen Satz. Einer meint: nicht so ernst nehmen. Der andere: Morgen gehe ich zur Schule. Diese Seite entscheidet nicht, wer recht hat. Sie hilft euch, eurer Tochter erst richtig zuzuhören und dann an einem Strang zu ziehen: was ihr heute sagt, was sie morgen antworten kann, wie ihr mit der Lehrerin redet, was die Schule tun muss und wann ihr Hilfe holt. Passt für Kinder von 6 bis 10. Jana, Tao und die sechsjährige Nora sind erfunden, solche Nachmittage nicht. Die kleinen Zahlen führen zur Quelle; ohne Zahl ist es Alltagserfahrung oder unsere Meinung.
+Eure Tochter kommt aus der Schule: Andere Kinder haben ihre Augen nachgemacht und gelacht. Einer von euch sagt: nicht so ernst nehmen. Der andere: Morgen gehe ich hin. Hier findet ihr, wie ihr erst richtig zuhört und dann an einem Strang zieht: was ihr heute sagt, was sie morgen antworten kann, wie ihr mit der Lehrerin redet, was die Schule tun muss und wann ihr Hilfe holt. Für Kinder von 6 bis 10.
+
+*Jana, Tao und Nora sind erfunden, solche Nachmittage nicht. Die kleinen Zahlen führen zur Quelle. Ohne Zahl ist es Alltagserfahrung oder unsere Meinung.*
 
 ### Das hier kann nicht warten
 
-1. **Sie sagt „Ich will nicht mehr leben“ oder „Ich wäre lieber nicht da“, oder verletzt sich selbst:** Nimm es ernst. Lass sie nicht allein, im Notfall oder im Zweifel 112 (in China 120). [1]Du kannst fragen: „Du hast gesagt, du willst nicht mehr da sein. Erzählst du mir, wie du das meinst?“ Direktes Fragen bringt sie nicht erst auf die Idee. Auch ohne Notfall noch heute zur Kinderärztin oder zur Kinder- und Jugendpsychiatrie. [2]Zum Reden: 0800 111 0 111; in China 12356 (auf Chinesisch).
+1. **Sie sagt „Ich will nicht mehr leben“ oder „Ich wäre lieber nicht da“, oder verletzt sich selbst:** Nimm es ernst. Lass sie nicht allein, im Notfall oder im Zweifel 112 (in China 120). [25]
+
+Du kannst fragen: „Du hast gesagt, du willst nicht mehr da sein. Erzählst du mir, wie du das meinst?“ Direktes Fragen bringt sie nicht erst auf die Idee.
+
+Auch ohne Notfall noch heute zur Kinderärztin oder zur Kinder- und Jugendpsychiatrie. [18]
+
+Zum Reden: 0800 111 0 111; in China 12356 (auf Chinesisch).
 (Die nächsten Punkte: nur lesen, was zutrifft.)
-2. **Kopf angeschlagen:** War das Kind bewusstlos, ist es sehr schläfrig, schwer zu wecken oder verwirrt, erinnert es sich nicht, werden die Kopfschmerzen stärker, muss es mehrmals brechen, krampft es, redet, sieht oder hört es undeutlich, verhält es sich anders als sonst, sind die Pupillen verschieden groß, kommt Blut oder Flüssigkeit aus Ohr oder Nase oder blutet die Wunde stark, ist ein Arm oder Bein neu taub oder schwach, ist eine Delle im Schädel oder steckt etwas in der Wunde, war es ein Aufprall mit hohem Tempo (etwa ein Autounfall), ist das Kind nicht zu beruhigen oder will nichts essen und trinken, oder ist es aus mehr als einem Meter bzw. 5 Stufen gefallen: sofort 112 (in China 120). [3] Ist es bewusstlos und atmet normal: in die stabile Seitenlage bringen und die Atmung immer wieder prüfen. Atmet es nicht oder schnappt es nur ab und zu: 5 Atemspenden, dann wiederbeleben. [4] Ist es wach: möglichst wenig bewegen. Auch nur einmal erbrochen: sofort in die Klinik. [5] Im Zweifel auch anrufen. Auch wenn alles harmlos wirkt: lieber ärztlich untersuchen lassen und 3 Tage nicht allein lassen. [6] [7]
+2. **Kopf angeschlagen:** War das Kind bewusstlos, ist es sehr schläfrig, schwer zu wecken oder verwirrt, erinnert es sich nicht, werden die Kopfschmerzen stärker, muss es mehrmals brechen, krampft es, redet, sieht oder hört es undeutlich, verhält es sich anders als sonst, sind die Pupillen verschieden groß, kommt Blut oder Flüssigkeit aus Ohr oder Nase oder blutet die Wunde stark, ist ein Arm oder Bein neu taub oder schwach, ist eine Delle im Schädel oder steckt etwas in der Wunde, war es ein Aufprall mit hohem Tempo (etwa ein Autounfall), ist das Kind nicht zu beruhigen oder will nichts essen und trinken, oder ist es aus mehr als einem Meter bzw. 5 Stufen gefallen: sofort 112 (in China 120). [26]
+
+Ist es bewusstlos und atmet normal: in die stabile Seitenlage bringen und die Atmung immer wieder prüfen.
+
+Atmet es nicht oder schnappt es nur ab und zu nach Luft: 5 Atemspenden, dann wiederbeleben. [27]
+
+Ist es wach: möglichst wenig bewegen.
+
+Auch nur einmal erbrochen: sofort in die Klinik. [28] Im Zweifel auch anrufen.
+
+Auch wenn alles harmlos wirkt: lieber ärztlich untersuchen lassen und 3 Tage nicht allein lassen. [29] [30]
 3. **Geschlagen und verletzt:** Noch heute zum Arzt, Fotos machen und die Schule bitten, es festzuhalten.
-4. **Mehrere gehen immer wieder auf sie los, sie wird gefilmt und in Gruppen gestellt, oder Lehrkräfte oder andere Erwachsene machen sie nach:** Noch heute schriftlich bei der Klassenlehrerin melden; bei Erwachsenen direkt bei der Schulleitung. Nicht selbst zum anderen Kind oder zu dessen Eltern gehen. [8]Zum Abschreiben: „Guten Tag, unser Kind wird immer wieder wegen seines Aussehens ausgelacht. Bitte melden Sie sich noch heute bei uns.“ Aus Gruppen: Bildschirmfoto machen, nicht weiterleiten, die Schule bitten, für die Löschung zu sorgen, und bei der Plattform melden; bei Drohungen 110.
-5. **Sie will nicht mehr zur Schule, hat vor der Schule Bauch- oder Kopfweh:** Noch diese Woche mit Schule und Kinderärztin sprechen. In Deutschland gibt es auch kurzfristige psychotherapeutische Akutbehandlung. [9]
+4. **Mehrere gehen immer wieder auf sie los, sie wird gefilmt und das Video landet in Chatgruppen, oder Lehrkräfte oder andere Erwachsene machen sie nach:** Noch heute schriftlich bei der Klassenlehrerin melden; bei Erwachsenen direkt bei der Schulleitung. Nicht selbst zum anderen Kind oder zu dessen Eltern gehen. [2]
+
+Zum Abschreiben: „Guten Tag, unser Kind wird immer wieder wegen seines Aussehens ausgelacht. Bitte melden Sie sich noch heute bei uns.“
+
+Bei Chatgruppen: Bildschirmfoto machen, nicht weiterleiten, die Schule bitten, für die Löschung zu sorgen, und bei der Plattform melden;
+
+bei Drohungen 110.
+5. **Sie will nicht mehr zur Schule, hat vor der Schule Bauch- oder Kopfweh:** Noch diese Woche mit Schule und Kinderärztin sprechen. In Deutschland gibt es auch kurzfristige psychotherapeutische Akutbehandlung. [31]
 
 - TelefonSeelsorge (In Deutschland): 0800 111 0 111 · Wenn du nicht mehr kannst oder das Kind nicht mehr leben will · rund um die Uhr · Deutsch
 - Nummer gegen Kummer (In Deutschland): 116 111 · Kinder rufen selbst an, kostenlos · nur Mo–Sa 14–20 Uhr · Deutsch
@@ -444,25 +530,25 @@ Sie kommt rein und sagt einen Satz. Einer meint: nicht so ernst nehmen. Der ande
 
 (Vor der Garderobe steht ein Kind mit zwei Zöpfen, von hinten zu sehen; der große Schulranzen liegt am Boden, der Griff noch in der Hand.)
 
-Nora kommt aus der Schule. Der Ranzen ist breiter als ihr Rücken. Sie zieht die Schuhe nicht aus und bleibt in der Tür stehen.
+Die sechsjährige Nora kommt aus der Schule. Der Ranzen ist breiter als ihr Rücken. Sie zieht die Schuhe nicht aus und bleibt in der Tür stehen.
 
 > Nora: „Die haben meine Augen nachgemacht.“  
 
-Jana schneidet in der Küche Gurke. Sie schnippelt weiter.
+Mama Jana schneidet in der Küche Gurke. Sie schnippelt weiter.
 
 > Jana: „Ach, Schatz. Das haben die bestimmt nicht so gemeint.“  
 
 Sie will trösten, damit es Nora nicht so wehtut. Nora nickt. Den Ranzen behält sie auf. Sie geht in ihr Zimmer und macht die Tür halb zu.
 
-Tao sitzt am Tisch, den Löffel in der Luft. Er sagt nichts.
+Papa Tao sitzt am Tisch, den Löffel in der Luft. Er sagt nichts.
 
 Abends beim Videoanruf erwähnt Jana es nebenbei. Die Oma sagt:
 
-> Oma: „Sie soll es aushalten und keinen Ärger machen.“ (让她忍一忍，别惹事。)  
+> Oma: „Sie soll es aushalten und keinen Ärger machen.“  
 
 Tao antwortet nicht. Erst als Nora schläft, macht er den Mund auf.
 
-> Tao: „Morgen gehe ich in die Schule.“ (明天我去学校。)  
+> Tao: „Morgen gehe ich in die Schule.“  
 > Jana: „Tao, bist du da nicht ein bisschen empfindlich? Die sind sechs.“  
 
 Er schweigt lange.
@@ -521,11 +607,17 @@ Wenn du selbst hochgehst:
 
 > Ob Absicht und ob es wehtat: beides kann stimmen.
 
-Wer „nicht so gemeint“ sagt, will, dass ein Satz sie nicht aus der Bahn wirft. Wer „morgen gehe ich hin“ sagt, will, dass sie das nicht allein trägt und dass es nicht jeden Tag so geht. Beides braucht sie.
+Wer „nicht so gemeint“ sagt, hat Angst, dass ein Satz sie umwirft.
+
+Wer „morgen gehe ich hin“ sagt, hat Angst, dass sie es allein trägt und dass es jeden Tag so weitergeht.
+
+Sie braucht beides.
 
 **Ob es Absicht war und ob es wehgetan hat, sind zwei Fragen, und beide Antworten können stimmen.**
 
-Jemanden wegen Merkmalen nachzuäffen, die mit seiner Herkunft verbunden werden, ist eine Form von Rassismus, auch wenn Sechsjährige nicht wissen, was sie da tun. Das macht sie nicht zu bösen Kindern. Und eure Tochter lernt heute Abend, was Erwachsene tun, wenn so etwas passiert.
+Wer jemanden wegen eines Aussehens nachäfft, das mit der Herkunft zu tun hat, macht etwas Rassistisches, auch wenn Sechsjährige nicht wissen, was sie da tun. Das macht sie nicht zu bösen Kindern.
+
+Und eure Tochter schaut heute Abend zu: Was tun Erwachsene, wenn so etwas passiert?
 
 Auf „nicht so gemeint“: 
 
@@ -607,9 +699,11 @@ Wenn sie dich fragt:
 
 > Nachrichten an Lehrerin und Schulleitung zum Kopieren.
 
-**Die richtige Stelle:** erst die Klassenlehrerin, dann die Schulleitung, dann die Schulaufsicht (heißt je nach Land anders). Die Antidiskriminierungsstelle des Bundes hilft bei öffentlichen Schulen nicht. [10]Lachen Erwachsene oder machen sie nach, gleich zur Schulleitung.
+**Die richtige Stelle:** erst die Klassenlehrerin, dann die Schulleitung, dann die Schulaufsicht (heißt je nach Land anders). Die Antidiskriminierungsstelle des Bundes hilft bei öffentlichen Schulen nicht. [1]
 
-Sag ihr vorher, dass du hingehst. Nicht selbst zum anderen Kind oder zu dessen Eltern gehen. [8]
+Haben Erwachsene gelacht oder sie nachgemacht: gleich zur Schulleitung.
+
+Sag ihr vorher, dass du hingehst. Nicht selbst zum anderen Kind oder zu dessen Eltern gehen. [2]
 
 Die erste Nachricht an die Lehrerin: 
 
@@ -623,7 +717,9 @@ Wieder passiert:
 - de: „Das ist jetzt das zweite Mal, ich habe die Tage notiert. Bitte schreiben Sie uns, was die Schule unternimmt.“
 - en: “This is the second time, and I’ve noted the dates. Please let us know in writing what the school will do.”
 
-Notiert: Tag und Uhrzeit, wo, wer, was gesagt und getan wurde, wer es gesehen hat. Beim Gespräch vier Fragen: Was haben Sie gesehen und gehört? Wie sprechen Sie mit der Klasse, ohne sie vorzuführen? Wer hat in der Pause ein Auge drauf? Wann sprechen wir wieder?
+**Vorher notieren:** Tag und Uhrzeit, wo, wer, was gesagt und getan wurde, wer es gesehen hat.
+
+**Beim Gespräch vier Fragen:** Was haben Sie gesehen und gehört? Wie sprechen Sie mit der Klasse, ohne sie vorzuführen? Wer hat in der Pause ein Auge drauf? Wann sprechen wir wieder?
 
 ### Wenn die Schule abwiegelt
 
@@ -637,7 +733,7 @@ Wenn die Lehrerin abwiegelt:
 - de: „Vielleicht war es als Spaß gemeint. Wehgetan hat es ihr trotzdem. Wer passt beim nächsten Mal auf?“
 - en: “Maybe they meant it as a joke. It still hurt her. Who’ll step in next time?”
 
-Passiert dann nichts, an die Schulleitung schreiben, mit Frist:
+Passiert dann immer noch nichts, schreibt ihr der Schulleitung und setzt eine Frist:
 
 An die Schulleitung: 
 
@@ -645,9 +741,15 @@ An die Schulleitung:
 - de: „Bitte sagen Sie uns bis Freitag schriftlich, was die Schule tut.“
 - en: “Please tell us in writing by Friday what the school will do.”
 
-**„Wir haben ein Anti-Mobbing-Programm“ heißt nicht, dass euer Fall gelöst ist.** Solche Programme senken Mobbing im Schnitt etwas, bei den Betroffenen um rund 15 Prozent. [11]In den Niederlanden ging es Neun- und Zehnjährigen, die ein Jahr nach Start eines Programms noch gemobbt wurden, schlechter als Gemobbten an Vergleichsschulen: mehr Niedergeschlagenheit, weniger Selbstwert. [12]Also selbst hinschauen.
+**„Wir haben ein Anti-Mobbing-Programm“ heißt nicht, dass euer Fall gelöst ist.**
 
-Auch in eurem Bundesland gibt es Hilfe für Schulen: die Schulpsychologie und Antidiskriminierungsberatungen (auf der Landkarte der Antidiskriminierungsstelle). [13]
+Im Schnitt werden mit solchen Programmen rund 15 Prozent weniger Kinder gemobbt. [3]
+
+In den Niederlanden wurden manche Neun- und Zehnjährige ein Jahr nach dem Start eines Programms immer noch gemobbt. Ihnen ging es schlechter als gemobbten Kindern an Vergleichsschulen: Sie waren niedergeschlagener und hielten weniger von sich. [4]
+
+Schaut also selbst weiter hin.
+
+Auch in eurem Bundesland gibt es Hilfe für Schulen: die Schulpsychologie und Antidiskriminierungsberatungen (auf der Landkarte der Antidiskriminierungsstelle). [5]
 
 ### Der nächste Tag
 
@@ -673,50 +775,64 @@ Jana sagt nichts und räumt am Kühlschrank einen Platz frei.
 
 ### Was die Forschung weiß, und was nicht
 
-> Direkte Studien zu den zwei Sätzen haben wir nicht gefunden. Was am nächsten dran ist.
+> Zu den zwei Sätzen selbst haben wir keine Studie gefunden. Hier steht, was am nächsten dran ist.
 
-**Studien, die „Beachte die nicht“ oder „nicht böse gemeint“ direkt untersuchen, haben wir nicht gefunden.** Was sie auf dem ersten Bild hört, haben wir gezeichnet. Nahe dran ist dies:
+**Studien, die „Beachte die nicht“ oder „nicht böse gemeint“ direkt untersuchen, haben wir nicht gefunden.** Was sie ganz oben im Bild hört, haben wir uns ausgedacht. Am nächsten kommt das hier:
 
-Dass Absicht und Wirkung zweierlei sind, sieht man auch in der Forschung: In Interviews taten Jugendliche Sprüche von Freunden über die Herkunft oft als harmlos ab; in einer Tagebuchstudie waren ohnehin ängstliche Jugendliche an Tagen mit solchen Sprüchen ängstlicher. Rassistische Witze von Freunden hingen mit Ärger und Kummer am selben Tag zusammen. Untersucht wurden Teenager. [14] [15]
+Absicht und Wirkung sind zweierlei, das sieht man auch in der Forschung. Untersucht wurden Teenager.
 
-In den USA sprachen einhundertzehn schwarze Mütter mit ihren etwa 15-Jährigen über eine ausgedachte Diskriminierung: Stellte sich die Mutter klar hinter ihr Kind, warm und offen für Gefühle, reagierten die Mädchen weniger niedergedrückt; bei Jungen half eher ein deutliches, direktes Eintreten. [16]
+In Interviews taten sie Sprüche von Freunden über die Herkunft oft als harmlos ab.
 
-404 Kinder über zehn Jahre: Reagierten Mütter auf den Kummer der Fünfjährigen oft abweisend, fiel es den Kindern mit zehn schwerer, mit Gefühlen umzugehen. Gemeint ist Kummer allgemein, nicht Gehänsel. [17]
+Andere führten Tagebuch: Wer ohnehin ängstlich war, war es an Tagen mit solchen Sprüchen noch mehr. An Tagen mit rassistischen Witzen von Freunden gab es auch mehr Ärger und Kummer. [6] [7]
 
-Zu Hause über die eigene Herkunft und Kultur zu sprechen, hängt ein wenig mit Selbstbild und Beziehungen zusammen; 102 Studien, der Effekt ist klein. [18]
+In den USA sprachen einhundertzehn schwarze Mütter mit ihren etwa 15-Jährigen über eine ausgedachte Diskriminierung.
 
-Während der Pandemie erlebte in den USA rund die Hälfte der befragten chinesischstämmigen Eltern und 10- bis 18-Jährigen selbst Rassismus von Angesicht zu Angesicht; je mehr, desto schlechter ging es ihnen. [19]
+Stellte sich die Mutter klar hinter ihr Kind, warm und offen für Gefühle, waren die Mädchen weniger niedergedrückt. Den Jungen half es eher, wenn sie deutlich und direkt für sie eintrat. [8]
 
-Vorurteile gegenüber anderen Gruppen gibt es früh: Nach 113 Studienberichten sind sie mit fünf bis sieben am stärksten und lassen bis zehn leicht nach. [20]
+Eine Studie hat 404 Kinder zehn Jahre lang begleitet. Reagierten die Mütter auf den Kummer der Fünfjährigen oft abweisend, konnten die Kinder mit zehn schlechter mit Gefühlen umgehen. Gemeint ist Kummer allgemein, nicht Gehänsel. [9]
+
+Wird zu Hause über die eigene Herkunft und Kultur gesprochen, sehen sich die Kinder etwas positiver und kommen mit anderen etwas besser klar. Das zeigen 102 Studien zusammen, der Effekt ist klein. [10]
+
+Während der Pandemie erlebte in den USA rund die Hälfte der befragten chinesischstämmigen Eltern und 10- bis 18-Jährigen selbst Rassismus, von Angesicht zu Angesicht. Je mehr, desto schlechter ging es ihnen. [11]
+
+Vorurteile gegenüber anderen Gruppen gibt es früh: Nach 113 Studienberichten sind sie mit fünf bis sieben am stärksten und lassen bis zehn leicht nach. [12]
 
 ### Was die Schule laut Gesetz tun muss
 
 > Was Chinas Schulvorschrift und zwei deutsche Schulgesetze sagen.
 
-**Chinesisches Recht, Schutzvorschrift für Minderjährige an Schulen (China), Art. 21** [21]
+**Chinesisches Recht, Schutzvorschrift für Minderjährige an Schulen (China), Art. 21** [13]
 
 > 教职工发现学生实施下列行为的，应当及时制止：……（二）以辱骂、讥讽、嘲弄、挖苦、起侮辱性绰号等方式侵犯他人人格尊严；
 
 Übersetzung: Bemerkt das Schulpersonal, dass Schüler Folgendes tun, muss es sofort einschreiten: … (2) die Würde anderer verletzen, durch Beschimpfen, Verspotten, Hänseln oder beleidigende Spitznamen;
 
-Tut das eine überlegene Seite absichtlich oder böswillig und entsteht Schaden (auch seelisch), kann es als Mobbing gelten. Schulen dürfen auch nicht wegen Volksgruppe oder Herkunft benachteiligen. [21]Mobbing müssen sie sofort stoppen und beide Elternpaare informieren. [22]
+Macht das eine überlegene Seite absichtlich oder böswillig und entsteht Schaden (auch seelischer), kann es als Mobbing gelten. Schulen dürfen auch selbst niemanden wegen Volksgruppe oder Herkunft benachteiligen. [13]
 
-**Deutsches Recht, § 3 Abs. 3 Hessisches Schulgesetz** [23]
+Mobbing müssen sie sofort stoppen und beide Elternpaare informieren. [14]
+
+**Deutsches Recht, § 3 Abs. 3 Hessisches Schulgesetz** [15]
 
 > Die Schule darf keine Schülerin und keinen Schüler wegen des Geschlechts, der Abstammung, der Rasse, der Sprache, der Heimat und Herkunft, einer Behinderung, des Glaubens und der religiösen oder politischen Anschauungen benachteiligen oder bevorzugen.
 
-Schule ist Ländersache. Hessen verpflichtet Schulen außerdem, Schülerinnen und Schüler seelisch und körperlich zu schützen. [23]In Nordrhein-Westfalen sollen Kinder lernen, Menschen unterschiedlicher Herkunft ohne Vorurteile zu begegnen, und jede Schule braucht ein Schutzkonzept gegen Gewalt und sexuellen Missbrauch. [24]Berlins Antidiskriminierungsgesetz gilt für das Handeln von Schulen und Behörden, auch wenn sie trotz Pflicht nicht eingreifen, aber nicht zwischen Mitschülern. [25]Für andere Länder selbst nachsehen.
+Schule ist Ländersache. Für andere Länder müsst ihr selbst nachsehen.
+
+**Hessen** verpflichtet Schulen außerdem, Schülerinnen und Schüler seelisch und körperlich zu schützen. [15]
+
+**In Nordrhein-Westfalen** sollen Kinder lernen, Menschen unterschiedlicher Herkunft ohne Vorurteile zu begegnen. Jede Schule braucht ein Schutzkonzept gegen Gewalt und sexuellen Missbrauch. [16]
+
+**Berlins** Antidiskriminierungsgesetz gilt für das, was Schulen und Behörden tun, auch wenn sie trotz Pflicht nicht eingreifen. Zwischen Mitschülern gilt es nicht. [17]
 
 ### Sechs Sätze, die man oft hört
 
 > Sechs Sätze, die man oft hört. Erst raten, dann umdrehen.
 
-- „Die verstehen das noch nicht, das ist kein Rassismus.“ → **Halb richtig**: Vielleicht verstehen sie es wirklich nicht. Aber Vorurteile gegenüber anderen Gruppen sind mit fünf bis sieben am stärksten, [20] und dem Kind tut es trotzdem weh. Chinas Schulvorschrift verlangt, bei Spott und beleidigenden Spitznamen einzuschreiten. [21] [21] Zu bedenken: Das macht die anderen Kinder nicht zu bösen Kindern.
-- „Das war nicht so gemeint.“ → **Halb richtig**: Absicht und Wirkung sind zweierlei. In Interviews taten Jugendliche Sprüche von Freunden über die Herkunft oft ab; in einer Tagebuchstudie waren ängstliche Jugendliche an solchen Tagen ängstlicher. [14] Zu bedenken: Untersucht wurden Teenager, nicht Sechsjährige.
-- „Da muss sie durch, das gibt sich.“ → **Nicht gut belegt**: Keine Studie, die wir fanden, zeigt, dass Aushalten es beendet. Chinesischstämmigen Familien in den USA ging es schlechter, je öfter sie wegen ihrer Herkunft angegangen wurden. [19] Ein Elternflyer rät, Kummer nicht mit „Das wird schon wieder“ abzutun. [2] [2] Zu bedenken: Studien speziell zum Aushalten haben wir nicht gefunden.
-- „Ignorier die einfach.“ → **Halb richtig**: Kommt es immer wieder und von mehreren, reicht Ignorieren nicht. Mitschüler in Finnland hatten den Eindruck: Zeigt sich ein Junge unbeeindruckt, hört es eher auf; bei Mädchen zeigte sich das nicht. [26] Zu bedenken: Nur Eindrücke, schwach belegt.
-- „Hau zurück, dann lassen sie dich.“ → **Nicht gut belegt**: Jungen, die mit fünf oder sechs zurückhauten, wurden weiter geärgert; holten sie sich Hilfe von Freunden, wurden sie seltener geärgert. [27] In einer Befragung hielten Schüler Zurückschlagen selbst für am wirksamsten (75 %), Sicherheitsplan oder jemandem Bescheid sagen für fast ebenso wirksam (gut 70 %). Die Forschenden folgern trotzdem: Schulen sollen der Idee widersprechen, Zurückschlagen helfe. [28] [28] Zu bedenken: Wegschubsen, abwehren, weglaufen ist etwas anderes.
-- „Kinder sehen keine Hautfarbe.“ → **Stimmt nicht**: Schon Dreimonatige schauen lieber in Gesichter der eigenen Gruppe, [29] Vorurteile sind mit fünf bis sieben am stärksten. [20] Erwachsene in den USA unterschätzten, ab wann Kinder das wahrnehmen, und wollten dann später darüber reden. [30] [30] Zu bedenken: Lieber hinschauen heißt nicht ablehnen; und nicht jedes Kind ist gleich.
+- „Die verstehen das noch nicht, das ist kein Rassismus.“ → **Halb richtig**: Vielleicht verstehen sie es wirklich nicht. Aber Vorurteile gegenüber anderen Gruppen sind mit fünf bis sieben am stärksten, [12] und dem Kind tut es trotzdem weh. Chinas Schulvorschrift verlangt, bei Spott und beleidigenden Spitznamen einzuschreiten. [13] [13] Zu bedenken: Das macht die anderen Kinder nicht zu bösen Kindern.
+- „Das war nicht so gemeint.“ → **Halb richtig**: Absicht und Wirkung sind zweierlei. In Interviews taten Jugendliche Sprüche von Freunden über die Herkunft oft ab; in einer Tagebuchstudie waren ängstliche Jugendliche an solchen Tagen ängstlicher. [6] Zu bedenken: Untersucht wurden Teenager, nicht Sechsjährige.
+- „Da muss sie durch, das gibt sich.“ → **Nicht gut belegt**: Keine Studie, die wir fanden, zeigt, dass Aushalten es beendet. Chinesischstämmigen Familien in den USA ging es schlechter, je öfter sie wegen ihrer Herkunft angegangen wurden. [11] Ein Elternflyer rät, Kummer nicht mit „Das wird schon wieder“ abzutun. [18] [18] Zu bedenken: Die US-Umfrage hat nicht speziell das Aushalten untersucht.
+- „Ignorier die einfach.“ → **Halb richtig**: Kommt es immer wieder und von mehreren, reicht Ignorieren nicht. Mitschüler in Finnland hatten den Eindruck: Zeigt sich ein Junge unbeeindruckt, hört es eher auf; bei Mädchen zeigte sich das nicht. [19] Zu bedenken: Nur Eindrücke, schwach belegt.
+- „Hau zurück, dann lassen sie dich.“ → **Nicht gut belegt**: Jungen, die mit fünf oder sechs zurückhauten, wurden weiter geärgert; holten sie sich Hilfe von Freunden, wurden sie seltener geärgert. [20] In einer Befragung hielten Schüler Zurückschlagen selbst für am wirksamsten (75 %), Sicherheitsplan oder jemandem Bescheid sagen für fast ebenso wirksam (gut 70 %). Die Forschenden folgern trotzdem: Schulen sollen der Idee widersprechen, Zurückschlagen helfe. [21] [21] Zu bedenken: Wegschubsen, abwehren, weglaufen ist etwas anderes.
+- „Kinder sehen keine Hautfarbe.“ → **Stimmt nicht**: Schon Dreimonatige schauen lieber in Gesichter der eigenen Gruppe, [22] Vorurteile sind mit fünf bis sieben am stärksten. [12] Erwachsene in den USA unterschätzten, ab wann Kinder das wahrnehmen, und wollten dann später darüber reden. [23] [23] Zu bedenken: Lieber hinschauen heißt nicht ablehnen; und nicht jedes Kind ist gleich.
 
 ### Ein paar Bücher, ein paar Wege
 
@@ -726,13 +842,21 @@ Schule ist Ländersache. Hessen verpflichtet Schulen außerdem, Schülerinnen un
 - Achtsame Kommunikation mit Kindern – Arbeitsbuch · 全脑教养法实战指南 (https://parenting.aiimmigrant.de/books/p18/): Dann. Dem Kind helfen, Schlimmes als Geschichte zu erzählen. (Unser Zusatz: Weint es heftig, erst trösten.)
 - Raising a Thinking Child · 如何培养孩子的社会能力 (https://parenting.aiimmigrant.de/books/p33/): In Auswahl. Mit Fragen das Kind eigene Lösungen finden lassen. (Unser Zusatz: Gegen eine Gruppe darf man eine Sechsjährige nicht allein lassen.)
 
-Nicht im Regal: „Gib mir mal die Hautfarbe“ von Fajembola und Nimindé-Dundadengar, über das Gespräch mit Kindern über Rassismus; gelesen haben wir nur die Verlagsseite. [31]
+Nicht im Regal: „Gib mir mal die Hautfarbe“ von Fajembola und Nimindé-Dundadengar, über das Gespräch mit Kindern über Rassismus; gelesen haben wir nur die Verlagsseite. [24]
 
 ### Wann ihr Hilfe holen solltet
 
 > Immer wieder, Angst vor der Schule: Hilfe holen.
 
-Immer dieselben machen sie nach, lachen oder schubsen; sie will nicht in die Schule, schläft schlecht, hat morgens Bauchweh, sagt nichts mehr; sie hat Verletzungen, die sie nicht erklärt: Nicht abwarten. Erst zur Klassenlehrerin, dann zur Schulpsychologie oder Kinderärztin. (Diese Liste ist von uns.)
+Hier nicht abwarten (die Liste ist von uns):
+
+Immer dieselben machen sie nach, lachen oder schubsen.
+
+Sie will nicht in die Schule, schläft schlecht, hat morgens Bauchweh, sagt nichts mehr.
+
+Sie hat Verletzungen, die sie nicht erklärt.
+
+Erst zur Klassenlehrerin, dann zur Schulpsychologie oder Kinderärztin.
 
 Die Hilfetelefone sprechen meist Deutsch. Wem das schwerfällt, der lässt den Partner oder eine vertraute Person anrufen.
 
@@ -745,37 +869,37 @@ Die Hilfetelefone sprechen meist Deutsch. Wem das schwerfällt, der lässt den P
 
 ### Quellen
 
-1. Amtlich: Österreichisches Gesundheitsportal: Erste Hilfe bei Suizidgefahr, für Angehörige https://www.gesundheit.gv.at/leben/suizidpraevention/angehoerige/erste-hilfe-leisten.html (geprüft am 2026-12-26)
-2. Institut: Elternflyer „Kann ich dir helfen?“, u. a. Universitätsklinikum Ulm https://www.uniklinik-ulm.de/fileadmin/default/Kliniken/Kinder-Jugendpsychiatrie/Flyer/kann_ich_dir_helfen.pdf (geprüft am 2026-12-26)
-3. Amtlich: NHS: Kopfverletzung, wann den Notruf wählen (englisch) https://www.nhs.uk/conditions/head-injury-and-concussion/ (geprüft am 2026-12-26)
-4. Amtlich: Gesundheitsportal Österreich: Wiederbelebung bei Kindern https://www.gesundheit.gv.at/krankheiten/erste-hilfe/wiederbelebung-kinder.html (geprüft am 2026-12-26)
-5. Organisation: Kinderärzte im Netz: Aufklärungsbogen für Eltern nach Sturz auf den Kopf https://www.kinderaerzte-im-netz.de/media/68594d8eb49d38aadcdcc283/source/gehirnerschutterung-pdf..pdf (geprüft am 2026-12-26)
-6. Institut: gesundheitsinformation.de (IQWiG): Erste Hilfe bei einer Kopfverletzung https://www.gesundheitsinformation.de/erste-hilfe-bei-einer-kopfverletzung.html (geprüft am 2026-12-26)
-7. Institut: gesundheitsinformation.de (IQWiG): Gehirnerschütterung https://www.gesundheitsinformation.de/gehirnerschuetterung.html (geprüft am 2026-12-26)
-8. Amtlich: Bayerisches Kultusministerium: Gewaltprävention, Hinweise für Eltern https://www.km.bayern.de/lernen/inhalte/gesundheit/praevention/gewaltpraevention (geprüft am 2026-12-26)
-9. Amtlich: gesund.bund.de: Anlaufstellen für psychische Gesundheit von Kindern https://gesund.bund.de/wege-im-gesundheitswesen/kindheit/psychische-gesundheit/anlaufstellen (geprüft am 2026-12-26)
-10. Amtlich: Antidiskriminierungsstelle des Bundes: Kontaktseite, mit den Fällen, in denen sie nicht berät (öffentliche Schulen) https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/jetzt-kontakt-aufnehmen/jetzt-kontakt-aufnehmen-node.html (geprüft am 2026-12-26)
-11. Studie: Gaffney u. a. 2021, Campbell Systematic Reviews. Übersicht über Anti-Mobbing-Programme an Schulen, nur Zusammenfassung gelesen https://doi.org/10.1002/cl2.1143 (geprüft am 2026-12-26)
-12. Studie: Huitsing u. a. 2018, Journal of Child and Family Studies. Daten der niederländischen KiVa-Studie mit ausgelosten Schulen (99 Schulen), nur Zusammenfassung gelesen https://doi.org/10.1007/s10826-018-1194-1 (geprüft am 2026-12-26)
-13. Amtlich: Antidiskriminierungsstelle des Bundes: Karte der Beratungsstellen https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/andere_beratungsstellen_finden_advd/beratungsstellenlandkarte_advd_node.html (geprüft am 2026-12-26)
-14. Studie: Douglass u. a. 2016, Cultural Diversity and Ethnic Minority Psychology. 79 Jugendliche in den USA, 21 Tage Tagebuch, nur Zusammenfassung gelesen https://doi.org/10.1037/cdp0000041 (geprüft am 2026-12-26)
-15. Studie: Benner u. a. 2024, Child Development. Tagebuchstudie mit 168 Jugendlichen in den USA, nur Zusammenfassung gelesen https://doi.org/10.1111/cdev.14095 (geprüft am 2026-12-26)
-16. Studie: Dunbar u. a. 2022, Child Development. Einhundertzehn schwarze Mütter und Jugendliche in den USA, ausgedachte Situation, nur Zusammenfassung gelesen https://doi.org/10.1111/cdev.13680 (geprüft am 2026-12-26)
-17. Studie: Perry u. a. 2020, Developmental Psychology. 404 Kinder vom 5. bis zum 15. Lebensjahr, nur Zusammenfassung gelesen https://doi.org/10.1037/dev0000815 (geprüft am 2026-12-26)
-18. Studie: Wang u. a. 2020, American Psychologist. Übersicht über 102 Studien, nur Zusammenfassung gelesen https://doi.org/10.1037/amp0000464 (geprüft am 2026-12-26)
-19. Studie: Cheah u. a. 2020, Pediatrics. 543 chinesischstämmige Eltern und 230 Kinder in den USA, nur Zusammenfassung gelesen https://doi.org/10.1542/peds.2020-021816 (geprüft am 2026-12-26)
-20. Studie: Raabe, Beelmann 2011, Child Development. Übersicht über 113 Studienberichte, nur Zusammenfassung gelesen https://doi.org/10.1111/j.1467-8624.2011.01668.x (geprüft am 2026-12-26)
-21. Gesetz: Chinesische Vorschrift zum Schutz Minderjähriger an Schulen, seit 2021, Art. 6, 9, 21 bis 23 (Chinesisch) https://www.gov.cn/zhengce/zhengceku/2021-06/02/content_5614946.htm (geprüft am 2026-12-26)
-22. Gesetz: Jugendschutzgesetz der VR China, Art. 39 (Chinesisch) https://www.cac.gov.cn/2020-10/22/c_1604928959588622.htm (geprüft am 2026-12-26)
-23. Gesetz: Hessisches Schulgesetz, § 3 (nichtamtliche Lesefassung, August 2026) https://kultus.hessen.de/sites/kultus.hessen.de/files/2026-08/nichtamtliche_lesefassung_schulgesetz_stand_20260801_.pdf (geprüft am 2026-12-26)
-24. Gesetz: Schulgesetz NRW, §§ 2 und 42 https://bass.schule.nrw/6043.htm (geprüft am 2026-12-26)
-25. Gesetz: Berliner Landesantidiskriminierungsgesetz (LADG), §§ 2 und 3 https://www.berlin.de/sen/lads/ladg-gesetzes-und-verordnungsblatt.pdf (geprüft am 2026-12-26)
-26. Studie: Salmivalli, Karhunen, Lagerspetz 1996, Aggressive Behavior. Schüler in Finnland beurteilen einander, nur Zusammenfassung gelesen https://doi.org/10.1002/(SICI)1098-2337(1996)22:2%3C99::AID-AB3%3E3.0.CO;2-P (geprüft am 2026-12-26)
-27. Studie: Kochenderfer, Ladd 1997, Development and Psychopathology. 199 Fünf- und Sechsjährige in den USA über ein Schuljahr, nur Zusammenfassung gelesen https://doi.org/10.1017/s0954579497001065 (geprüft am 2026-12-26)
-28. Studie: Black, Weinles, Washington 2010, Youth Violence and Juvenile Justice. Befragung von 2615 Schülerinnen und Schülern, Zusammenfassung gelesen https://doi.org/10.1177/1541204009349401 (geprüft am 2026-12-26)
-29. Studie: Kelly u. a. 2005, Developmental Science. Wohin Neugeborene und Dreimonatige schauen, nur Zusammenfassung gelesen https://doi.org/10.1111/j.1467-7687.2005.0434a.x (geprüft am 2026-12-26)
-30. Studie: Sullivan u. a. 2021, Journal of Experimental Psychology: General. Drei Studien mit Erwachsenen in den USA, nur Zusammenfassung gelesen https://doi.org/10.1037/xge0000851 (geprüft am 2026-12-26)
-31. Buch: Verlagsseite von Beltz zu Fajembola, Nimindé-Dundadengar: „Gib mir mal die Hautfarbe“ https://beltz.de/sachbuecher-ratgeber/bildung-lernen-schule/gib-mir-mal-die-hautfarbe/BEL86837 (geprüft am 2026-12-26)
+1. Amtlich: Antidiskriminierungsstelle des Bundes: Kontaktseite, mit den Fällen, in denen sie nicht berät (öffentliche Schulen) https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/jetzt-kontakt-aufnehmen/jetzt-kontakt-aufnehmen-node.html (geprüft am 2026-12-26)
+2. Amtlich: Bayerisches Kultusministerium: Gewaltprävention, Hinweise für Eltern https://www.km.bayern.de/lernen/inhalte/gesundheit/praevention/gewaltpraevention (geprüft am 2026-12-26)
+3. Studie: Gaffney u. a. 2021, Campbell Systematic Reviews. Übersicht über Anti-Mobbing-Programme an Schulen, nur Zusammenfassung gelesen https://doi.org/10.1002/cl2.1143 (geprüft am 2026-12-26)
+4. Studie: Huitsing u. a. 2018, Journal of Child and Family Studies. Daten der niederländischen KiVa-Studie mit ausgelosten Schulen (99 Schulen), nur Zusammenfassung gelesen https://doi.org/10.1007/s10826-018-1194-1 (geprüft am 2026-12-26)
+5. Amtlich: Antidiskriminierungsstelle des Bundes: Karte der Beratungsstellen https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/andere_beratungsstellen_finden_advd/beratungsstellenlandkarte_advd_node.html (geprüft am 2026-12-26)
+6. Studie: Douglass u. a. 2016, Cultural Diversity and Ethnic Minority Psychology. 79 Jugendliche in den USA, 21 Tage Tagebuch, nur Zusammenfassung gelesen https://doi.org/10.1037/cdp0000041 (geprüft am 2026-12-26)
+7. Studie: Benner u. a. 2024, Child Development. Tagebuchstudie mit 168 Jugendlichen in den USA, nur Zusammenfassung gelesen https://doi.org/10.1111/cdev.14095 (geprüft am 2026-12-26)
+8. Studie: Dunbar u. a. 2022, Child Development. Einhundertzehn schwarze Mütter und Jugendliche in den USA, ausgedachte Situation, nur Zusammenfassung gelesen https://doi.org/10.1111/cdev.13680 (geprüft am 2026-12-26)
+9. Studie: Perry u. a. 2020, Developmental Psychology. 404 Kinder vom 5. bis zum 15. Lebensjahr, nur Zusammenfassung gelesen https://doi.org/10.1037/dev0000815 (geprüft am 2026-12-26)
+10. Studie: Wang u. a. 2020, American Psychologist. Übersicht über 102 Studien, nur Zusammenfassung gelesen https://doi.org/10.1037/amp0000464 (geprüft am 2026-12-26)
+11. Studie: Cheah u. a. 2020, Pediatrics. 543 chinesischstämmige Eltern und 230 Kinder in den USA, nur Zusammenfassung gelesen https://doi.org/10.1542/peds.2020-021816 (geprüft am 2026-12-26)
+12. Studie: Raabe, Beelmann 2011, Child Development. Übersicht über 113 Studienberichte, nur Zusammenfassung gelesen https://doi.org/10.1111/j.1467-8624.2011.01668.x (geprüft am 2026-12-26)
+13. Gesetz: Chinesische Vorschrift zum Schutz Minderjähriger an Schulen, seit 2021, Art. 6, 9, 21 bis 23 (Chinesisch) https://www.gov.cn/zhengce/zhengceku/2021-06/02/content_5614946.htm (geprüft am 2026-12-26)
+14. Gesetz: Jugendschutzgesetz der VR China, Art. 39 (Chinesisch) https://www.cac.gov.cn/2020-10/22/c_1604928959588622.htm (geprüft am 2026-12-26)
+15. Gesetz: Hessisches Schulgesetz, § 3 (nichtamtliche Lesefassung, August 2026) https://kultus.hessen.de/sites/kultus.hessen.de/files/2026-08/nichtamtliche_lesefassung_schulgesetz_stand_20260801_.pdf (geprüft am 2026-12-26)
+16. Gesetz: Schulgesetz NRW, §§ 2 und 42 https://bass.schule.nrw/6043.htm (geprüft am 2026-12-26)
+17. Gesetz: Berliner Landesantidiskriminierungsgesetz (LADG), §§ 2 und 3 https://www.berlin.de/sen/lads/ladg-gesetzes-und-verordnungsblatt.pdf (geprüft am 2026-12-26)
+18. Institut: Elternflyer „Kann ich dir helfen?“, u. a. Universitätsklinikum Ulm https://www.uniklinik-ulm.de/fileadmin/default/Kliniken/Kinder-Jugendpsychiatrie/Flyer/kann_ich_dir_helfen.pdf (geprüft am 2026-12-26)
+19. Studie: Salmivalli, Karhunen, Lagerspetz 1996, Aggressive Behavior. Schüler in Finnland beurteilen einander, nur Zusammenfassung gelesen https://doi.org/10.1002/(SICI)1098-2337(1996)22:2%3C99::AID-AB3%3E3.0.CO;2-P (geprüft am 2026-12-26)
+20. Studie: Kochenderfer, Ladd 1997, Development and Psychopathology. 199 Fünf- und Sechsjährige in den USA über ein Schuljahr, nur Zusammenfassung gelesen https://doi.org/10.1017/s0954579497001065 (geprüft am 2026-12-26)
+21. Studie: Black, Weinles, Washington 2010, Youth Violence and Juvenile Justice. Befragung von 2615 Schülerinnen und Schülern, Zusammenfassung gelesen https://doi.org/10.1177/1541204009349401 (geprüft am 2026-12-26)
+22. Studie: Kelly u. a. 2005, Developmental Science. Wohin Neugeborene und Dreimonatige schauen, nur Zusammenfassung gelesen https://doi.org/10.1111/j.1467-7687.2005.0434a.x (geprüft am 2026-12-26)
+23. Studie: Sullivan u. a. 2021, Journal of Experimental Psychology: General. Drei Studien mit Erwachsenen in den USA, nur Zusammenfassung gelesen https://doi.org/10.1037/xge0000851 (geprüft am 2026-12-26)
+24. Buch: Verlagsseite von Beltz zu Fajembola, Nimindé-Dundadengar: „Gib mir mal die Hautfarbe“ https://beltz.de/sachbuecher-ratgeber/bildung-lernen-schule/gib-mir-mal-die-hautfarbe/BEL86837 (geprüft am 2026-12-26)
+25. Amtlich: Österreichisches Gesundheitsportal: Erste Hilfe bei Suizidgefahr, für Angehörige https://www.gesundheit.gv.at/leben/suizidpraevention/angehoerige/erste-hilfe-leisten.html (geprüft am 2026-12-26)
+26. Amtlich: NHS: Kopfverletzung, wann den Notruf wählen (englisch) https://www.nhs.uk/conditions/head-injury-and-concussion/ (geprüft am 2026-12-26)
+27. Amtlich: Gesundheitsportal Österreich: Wiederbelebung bei Kindern https://www.gesundheit.gv.at/krankheiten/erste-hilfe/wiederbelebung-kinder.html (geprüft am 2026-12-26)
+28. Organisation: Kinderärzte im Netz: Aufklärungsbogen für Eltern nach Sturz auf den Kopf https://www.kinderaerzte-im-netz.de/media/68594d8eb49d38aadcdcc283/source/gehirnerschutterung-pdf..pdf (geprüft am 2026-12-26)
+29. Institut: gesundheitsinformation.de (IQWiG): Erste Hilfe bei einer Kopfverletzung https://www.gesundheitsinformation.de/erste-hilfe-bei-einer-kopfverletzung.html (geprüft am 2026-12-26)
+30. Institut: gesundheitsinformation.de (IQWiG): Gehirnerschütterung https://www.gesundheitsinformation.de/gehirnerschuetterung.html (geprüft am 2026-12-26)
+31. Amtlich: gesund.bund.de: Anlaufstellen für psychische Gesundheit von Kindern https://gesund.bund.de/wege-im-gesundheitswesen/kindheit/psychische-gesundheit/anlaufstellen (geprüft am 2026-12-26)
 
 ## English: They copied my eyes
 
@@ -784,7 +908,7 @@ Die Hilfetelefone sprechen meist Deutsch. Wem das schwerfällt, der lässt den P
 - “They didn’t mean it” means: Don’t let this weigh you down.
 - “I’m going to school tomorrow” means: You don’t have to carry this alone.
 - You probably agree on this: Neither wants her to be hurt, and both want her to feel safe at school.
-- What it is really about: “Didn’t mean it” is meant to comfort. She may hear: you don’t believe me. “I’m going in tomorrow” comes from worry. The other hears: too sensitive.
+- What it is really about: “Didn’t mean it” is meant to comfort. She may hear: you don’t believe me. “I’m going in tomorrow” comes from worry. The other thinks: too sensitive.
 - One small step for tonight: 
   - At the door: Crouch down: “It’s not your fault. That was mean.” (Bag off “Want to tell me about it?”)
   - Once she’s asleep, to each other:   “We’re both worried about her. Listen first, don’t argue about intent.”
@@ -801,16 +925,40 @@ What does she want to say tomorrow? Let her choose.
 
 Three ideas of ours. Use what fits. The scene is made up.
 
-She comes in and says one sentence. One grown-up says don’t take it to heart. The other says they’ll go to the school tomorrow. This page doesn’t decide who’s right. It helps you listen to her properly first and then pull together: what to say tonight, what she can say back tomorrow, how to talk to the teacher, what the school has to do, and when to get help. For ages 6 to 10. Jana, Tao and six-year-old Nora are made up; afternoons like this aren’t. A small number takes you to the source; no number means everyday experience or our own view.
+Your daughter comes home from school: other children copied her eyes and laughed. One of you says don’t take it to heart. The other says they’ll go to the school tomorrow. Here’s how to listen to her properly first and then pull together: what to say tonight, what she can say back tomorrow, how to talk to the teacher, what the school has to do, and when to get help. For ages 6 to 10.
+
+*Jana, Tao and Nora are made up; afternoons like this aren’t. The small numbers take you to the source. No number means everyday experience or our own view.*
 
 ### These can’t wait
 
-1. **She says she doesn’t want to be alive, or that she’d rather not be here, or she hurts herself:** take it seriously. Don’t leave her alone, and in an emergency, or if unsure, call 112 (120 in China). [1]You can ask: “You said you don’t want to be here any more. Will you tell me what you mean?” Asking directly doesn’t put the idea in her head. Even if it isn’t an emergency, contact a paediatrician or child psychiatry today. [2]To talk: 0800 111 0 111, in German; in China 12356.
+1. **She says she doesn’t want to be alive, or that she’d rather not be here, or she hurts herself:** take it seriously. Don’t leave her alone, and in an emergency, or if unsure, call 112 (120 in China). [25]
+
+You can ask: “You said you don’t want to be here any more. Will you tell me what you mean?” Asking directly doesn’t put the idea in her head.
+
+Even if it isn’t an emergency, contact a paediatrician or child psychiatry today. [18]
+
+To talk: 0800 111 0 111, in German; in China 12356.
 (The rest: only read what applies.)
-2. **A knock to the head:** if your child passed out, is very sleepy, hard to wake or confused, can’t remember, has a headache that keeps getting worse, keeps being sick, has a fit, can’t speak, see or hear clearly, isn’t behaving like themselves, has pupils of different sizes, has blood or fluid coming from an ear or the nose, the wound is bleeding a lot, there is new numbness or weakness, a dent in the skull or something stuck in the wound, it was a high-speed knock such as a car crash, your child can’t be comforted or won’t eat or drink, or fell from more than a metre or down 5 stairs, call 112 now (120 in China). [3] If they are unconscious but breathing normally, put them in the recovery position and keep checking their breathing. If they aren’t breathing, or only gasping now and then, give 5 rescue breaths, then start CPR. [4] If they are awake, move them as little as possible. Sick even once and otherwise fine: go to A&E now. [5] If in doubt, call anyway. Even if it seems minor, it’s worth having a doctor look, and don’t leave them alone for 3 days. [6] [7]
+2. **A knock to the head:** if your child passed out, is very sleepy, hard to wake or confused, can’t remember, has a headache that keeps getting worse, keeps being sick, has a fit, can’t speak, see or hear clearly, isn’t behaving like themselves, has pupils of different sizes, has blood or fluid coming from an ear or the nose, the wound is bleeding a lot, there is new numbness or weakness, a dent in the skull or something stuck in the wound, it was a high-speed knock such as a car crash, your child can’t be comforted or won’t eat or drink, or fell from more than a metre or down 5 stairs, call 112 now (120 in China). [26]
+
+If they are unconscious but breathing normally, put them in the recovery position and keep checking their breathing.
+
+If they aren’t breathing, or only gasping now and then, give 5 rescue breaths, then start CPR. [27]
+
+If they are awake, move them as little as possible.
+
+Sick even once and otherwise fine: go to A&E now. [28] If in doubt, call anyway.
+
+Even if it seems minor, it’s worth having a doctor look, and don’t leave them alone for 3 days. [29] [30]
 3. **Hit and hurt:** see a doctor today, take photos and ask the school to record it.
-4. **Several keep going after her, she’s filmed and put in group chats, or teachers or other adults copy her:** tell the class teacher in writing today; if it’s an adult, go straight to the head. Don’t approach the other child or their parents yourself. [8]To copy: “Hello, our child keeps being laughed at for how she looks. Please get back to us today.” For group chats, take screenshots and don’t forward them, ask the school to get them deleted and report them to the platform; with threats, 110.
-5. **She won’t go to school, or gets tummy aches or headaches before it:** talk to the school and a paediatrician this week. In Germany, short-notice psychotherapy (Akutbehandlung) also exists. [9]
+4. **Several keep going after her, she’s filmed and put in group chats, or teachers or other adults copy her:** tell the class teacher in writing today; if it’s an adult, go straight to the head. Don’t approach the other child or their parents yourself. [2]
+
+To copy: “Hello, our child keeps being laughed at for how she looks. Please get back to us today.”
+
+For group chats, take screenshots and don’t forward them, ask the school to get them deleted and report them to the platform;
+
+with threats, 110.
+5. **She won’t go to school, or gets tummy aches or headaches before it:** talk to the school and a paediatrician this week. In Germany, short-notice psychotherapy (Akutbehandlung) also exists. [31]
 
 - TelefonSeelsorge (In Germany): 0800 111 0 111 · When you can’t cope, or your child says they don’t want to live · day and night · in German
 - Nummer gegen Kummer (In Germany): 116 111 · Children can ring it themselves, free · only Mon–Sat 14–20 · in German
@@ -819,43 +967,43 @@ She comes in and says one sentence. One grown-up says don’t take it to heart. 
 
 ### Five past one
 
-> She says “They copied my eyes.” The bag stays on.
+> She says, “They copied my eyes.” The bag stays on.
 
 (A child with two braids stands by the coat hooks, seen from behind; the big school bag sits on the floor, its handle still in her hand.)
 
-Nora comes home from school. Her bag is wider than her back. She doesn’t take her shoes off; she stands in the doorway.
+Six-year-old Nora comes home from school. Her bag is wider than her back. She doesn’t take her shoes off; she stands in the doorway.
 
-> Nora: „Die haben meine Augen nachgemacht.“ (They copied my eyes.)  
+> Nora: “They copied my eyes.” („Die haben meine Augen nachgemacht.“)  
 
-Jana is slicing cucumber in the kitchen. She keeps chopping.
+Her mum, Jana, is slicing cucumber in the kitchen. She keeps chopping.
 
-> Jana: „Ach, Schatz. Das haben die bestimmt nicht so gemeint.“ (Oh, love, I’m sure they didn’t mean it.)  
+> Jana: “Oh, love, I’m sure they didn’t mean it.” („Ach, Schatz. Das haben die bestimmt nicht so gemeint.“)  
 
 She wants to comfort her, so it hurts Nora less. Nora nods. The bag stays on. She goes to her room and pushes the door half shut.
 
-Tao is at the table, spoon in mid-air. He says nothing.
+Her dad, Tao, is at the table, spoon in mid-air. He says nothing.
 
-That evening on a video call, Jana mentions it in passing. The grandmother says:
+That evening on a video call, Jana mentions it in passing. Tao’s mother, Nora’s Nainai, says:
 
-> Nainai: “让她忍一忍，别惹事。” (She should put up with it and not make trouble.)  
+> Nainai: “She should put up with it and not make trouble.”  
 
 Tao doesn’t answer. Only once Nora is asleep does he speak.
 
-> Tao: “明天我去学校。” (I’m going to the school tomorrow.)  
-> Jana: „Tao, bist du da nicht ein bisschen empfindlich? Die sind sechs.“ (Aren’t you being a bit sensitive? They’re six.)  
+> Tao: “I’m going to the school tomorrow.”  
+> Jana: “Aren’t you being a bit sensitive? They’re six.” („Tao, bist du da nicht ein bisschen empfindlich? Die sind sechs.“)  
 
 He is quiet for a long time.
 
-> Tao: “我八岁刚来的时候，也有人这么学我。我回家没说。我怕说了，没人懂。” (When I came here at eight, they did that to me too. I never said at home. I thought no one would understand.)  
+> Tao: “When I came here at eight, they did that to me too. I never said so at home. I thought no one would understand.”  
 
 Jana stops. She thinks of what she said that afternoon.
 
-> Jana: „Ich wollte nur, dass es für sie nicht so schlimm ist.“ (I only wanted it not to be so bad for her.)  
-> Tao: “我知道。” (I know.)  
+> Jana: “I just didn’t want it to hurt her so much.” („Ich wollte nur, dass es für sie nicht so schlimm ist.“)  
+> Tao: “I know.”  
 
 The door opens a crack. Nora is standing there with her toy rabbit.
 
-> Nora: “他们笑的时候，我也笑了。” (When they laughed, I laughed too.)  
+> Nora: “When they laughed, I laughed too.”  
 
 Tao looks at her. Back then, he laughed too.
 
@@ -900,11 +1048,17 @@ When you’re the one boiling:
 
 > Whether it was meant and whether it hurt: both can be true.
 
-Saying they didn’t mean it is about not letting one sentence knock her over. Saying you’ll go to the school is about her not carrying it alone, and it not happening every day. She needs both.
+The one who says “they didn’t mean it” is afraid one sentence will knock her over.
+
+The one who says “I’m going in tomorrow” is afraid she’ll carry it alone, and that it’ll happen every day.
+
+She needs both.
 
 **Whether it was meant and whether it hurt are two questions, and both answers can be true.**
 
-Mocking someone for features tied to where their family is from is a form of racism, even if six-year-olds don’t know what they’re doing. That doesn’t make them bad children. And tonight your daughter learns what grown-ups do when something like this happens.
+Mocking someone for features tied to where their family is from is a form of racism, even if six-year-olds don’t know what they’re doing. That doesn’t make them bad children.
+
+And tonight your daughter is watching: what do grown-ups do when something like this happens?
 
 To “they didn’t mean it”: 
 
@@ -986,9 +1140,11 @@ When she asks you:
 
 > Messages to the teacher and head, ready to copy.
 
-**The right door:** the class teacher first, then the head, then the state school authority (the name varies by state). The Federal Anti-Discrimination Agency doesn’t take state-school cases. [10]If adults are doing the laughing or copying, go straight to the head.
+**The right door:** the class teacher first, then the head, then the state school authority (the name varies by state). The Federal Anti-Discrimination Agency doesn’t take state-school cases. [1]
 
-Tell her before you go. Don’t approach the other child or their parents yourself. [8]
+If adults are doing the laughing or copying, go straight to the head.
+
+Tell her before you go. Don’t approach the other child or their parents yourself. [2]
 
 First message to the teacher: 
 
@@ -1002,7 +1158,9 @@ It happened again:
 - de: „Das ist jetzt das zweite Mal, ich habe die Tage notiert. Bitte schreiben Sie uns, was die Schule unternimmt.“
 - en: “This is the second time, and I’ve noted the dates. Please let us know in writing what the school will do.”
 
-Note down: date and time, where, who, what was said and done, who saw it. Four questions at the meeting: What did you see and hear? How will you talk to the class without putting her on show? Who keeps an eye at break? When do we speak again?
+**Write down first:** date and time, where, who, what was said and done, who saw it.
+
+**Four questions for the meeting:** What did you see and hear? How will you talk to the class without putting her on show? Who keeps an eye at break? When do we speak again?
 
 ### If the school plays it down
 
@@ -1024,9 +1182,15 @@ To the head:
 - de: „Bitte sagen Sie uns bis Freitag schriftlich, was die Schule tut.“
 - en: “Please tell us in writing by Friday what the school will do.”
 
-**“We have an anti-bullying programme” doesn’t mean your case is solved.** Such programmes reduce bullying a little on average, victimisation by about 15%. [11]In the Netherlands, nine- and ten-year-olds still bullied a year after a programme started were doing worse than bullied children at comparison schools: more low mood, lower self-esteem. [12]So keep watching yourself.
+**“We have an anti-bullying programme” doesn’t mean your case is solved.**
 
-Your own state has help for schools too: school psychology and anti-discrimination advice centres (on the federal agency’s map). [13]
+On average, such programmes cut the number of children being bullied by about 15%. [3]
+
+In the Netherlands, some nine- and ten-year-olds were still being bullied a year after a programme started. They were doing worse than bullied children at comparison schools: lower mood, lower self-esteem. [4]
+
+So keep an eye on things yourself.
+
+Your own state has help for schools too: school psychology and anti-discrimination advice centres (on the federal agency’s map). [5]
 
 ### The next day
 
@@ -1054,50 +1218,64 @@ Jana says nothing and clears a space on the fridge door.
 
 > We found no study of those two sentences. Here’s the closest.
 
-**We found no study that directly tests “just ignore them” or “they didn’t mean it”.** What she hears on the first screen is our drawing. The closest findings:
+**We found no study that directly tests “just ignore them” or “they didn’t mean it”.** What she hears in the picture at the top is our own idea. The closest findings:
 
-Research shows intent and hurt apart too: in interviews teenagers often brushed off friends’ remarks about their background as harmless; in a diary study, already anxious teenagers were more anxious on days with such teasing. Friends’ racist jokes went with anger and low mood the same day. These were teenagers. [14] [15]
+Intent and hurt are two things, and research shows it too. The studies are of teenagers.
 
-In the US, a hundred and ten Black mothers talked with their roughly 15-year-olds about a made-up act of discrimination: when the mother clearly spoke up for her child, with warmth and room for feelings, girls reacted with less sadness and shame; for boys, plain, direct backing helped more. [16]
+In interviews they often brushed off friends’ remarks about their background as harmless.
 
-404 children followed for ten years: when mothers often reacted dismissively to their five-year-old’s distress, the children found managing feelings harder at ten. That’s distress in general, not being teased. [17]
+Others kept a diary: those who were anxious anyway were more anxious on days with such teasing. On days with racist jokes from friends there was also more anger and low mood. [6] [7]
 
-Talking at home about where you come from and what you’re proud of goes a little with self-image and relationships; 102 studies, a small effect. [18]
+In the US, a hundred and ten Black mothers talked with their roughly 15-year-olds about a made-up act of discrimination.
 
-During the pandemic, about half of the Chinese American parents and 10- to 18-year-olds asked had faced racism directly, in person; the more of it, the worse they felt. [19]
+When the mother clearly spoke up for her child, with warmth and room for feelings, girls felt less sadness and shame. For boys, plain, direct backing helped more. [8]
 
-Prejudice towards other groups starts early: across 113 research reports it peaks at five to seven and eases slightly up to ten. [20]
+One study followed 404 children for ten years. When mothers often reacted dismissively to their five-year-old’s distress, the children found managing feelings harder at ten. That’s distress in general, not being teased. [9]
+
+Where families talk about where they come from and what they’re proud of, children see themselves a little more positively and get on a little better with others. That’s from 102 studies put together; the effect is small. [10]
+
+During the pandemic, about half of the Chinese American parents and 10- to 18-year-olds asked had faced racism directly, in person. The more of it, the worse they felt. [11]
+
+Prejudice towards other groups starts early: across 113 research reports it peaks at five to seven and eases slightly up to ten. [12]
 
 ### What the law says schools must do
 
 > What China’s school rules and two German school laws say.
 
-**Chinese law, Rules on Protecting Minors at School (China), Art. 21** [21]
+**Chinese law, Rules on Protecting Minors at School (China), Art. 21** [13]
 
 > 教职工发现学生实施下列行为的，应当及时制止：……（二）以辱骂、讥讽、嘲弄、挖苦、起侮辱性绰号等方式侵犯他人人格尊严；
 
 Translation: School staff who find pupils doing the following must stop it promptly: … (2) violating others’ dignity by insulting, mocking, ridiculing, jeering or giving demeaning nicknames;
 
-Where a stronger side does this on purpose or with malice and causes harm, emotional harm included, it can count as bullying. Schools also may not discriminate by ethnicity or race. [21]Bullying must be stopped at once and both families told. [22]
+Where a stronger side does this on purpose or with malice and causes harm, emotional harm included, it can count as bullying. Schools also may not discriminate by ethnicity or race. [13]
 
-**German law, Hesse School Act, § 3(3)** [23]
+Bullying must be stopped at once and both families told. [14]
+
+**German law, Hesse School Act, § 3(3)** [15]
 
 > Die Schule darf keine Schülerin und keinen Schüler wegen des Geschlechts, der Abstammung, der Rasse, der Sprache, der Heimat und Herkunft, einer Behinderung, des Glaubens und der religiösen oder politischen Anschauungen benachteiligen oder bevorzugen.
 
 Translation: A school must not disadvantage or favour any pupil because of sex, descent, race, language, home and origin, disability, faith or religious or political views.
 
-German schools are run by the states. Hesse also obliges schools to protect pupils, mentally and physically. [23]In North Rhine-Westphalia children are to learn to meet people of different origins without prejudice, and every school needs a protection concept against violence and sexual abuse. [24]Berlin’s anti-discrimination law covers what schools and other public bodies do, including failing to act when they must, not what happens between pupils. [25]Check other states separately.
+German schools are run by the states. For other states, check separately.
+
+**Hesse** also obliges schools to protect pupils, mentally and physically. [15]
+
+**In North Rhine-Westphalia** children are to learn to meet people of different origins without prejudice. Every school needs a protection plan against violence and sexual abuse. [16]
+
+**Berlin’s** anti-discrimination law covers what schools and other public bodies do, including failing to act when they must. It doesn’t cover what happens between pupils. [17]
 
 ### Six things people often say
 
 > Six things people often say. Guess, then turn them over.
 
-- “They don’t understand, so it isn’t racism.” → **Half true**: They may well not understand. But prejudice towards other groups is strongest at five to seven, [20] and it still hurts. China’s school rules require staff to stop mocking and demeaning nicknames. [21] [21] Bear in mind: That doesn’t make the other children bad.
-- “They didn’t mean it.” → **Half true**: Intent and hurt are two things. In interviews, teenagers often shrugged off friends’ remarks about background; in a diary study, anxious ones were more anxious on such days. [14] Bear in mind: Teenagers were studied, not six-year-olds.
-- “Put up with it, it’ll pass.” → **No good evidence**: We found no study showing that putting up with it makes it stop. Among Chinese American families, those targeted more for their background felt worse. [19] A parents’ leaflet advises against brushing distress off with “it’ll be fine”. [2] [2] Bear in mind: We found no study of putting up with it as such.
-- “Just ignore them.” → **Half true**: When it keeps coming from several, ignoring isn’t enough. Finnish classmates felt that when a boy seemed unbothered it tended to stop; that didn’t show for girls. [26] Bear in mind: Just impressions; weak evidence.
-- “Hit back and they’ll leave you alone.” → **No good evidence**: Boys who hit back at five or six went on being picked on; boys who got a friend to help were picked on less later. [27] In one survey pupils themselves rated hitting back most effective (75%), with a safety plan or telling someone at just over 70%. The authors nevertheless conclude that schools should challenge the idea that hitting back works. [28] [28] Bear in mind: Pushing away, blocking and running are something else.
-- “Young children don’t see colour.” → **Doesn’t hold up**: Three-month-olds already look longer at faces like the ones around them, [29] and prejudice peaks at five to seven. [20] US adults underestimated when children start noticing, and the more they did, the longer they wanted to wait to talk. [30] [30] Bear in mind: Preferring familiar faces isn’t rejecting others, and children differ.
+- “They don’t understand, so it isn’t racism.” → **Half true**: They may well not understand. But prejudice towards other groups is strongest at five to seven, [12] and it still hurts. China’s school rules require staff to stop mocking and demeaning nicknames. [13] [13] Bear in mind: That doesn’t make the other children bad.
+- “They didn’t mean it.” → **Half true**: Intent and hurt are two things. In interviews, teenagers often shrugged off friends’ remarks about background; in a diary study, anxious ones were more anxious on such days. [6] Bear in mind: Teenagers were studied, not six-year-olds.
+- “Put up with it, it’ll pass.” → **No good evidence**: We found no study showing that putting up with it makes it stop. Among Chinese American families, those targeted more for their background felt worse. [11] A parents’ leaflet advises against brushing distress off with “it’ll be fine”. [18] [18] Bear in mind: The US survey wasn’t about putting up with it as such.
+- “Just ignore them.” → **Half true**: When it keeps coming from several, ignoring isn’t enough. Finnish classmates felt that when a boy seemed unbothered it tended to stop; that didn’t show for girls. [19] Bear in mind: Just impressions; weak evidence.
+- “Hit back and they’ll leave you alone.” → **No good evidence**: Boys who hit back at five or six went on being picked on; boys who got a friend to help were picked on less later. [20] In one survey pupils themselves rated hitting back most effective (75%), with a safety plan or telling someone at just over 70%. The authors nevertheless conclude that schools should challenge the idea that hitting back works. [21] [21] Bear in mind: Pushing away, blocking and running are something else.
+- “Young children don’t see colour.” → **Doesn’t hold up**: Three-month-olds already look longer at faces like the ones around them, [22] and prejudice peaks at five to seven. [12] US adults underestimated when children start noticing, and the more they did, the longer they wanted to wait to talk. [23] [23] Bear in mind: Preferring familiar faces isn’t rejecting others, and children differ.
 
 ### A few books, a few ways
 
@@ -1107,13 +1285,21 @@ German schools are run by the states. Hesse also obliges schools to protect pupi
 - The Whole-Brain Child Workbook · 全脑教养法实战指南 (https://parenting.aiimmigrant.de/en/books/p18/): Then. Help the child tell a hard thing as a story. (Our addition: while they’re crying hard, comfort first.)
 - Raising a Thinking Child · 如何培养孩子的社会能力 (https://parenting.aiimmigrant.de/en/books/p33/): In part. Ask questions so the child finds their own ideas. (Our addition: against a group, a six-year-old mustn’t be left to manage alone.)
 
-Not on the shelf: “Gib mir mal die Hautfarbe” by Fajembola and Nimindé-Dundadengar, on talking with children about racism; we’ve only read the publisher’s page. [31]
+Not on the shelf: “Gib mir mal die Hautfarbe” by Fajembola and Nimindé-Dundadengar, on talking with children about racism; we’ve only read the publisher’s page. [24]
 
 ### When to get help
 
 > Again and again, scared of school: get help.
 
-The same children keep copying, laughing at or pushing her; she doesn’t want to go to school, sleeps badly, has tummy aches in the mornings, stops talking; she has injuries she can’t explain: don’t wait. Start with the class teacher, then the school psychologist or a paediatrician. (This list is our own.)
+Don’t wait with these (the list is our own):
+
+The same children keep copying, laughing at or pushing her.
+
+She doesn’t want to go to school, sleeps badly, has tummy aches in the mornings, stops talking.
+
+She has injuries she can’t explain.
+
+Start with the class teacher, then the school psychologist or a paediatrician.
 
 Most helplines speak German. If that’s hard, ask your partner or someone you trust to ring for you.
 
@@ -1126,34 +1312,34 @@ Most helplines speak German. If that’s hard, ask your partner or someone you t
 
 ### Sources
 
-1. Official: Austrian national health portal: first aid for someone at risk of suicide, for relatives (German) https://www.gesundheit.gv.at/leben/suizidpraevention/angehoerige/erste-hilfe-leisten.html (checked 2026-12-26)
-2. Institute: Parents’ leaflet “Kann ich dir helfen?” (Can I help you?), Ulm University Hospital and others (German) https://www.uniklinik-ulm.de/fileadmin/default/Kliniken/Kinder-Jugendpsychiatrie/Flyer/kann_ich_dir_helfen.pdf (checked 2026-12-26)
-3. Official: NHS: head injury, when to call emergency services https://www.nhs.uk/conditions/head-injury-and-concussion/ (checked 2026-12-26)
-4. Official: Austrian public health portal: resuscitating children (in German) https://www.gesundheit.gv.at/krankheiten/erste-hilfe/wiederbelebung-kinder.html (checked 2026-12-26)
-5. Organisation: German paediatricians: leaflet for parents after a head injury (in German) https://www.kinderaerzte-im-netz.de/media/68594d8eb49d38aadcdcc283/source/gehirnerschutterung-pdf..pdf (checked 2026-12-26)
-6. Institute: gesundheitsinformation.de (IQWiG): first aid for head injuries (German) https://www.gesundheitsinformation.de/erste-hilfe-bei-einer-kopfverletzung.html (checked 2026-12-26)
-7. Institute: gesundheitsinformation.de (IQWiG): concussion (German) https://www.gesundheitsinformation.de/gehirnerschuetterung.html (checked 2026-12-26)
-8. Official: Bavarian education ministry: violence prevention, advice for parents (German) https://www.km.bayern.de/lernen/inhalte/gesundheit/praevention/gewaltpraevention (checked 2026-12-26)
-9. Official: gesund.bund.de: where to turn for children’s mental health (German) https://gesund.bund.de/wege-im-gesundheitswesen/kindheit/psychische-gesundheit/anlaufstellen (checked 2026-12-26)
-10. Official: Federal Anti-Discrimination Agency: contact page listing what it can’t help with, state schools included (German) https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/jetzt-kontakt-aufnehmen/jetzt-kontakt-aufnehmen-node.html (checked 2026-12-26)
-11. Study: Gaffney et al. 2021, Campbell Systematic Reviews. Review of school anti-bullying programmes, abstract only https://doi.org/10.1002/cl2.1143 (checked 2026-12-26)
-12. Study: Huitsing et al. 2018, Journal of Child and Family Studies. Data from the Dutch randomised KiVa trial (99 schools), abstract only https://doi.org/10.1007/s10826-018-1194-1 (checked 2026-12-26)
-13. Official: Federal Anti-Discrimination Agency: map of advice centres (German) https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/andere_beratungsstellen_finden_advd/beratungsstellenlandkarte_advd_node.html (checked 2026-12-26)
-14. Study: Douglass et al. 2016, Cultural Diversity and Ethnic Minority Psychology. 79 US teenagers, 21-day diary, abstract only https://doi.org/10.1037/cdp0000041 (checked 2026-12-26)
-15. Study: Benner et al. 2024, Child Development. Diary study of 168 US teenagers, abstract only https://doi.org/10.1111/cdev.14095 (checked 2026-12-26)
-16. Study: Dunbar et al. 2022, Child Development. A hundred and ten Black US mothers and teenagers, a made-up situation, abstract only https://doi.org/10.1111/cdev.13680 (checked 2026-12-26)
-17. Study: Perry et al. 2020, Developmental Psychology. 404 children from age 5 to 15, abstract only https://doi.org/10.1037/dev0000815 (checked 2026-12-26)
-18. Study: Wang et al. 2020, American Psychologist. Review of 102 studies, abstract only https://doi.org/10.1037/amp0000464 (checked 2026-12-26)
-19. Study: Cheah et al. 2020, Pediatrics. 543 Chinese American parents and 230 children, abstract only https://doi.org/10.1542/peds.2020-021816 (checked 2026-12-26)
-20. Study: Raabe and Beelmann 2011, Child Development. Review of 113 research reports, abstract only https://doi.org/10.1111/j.1467-8624.2011.01668.x (checked 2026-12-26)
-21. Law: PRC rules on protecting minors at school, in force 2021, Art. 6, 9, 21 to 23 (Chinese) https://www.gov.cn/zhengce/zhengceku/2021-06/02/content_5614946.htm (checked 2026-12-26)
-22. Law: PRC Law on the Protection of Minors, Art. 39 (Chinese) https://www.cac.gov.cn/2020-10/22/c_1604928959588622.htm (checked 2026-12-26)
-23. Law: Hesse School Act, § 3 (unofficial consolidated text, August 2026; German) https://kultus.hessen.de/sites/kultus.hessen.de/files/2026-08/nichtamtliche_lesefassung_schulgesetz_stand_20260801_.pdf (checked 2026-12-26)
-24. Law: North Rhine-Westphalia School Act, §§ 2 and 42 (German) https://bass.schule.nrw/6043.htm (checked 2026-12-26)
-25. Law: Berlin Anti-Discrimination Act (LADG), §§ 2 and 3 (German) https://www.berlin.de/sen/lads/ladg-gesetzes-und-verordnungsblatt.pdf (checked 2026-12-26)
-26. Study: Salmivalli, Karhunen and Lagerspetz 1996, Aggressive Behavior. Finnish pupils rating one another, abstract only https://doi.org/10.1002/(SICI)1098-2337(1996)22:2%3C99::AID-AB3%3E3.0.CO;2-P (checked 2026-12-26)
-27. Study: Kochenderfer and Ladd 1997, Development and Psychopathology. 199 US five- and six-year-olds over a school year, abstract only https://doi.org/10.1017/s0954579497001065 (checked 2026-12-26)
-28. Study: Black, Weinles and Washington 2010, Youth Violence and Juvenile Justice. Survey of 2,615 pupils, abstract read https://doi.org/10.1177/1541204009349401 (checked 2026-12-26)
-29. Study: Kelly et al. 2005, Developmental Science. Where newborns and three-month-olds look, abstract only https://doi.org/10.1111/j.1467-7687.2005.0434a.x (checked 2026-12-26)
-30. Study: Sullivan et al. 2021, Journal of Experimental Psychology: General. Three studies of US adults, abstract only https://doi.org/10.1037/xge0000851 (checked 2026-12-26)
-31. Book: Beltz publisher page for Fajembola and Nimindé-Dundadengar, “Gib mir mal die Hautfarbe” (German) https://beltz.de/sachbuecher-ratgeber/bildung-lernen-schule/gib-mir-mal-die-hautfarbe/BEL86837 (checked 2026-12-26)
+1. Official: Federal Anti-Discrimination Agency: contact page listing what it can’t help with, state schools included (German) https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/jetzt-kontakt-aufnehmen/jetzt-kontakt-aufnehmen-node.html (checked 2026-12-26)
+2. Official: Bavarian education ministry: violence prevention, advice for parents (German) https://www.km.bayern.de/lernen/inhalte/gesundheit/praevention/gewaltpraevention (checked 2026-12-26)
+3. Study: Gaffney et al. 2021, Campbell Systematic Reviews. Review of school anti-bullying programmes, abstract only https://doi.org/10.1002/cl2.1143 (checked 2026-12-26)
+4. Study: Huitsing et al. 2018, Journal of Child and Family Studies. Data from the Dutch randomised KiVa trial (99 schools), abstract only https://doi.org/10.1007/s10826-018-1194-1 (checked 2026-12-26)
+5. Official: Federal Anti-Discrimination Agency: map of advice centres (German) https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/andere_beratungsstellen_finden_advd/beratungsstellenlandkarte_advd_node.html (checked 2026-12-26)
+6. Study: Douglass et al. 2016, Cultural Diversity and Ethnic Minority Psychology. 79 US teenagers, 21-day diary, abstract only https://doi.org/10.1037/cdp0000041 (checked 2026-12-26)
+7. Study: Benner et al. 2024, Child Development. Diary study of 168 US teenagers, abstract only https://doi.org/10.1111/cdev.14095 (checked 2026-12-26)
+8. Study: Dunbar et al. 2022, Child Development. A hundred and ten Black US mothers and teenagers, a made-up situation, abstract only https://doi.org/10.1111/cdev.13680 (checked 2026-12-26)
+9. Study: Perry et al. 2020, Developmental Psychology. 404 children from age 5 to 15, abstract only https://doi.org/10.1037/dev0000815 (checked 2026-12-26)
+10. Study: Wang et al. 2020, American Psychologist. Review of 102 studies, abstract only https://doi.org/10.1037/amp0000464 (checked 2026-12-26)
+11. Study: Cheah et al. 2020, Pediatrics. 543 Chinese American parents and 230 children, abstract only https://doi.org/10.1542/peds.2020-021816 (checked 2026-12-26)
+12. Study: Raabe and Beelmann 2011, Child Development. Review of 113 research reports, abstract only https://doi.org/10.1111/j.1467-8624.2011.01668.x (checked 2026-12-26)
+13. Law: PRC rules on protecting minors at school, in force 2021, Art. 6, 9, 21 to 23 (Chinese) https://www.gov.cn/zhengce/zhengceku/2021-06/02/content_5614946.htm (checked 2026-12-26)
+14. Law: PRC Law on the Protection of Minors, Art. 39 (Chinese) https://www.cac.gov.cn/2020-10/22/c_1604928959588622.htm (checked 2026-12-26)
+15. Law: Hesse School Act, § 3 (unofficial consolidated text, August 2026; German) https://kultus.hessen.de/sites/kultus.hessen.de/files/2026-08/nichtamtliche_lesefassung_schulgesetz_stand_20260801_.pdf (checked 2026-12-26)
+16. Law: North Rhine-Westphalia School Act, §§ 2 and 42 (German) https://bass.schule.nrw/6043.htm (checked 2026-12-26)
+17. Law: Berlin Anti-Discrimination Act (LADG), §§ 2 and 3 (German) https://www.berlin.de/sen/lads/ladg-gesetzes-und-verordnungsblatt.pdf (checked 2026-12-26)
+18. Institute: Parents’ leaflet “Kann ich dir helfen?” (Can I help you?), Ulm University Hospital and others (German) https://www.uniklinik-ulm.de/fileadmin/default/Kliniken/Kinder-Jugendpsychiatrie/Flyer/kann_ich_dir_helfen.pdf (checked 2026-12-26)
+19. Study: Salmivalli, Karhunen and Lagerspetz 1996, Aggressive Behavior. Finnish pupils rating one another, abstract only https://doi.org/10.1002/(SICI)1098-2337(1996)22:2%3C99::AID-AB3%3E3.0.CO;2-P (checked 2026-12-26)
+20. Study: Kochenderfer and Ladd 1997, Development and Psychopathology. 199 US five- and six-year-olds over a school year, abstract only https://doi.org/10.1017/s0954579497001065 (checked 2026-12-26)
+21. Study: Black, Weinles and Washington 2010, Youth Violence and Juvenile Justice. Survey of 2,615 pupils, abstract read https://doi.org/10.1177/1541204009349401 (checked 2026-12-26)
+22. Study: Kelly et al. 2005, Developmental Science. Where newborns and three-month-olds look, abstract only https://doi.org/10.1111/j.1467-7687.2005.0434a.x (checked 2026-12-26)
+23. Study: Sullivan et al. 2021, Journal of Experimental Psychology: General. Three studies of US adults, abstract only https://doi.org/10.1037/xge0000851 (checked 2026-12-26)
+24. Book: Beltz publisher page for Fajembola and Nimindé-Dundadengar, “Gib mir mal die Hautfarbe” (German) https://beltz.de/sachbuecher-ratgeber/bildung-lernen-schule/gib-mir-mal-die-hautfarbe/BEL86837 (checked 2026-12-26)
+25. Official: Austrian national health portal: first aid for someone at risk of suicide, for relatives (German) https://www.gesundheit.gv.at/leben/suizidpraevention/angehoerige/erste-hilfe-leisten.html (checked 2026-12-26)
+26. Official: NHS: head injury, when to call emergency services https://www.nhs.uk/conditions/head-injury-and-concussion/ (checked 2026-12-26)
+27. Official: Austrian public health portal: resuscitating children (in German) https://www.gesundheit.gv.at/krankheiten/erste-hilfe/wiederbelebung-kinder.html (checked 2026-12-26)
+28. Organisation: German paediatricians: leaflet for parents after a head injury (in German) https://www.kinderaerzte-im-netz.de/media/68594d8eb49d38aadcdcc283/source/gehirnerschutterung-pdf..pdf (checked 2026-12-26)
+29. Institute: gesundheitsinformation.de (IQWiG): first aid for head injuries (German) https://www.gesundheitsinformation.de/erste-hilfe-bei-einer-kopfverletzung.html (checked 2026-12-26)
+30. Institute: gesundheitsinformation.de (IQWiG): concussion (German) https://www.gesundheitsinformation.de/gehirnerschuetterung.html (checked 2026-12-26)
+31. Official: gesund.bund.de: where to turn for children’s mental health (German) https://gesund.bund.de/wege-im-gesundheitswesen/kindheit/psychische-gesundheit/anlaufstellen (checked 2026-12-26)

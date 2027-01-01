@@ -56,11 +56,13 @@
 - “她今天想碰拳。来，碰个拳！”
 - 场面是编的。
 
-门一开，外婆张着胳膊，孩子往后缩，大人脸上挂不住。很多两种语言的家里都有这几秒。这一篇不判谁对，分开说：打招呼有很多办法；她的“不”在长辈面前也算数；老人的失落由大人来接。后面还有保护她的几句实话，照德国、中国官方给家长的材料写。陈涛、Hanna、四岁的艾拉和外婆 Gisela 是编的。带小数字的句子点开是出处，不带的是经验或我们的看法。
+门一开，外婆张着胳膊，孩子往后缩，大人脸上挂不住。这里有门口能直接说的话：招呼照打，亲不亲她定，外婆的失落大人来接。后面讲平时怎么教她护着自己，万一她说有人碰了她，一步一步怎么办。
+
+*陈涛、Hanna、四岁的艾拉和外婆 Gisela 是编的，门口这几秒很多家都有。护着她的那几章，照德国、中国官方给家长的材料写。小数字点开是出处，没有数字的是经验或我们的看法。*
 
 ### 万一她说有人碰了她的隐私部位
 
-1. **有危险马上打 110。**别的怎么办，看[后面这张清单](#wennsie)。
+1. **有危险马上打 110。**别的怎么办，看[这张清单](#wennsie)。
 
 - Polizei（警察） (在德国)：110 · 她现在有危险 · 全天 · 德语
 - Hilfe-Telefon Sexueller Missbrauch (在德国)：0800 22 55 530 · 拿不准也能打。免费匿名。节假日和 12 月 24、31 日不接 · 只在周一、三、五 9–14 点，周二、四 15–20 点有人接 · 德语，可请口译（没有中文）
@@ -69,20 +71,38 @@
 
 > 她往后退了一步。外婆的胳膊还张着。
 
-外婆 Gisela 从汉堡飞来，十一个钟头，一年见这一回。门一开，她蹲下去，两条胳膊张得大大的。四岁的艾拉看了看她，往后退了一步，整个人缩到爸爸腿后面。
+外婆 Gisela 从汉堡飞来，十一个钟头，一年见这一回。
+
+门一开，她蹲下去，两条胳膊张得大大的。四岁的艾拉看了看她，往后退了一步，整个人缩到爸爸陈涛腿后面。
 
 > 陈涛：“艾拉，亲外婆一下呀！”  
-> Hanna：„Sie muss nicht.“（她不用亲。）  
+> Hanna：“她不用亲。” („Sie muss nicht.“)  
 
-外婆的胳膊在半空停了一会儿，放下来。„Schon gut“（没事的），她说，声音很轻。陈涛脸红了，低头去拎箱子。
+外婆的胳膊在半空停了一会儿，放下来。她轻轻说了句：“没事的。” („Schon gut“) 
 
-晚上艾拉睡了。陈涛说：“妈大老远来，艾拉躲着，招呼都没打，我脸往哪儿放。”Hanna 说：“我妈胳膊一张，她就得交一个亲亲？我不想让她为了大人不尴尬去亲谁。”陈涛听着像嫌他多事，Hanna 听着像他要逼孩子。
+陈涛脸红了，低头去拎箱子。
 
-Gisela 端着茶过来，说了一句：„Ich hab sie ein Jahr nicht gesehen.“（我一年没见她了。）Hanna 这才听出来：她妈张开的胳膊不是在要什么，是想了一整年。
+晚上艾拉睡了。陈涛说：“妈大老远来，艾拉躲着，招呼都没打，我脸往哪儿放。”
 
-陈涛也认一句：“我那声‘亲一下’，是怕妈难过。”Hanna 说：“我那句‘不用’，是护着她，不是嫌你。”两个人说好：招呼照打，怎么打，艾拉挑。
+妈妈 Hanna 说：“我妈胳膊一张，她就得交一个亲亲？我不想让她为了大人不尴尬去亲谁。”
 
-第二天早上，陈涛蹲下来问：“外婆想你了。你想怎么跟她打招呼？”艾拉想了想：“击掌。”一只小手拍在一只满是皱纹的手上，啪的一声。外婆笑得眼睛都没了。
+陈涛听着，像嫌他多事。Hanna 听着，像他要逼孩子。
+
+Gisela 端着茶过来，说了一句：“我一年没见她了。” („Ich hab sie ein Jahr nicht gesehen.“) 
+
+Hanna 这才听出来：她妈张开胳膊，是想了孩子一整年。
+
+陈涛也认一句：“我那声‘亲一下’，是怕妈难过。”
+
+Hanna 说：“我那句‘不用’，是护着她，不是嫌你。”
+
+两个人说好：招呼照打，怎么打，艾拉挑。
+
+第二天早上，陈涛蹲下来问：“外婆想你了。你想怎么跟她打招呼？”
+
+艾拉想了想：“击掌。”
+
+一只小手拍在一只满是皱纹的手上，啪的一声。外婆笑得眼睛都没了。
 
 (一只满是皱纹的大手和一只小手，正好击在一起。)
 
@@ -90,7 +110,11 @@ Gisela 端着茶过来，说了一句：„Ich hab sie ein Jahr nicht gesehen.�
 
 > 招呼要打，亲不亲她定。
 
-打招呼是礼貌，可以练；身体碰不碰，是另一件事。德国联邦公共卫生研究所给家长写：孩子不愿意让姑姨叔伯或别的大人亲亲抱抱，要支持她，让她知道身体是她的、由她定。 [1] 孩子不想的时候，喜欢和感谢不必用亲抱来表达。 [2] 哪怕是好意，别人也不能不问就碰她。 [3]
+打招呼是礼貌，可以练；身体碰不碰，是另一件事。
+
+德国联邦公共卫生研究所给家长写：孩子不愿意让姑姨叔伯或别的大人亲亲抱抱，要支持她，让她知道身体是她的、由她定。 [1]
+
+孩子不想的时候，喜欢和感谢不必用亲抱来表达。 [2] 哪怕是好意，别人也不能不问就碰她。 [3]
 
 她往后缩：
 
@@ -110,13 +134,17 @@ Gisela 端着茶过来，说了一句：„Ich hab sie ein Jahr nicht gesehen.�
 - de: „Oma hat dich so vermisst. Wie magst du Hallo sagen?“
 - en: “Grandma’s missed you so much. How would you like to say hello?”
 
-“外婆要伤心啦”是让四岁孩子照顾大人的心情，换成上面那句。 [3] 爸妈之间替她挡，别只说“她不用亲”：另一边容易听成“你们家的人碰不得”，后半句“招呼照打”把礼貌接住。
+“外婆要伤心啦”，是让四岁孩子照顾大人的心情，换成上面那句。 [3]
 
-她自己扑上去亲外婆，就好好接着，这一条不是叫她少亲。到了中国这边的亲戚家，个个要抱要亲，也是这几句。
+替她挡的时候，别只说“她不用亲”，另一边容易听成“你们家的人碰不得”。加上“招呼照打”，礼貌就在了。
+
+她自己扑上去亲外婆，就好好接着，没人叫她少亲。
+
+到了中国这边的亲戚家，个个要抱要亲，也是这几句。
 
 家里还有小婴儿的：嘴上起了疱疹的人别亲宝宝，不满八周的尤其危险。 [4]
 
-**进门前给外婆发一条。**张着胳膊落空最难受。先告诉外婆怎么接，她就有准备。
+**进门前给外婆发一条。**张着胳膊落空最难受。先告诉外婆孩子会怎样，她好有准备。
 
 **拼一条发给外婆的话**
 
@@ -158,17 +186,29 @@ Gisela 端着茶过来，说了一句：„Ich hab sie ein Jahr nicht gesehen.�
 
 这句是平时聊天用的。已经起了疑心，就别问是非题，改说“跟我说说最近的事”。 [8]
 
-别吓她。幼儿园年纪一般不建议具体讲性侵，容易只带来害怕；除非她直接问起、听到了让她糊涂的话，或知道身边有孩子出了事。平时靠日常教育护着她：身体归自己，坏秘密要说出来。 [9] 也别让她觉得靠自己能挡住比她强的大人。能说“不要”是本事，保护她是大人的事。 [10]
+别吓她。幼儿园年纪一般不建议具体讲性侵，容易只带来害怕；除非她直接问起、听到了让她糊涂的话，或知道身边有孩子出了事。
+
+平时靠日常教育护着她：身体归自己，坏秘密要说出来。 [9]
+
+也别让她觉得靠自己能挡住比她强的大人。能说“不要”是本事，保护她是大人的事。 [10]
 
 ### 多半是认识的人，男孩也一样
 
 > 光提防陌生人，远远不够。
 
-德国独立专员办公室 2026 年的数字页：性暴力大约四分之一发生在最亲的家庭圈，大约一半在更大的熟人圈，比如邻居、熟人、机构里孩子信任的大人。现实生活里陌生人作案比较少，网上在增多。受害的孩子大约三分之一是男孩。 [11]
+德国独立专员办公室 2026 年的数字页：性暴力大约四分之一发生在最亲的家庭圈，大约一半在更大的熟人圈，比如邻居、熟人、机构里孩子信任的大人。
 
-这不是叫你看谁都可疑：大多数大人和青少年不会侵害孩子。 [9] 能做的是让她敢开口：问好可以不亲，坏秘密要说出来，说了有人信。
+现实生活里陌生人作案比较少，网上在增多。
 
-她要是明显变了样，很怕某个人、缩回去、睡不好、老说肚子疼，或突然有和年纪很不相称的性方面的话和举动，原因可能很多。先认真对待，问问她，找咨询。能明确指向侵害的伤很少见，别指望一眼看出来。 [12]
+受害的孩子大约三分之一是男孩。 [11]
+
+这不是叫你看谁都可疑：大多数大人和青少年不会侵害孩子。 [9]
+
+能做的是让她敢开口：问好可以不亲，坏秘密要说出来，说了有人信。
+
+她要是明显变了样，很怕某个人、缩回去、睡不好、老说肚子疼，或突然有和年纪很不相称的性方面的话和举动，原因可能很多。
+
+先认真对待，问问她，找咨询。能明确指向侵害的伤很少见，别指望一眼看出来。 [12]
 
 ### 万一她说有人碰了她
 
@@ -191,7 +231,11 @@ Gisela 端着茶过来，说了一句：„Ich hab sie ein Jahr nicht gesehen.�
 
 > 打咨询电话不算报案。有危险打 110。
 
-心里打鼓、拿不准，也可以打。德国这条性侵求助电话匿名、免费。开头说一声就能请口译，有英语等十九种，没有中文；电话没人接的时候，可以给他们写消息，或用网上咨询 Schreib-Ollie。 [16] 德语说不顺，就让另一半一起打。
+心里打鼓、拿不准，也可以打。德国这条性侵求助电话匿名、免费。
+
+开头说一声就能请口译，有英语等十九种，没有中文。电话没人接的时候，可以给他们写消息，或用网上咨询 Schreib-Ollie。 [16]
+
+德语说不顺，就让另一半一起打。
 
 打咨询电话的第一句：
 
@@ -199,9 +243,17 @@ Gisela 端着茶过来，说了一句：„Ich hab sie ein Jahr nicht gesehen.�
 - de: „Ich mache mir Sorgen um mein Kind und bin unsicher, was ich tun soll.“
 - en: “I’m worried about my child and I’m not sure what to do.”
 
-**两国做法不一样。**德国：起了疑心的人没有报案义务，但每一次都要认真考虑要不要报，因为可能还有别的孩子；事情出在家里时，到一定时候要请青少年局，必要时家事法院。 [8] 中国：教育部要求学生遭到性侵害一经发现，学校和家长立即报警；法律要求幼儿园等照看单位的工作人员发现或疑似时，马上向公安等部门报告。 [15] [17]
+**两国做法不一样。**
 
-**留证据。**刚发生的，别清洗身体、别洗衣服，尽快带去看医生。德国可以先检查记录下来，以后再决定报不报警。 [12] 中国检察院给家长的话是：收好孩子的内衣内裤和其他证据，打 110 报警，尽快带去看医生。 [5]
+德国：起了疑心的人没有报案义务，但每一次都要认真考虑要不要报，因为可能还有别的孩子；事情出在家里时，到一定时候要请青少年局，必要时家事法院。 [8]
+
+中国：教育部要求学生遭到性侵害一经发现，学校和家长立即报警；法律要求幼儿园等照看单位的工作人员发现或疑似时，马上向公安等部门报告。 [15] [17]
+
+**留证据。**刚发生的，别清洗身体、别洗衣服，尽快带去看医生。
+
+德国可以先检查记录下来，以后再决定报不报警。 [12]
+
+中国检察院给家长的话是：收好孩子的内衣内裤和其他证据，打 110 报警，尽快带去看医生。 [5]
 
 - Polizei（警察） (在德国)：110 · 她现在有危险 · 全天 · 德语
 - Hilfe-Telefon Sexueller Missbrauch (在德国)：0800 22 55 530 · 拿不准也能打。免费匿名。节假日和 12 月 24、31 日不接 · 只在周一、三、五 9–14 点，周二、四 15–20 点有人接 · 德语，可请口译（没有中文）
@@ -225,7 +277,7 @@ Gisela 端着茶过来，说了一句：„Ich hab sie ein Jahr nicht gesehen.�
 
 - ~~快，亲一个！~~ 想怎么打招呼？ — 前一句替她决定了身体。后一句招呼照打，怎么打她挑。
 - 外婆想你了。 ~~外婆要伤心啦。~~ — 别让四岁的孩子管大人的心情。
-- ~~怎么现在才说？~~ 你告诉我，做得对。 — 敢说出口已经很难。责怪只会让她闭嘴。
+- ~~怎么现在才说？~~ 你告诉我，做得对。 — 敢说出口已经很不容易。责怪只会让她闭嘴。
 - 后来呢？ ~~是不是他弄疼你了？~~ — 答是或否的问法会带着她走。敞开问，让她用自己的话说。
 - ~~好，我谁也不告诉。~~ 要告诉别人，我会先跟你说。 — 做不到的保密别答应；可以答应先告诉她。
 
@@ -248,13 +300,25 @@ Gisela 端着茶过来，说了一句：„Ich hab sie ein Jahr nicht gesehen.�
 
 > 硬让孩子亲的后果，我们没查到研究。
 
-**逼孩子亲亲戚，后来会怎样？**我们查了，没找到研究过这件事的。所以这一篇不说“勉强亲一次就会伤到她”，也不说没事。让她能说不的理由，是官方材料讲的那一条：身体是她的。 [1]
+**逼孩子亲亲戚，后来会怎样？**我们查了，没找到研究过这件事的。
 
-**学校的防侵害课。**24 个试验、5800 多名中小学生合起来（没有专门看四岁的）：知识长了，半年后还在；害怕和焦虑没有增加。这 24 个试验都没查侵害是不是真变少了。 [19] 一项让大学生回忆的调查看到上过课的少一些，但那不能当定论。 [20] 另一篇汇总：知识和自护技能都有提高，用木偶、游戏的课知识效果更大。 [21] 别因为上过课就放心。
+所以这一篇不说“勉强亲一次就会伤到她”，也不说没事。让她能说不的理由，是官方材料讲的那一条：身体是她的。 [1]
 
-**她会不会马上说？**澳大利亚 8500 多人的调查：童年遭遇过性侵害的人里，约四成五在调查之前从没告诉过别人；说过的人里，将近一半在一年内开口，平均拖了七年；最先听到的常是妈妈和朋友。 [22] [23] 以色列访谈了 30 个孩子：预料父母会发火或责怪的，更不愿意及时说（样本小，都是家以外的人作案）。 [24]
+**学校的防侵害课。**24 个试验、5800 多名中小学生合起来（没有专门看四岁的）：知识长了，半年后还在；害怕和焦虑没有增加。侵害是不是真变少了，这 24 个试验都没查。 [19]
 
-**大人怎么接。**实验汇总：大人温和地支持，而且不按答得“对不对”给好脸色，孩子记得更准，也更不容易被带偏（做的是访谈实验，不是家里聊天）。 [25]
+一项让大学生回忆的调查看到，上过课的少一些，但那不能当定论。 [20]
+
+另一篇汇总：知识和自护技能都有提高，用木偶、游戏的课，知识长得更多。 [21]
+
+别因为上过课就放心。
+
+**她会不会马上说？**澳大利亚调查了 8500 多人：童年遭遇过性侵害的，约四成五在调查之前从没告诉过别人。
+
+说过的人里，将近一半在一年内开口，平均拖了七年。最先听到的常是妈妈和朋友。 [22] [23]
+
+以色列访谈了 30 个孩子：预料父母会发火或责怪的，更不愿意及时说（样本小，都是家以外的人作案）。 [24]
+
+**大人怎么听。**实验汇总：大人一直温和，不管孩子答得“对不对”，孩子就记得更准，也更不容易被带偏（做的是访谈实验，不是家里聊天）。 [25]
 
 ### 这些话站得住吗
 
@@ -309,8 +373,8 @@ Gisela 端着茶过来，说了一句：„Ich hab sie ein Jahr nicht gesehen.�
 - Da seid ihr euch wohl einig: Beide wollen, dass sie Oma nahe ist.
 - Worum es wirklich geht: Muss man sich zur Begrüßung anfassen?
 - Ein Schritt für heute Abend: Durchatmen: Kein Kuss heißt nicht, dass sie Oma nicht mag.
-  - An der Tür: Nicht drängen, frag sie: „High five oder winken? Du suchst aus.“ (Nichts davon? Zu Oma: „Auch gut.“)
-  - Vor dem Schlafen: Sag ihr: „Dein Körper gehört dir. Nein zu Kuss und Drücken ist erlaubt. Auch bei Oma und uns.“ Dazu: „Macht dir jemand ein komisches Gefühl oder sollst du uns etwas verheimlichen, sag’s uns oder einem Erwachsenen, dem du vertraust. Du bist nicht schuld.“
+  - An der Tür: Nicht drängen, frag sie: „High five oder winken? Du suchst aus.“ (Nichts davon? Zu Oma: „Auch gut. Setz dich!“)
+  - Vor dem Schlafen: Sag ihr: „Dein Körper gehört dir. Kuss und Drücken? Du darfst Nein sagen. Auch bei Oma und uns.“ Dazu: „Wenn dir jemand ein komisches Gefühl macht oder du uns was verheimlichen sollst, sag’s uns oder einem Erwachsenen, dem du vertraust. Du bist nicht schuld.“
   - Unter euch zwei: Sagt nicht nur „Sie muss nicht“: „Sie muss nicht. Hallo sagen wir trotzdem.“
 
 - Sie sucht aus
@@ -326,7 +390,7 @@ Gisela 端着茶过来，说了一句：„Ich hab sie ein Jahr nicht gesehen.�
 - klatsch
 - High five
 - Klatsch! Oma strahlt.
-- „Sie mag heute High five. Komm, schlag ein!“
+- „Sie will heute High five machen. Komm, schlag ein!“
 - wink
 - Winken
 - Hin und her: auch ein Hallo.
@@ -334,14 +398,16 @@ Gisela 端着茶过来，说了一句：„Ich hab sie ein Jahr nicht gesehen.�
 - faust
 - Faustgruß
 - Ganz sanft. Oma strahlt.
-- „Sie mag heute den Faustgruß. Komm!“
+- „Sie will heute den Faustgruß. Machst du mit?“
 - Gestellte Szene.
 
-Die Tür geht auf, Oma breitet die Arme aus, das Kind weicht zurück, und den Großen ist es peinlich. Viele zweisprachige Familien kennen diese Sekunden. Dieser Text sagt nicht, wer recht hat, sondern trennt drei Dinge: Grüßen geht auf viele Arten; ihr Nein zählt auch vor den Älteren; um Omas Enttäuschung kümmern sich die Großen. Dazu ein paar klare Sätze, wie ihr sie schützt, nach amtlichen Elternmaterialien aus Deutschland und China. Chen Tao, Hanna, Ella (4) und Oma Gisela sind erfunden. Sätze mit kleiner Zahl haben eine Quelle; ohne Zahl ist es Erfahrung oder unsere Meinung.
+Die Tür geht auf, Oma breitet die Arme aus, das Kind weicht zurück, und den Großen ist es peinlich. Hier stehen Sätze für genau diesen Moment: Gegrüßt wird immer. Ob geküsst wird, entscheidet sie, und um Omas Enttäuschung kümmern sich die Großen. Danach geht es darum, wie ihr sie im Alltag stark macht und was ihr tut, falls sie sagt, jemand habe sie angefasst.
+
+*Chen Tao, Hanna, Ella (4) und Oma Gisela sind erfunden, diese Sekunden an der Tür nicht. Was sie schützt, steht hier nach amtlichen Elternmaterialien aus Deutschland und China. Die kleinen Zahlen führen zur Quelle. Ohne Zahl ist es Erfahrung oder unsere Meinung.*
 
 ### Falls sie sagt, jemand habe sie intim berührt:
 
-1. **Bei Gefahr sofort 110.** Was sonst zu tun ist, steht [weiter unten in der Liste](#wennsie).
+1. **Bei Gefahr sofort 110.** Was sonst zu tun ist, steht [in dieser Liste](#wennsie).
 
 - Polizei (In Deutschland): 110 · sie ist gerade in Gefahr · rund um die Uhr · Deutsch
 - Hilfe-Telefon Sexueller Missbrauch (In Deutschland): 0800 22 55 530 · auch bei Unsicherheit. Anonym und kostenfrei. Nicht an bundesweiten Feiertagen und am 24. und 31.12. · nur Mo, Mi, Fr 9–14 Uhr · Di, Do 15–20 Uhr · Deutsch, auf Wunsch mit Dolmetscherin (kein Chinesisch)
@@ -350,20 +416,40 @@ Die Tür geht auf, Oma breitet die Arme aus, das Kind weicht zurück, und den Gr
 
 > Sie macht einen Schritt zurück. Omas Arme sind noch offen.
 
-Oma Gisela ist aus Hamburg gekommen, elf Stunden Flug, einmal im Jahr. Die Tür geht auf, sie geht in die Hocke und breitet die Arme weit aus. Ella, vier, sieht sie an, macht einen Schritt zurück und verschwindet ganz hinter Papas Bein.
+Oma Gisela ist aus Hamburg gekommen, elf Stunden Flug, einmal im Jahr.
+
+Die Tür geht auf, sie geht in die Hocke und breitet die Arme weit aus. Ella, vier, sieht sie an, macht einen Schritt zurück und verschwindet ganz hinter Papas Bein.
 
 > Chen Tao: „艾拉，亲外婆一下呀！“ (Ella, gib Oma doch einen Kuss!)  
 > Hanna: „Sie muss nicht.“  
 
-Giselas Arme bleiben einen Moment in der Luft, dann sinken sie. „Schon gut“, sagt sie leise. Chen Tao wird rot und greift nach dem Koffer.
+Giselas Arme bleiben einen Moment in der Luft, dann sinken sie. „Schon gut“, sagt sie leise.
 
-Abends, Ella schläft. Chen Tao sagt: „Deine Mutter reist so weit, und Ella sagt ihr nicht mal Hallo. Wie steh ich denn da?“ Hanna sagt: „Mama macht die Arme auf, und schon muss Ella ein Küsschen abliefern? Nur damit uns nichts peinlich ist?“ Er hört: Halt dich da raus. Sie hört: Ella muss, ob sie will oder nicht.
+Papa Chen Tao wird rot und greift nach dem Koffer.
 
-Gisela kommt mit dem Tee herein und sagt nur: „Ich hab sie ein Jahr nicht gesehen.“ Jetzt hört Hanna es: Die offenen Arme ihrer Mutter waren keine Forderung. Sie waren ein Jahr Sehnsucht.
+Abends, Ella schläft.
 
-Auch Chen Tao gibt etwas zu: „Das mit dem Kuss war, damit deine Mutter nicht traurig ist.“ Hanna: „Und mein ‚Sie muss nicht‘ war für Ella, nicht gegen dich.“ Sie machen aus: Gegrüßt wird immer. Wie, das sucht Ella aus.
+Chen Tao sagt: „Deine Mutter reist so weit, und Ella sagt ihr nicht mal Hallo. Wie steh ich denn da?“
 
-Am nächsten Morgen geht Chen Tao in die Hocke: „Oma hat dich so vermisst. Wie magst du Hallo sagen?“ Ella überlegt: „Abklatschen.“ Eine kleine Hand klatscht in eine faltige. Oma strahlt übers ganze Gesicht.
+Mama Hanna sagt: „Mama macht die Arme auf, und schon muss Ella ein Küsschen abliefern? Nur damit uns nichts peinlich ist?“
+
+Er hört: Halt dich da raus. Sie hört: Ella muss, ob sie will oder nicht.
+
+Gisela kommt mit dem Tee herein und sagt nur: „Ich hab sie ein Jahr nicht gesehen.“
+
+Erst jetzt versteht Hanna: Ihre Mutter hat die Arme aufgemacht, weil sie Ella ein ganzes Jahr vermisst hat.
+
+Auch Chen Tao gibt etwas zu: „Das mit dem Kuss war, damit deine Mutter nicht traurig ist.“
+
+Hanna: „Und mein ‚Sie muss nicht‘ war für Ella, nicht gegen dich.“
+
+Sie machen aus: Gegrüßt wird immer. Wie, das sucht Ella aus.
+
+Am nächsten Morgen geht Chen Tao in die Hocke: „Oma hat dich so vermisst. Wie magst du Hallo sagen?“
+
+Ella überlegt: „Abklatschen.“
+
+Eine kleine Hand klatscht in eine faltige. Oma strahlt übers ganze Gesicht.
 
 (Eine große, faltige Hand und eine kleine Hand klatschen ab.)
 
@@ -371,7 +457,11 @@ Am nächsten Morgen geht Chen Tao in die Hocke: „Oma hat dich so vermisst. Wie
 
 > Gegrüßt wird. Ob geküsst wird, entscheidet sie.
 
-Grüßen gehört sich und lässt sich üben; ob dabei berührt wird, ist eine andere Sache. Das Bundesinstitut für Öffentliche Gesundheit rät Eltern: Wehrt sich ein Kind gegen Liebkosungen von Tante, Onkel oder anderen Erwachsenen, unterstützt es. Es soll wissen, dass sein Körper ihm gehört und es darüber bestimmt. [1] Wenn es nicht mag, muss es Zuneigung oder Dank nicht mit Kuss oder Umarmung zeigen. [2] Auch bei lieb gemeinten Berührungen gilt: erst fragen. [3]
+Grüßen gehört sich und lässt sich üben. Ob man sich dabei berührt, ist eine andere Sache.
+
+Das Bundesinstitut für Öffentliche Gesundheit rät Eltern: Wehrt sich ein Kind gegen Liebkosungen von Tante, Onkel oder anderen Erwachsenen, unterstützt es. Es soll wissen, dass sein Körper ihm gehört und es darüber bestimmt. [1]
+
+Wenn es nicht mag, muss es Zuneigung oder Dank nicht mit Kuss oder Umarmung zeigen. [2] Auch bei lieb gemeinten Berührungen gilt: erst fragen. [3]
 
 Wenn sie zurückweicht: 
 
@@ -391,13 +481,17 @@ Statt „Jetzt ist Oma traurig“:
 - de: „Oma hat dich so vermisst. Wie magst du Hallo sagen?“
 - en: “Grandma’s missed you so much. How would you like to say hello?”
 
-„Jetzt ist Oma traurig“ macht eine Vierjährige für die Gefühle der Großen zuständig. Nehmt lieber den Satz darüber. [3] Und wer für sie spricht, sagt nicht nur „Sie muss nicht“. Der andere hört leicht: Deine Leute dürfen sie nicht anfassen. „Hallo sagen wir trotzdem“ nimmt die Höflichkeit mit.
+„Jetzt ist Oma traurig“ macht eine Vierjährige für die Gefühle der Großen zuständig. Nehmt lieber den Satz darüber. [3]
 
-Fällt sie Oma von sich aus um den Hals, wunderbar; es geht nicht darum, weniger zu küssen. Und bei den chinesischen Verwandten, wo alle sie hochheben wollen, helfen dieselben Sätze.
+Wenn ihr für sie sprecht, sagt nicht nur „Sie muss nicht“. Der andere hört leicht: Deine Leute dürfen sie nicht anfassen. Mit „Hallo sagen wir trotzdem“ bleibt es höflich.
+
+Fällt sie Oma von sich aus um den Hals, wunderbar. Weniger küssen soll hier niemand.
+
+Und bei den chinesischen Verwandten, wo alle sie hochheben wollen, helfen dieselben Sätze.
 
 Falls auch ein Baby da ist: Wer Lippenherpes hat, küsst es nicht. In den ersten acht Wochen ist er besonders gefährlich. [4]
 
-**Vor dem Besuch an Oma schreiben.** Mit offenen Armen ins Leere zu laufen, tut weh. Sagt Oma vorher, wie sie das auffangen kann.
+**Vor dem Besuch an Oma schreiben.** Mit offenen Armen dazustehen, und keiner kommt, tut weh. Sagt Oma vorher, wie es laufen kann, dann ist sie darauf gefasst.
 
 **Baut die Nachricht an Oma**
 
@@ -427,7 +521,7 @@ Lest sie euch vorher einmal laut vor.
 > Körperteile haben Namen, schlechte Geheimnisse erzählt man, Schützen ist Sache der Großen.
 
 1. **Jedes Körperteil hat einen ordentlichen Namen,** auch die privaten, nichts Abwertendes. [1] [5]
-2. **Sagt sie Stopp, ist Stopp:** beim Kitzeln, Drücken, auf dem Schoß, beim Küssen, auch bei Mama und Papa. [2] „Wenn du Stopp sagst, hör ich auf.“
+2. **Sagt sie Stopp, ist Schluss:** beim Kitzeln, Drücken, auf dem Schoß, beim Küssen, auch bei Mama und Papa. [2] „Wenn du Stopp sagst, hör ich auf.“
 3. **Private Stellen fasst niemand an.** Ausnahme: was sein muss, beim Waschen oder beim Arzt. [6] [7] „Die Ärztin muss kurz schauen. Ich bleib dabei.“
 4. **Überraschungen dürfen warten, Geheimnisse darf man erzählen.** Das Geschenk für Papa ist eine Überraschung, bald wissen’s alle. Heißt es „Sag Mama nichts“, darf sie es sofort erzählen. [7] [3] „Niemand darf von dir verlangen, vor Mama und Papa ein Geheimnis zu haben.“
 
@@ -439,17 +533,29 @@ Im Alltag fragen:
 
 Diese Frage ist für ruhige Alltagsgespräche. Habt ihr schon einen Verdacht, stellt keine Ja-Nein-Fragen, sondern: „Erzähl mal, was war in letzter Zeit so los?“ [8]
 
-Macht ihr keine Angst. Im Kindergartenalter raten Fachleute meist davon ab, Missbrauch konkret zu erklären, das macht vor allem Angst; anders, wenn sie direkt fragt, Verwirrendes aufgeschnappt hat oder von einem betroffenen Kind hört. Im Alltag schützt: Dein Körper gehört dir, und schlechte Geheimnisse erzählst du. [9] Und lasst sie nicht glauben, sie könne sich allein gegen Stärkere wehren. Nein sagen zu können ist gut; sie zu schützen ist eure Sache. [10]
+Macht ihr keine Angst. Im Kindergartenalter raten Fachleute meist davon ab, Missbrauch konkret zu erklären, das macht vor allem Angst. Anders ist es, wenn sie direkt fragt, Verwirrendes aufgeschnappt hat oder von einem betroffenen Kind hört.
+
+Im Alltag schützt: Dein Körper gehört dir, und schlechte Geheimnisse erzählst du. [9]
+
+Und lasst sie nicht glauben, sie könne sich allein gegen Stärkere wehren. Nein sagen zu können ist gut; sie zu schützen ist eure Sache. [10]
 
 ### Meist sind es Bekannte, und Jungen trifft es auch
 
 > Nur vor Fremden zu warnen, reicht nicht.
 
-Die Bundesbeauftragte gegen sexuellen Missbrauch schreibt 2026: Etwa ein Viertel der Fälle passiert im engsten Familienkreis, rund die Hälfte im weiteren Umfeld, etwa durch Nachbarn, Bekannte oder Fachkräfte, denen Kinder vertrauen. Fremde Täter sind im Alltag vergleichsweise selten, online nehmen sie zu. Etwa ein Drittel der betroffenen Kinder sind Jungen. [11]
+Die Bundesbeauftragte gegen sexuellen Missbrauch schreibt 2026: Etwa ein Viertel der Fälle passiert im engsten Familienkreis, rund die Hälfte im weiteren Umfeld, etwa durch Nachbarn, Bekannte oder Fachkräfte, denen Kinder vertrauen.
 
-Das heißt nicht, jeden zu verdächtigen: Die meisten Erwachsenen und Jugendlichen missbrauchen nicht. [9] Was ihr tun könnt: dafür sorgen, dass sie sich traut zu reden. Grüßen ohne Küssen ist okay, schlechte Geheimnisse darf man sagen, und wer etwas sagt, dem wird geglaubt.
+Fremde Täter sind im Alltag vergleichsweise selten, online nehmen sie zu.
 
-Verändert sie sich deutlich, hat große Angst vor jemandem, zieht sich zurück, schläft schlecht, hat ständig Bauchweh oder zeigt plötzlich sexuelles Verhalten, das gar nicht zum Alter passt, kann das viele Gründe haben. Nehmt es ernst, fragt nach, holt Rat. Eindeutige Verletzungen sind selten, verlasst euch nicht aufs Hinsehen allein. [12]
+Etwa ein Drittel der betroffenen Kinder sind Jungen. [11]
+
+Das heißt nicht, dass ihr jeden verdächtigen sollt: Die meisten Erwachsenen und Jugendlichen missbrauchen nicht. [9]
+
+Was ihr tun könnt: dafür sorgen, dass sie sich traut zu reden. Grüßen ohne Küssen ist okay, schlechte Geheimnisse darf man sagen, und wer etwas sagt, dem wird geglaubt.
+
+Verändert sie sich deutlich, hat große Angst vor jemandem, zieht sich zurück, schläft schlecht, hat ständig Bauchweh oder zeigt plötzlich sexuelles Verhalten, das gar nicht zum Alter passt, kann das viele Gründe haben.
+
+Nehmt es ernst, fragt nach, holt Rat. Eindeutige Verletzungen sind selten, verlasst euch nicht aufs Hinsehen allein. [12]
 
 ### Falls sie sagt, jemand habe sie angefasst
 
@@ -466,13 +572,17 @@ Dass sie einem Küsschen ausweicht, ist für sich kein Zeichen, dass etwas passi
 7. **Nicht versprechen, es für dich zu behalten.** Sag etwa: „Vielleicht muss ich jemandem davon erzählen, der helfen kann. Ich sag dir vorher Bescheid.“ [8]
 8. **Wörtlich aufschreiben:** was du gefragt hast und was sie gesagt hat. [8]
 9. **Anrufen, auch wenn ihr unsicher seid.** In Deutschland erst beraten lassen. Anzeigen muss man nicht, prüfen sollte man es jedes Mal, es können weitere Kinder betroffen sein. [8] In China: 110; bei Kindergarten- und Schulkindern verlangt das Bildungsministerium sofort eine Anzeige. [15]
-10. **Such Hilfe für ihre Seele.** Ist sie stark belastet, hilft eine psychologische Fachperson. [5] In China auch über die 12355.
+10. **Hol ihr auch seelische Hilfe.** Ist sie stark belastet, hilft eine psychologische Fachperson. [5] In China auch über die 12355.
 
 ### Unsicher? Hier fragen
 
-> Beraten lassen ist keine Anzeige. Bei Gefahr: 110.
+> Wer sich beraten lässt, zeigt noch niemanden an. Bei Gefahr: 110.
 
-Schon ein komisches Gefühl reicht für einen Anruf. Das Hilfe-Telefon berät anonym und kostenlos. Zu Beginn kann man um eine Dolmetscherin bitten, es gibt neunzehn Sprachen, Chinesisch ist nicht dabei. Geht niemand ran, könnt ihr eine Nachricht schreiben oder die Online-Beratung Schreib-Ollie nutzen. [16] Wer mit Deutsch unsicher ist, ruft zu zweit an.
+Schon ein komisches Gefühl reicht für einen Anruf. Das Hilfe-Telefon berät anonym und kostenlos.
+
+Zu Beginn kann man um eine Dolmetscherin bitten, es gibt neunzehn Sprachen, Chinesisch ist nicht dabei. Geht niemand ran, könnt ihr eine Nachricht schreiben oder die Online-Beratung Schreib-Ollie nutzen. [16]
+
+Wer mit Deutsch unsicher ist, ruft zu zweit an.
 
 Erster Satz am Telefon: 
 
@@ -480,9 +590,17 @@ Erster Satz am Telefon:
 - de: „Ich mache mir Sorgen um mein Kind und bin unsicher, was ich tun soll.“
 - en: “I’m worried about my child and I’m not sure what to do.”
 
-**Zwei Länder, zwei Wege.** Deutschland: Niemand muss einen Verdacht anzeigen, prüfen sollte man eine Anzeige aber jedes Mal, es können weitere Kinder betroffen sein. Passiert es in der Familie, müssen zur richtigen Zeit Jugendamt und gegebenenfalls Familiengericht dazu. [8] China: Wird ein Übergriff auf ein Kindergarten- oder Schulkind bekannt, müssen Schule und Eltern laut Bildungsministerium sofort Anzeige erstatten; wer in Kindergärten und anderen Einrichtungen arbeitet, muss schon einen Verdacht den Behörden melden. [15] [17]
+**Zwei Länder, zwei Wege.**
 
-**Beweise sichern.** Ist es frisch: nicht waschen, weder das Kind noch die Kleidung, und bald zum Arzt. In Deutschland kann eine Gewaltschutzambulanz erst alles festhalten; über eine Anzeige entscheidet ihr später. [12] Die chinesische Staatsanwaltschaft rät Eltern: Unterwäsche und andere Spuren aufheben, 110 anrufen und mit dem Kind zum Arzt. [5]
+Deutschland: Niemand muss einen Verdacht anzeigen, prüfen sollte man eine Anzeige aber jedes Mal, es können weitere Kinder betroffen sein. Passiert es in der Familie, müssen zur richtigen Zeit Jugendamt und gegebenenfalls Familiengericht dazu. [8]
+
+China: Wird ein Übergriff auf ein Kindergarten- oder Schulkind bekannt, müssen Schule und Eltern laut Bildungsministerium sofort Anzeige erstatten; wer in Kindergärten und anderen Einrichtungen arbeitet, muss schon einen Verdacht den Behörden melden. [15] [17]
+
+**Beweise sichern.** Ist es frisch: nicht waschen, weder das Kind noch die Kleidung, und bald zum Arzt.
+
+In Deutschland kann eine Gewaltschutzambulanz erst alles festhalten; über eine Anzeige entscheidet ihr später. [12]
+
+Die chinesische Staatsanwaltschaft rät Eltern: Unterwäsche und andere Spuren aufheben, 110 anrufen und mit dem Kind zum Arzt. [5]
 
 - Polizei (In Deutschland): 110 · sie ist gerade in Gefahr · rund um die Uhr · Deutsch
 - Hilfe-Telefon Sexueller Missbrauch (In Deutschland): 0800 22 55 530 · auch bei Unsicherheit. Anonym und kostenfrei. Nicht an bundesweiten Feiertagen und am 24. und 31.12. · nur Mo, Mi, Fr 9–14 Uhr · Di, Do 15–20 Uhr · Deutsch, auf Wunsch mit Dolmetscherin (kein Chinesisch)
@@ -529,11 +647,23 @@ Merksatz: Niemand darf von dir verlangen, vor Mama und Papa ein Geheimnis zu hab
 
 > Was erzwungene Küsse bewirken: keine Studie gefunden.
 
-**Was passiert, wenn man Kinder zum Küssen von Verwandten drängt?** Wir haben gesucht und keine Studie gefunden, die das gemessen hat. Also steht hier weder „Ein Küsschen schadet ihr“ noch „Macht doch nichts“. Dass sie Nein sagen darf, hat den Grund, den die amtlichen Texte nennen: Es ist ihr Körper. [1]
+**Was passiert, wenn man Kinder zum Küssen von Verwandten drängt?** Wir haben gesucht und keine Studie gefunden, die das gemessen hat.
 
-**Schutzprogramme in Schulen.** 24 Studien mit über 5 800 Schulkindern, keine speziell mit Vierjährigen: Das Wissen wuchs, auch nach sechs Monaten noch; Angst und Sorge nahmen nicht zu. Ob es weniger Übergriffe gab, hat keine dieser 24 gemessen. [19] Eine Befragung, in der Studentinnen zurückblickten, fand bei denen mit Kurs weniger Übergriffe; ein Beweis ist das nicht. [20] Eine zweite Übersicht: Wissen und Selbstschutz werden besser, mit Puppen und Spielen wächst vor allem das Wissen noch mehr. [21] Ein Kurs ist also keine Garantie.
+Also steht hier weder „Ein Küsschen schadet ihr“ noch „Macht doch nichts“. Warum sie Nein sagen darf, steht in den amtlichen Texten: Es ist ihr Körper. [1]
 
-**Würde sie es gleich erzählen?** In Australien wurden über 8 500 Menschen befragt: Von denen, die als Kind sexuelle Gewalt erlebt hatten, hatten 45 Prozent vor der Befragung nie jemandem davon erzählt. Wer redete, tat es fast zur Hälfte im ersten Jahr, im Schnitt vergingen sieben Jahre; meist zuerst der Mutter oder Freunden. [22] [23] Eine Studie aus Israel mit 30 Kindern: Wer Ärger oder Vorwürfe erwartete, sagte seltener gleich etwas (kleine Gruppe, Täter außerhalb der Familie). [24]
+**Schutzprogramme in Schulen.** 24 Studien mit über 5 800 Schulkindern, keine speziell mit Vierjährigen: Das Wissen wuchs, auch nach sechs Monaten noch; Angst und Sorge nahmen nicht zu. Ob es weniger Übergriffe gab, hat keine dieser 24 gemessen. [19]
+
+Eine Befragung, in der Studentinnen zurückblickten, fand bei denen mit Kurs weniger Übergriffe; ein Beweis ist das nicht. [20]
+
+Eine zweite Übersicht: Wissen und Selbstschutz werden besser, mit Puppen und Spielen wächst vor allem das Wissen noch mehr. [21]
+
+Ein Kurs ist also keine Garantie.
+
+**Würde sie es gleich erzählen?** In Australien wurden über 8 500 Menschen befragt: Von denen, die als Kind sexuelle Gewalt erlebt hatten, hatten 45 Prozent vor der Befragung nie jemandem davon erzählt.
+
+Von denen, die es erzählt hatten, tat es fast die Hälfte im ersten Jahr; im Schnitt vergingen sieben Jahre. Oft erfuhren es zuerst die Mutter oder Freunde. [22] [23]
+
+Eine Studie aus Israel mit 30 Kindern: Wer Ärger oder Vorwürfe erwartete, sagte seltener gleich etwas (kleine Gruppe, Täter außerhalb der Familie). [24]
 
 **Wie man zuhört.** Experimente zeigen: Bleiben Erwachsene freundlich zugewandt, egal ob die Antwort „passt“, erinnern sich Kinder genauer und lassen sich weniger beeinflussen (Befragungsexperimente, kein Gespräch am Küchentisch). [25]
 
@@ -548,7 +678,7 @@ Erst raten, dann umdrehen. Diese Sätze hört man überall.
 - „Es reicht, sie vor Fremden zu warnen.“ → **Stimmt nicht**: Das meiste passiert im Bekanntenkreis. [11] Auch die Polizei schreibt: Fremde Täter sind vergleichsweise selten. [27] Zu bedenken: Das macht nicht jeden Verwandten verdächtig: Die meisten Erwachsenen tun so etwas nicht. [9]
 - „Jungs passiert so was nicht.“ → **Stimmt nicht**: Etwa ein Drittel der betroffenen Kinder sind Jungen. [11] Zu bedenken: Bei Jungen und Mädchen sieht es nicht ganz gleich aus.
 - „Wir haben den Kurs gemacht und das Buch gelesen, jetzt kann nichts passieren.“ → **Halb richtig**: In Schulkursen wachsen Wissen und Selbstschutz. Ob es weniger Übergriffe gibt, haben diese 24 Studien nicht untersucht; in einer Befragung, in der Studentinnen zurückblickten, waren die mit Kurs seltener betroffen, [20] ein Beweis ist das aber nicht. [19] Zu bedenken: Untersucht wurden Schulkurse, keine Bücher. Nutzlos sind beide deshalb nicht.
-- „Davon kriegt sie nur Angst.“ → **Halb richtig**: Bei Schulkindern haben Kurse die Angst nicht erhöht. [19] Davon, kleinen Kindern Missbrauch konkret zu erklären, raten deutsche Fachleute aber ab: Das macht vor allem Angst. [9] Zu bedenken: Kleine Kinder schützt der Alltag: Dein Körper gehört dir, und schlechte Geheimnisse darfst du erzählen.
+- „Davon kriegt sie nur Angst.“ → **Halb richtig**: Bei Schulkindern haben Kurse die Angst nicht erhöht. [19] Kleinen Kindern sollte man Missbrauch aber laut deutschen Fachleuten nicht konkret erklären: Das macht vor allem Angst. [9] Zu bedenken: Kleine Kinder schützt der Alltag: Dein Körper gehört dir, und schlechte Geheimnisse darfst du erzählen.
 - „Wenn da was wäre, hätte sie’s längst gesagt.“ → **Stimmt nicht**: Viele warten sehr lange oder sagen nie etwas. [22] [23] Die Polizei rät Eltern: Vertrauen Sie den Aussagen von Kindern. [27] Zu bedenken: Glaubt ihr. Einzelheiten klären Fachleute.
 
 ### Quellen
@@ -590,7 +720,7 @@ Erst raten, dann umdrehen. Diese Sätze hört man überall.
 - You probably agree on this: Both want her to be close to Grandma.
 - What it is really about: Does a hello have to involve her body?
 - One small step for tonight: A no to kissing isn’t a no to Grandma.
-  - Stuck at the door: Don’t push, ask her: “High five or wave? You choose.” (Neither? To Grandma: “That’s fine.”)
+  - Stuck at the door: Don’t push, ask her: “High five or wave? You choose.” (Neither? To Grandma: “That’s fine. Come and sit down first.”)
   - At bedtime: Tell her: “Your body is yours. You can say no to any hug or kiss. Ours too, and Grandma’s.” And: “If someone makes you feel bad or wants you to hide something from us, tell us, or a grown-up you trust. It’s not your fault.”
   - Between you two: After “She doesn’t have to” add half a sentence: “She doesn’t have to. We’ll still say hello.”
 
@@ -618,11 +748,13 @@ Erst raten, dann umdrehen. Diese Sätze hört man überall.
 - “She’d like a fist bump today. Here you go!”
 - Made-up scene.
 
-The door opens, Grandma holds out her arms, the child backs away, and the grown-ups don’t know where to look. Many bilingual families know these few seconds. This piece doesn’t say who’s right; it separates three things: there are many ways to say hello; her “no” counts in front of elders too; and Grandma’s disappointment is for the grown-ups to look after. Then a few plain sentences on keeping her safe, based on official parent guidance from Germany and China. Chen Tao, Hanna, four-year-old Ella and Grandma Gisela are made up. Sentences with a small number have a source; without one, it’s everyday experience or our view.
+The door opens, Grandma holds out her arms, the child backs away, and the grown-ups don’t know where to look. Here are lines for exactly that moment: she always says hello, whether she kisses is up to her, and Grandma’s disappointment is for the grown-ups to look after. After that: what to teach her in everyday life, and what to do step by step if she says someone touched her.
+
+*Chen Tao, Hanna, four-year-old Ella and Grandma Gisela are made up; those few seconds at the door aren’t. The parts on keeping her safe follow official parent guidance from Germany and China. The small numbers take you to the source. No number means it’s experience or our own view.*
 
 ### If she says someone touched her private parts:
 
-1. **If she is in danger, call 110.** For everything else, see [the list further down](#wennsie).
+1. **If she is in danger, call 110.** For everything else, see [this list](#wennsie).
 
 - Police (Germany) (In Germany): 110 · she is in danger now · 24/7 · German
 - Hilfe-Telefon Sexueller Missbrauch (sexual abuse helpline) (In Germany): 0800 22 55 530 · even if unsure. Anonymous and free. Closed on nationwide holidays and 24 and 31 Dec · only Mon, Wed, Fri 9–14 · Tue, Thu 15–20 · German, interpreters available (no Chinese)
@@ -631,20 +763,38 @@ The door opens, Grandma holds out her arms, the child backs away, and the grown-
 
 > She takes a step back. Grandma’s arms are still open.
 
-Grandma Gisela has flown in from Hamburg, eleven hours, once a year. The door opens, she crouches and holds her arms out wide. Four-year-old Ella looks at her, takes a step back and disappears behind Dad’s leg.
+Grandma Gisela has flown in from Hamburg, eleven hours, once a year.
+
+The door opens, she crouches and holds her arms out wide. Four-year-old Ella looks at her, takes a step back and disappears behind Dad’s leg.
 
 > Chen Tao: “艾拉，亲外婆一下呀！” (Ella, give Grandma a kiss!)  
-> Hanna: „Sie muss nicht.“ (She doesn’t have to.)  
+> Hanna: “She doesn’t have to.” („Sie muss nicht.“)  
 
-Gisela’s arms hang in the air for a moment, then drop. „Schon gut“ (it’s all right), she says quietly. Chen Tao blushes and picks up her suitcase.
+Gisela’s arms hang in the air for a moment, then drop. “It’s all right,” („Schon gut“)  she says quietly.
 
-That evening, with Ella asleep, Chen Tao says: “Your mum comes all this way and Ella doesn’t even say hello to her. What does that make me look like?” Hanna says: “Mum opens her arms and Ella has to hand over a kiss? Just so we aren’t embarrassed?” He hears: stay out of this. She hears: Ella has to, like it or not.
+Ella’s dad, Chen Tao, blushes and picks up her suitcase.
 
-Gisela comes in with the tea and only says: „Ich hab sie ein Jahr nicht gesehen.“ (I haven’t seen her for a year.) Now Hanna hears it: her mother’s open arms weren’t a demand. They were a year of missing her.
+That evening, with Ella asleep, Chen Tao says: “Your mum comes all this way and Ella doesn’t even say hello to her. What does that make me look like?”
 
-Chen Tao admits something too: “The kiss thing was so your mum wouldn’t be hurt.” Hanna: “And my ‘she doesn’t have to’ was for Ella, not against you.” They agree: she always says hello. How, Ella chooses.
+Ella’s mum, Hanna, says: “Mum opens her arms and Ella has to hand over a kiss? Just so we aren’t embarrassed?”
 
-Next morning Chen Tao crouches down: “Grandma’s missed you so much. How would you like to say hello?” Ella thinks: “High five.” A small hand smacks a wrinkled one. Gisela beams all over her face.
+He hears: stay out of this. She hears: Ella has to, like it or not.
+
+Gisela comes in with the tea and only says: “I haven’t seen her for a year.” („Ich hab sie ein Jahr nicht gesehen.“) 
+
+Only now does Hanna understand: her mother opened her arms because she’d missed Ella for a whole year.
+
+Chen Tao admits something too: “The kiss thing was so your mum wouldn’t be hurt.”
+
+Hanna: “And my ‘she doesn’t have to’ was for Ella, not against you.”
+
+They agree: she always says hello. How, Ella chooses.
+
+Next morning Chen Tao crouches down: “Grandma’s missed you so much. How would you like to say hello?”
+
+Ella thinks: “High five.”
+
+A small hand smacks a wrinkled one. Gisela beams all over her face.
 
 (A big wrinkled hand and a small one meet in a high five.)
 
@@ -652,7 +802,11 @@ Next morning Chen Tao crouches down: “Grandma’s missed you so much. How woul
 
 > She says hello. Whether she kisses is up to her.
 
-Saying hello is polite and can be practised; whether bodies touch is a separate matter. Germany’s Federal Institute of Public Health advises parents: if a child resists cuddles from an aunt, uncle or other adult, back her up, so she knows her body is hers and she decides. [1] A child who doesn’t want to needn’t show affection or thanks with a kiss or hug. [2] And even kindly meant touch: ask first. [3]
+Saying hello is polite and can be practised. Whether bodies touch is a separate matter.
+
+Germany’s Federal Institute of Public Health advises parents: if a child resists cuddles from an aunt, uncle or other adult, back her up, so she knows her body is hers and she decides. [1]
+
+A child who doesn’t want to needn’t show affection or thanks with a kiss or hug. [2] And even kindly meant touch: ask first. [3]
 
 When she pulls back: 
 
@@ -672,13 +826,17 @@ Instead of “Now Grandma’s sad”:
 - de: „Oma hat dich so vermisst. Wie magst du Hallo sagen?“
 - en: “Grandma’s missed you so much. How would you like to say hello?”
 
-“Now Grandma’s sad” puts a four-year-old in charge of grown-ups’ feelings. Use the line above instead. [3] And if one of you speaks for her, don’t stop at “She doesn’t have to”. The other may hear: your family can’t touch her. “We’ll still say hello” keeps the manners in.
+“Now Grandma’s sad” puts a four-year-old in charge of grown-ups’ feelings. Use the line above instead. [3]
 
-If she flings herself into Grandma’s arms of her own accord, lovely; this isn’t about kissing less. And with the Chinese relatives who all want to pick her up, the same lines work.
+If one of you speaks for her, don’t stop at “She doesn’t have to”. The other may hear: your family can’t touch her. Add “We’ll still say hello”, and it stays polite.
+
+If she flings herself into Grandma’s arms of her own accord, lovely. Nobody’s asking her to kiss less.
+
+And with the Chinese relatives who all want to pick her up, the same lines work.
 
 If there’s a baby around too: anyone with a cold sore shouldn’t kiss it. In the first eight weeks it is especially dangerous. [4]
 
-**Message Grandma before the visit.** Open arms that meet thin air hurt. Tell Grandma beforehand how she can catch that.
+**Message Grandma before the visit.** Standing there with open arms and nobody coming hurts. Tell Grandma beforehand how it may go, so she’s ready for it.
 
 **Build your message to Grandma**
 
@@ -720,17 +878,29 @@ Ask in everyday chats:
 
 That question is for calm everyday chats. If you already suspect something, don’t ask yes-or-no questions; say: “Tell me about what’s been happening lately.” [8]
 
-Don’t frighten her. For nursery-age children, experts generally advise against spelling out abuse, which mostly causes fear; unless she asks directly, has picked up something confusing, or hears that a friend was abused. In everyday life, what protects her is: your body is yours, and bad secrets get told. [9] And don’t let her believe she can fend off someone stronger on her own. Being able to say no is good; protecting her is your job. [10]
+Don’t frighten her. For nursery-age children, experts generally advise against spelling out abuse, which mostly causes fear. It’s different if she asks directly, has picked up something confusing, or hears that a friend was abused.
+
+In everyday life, what protects her is: your body is yours, and bad secrets get told. [9]
+
+And don’t let her believe she can fend off someone stronger on her own. Being able to say no is good; protecting her is your job. [10]
 
 ### It’s mostly people she knows, and boys too
 
 > Warning her about strangers isn’t enough.
 
-Germany’s Independent Commissioner on Child Sexual Abuse wrote in 2026: about a quarter of cases happen in the closest family, about half in the wider circle, such as neighbours, acquaintances or professionals a child trusts. Strangers are comparatively rare offline, more common online. About a third of the children affected are boys. [11]
+Germany’s Independent Commissioner on Child Sexual Abuse wrote in 2026: about a quarter of cases happen in the closest family, about half in the wider circle, such as neighbours, acquaintances or professionals a child trusts.
 
-That doesn’t make everyone suspect: most adults and teenagers never abuse. [9] What you can do is make sure she dares to speak: she can say hello without kissing, bad secrets can be told, and whoever tells is believed.
+Strangers are comparatively rare offline, more common online.
 
-If she changes markedly, is very afraid of someone, withdraws, sleeps badly, keeps having tummy ache or suddenly shows sexual behaviour far beyond her age, there can be many reasons. Take it seriously, ask her, get advice. Clear injuries are rare, so don’t rely on seeing it. [12]
+About a third of the children affected are boys. [11]
+
+That doesn’t make everyone suspect: most adults and teenagers never abuse. [9]
+
+What you can do is make sure she dares to speak: she can say hello without kissing, bad secrets can be told, and whoever tells is believed.
+
+If she changes markedly, is very afraid of someone, withdraws, sleeps badly, keeps having tummy ache or suddenly shows sexual behaviour far beyond her age, there can be many reasons.
+
+Take it seriously, ask her, get advice. Clear injuries are rare, so don’t rely on seeing it. [12]
 
 ### If she says someone touched her
 
@@ -753,7 +923,11 @@ Ducking a kiss is not in itself a sign that something has happened. What follows
 
 > Asking for advice is not a police report. In danger: 110.
 
-An uneasy feeling is reason enough to call. The German helpline is anonymous and free. At the start of the call you can ask for an interpreter; there are nineteen languages, Chinese not among them. If nobody answers, you can leave a written message or use the online service Schreib-Ollie. [16] If German is hard, call together.
+An uneasy feeling is reason enough to call. The German helpline is anonymous and free.
+
+At the start of the call you can ask for an interpreter; there are nineteen languages, Chinese not among them. If nobody answers, you can leave a written message or use the online service Schreib-Ollie. [16]
+
+If German is hard, call together.
 
 First sentence on the phone: 
 
@@ -761,9 +935,17 @@ First sentence on the phone:
 - de: „Ich mache mir Sorgen um mein Kind und bin unsicher, was ich tun soll.“
 - en: “I’m worried about my child and I’m not sure what to do.”
 
-**Two countries, two rules.** Germany: nobody has to report a suspicion, but weigh it every time, as other children may be affected. If it happens in the family, the youth welfare office and, if needed, the family court have to be brought in at the right time. [8] China: when abuse of a nursery or school child comes to light, the Ministry of Education requires school and parents to report it at once; staff of nurseries and other childcare bodies must report even a suspicion to the authorities. [15] [17]
+**Two countries, two rules.**
 
-**Keep evidence.** If it is recent, don’t wash her or her clothes, and see a doctor soon. In Germany a forensic clinic can record everything first; you can decide about a police report later. [12] Chinese prosecutors tell parents to keep underwear and other evidence, call 110 and take the child to a doctor. [5]
+Germany: nobody has to report a suspicion, but weigh it every time, as other children may be affected. If it happens in the family, the youth welfare office and, if needed, the family court have to be brought in at the right time. [8]
+
+China: when abuse of a nursery or school child comes to light, the Ministry of Education requires school and parents to report it at once; staff of nurseries and other childcare bodies must report even a suspicion to the authorities. [15] [17]
+
+**Keep evidence.** If it is recent, don’t wash her or her clothes, and see a doctor soon.
+
+In Germany a forensic clinic can record everything first; you can decide about a police report later. [12]
+
+Chinese prosecutors tell parents to keep underwear and other evidence, call 110 and take the child to a doctor. [5]
 
 - Police (Germany) (In Germany): 110 · she is in danger now · 24/7 · German
 - Hilfe-Telefon Sexueller Missbrauch (sexual abuse helpline) (In Germany): 0800 22 55 530 · even if unsure. Anonymous and free. Closed on nationwide holidays and 24 and 31 Dec · only Mon, Wed, Fri 9–14 · Tue, Thu 15–20 · German, interpreters available (no Chinese)
@@ -810,11 +992,23 @@ Remember: nobody may ask you to keep a secret from Mum and Dad.
 
 > We found no study on what forced kisses do.
 
-**What happens when children are pushed to kiss relatives?** We looked and found no study that measured it. So this piece says neither “one forced kiss harms her” nor “it doesn’t matter”. The reason she may say no is the one official guidance gives: it’s her body. [1]
+**What happens when children are pushed to kiss relatives?** We looked and found no study that measured it.
 
-**School protection programmes.** 24 trials with more than 5,800 schoolchildren, none focused on four-year-olds: knowledge grew and was still there six months later; fear and anxiety didn’t rise. None of these 24 measured whether abuse fell. [19] One survey of students looking back found less abuse among those who’d had lessons; that isn’t proof. [20] Another review: knowledge and self-protection skills improve, and knowledge more with puppets and games. [21] So a lesson is no guarantee.
+So this piece says neither “one forced kiss harms her” nor “it doesn’t matter”. The reason she may say no is the one official guidance gives: it’s her body. [1]
 
-**Would she tell straight away?** A survey of over 8,500 people in Australia: of those who had experienced child sexual abuse, 45% had never told anyone before the survey. Of those who did, almost half told within a year, the average delay was seven years, and the first person was often their mother or a friend. [22] [23] A study of 30 children in Israel: those expecting anger or blame were less likely to speak up promptly (small group; abusers outside the family). [24]
+**School protection programmes.** 24 trials with more than 5,800 schoolchildren, none focused on four-year-olds: knowledge grew and was still there six months later; fear and anxiety didn’t rise. None of these 24 measured whether abuse fell. [19]
+
+One survey of students looking back found less abuse among those who’d had lessons; that isn’t proof. [20]
+
+Another review: knowledge and self-protection skills improve, and knowledge grows more with puppets and games. [21]
+
+So a lesson is no guarantee.
+
+**Would she tell straight away?** A survey of over 8,500 people in Australia: of those who had experienced child sexual abuse, 45% had never told anyone before the survey.
+
+Of those who did, almost half told within a year; the average delay was seven years. The first person was often their mother or a friend. [22] [23]
+
+A study of 30 children in Israel: those expecting anger or blame were less likely to speak up promptly (small group; abusers outside the family). [24]
 
 **How to listen.** Experiments show that when an adult stays warm whatever the answer, children remember more accurately and are harder to mislead (interview experiments, not kitchen-table chats). [25]
 

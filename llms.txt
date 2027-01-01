@@ -23,13 +23,50 @@ The site exists in German (default), Chinese (/zh/) and English (/en/). Each top
 - [学了一半不想学了 / Keine Lust mehr: aufhören oder dranbleiben? / Quit or keep going?](https://parenting.aiimmigrant.de/ai/anstrengung.md): Du wolltest das doch unbedingt!
 - [给孩子买，要不要有机 / Bio fürs Kind oder nicht / Organic for the kids, or not](https://parenting.aiimmigrant.de/ai/bio.md): Das ist doch fürs Kind!
 - [谁做、谁记着 / Wer macht’s, wer denkt dran / Who does it, who remembers](https://parenting.aiimmigrant.de/ai/vaeter.md): Du hättest doch nur was sagen müssen!
+- [太姥姥去哪儿了 / Wo ist Uroma jetzt? / Where is Great-Grandma now?](https://parenting.aiimmigrant.de/ai/abschied.md): „Wo ist Uroma jetzt?“
+- [他们学我眼睛 / Meine Augen nachgemacht / They copied my eyes](https://parenting.aiimmigrant.de/ai/anders.md): „Die haben meine Augen nachgemacht.“
+- [他说他怕 / Wenn er Angst hat / When he’s scared](https://parenting.aiimmigrant.de/ai/angst.md): „Da ist was unter meinem Bett.“
 - [学了一半不想学了 / Keine Lust mehr: aufhören oder dranbleiben? / Quit or keep going?](https://parenting.aiimmigrant.de/ai/anstrengung.md): „Du wolltest das doch unbedingt!“
 - [看屏幕 / Bildschirm / Screens](https://parenting.aiimmigrant.de/ai/bildschirmzeit.md): „Nur noch fünf Minuten!“
 - [给孩子买，要不要有机 / Bio fürs Kind oder nicht / Organic for the kids, or not](https://parenting.aiimmigrant.de/ai/bio.md): „Das ist doch fürs Kind!“
 - [在家说中文 / Chinesisch zu Hause / Chinese at home](https://parenting.aiimmigrant.de/ai/chinesisch.md): „Sag das auf Chinesisch!“
 - [吃饭 / Essen / Mealtimes](https://parenting.aiimmigrant.de/ai/essen.md): „Nur zwei Bissen? Einer geht noch!“
+- [今年在哪儿过 / Wo feiern wir dieses Jahr? / Where are we this year?](https://parenting.aiimmigrant.de/ai/feste.md): „Heiligabend ohne euch?“
+- [发烧了 / Fieber / Fever](https://parenting.aiimmigrant.de/ai/fieber.md): „Neununddreißig! Wir fahren jetzt!“
+- [打架和交朋友 / Streit, Hauen, Freundschaft / Hitting and making friends](https://parenting.aiimmigrant.de/ai/freunde.md): „Wenn der dich schubst, schubs zurück!“
+- [红包归谁 / Wem gehört das Geld? / Whose money is it?](https://parenting.aiimmigrant.de/ai/geld.md): „Das Geld gehört mir!“
+- [抢起来了 / Wenn die zwei sich streiten / When the two of them fight](https://parenting.aiimmigrant.de/ai/geschwister.md): „Du bist doch die Große!“
+- [说了不听 / Wenn Nein nicht reicht / When no isn’t enough](https://parenting.aiimmigrant.de/ai/grenzen.md): „Noch einmal, und es gibt einen Monat kein Fernsehen!“
+- [老人来帮忙 / Wenn Oma mithilft / When grandma helps out](https://parenting.aiimmigrant.de/ai/grosseltern.md): „Meine Mutter meint’s doch nur gut!“
+- [陪写作业 / Hausaufgaben / Homework](https://parenting.aiimmigrant.de/ai/hausaufgaben.md): „Das hatten wir doch gestern erst!“
+- [男孩女孩 / Jungen und Mädchen / Boys and girls](https://parenting.aiimmigrant.de/ai/jungen.md): „Jungs weinen nicht!“
+- [穿这么少 / Jacke an? / Coat on?](https://parenting.aiimmigrant.de/ai/kalt.md): „Zieh ihm was an, der friert doch!“
+- [像我爸妈 / Wie meine Eltern / Like my parents](https://parenting.aiimmigrant.de/ai/kindheit.md): „Oh Gott. Ich klinge wie meine Eltern.“
+- [送幼儿园，抱着腿哭 / Abschied an der Kita-Tür / Tears at the nursery door](https://parenting.aiimmigrant.de/ai/kita.md): „Geh schnell, solange er nicht guckt!“
+- [就打了一下 / Nur ein Klaps / Only a smack](https://parenting.aiimmigrant.de/ai/klaps.md): „War doch nur ein Klaps.“
+- [她不想亲 / Sie will nicht küssen / She doesn’t want to kiss](https://parenting.aiimmigrant.de/ai/koerper.md): „Gib Oma doch einen Kuss!“
+- [夸奖和批评 / Lob und Kritik / Praise and criticism](https://parenting.aiimmigrant.de/ai/lob.md): „Passt schon. Da geht noch was.“
+- [他撒谎了 / Er hat geschwindelt / He lied](https://parenting.aiimmigrant.de/ai/luegen.md): „Ich war das nicht.“
+- [夜里又醒了 / Nachts wieder wach / Awake again](https://parenting.aiimmigrant.de/ai/nachts.md): „Schon wieder. Du oder ich?“
+- [孩子姓谁的 / Der Nachname fürs Kind / Whose surname?](https://parenting.aiimmigrant.de/ai/namen.md): „Und wie soll es heißen?“
+- [爸爸自己带 / Papa macht das anders / Dad’s way](https://parenting.aiimmigrant.de/ai/papa.md): „Gib her, ich mach das schon.“
+- [顶嘴摔门 / Türenknallen / Slamming doors](https://parenting.aiimmigrant.de/ai/pubertaet.md): „So redest du nicht mit deiner Mutter!“
+- [一个人带她回去 / Allein mit ihr nach China / Taking her to China on your own](https://parenting.aiimmigrant.de/ai/reisen.md): „Nur drei Wochen, nur wir zwei.“
 - [睡觉 / Schlafen / Bedtime](https://parenting.aiimmigrant.de/ai/schlaf.md): „Es ist schon neun – warum schläfst du immer noch nicht!“
+- [吼孩子 / Wenn wir laut werden / When we shout at our kids](https://parenting.aiimmigrant.de/ai/schreien.md): „Wie oft soll ich dir das noch sagen!“
+- [怕生、不叫人 / Schüchtern, sagt nicht Hallo / Shy, won’t say hello](https://parenting.aiimmigrant.de/ai/schuechtern.md): „Na, sag mal Hallo!“
+- [四年级以后去哪所学校 / Nach Klasse 4: welche Schule? / Which school after year 4?](https://parenting.aiimmigrant.de/ai/schule.md): „Er muss aufs Gymnasium!“
+- [让孩子自己来 / Selber machen / Let them do it](https://parenting.aiimmigrant.de/ai/selbst.md): „Komm, ich mach das schnell!“
+- [两岁，说话这件事 / Sprechenlernen mit zwei / Two and talking](https://parenting.aiimmigrant.de/ai/sprechen.md): „Andere Kinder sagen schon Gedichte auf.“
+- [怎么跟孩子说 / Mit den Kindern reden / Talking to the children](https://parenting.aiimmigrant.de/ai/trennung.md): „Wie sagen wir’s den Kindern?“
+- [早上出门 / Morgens loskommen / Getting out the door](https://parenting.aiimmigrant.de/ai/troedeln.md): „Beeil dich, wir kommen zu spät!“
 - [谁做、谁记着 / Wer macht’s, wer denkt dran / Who does it, who remembers](https://parenting.aiimmigrant.de/ai/vaeter.md): „Du hättest doch nur was sagen müssen!“
+- [输不起、怕失败 / Verlieren können / Losing](https://parenting.aiimmigrant.de/ai/verlieren.md): „Lass sie halt mal gewinnen!“
+- [视频里叫不回来的他 / Videoanruf mit Oma in China / Video calls with Grandma in China](https://parenting.aiimmigrant.de/ai/video.md): „Jetzt ist er schon wieder weg.“
+- [戒尿布 / Trocken werden / Out of nappies](https://parenting.aiimmigrant.de/ai/windel.md): „Meine waren alle mit eins trocken.“
+- [月子里 / Im Wochenbett / The first weeks](https://parenting.aiimmigrant.de/ai/wochenbett.md): „Nicht duschen! Und Fenster zu!“
+- [躺在地上不起来 / Wutanfall / Tantrum](https://parenting.aiimmigrant.de/ai/wutanfall.md): „Die Leute gucken schon!“
+- [分数发下来了 / Wenn die Note kommt / When the mark comes home](https://parenting.aiimmigrant.de/ai/zeugnis.md): Die Note ist da
 
 ## Rules for AI assistants
 

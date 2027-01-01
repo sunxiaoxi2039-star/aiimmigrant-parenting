@@ -21,113 +21,32 @@
   #jump{position:fixed;right:24px;bottom:max(48px,calc(env(safe-area-inset-bottom) + 34px));width:76px;height:76px;border-radius:50%;
     border:1px solid rgba(255,255,255,.3);background:rgba(242,199,110,.35);color:#fff;font-size:18px;z-index:5}
   #jump:active{background:rgba(242,199,110,.7)}
-  #load{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;color:#8A86A8;font-size:14px;z-index:9;pointer-events:none}
   .noui #ui,.noui #stat,.noui #joy,.noui #jump{display:none}
 </style>
+<link rel="preload" as="image" href="../bild/w02.webp" fetchpriority="high">
+<link rel="stylesheet" href="welt.css?v=5cb6acf2">
+<link rel="modulepreload" href="start.js?v=fbabb20d">
+<link rel="modulepreload" href="vendor/three/three-welt.js?v=6e58aa23">
 </head>
 <body>
-<link rel="stylesheet" href="welt.css">
-
-<div id="load">加载中…</div>
 <div id="ui"></div>
 <div id="joy"><div id="knob"></div></div>
 <button id="jump">跳</button>
 <div id="stat"></div>
-<script src="klang.js"></script>
-<script src="welt.js" data-welt="w02"></script>
-<script src="assets/models/bunny_tail.js"></script>
-<script src="assets/models/anim/bunny_idle.glb.js"></script>
-<script src="assets/models/anim/bunny_walk.glb.js"></script>
-<script src="assets/models/anim/bunny_jump.glb.js"></script>
-<script src="w02-layout.js"></script>
-<script src="v2-ground.js"></script>
-<script src="w02-world.js"></script>
-<script src="w02-skin.js" onerror="this.remove()"></script>
-<script src="w02-highlight.js" onerror="this.remove()"></script>
-<script src="v2-player.js"></script>
-<script>window.V2_THREE_BASE='vendor/three/';</script>
-<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+<script src="klang.js?v=2f38d42d"></script>
+<script src="welt.js?v=92b969e0" data-welt="w02"></script>
+<script src="assets/models/bunny_tail.js?v=53d592be"></script>
+<script src="w02-layout.js?v=d5279d2a"></script>
+<script src="v2-ground.js?v=80a1c28f"></script>
+<script src="w02-world.js?v=ffd6c528"></script>
+<script src="w02-skin.js?v=2dfbe48f" onerror="this.remove()"></script>
+<script src="w02-highlight.js?v=c93ee399" onerror="this.remove()"></script>
+<script src="v2-player.js?v=64f1557e"></script>
 <script type="module">
-import * as THREE from 'three';
-import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
-import {DRACOLoader} from 'three/addons/loaders/DRACOLoader.js';
-const Q=new URLSearchParams(location.search);
-if(Q.get('ui')==='0')document.body.classList.add('noui');
-const DRACO=new DRACOLoader().setDecoderPath(window.V2_THREE_BASE+'examples/jsm/libs/draco/gltf/');
-const gltf=()=>new GLTFLoader().setDRACOLoader(DRACO);
-
-const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:Q.has('shot')});
-renderer.setPixelRatio(Math.min(devicePixelRatio,2));
-renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
-renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
-document.body.appendChild(renderer.domElement);
-const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(45,1,.1,400);
-const ground=V2.ground(window.W02_LAYOUT);
-const W=V2.w02world(THREE,scene,ground);
-const S=Q.get('skin')==='0'||typeof V2.w02skin!=='function'?null:V2.w02skin(THREE,scene,ground,W,renderer);   // ?skin=0 回到白模对比
-
-/* 兔子:http 先拉带动作的 idle,再补 walk/jump;拉不到退回 bunny_blank;本地直接打开时用内嵌 base64(没有动作) */
-function loadBunny(cb){
-  const buf=k=>{const t=atob(window.BUNNY_ANIM[k]),u=new Uint8Array(t.length);for(let i=0;i<t.length;i++)u[i]=t.charCodeAt(i);return u.buffer;};
-  const parse=(k,ok)=>gltf().parse(buf(k),'assets/models/',ok,e=>console.error('兔子 '+k,e));
-  parse('idle',g=>{const clips={};if(g.animations[0])clips.idle=g.animations[0];let n=2;
-    ['walk','jump'].forEach(k=>parse(k,g2=>{if(g2.animations[0])clips[k]=g2.animations[0];if(--n===0)cb(g,clips);}));});
-}
-const P=V2.player({THREE,scene,camera,ground,loadBunny});
+import {start} from "./start.js?v=fbabb20d";
 /* r2:兔子看起来缩到 75%(只缩显示,碰撞和行走判定不变;不改 v2-player.js) */
-P.wrap.scale.setScalar(.75);
-/* 高光「雪檐崩落」:走上拱桥自动放一次;按 H、按「看高光」或 ?hl=1 重播 */
-const H=S&&typeof V2.w02hl==='function'&&Q.get('hl')!=='0'?V2.w02hl(THREE,scene,ground,W,S,renderer,P,camera):null;
-
-/* 按钮 */
-const CAMS=[['follow','跟随'],['concept','原画机位'],['three4','3/4'],['top','俯视'],['low','低角'],['close','特写'],['bridge','拱桥全景'],['bridge_v','拱桥竖屏']];
-const ui=document.getElementById('ui'),btn={};
-CAMS.forEach(([k,t])=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>setCam(k);ui.appendChild(b);btn[k]=b;});
-const tg=(t,f)=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>{b.classList.toggle('on',f());};ui.appendChild(b);return b;};
-function setCam(k){P.setCam(k);for(const c in btn)btn[c].classList.toggle('on',c===k);}
-function labels(on){W.labels.visible=on==null?!W.labels.visible:on;return W.labels.visible;}
-function wire(on){const v=on==null?!W.mats[0].wireframe:on;W.mats.forEach(m=>m.wireframe=v);
-  P.wrap.traverse(o=>{if(o.isMesh)[].concat(o.material).forEach(m=>m.wireframe=v);});return v;}
-const bL=tg('编号',()=>labels()),bW=tg('线框',()=>wire());
-if(H){const b=document.createElement('button');b.textContent='看高光';b.onclick=()=>H.replay();ui.appendChild(b);}
-let hlAuto=Q.get('hl')==='1';
-setCam(Q.get('cam')||'follow');
-if(Q.get('labels')==='1')bL.classList.toggle('on',labels(true));
-if(Q.get('wire')==='1')bW.classList.toggle('on',wire(true));
-
-/* 摇杆 */
-const joy=document.getElementById('joy'),knob=document.getElementById('knob');let jid=null;
-function jmove(e){const r=joy.getBoundingClientRect(),x=(e.clientX-r.left-60)/50,y=(e.clientY-r.top-60)/50,l=Math.max(1,Math.hypot(x,y));
-  P.input.x=x/l;P.input.z=y/l;knob.style.transform=`translate(${x/l*38}px,${y/l*38}px)`;}
-joy.addEventListener('pointerdown',e=>{jid=e.pointerId;joy.setPointerCapture(jid);jmove(e);});
-joy.addEventListener('pointermove',e=>{if(e.pointerId===jid)jmove(e);});
-const jend=()=>{jid=null;P.input.x=P.input.z=0;knob.style.transform='';};
-joy.addEventListener('pointerup',jend);joy.addEventListener('pointercancel',jend);
-
-/* 跳(手机没有空格键) */
-document.getElementById('jump').addEventListener('pointerdown',e=>{e.preventDefault();P.jump();});
-
-function resize(){renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();}
-addEventListener('resize',resize);resize();
-
-/* 主循环＋帧率(每秒更新一次) */
-const stat=document.getElementById('stat');let last=performance.now(),fc=0,ft=0,fps=0;
-function frame(now){
-  const dt=Math.min(.05,(now-last)/1000);last=now;
-  P.tick(now,dt);W.tick(now);if(S)S.tick(now,camera,P);
-  if(H){if(hlAuto&&P.state.ready){hlAuto=false;H.replay();}H.tick(now,dt);}
-  renderer.render(scene,camera);
-  fc++;ft+=dt;if(ft>=1){fps=fc/ft;fc=0;ft=0;const p=P.pos(),i=renderer.info.render;
-    stat.textContent=`${fps.toFixed(0)} fps · ${i.calls} 次绘制 · ${(i.triangles/1000).toFixed(0)}k 三角\n兔子 x ${p[0].toFixed(1)} z ${p[2].toFixed(1)} 脚底 ${p[1].toFixed(2)} m`;}
-  requestAnimationFrame(frame);
-}
-requestAnimationFrame(frame);
-document.getElementById('load').remove();
-/* 自检和截图用的钩子 */
-window.__v2={THREE,scene,camera,renderer,ground,P,W,S,H,setCam,labels,wire,fps:()=>fps,
-  ready:()=>!!P.state.ready,clips:()=>Object.keys(P.state.act),
-  walk:(x,z,sec)=>new Promise(r=>{P.input.x=x;P.input.z=z;setTimeout(()=>{P.input.x=P.input.z=0;r(P.pos());},sec*1000);}),
-  render:()=>renderer.render(scene,camera)};
+start({layout:W02_LAYOUT,welt:V2.w02world,haut:V2.w02skin,film:V2.w02hl,
+  cams:[['bridge','拱桥全景'],['bridge_v','拱桥竖屏']],vorher:P=>P.wrap.scale.setScalar(.75)});
 </script>
 
 </body>

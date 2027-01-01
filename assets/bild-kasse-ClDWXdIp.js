@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-B-hcVAMW.js";import{r as t}from"./router-CM69UkbF.js";var n=e(),r=({stand:e,alt:r})=>(0,n.jsx)(`img`,{className:`foto`,src:t(e===2?`wutanfall-5`:`wutanfall-4`),alt:r,width:`1200`,height:`800`,loading:`lazy`,decoding:`async`});export{r as Kasse,r as default};

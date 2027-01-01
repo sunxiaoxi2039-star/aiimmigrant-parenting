@@ -1,0 +1,30 @@
+{
+ "id": "/zh/",
+ "name": "Parenting 中德家庭育儿",
+ "short_name": "Parenting",
+ "description": "爸妈为孩子吵的那些事，和今晚能说的一句话。",
+ "lang": "zh-Hans",
+ "start_url": "/zh/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#edf5f8",
+ "theme_color": "#edf5f8",
+ "icons": [
+  {
+   "src": "/app/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/app/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/app/icon-512-rund.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

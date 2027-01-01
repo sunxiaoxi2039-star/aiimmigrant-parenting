@@ -1,1 +1,0 @@
-import{H as e}from"./router-CM69UkbF.js";var t=`parenting-woche`,n=(e=new Date)=>`${e.getFullYear()}-${String(e.getMonth()+1).padStart(2,`0`)}-${String(e.getDate()).padStart(2,`0`)}`;function r(){try{let n=JSON.parse(e(t));return n&&typeof n.id==`string`&&Number.isInteger(n.n)&&n.n>=0&&n.n<=7?n:null}catch{return null}}export{n,r,t};

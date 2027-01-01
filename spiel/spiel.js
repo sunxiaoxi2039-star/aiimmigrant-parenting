@@ -1,4 +1,4 @@
-/* /spiel/ 上仅有的一点脚本：复制一句话、把另一种语言发给另一半、打印纸棋盘、记住选的语言（和站里别的页同一个键）。
+/* /spiel/ 上仅有的一点脚本：吃子棋、“谁先说”转盘、旧链接打开收着的条目、复制一句话、把另一种语言发给另一半、打印纸棋盘、记住选的语言（和站里别的页同一个键）。
    关掉脚本也能看、能点开游戏和小世界；需要脚本的按钮本来就藏着。 */
 (function () {
   "use strict";
@@ -40,107 +40,200 @@
   });
   [].forEach.call(document.querySelectorAll("[data-spiel]"), spiel);
 
-  // 5×5 吃子棋：两个人轮流点；先吃到对方一颗的赢。规则和页面上印的那六条一样。
+  // 5×5 吃子棋：两个人轮流点，或者跟小兔下；先拿到对方一颗的赢。规则和页面上那七条一样。
   function spiel(box) {
-    var T = JSON.parse(box.getAttribute("data-spiel"));
-    var N = 5, NS = "http://www.w3.org/2000/svg";
-    var svg = box.querySelector("svg"), stand = box.querySelector(".stand"), neu = box.querySelector(".neu");
-    var steine = document.createElementNS(NS, "g"), punkte = document.createElementNS(NS, "g");
-    var brett, dran, ende;
-    function at(i) { return 10 + 20 * i; }
-    function kreis(x, y, r, attrs) {
-      var c = document.createElementNS(NS, "circle");
-      c.setAttribute("cx", x); c.setAttribute("cy", y); c.setAttribute("r", r);
-      for (var k in attrs) c.setAttribute(k, attrs[k]);
-      return c;
-    }
-    function nachbarn(i) {
-      var x = i % N, y = Math.floor(i / N), out = [];
-      if (x > 0) out.push(i - 1); if (x < N - 1) out.push(i + 1);
-      if (y > 0) out.push(i - N); if (y < N - 1) out.push(i + N);
-      return out;
+    var T = JSON.parse(box.getAttribute("data-spiel")), N = 5, DUNKEL = 1, HELL = 2, KOMMA = /^zh/.test(document.documentElement.lang) ? "，" : ", ";
+    var feld = box.querySelector(".brett"), stand = box.querySelector(".stand"), gross = stand.querySelector("b"), dazu = stand.querySelector(".dazu");
+    var zurueck = box.querySelector(".zurueck"), neu = box.querySelector(".neu");
+    var ruhig = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
+    var brett, dran, ende, verlauf, uhr = null, gegenHase = false, mut = 0.2, punkte = [];
+
+    // ── 规则 ──
+    var NACHBARN = [];
+    for (var n = 0; n < N * N; n++) {
+      var nx = n % N, ny = Math.floor(n / N), um = [];
+      if (nx > 0) um.push(n - 1); if (nx < N - 1) um.push(n + 1);
+      if (ny > 0) um.push(n - N); if (ny < N - 1) um.push(n + N);
+      NACHBARN.push(um);
     }
     // 一块连着的子和它的气
     function gruppe(b, start) {
-      var farbe = b[start], gesehen = {}, frei = {}, stapel = [start], teile = [];
+      var gesehen = {}, frei = {}, stapel = [start], teile = [];
       gesehen[start] = true;
       while (stapel.length) {
         var i = stapel.pop(); teile.push(i);
-        nachbarn(i).forEach(function (j) {
+        NACHBARN[i].forEach(function (j) {
           if (b[j] === 0) frei[j] = true;
-          else if (b[j] === farbe && !gesehen[j]) { gesehen[j] = true; stapel.push(j); }
+          else if (b[j] === b[start] && !gesehen[j]) { gesehen[j] = true; stapel.push(j); }
         });
       }
       return { teile: teile, frei: Object.keys(frei).length };
     }
-    function name(f) { return f === 1 ? T.schwarz : T.weiss; }
-    function fuellen(vorlage, werte) { return vorlage.replace(/\{(\w+)\}/g, function (m, k) { return werte[k]; }); }
-    function malen(gefahr) {
-      while (steine.firstChild) steine.removeChild(steine.firstChild);
-      brett.forEach(function (v, i) {
-        if (!v) return;
-        var x = at(i % N), y = at(Math.floor(i / N));
-        steine.appendChild(kreis(x, y, 8.6, v === 1 ? { fill: "#22303a" } : { fill: "#fff", stroke: "#3f4f5a", "stroke-width": ".8" }));
-        if (gefahr && gefahr[i]) steine.appendChild(kreis(x, y, 9.6, { fill: "none", stroke: "#cf3529", "stroke-width": "1.4", "stroke-dasharray": "3 2" }));
+    // 在 i 落一颗：不许下就回 null，否则回新的棋盘和被拿走的子
+    function zug(b, i, farbe) {
+      if (b[i] !== 0) return null;
+      var c = b.slice(), weg = []; c[i] = farbe;
+      NACHBARN[i].forEach(function (j) {
+        if (c[j] !== 3 - farbe) return;
+        var g = gruppe(c, j);
+        if (g.frei === 0) g.teile.forEach(function (k) { if (weg.indexOf(k) < 0) weg.push(k); });
       });
-      [].forEach.call(punkte.children, function (c, i) {
-        var was = brett[i] === 0 ? T.leer : name(brett[i]);
-        c.setAttribute("aria-label", fuellen(T.ort, { x: (i % N) + 1, y: Math.floor(i / N) + 1 }) + ", " + was);
-      });
+      if (!weg.length && gruppe(c, i).frei === 0) return null;
+      weg.forEach(function (k) { c[k] = 0; });
+      return { brett: c, weg: weg };
     }
-    function sagen(text, sieg) { stand.textContent = text; stand.classList.toggle("sieg", !!sieg); }
+    function zuege(farbe) { return brett.map(function (v, i) { return i; }).filter(function (i) { return zug(brett, i, farbe); }); }
+    function bedroht(b) {
+      var out = {};
+      b.forEach(function (v, i) { if (v && !(i in out)) { var g = gruppe(b, i); g.teile.forEach(function (k) { out[k] = g.frei === 1; }); } });
+      return out;
+    }
+
+    // ── 小兔：会下，但常常看漏。孩子赢了它就认真一点，孩子输了它就更马虎 ──
+    function eins(liste) { return liste[Math.floor(Math.random() * liste.length)]; }
+    function hasenzug() {
+      var alle = zuege(HELL), fang = alle.filter(function (i) { return zug(brett, i, HELL).weg.length; });
+      if (fang.length && Math.random() < mut) return eins(fang);
+      var rest = alle.filter(function (i) { return fang.indexOf(i) < 0; });
+      if (rest.length && Math.random() < 0.3 - mut) return eins(rest);        // 走神了，随便放
+      var sicher = rest.filter(function (i) { return gruppe(zug(brett, i, HELL).brett, i).frei > 1; });
+      var not = bedroht(brett), rettung = sicher.filter(function (i) { return NACHBARN[i].some(function (j) { return brett[j] === HELL && not[j]; }); });
+      if (rettung.length && Math.random() < mut + 0.25) return eins(rettung);
+      var nah = sicher.filter(function (i) { return NACHBARN[i].some(function (j) { return brett[j] === DUNKEL; }); });
+      return eins(nah.length && Math.random() < 0.7 ? nah : sicher.length ? sicher : rest.length ? rest : alle);
+    }
+
+    // ── 画出来 ──
+    function fuellen(vorlage, werte) { return vorlage.replace(/\{(\w+)\}/g, function (m, k) { return werte[k]; }); }
+    function name(f) { return f === DUNKEL ? T.schwarz : T.weiss; }
+    function ort(i) { return fuellen(T.ort, { x: (i % N) + 1, y: Math.floor(i / N) + 1 }); }
+    function sagen(text, klein, bild, sieg) {
+      gross.textContent = text; dazu.textContent = klein;
+      stand.setAttribute("data-dran", bild); stand.classList.toggle("sieg", !!sieg);
+    }
+    function malen(frisch, weg, sieger) {
+      var not = ende ? {} : bedroht(brett);
+      punkte.forEach(function (p, i) {
+        var v = brett[i], alt = p.querySelector(".stein:not(.weg)");
+        if (alt && weg && weg.indexOf(i) >= 0) {        // 被拿走的那颗跳出棋盘
+          alt.classList.add("weg");
+          setTimeout(function () { alt.remove(); }, ruhig.matches ? 0 : 700);
+        } else if (alt && (!v || !alt.classList.contains(v === DUNKEL ? "dunkel" : "hell"))) { alt.remove(); alt = null; }
+        if (v && !alt) { alt = document.createElement("span"); alt.className = "stein " + (v === DUNKEL ? "dunkel" : "hell") + (i === frisch ? " frisch" : ""); p.appendChild(alt); }
+        if (v) { alt.classList.toggle("not", !!not[i]); alt.classList.toggle("froh", !!sieger && v === sieger); }
+        p.setAttribute("aria-label", ort(i) + KOMMA + (v ? name(v) : T.leer));
+      });
+      feld.setAttribute("data-dran", ende ? "" : dran === DUNKEL ? "dunkel" : gegenHase ? "warten" : "hell");
+      feld.classList.toggle("leer", !verlauf.length);
+      zurueck.setAttribute("aria-disabled", String(!verlauf.length));
+      neu.classList.toggle("ruft", !!ende);
+      return Object.keys(not).some(function (k) { return not[k]; });
+    }
+    function anDerReihe(gefahr, i) {
+      var klein = gefahr ? T.gefahr : !verlauf.length ? T.start : gegenHase ? T.weiterHase : T.weiter;
+      if (gegenHase) {
+        if (dran === HELL) sagen(T.haseDenkt, gefahr ? T.gefahr : T.weiterHase, "hase");
+        else sagen(T.duDran, klein, "dunkel");
+        if (dran === DUNKEL && i !== undefined) { var h = document.createElement("span"); h.className = "sr"; h.textContent = " " + fuellen(T.hasePlatz, { ort: ort(i) }); dazu.appendChild(h); }
+      } else sagen(fuellen(T.zug, { wer: name(dran) }), klein, dran === DUNKEL ? "dunkel" : "hell");
+    }
     function setzen(i) {
-      if (ende || brett[i] !== 0) return;
-      var b = brett.slice(); b[i] = dran;
-      var gefangen = [];
-      nachbarn(i).forEach(function (j) {
-        if (b[j] === 3 - dran) { var g = gruppe(b, j); if (g.frei === 0) g.teile.forEach(function (k) { if (gefangen.indexOf(k) < 0) gefangen.push(k); }); }
-      });
-      if (!gefangen.length && gruppe(b, i).frei === 0) { sagen(T.selbst); return; }
-      gefangen.forEach(function (k) { b[k] = 0; });
-      brett = b;
-      if (gefangen.length) { ende = true; malen(); sagen(fuellen(T.gewonnen, { wer: name(dran) }), true); neu.hidden = false; return; }
-      var gefahr = {}, schon = {};
-      brett.forEach(function (v, k) {
-        if (!v || schon[k]) return;
-        var g = gruppe(brett, k);
-        g.teile.forEach(function (t) { schon[t] = true; if (g.frei === 1) gefahr[t] = true; });
-      });
+      if (ende) return;
+      var z = zug(brett, i, dran);
+      if (!z) { if (!brett[i]) { dazu.textContent = T.selbst; wackeln(punkte[i]); } return; }
+      verlauf.push({ brett: brett, dran: dran });
+      brett = z.brett;
+      if (z.weg.length) {
+        ende = true; malen(i, z.weg, dran);
+        if (gegenHase) { mut = Math.max(0, Math.min(0.9, mut + (dran === DUNKEL ? 0.15 : -0.25))); sagen(dran === DUNKEL ? T.duGewinnst : T.haseGewinnt, T.nochmal, dran === DUNKEL ? "dunkel" : "hase", true); }
+        else sagen(fuellen(T.gewonnen, { wer: name(dran) }), T.nochmal, dran === DUNKEL ? "dunkel" : "hell", true);
+        if (!gegenHase || dran === DUNKEL) feiern();
+        return;
+      }
       dran = 3 - dran;
-      malen(gefahr);
-      if (brett.indexOf(0) < 0) { ende = true; sagen(T.voll, true); neu.hidden = false; return; }
-      sagen(fuellen(T.zug, { wer: name(dran) }) + (Object.keys(gefahr).length ? " · " + T.gefahr : ""));
-      neu.hidden = false;
+      if (!zuege(dran).length) { ende = true; malen(i); sagen(T.voll, T.nochmal, "", true); return; }
+      anDerReihe(malen(i), i);
+      if (gegenHase && dran === HELL) uhr = setTimeout(function () { uhr = null; setzen(hasenzug()); }, 850);
+    }
+    function wackeln(p) { p.classList.remove("nein"); void p.offsetWidth; p.classList.add("nein"); }
+    function feiern() {        // 一把小毛毡片
+      if (ruhig.matches) return;
+      var alt = feld.querySelector(".schnipsel"); if (alt) alt.remove();
+      var wolke = document.createElement("span"); wolke.className = "schnipsel"; wolke.setAttribute("aria-hidden", "true");
+      for (var k = 0; k < 22; k++) {
+        var s = document.createElement("i"), w = Math.random() * 2 * Math.PI, weit = 24 + Math.random() * 34;
+        s.className = "f" + (k % 5);
+        s.style.setProperty("--x", (Math.cos(w) * weit).toFixed(1) + "cqw"); s.style.setProperty("--y", (Math.sin(w) * weit - 14).toFixed(1) + "cqw");
+        s.style.setProperty("--r", Math.round(Math.random() * 540 - 270) + "deg"); s.style.animationDelay = Math.round(Math.random() * 160) + "ms";
+        wolke.appendChild(s);
+      }
+      feld.appendChild(wolke);
+      setTimeout(function () { wolke.remove(); }, 2000);
     }
     function start() {
+      if (uhr) { clearTimeout(uhr); uhr = null; }
       brett = []; for (var i = 0; i < N * N; i++) brett.push(0);
-      dran = 1; ende = false; neu.hidden = true; malen(); sagen(fuellen(T.zug, { wer: name(dran) }));
+      dran = DUNKEL; ende = false; verlauf = []; malen(); anDerReihe(false);
     }
-    // 静态示意子去掉，只留线；点的地方放在最上面
-    [].forEach.call(svg.querySelectorAll("circle"), function (c) { c.remove(); });
-    for (var i = 0; i < N * N; i++) {
-      var c = kreis(at(i % N), at(Math.floor(i / N)), 10, { "class": "punkt", role: "button", tabindex: "0" });
-      (function (i) {
-        c.addEventListener("click", function () { setzen(i); });
-        c.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setzen(i); } });
-      })(i);
-      punkte.appendChild(c);
-    }
-    svg.appendChild(steine); svg.appendChild(punkte);
-    svg.classList.add("aktiv");
-    svg.removeAttribute("aria-hidden");
-    svg.setAttribute("role", "group"); svg.setAttribute("aria-label", T.brett);
-    neu.textContent = T.neu;
+    zurueck.addEventListener("click", function () {
+      if (!verlauf.length) return;
+      if (uhr) { clearTimeout(uhr); uhr = null; }
+      var v;
+      do { v = verlauf.pop(); } while (gegenHase && v.dran === HELL && verlauf.length);
+      brett = v.brett; dran = v.dran; ende = false;
+      anDerReihe(malen());
+    });
     neu.addEventListener("click", start);
+    [].forEach.call(box.querySelectorAll("[name=modus]"), function (r) {
+      r.checked = r.value === "zwei";
+      r.addEventListener("change", function () { gegenHase = r.value === "hase"; start(); });
+    });
+
+    // ── 二十五个交叉点：都是按钮。Tab 只停一次，进来以后用方向键走 ──
+    feld.setAttribute("role", "group"); feld.setAttribute("aria-label", T.brett);
+    for (var i = 0; i < N * N; i++) (function (i) {
+      var p = document.createElement("button");
+      p.type = "button"; p.className = "punkt"; p.tabIndex = i === 12 ? 0 : -1;
+      p.addEventListener("click", function () { if (!(gegenHase && dran === HELL)) setzen(i); });
+      p.addEventListener("focus", function () { punkte.forEach(function (q, k) { q.tabIndex = k === i ? 0 : -1; }); });
+      p.addEventListener("keydown", function (e) {
+        var x = i % N, y = Math.floor(i / N);
+        if (e.key === "ArrowLeft") x--; else if (e.key === "ArrowRight") x++; else if (e.key === "ArrowUp") y--; else if (e.key === "ArrowDown") y++; else return;
+        e.preventDefault();
+        if (x >= 0 && x < N && y >= 0 && y < N) punkte[y * N + x].focus();
+      });
+      punkte.push(p); feld.appendChild(p);
+    })(i);
+    box.classList.add("aktiv");
     start();
   }
+
+  // 旧的 # 链接：指到收着的条目里面，就把那一条打开，再滚过去
+  function aufmachen(hash, sanft) {
+    var id; try { id = decodeURIComponent(hash.slice(1)); } catch (e) { return false; }
+    var ziel = id && document.getElementById(id); if (!ziel) return false;
+    for (var e = ziel; e; e = e.parentElement) if (e.tagName === "DETAILS") e.open = true;
+    ziel.scrollIntoView({ behavior: sanft && !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) ? "smooth" : "instant", block: "start" });
+    return true;
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey) return;
+    var hash = a.getAttribute("href"); if (!aufmachen(hash, true)) return;
+    e.preventDefault();
+    if (location.hash !== hash) history.pushState(null, "", hash);
+    var ziel = document.getElementById(hash.slice(1)), halt = ziel.tagName === "DETAILS" ? ziel.querySelector("summary") : ziel;
+    if (halt === ziel) halt.tabIndex = -1;
+    halt.focus({ preventScroll: true });
+  });
+  window.addEventListener("hashchange", function () { aufmachen(location.hash); });
+  if (location.hash) aufmachen(location.hash);
 
   [].forEach.call(document.querySelectorAll("[data-rad]"), rad);
 
   // “谁先说”转盘：名字只放在这台手机的浏览器里（键 spiel-wer-zuerst），不发到任何地方
   function rad(box) {
     var T = JSON.parse(box.getAttribute("data-rad")), KEY = "spiel-wer-zuerst", NS = "http://www.w3.org/2000/svg";
-    var FARBEN = ["#14566e", "#b3261b", "#2a6b4c", "#8a5200", "#3f4f5a", "#6a3f7a"];
+    var FARBEN = ["#1f6f8b", "#b8402f", "#2f7550", "#8d5a10", "#4a5b8c", "#7a4f8e"];
     var namen = null, winkel = 0, dreht = false;
     try { var gespeichert = JSON.parse(localStorage.getItem(KEY)); if (Array.isArray(gespeichert)) namen = gespeichert.filter(function (n) { return typeof n === "string"; }).slice(0, 6); } catch (e) { namen = null; }
     if (!namen || !namen.length) namen = T.standard.slice();
@@ -148,11 +241,11 @@
     function svg(tag, attrs) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); return e; }
     var bild = svg("svg", { "class": "radbild", viewBox: "-104 -114 208 220", "aria-hidden": "true", focusable: "false" });
     var scheibe = svg("g", {});
-    bild.appendChild(svg("circle", { r: "102", fill: "#fffdf8", stroke: "#cbdae1", "stroke-width": "2" }));
+    bild.appendChild(svg("circle", { r: "102", fill: "#fffdf8", stroke: "#b98149", "stroke-width": "4" }));
     bild.appendChild(scheibe);
     bild.appendChild(svg("circle", { r: "14", fill: "#fffdf8", stroke: "#22303a", "stroke-width": "2" }));
     bild.appendChild(svg("path", { d: "M-11 -112 L11 -112 L0 -86 Z", fill: "#22303a", stroke: "#fffdf8", "stroke-width": "2" }));
-    var knopf = el("button", { type: "button", "class": "knopf haupt" }, T.drehen);
+    var knopf = el("button", { type: "button", "class": "knopf" }, T.drehen);
     var wer = el("p", { "class": "wer", role: "status", "aria-live": "polite" });
     var form = el("fieldset", { "class": "radnamen" });
     var legende = el("legend", {}, T.namen), felder = el("div", { "class": "felder" }), unten = el("div", { "class": "unten" });

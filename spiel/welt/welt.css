@@ -23,18 +23,41 @@
   max-width: calc(100vw - 32px); text-align: center; padding: 9px 16px; border-radius: 18px; background: rgba(20, 24, 40, .66); color: #fff;
   font: 16px/1.4 -apple-system, "PingFang SC", "Noto Sans SC", system-ui, sans-serif; transition: opacity .6s; pointer-events: none;
 }
-#load { display: none !important; }
+/* 装着的时候：浅底、木框里一张世界的图、名字、走到哪了。画出第一眼（html.da）就收掉。框和墙纸是站里那几张小图 */
+@font-face { font-family: "Rund L"; font-weight: 800; font-display: swap; src: url("../fonts/rund-latin.woff2") format("woff2"); }
+@font-face { font-family: "T spiel"; font-weight: 800; font-display: swap; src: url("../fonts/t-spiel.woff2") format("woff2"); unicode-range: U+2014, U+2018-201D, U+2026, U+2E80-9FFF, U+FF00-FFEF; }
+html:not(.da), html:not(.da) body { background: #edf5f8; color-scheme: light; }
+html:not(.da) :is(#ui, #joy, #jump) { visibility: hidden; }
 #wait {
-  position: fixed; inset: 0; z-index: 5; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
-  padding: 24px; background: #16203a; color: #fff; text-align: center; font: 18px/1.6 -apple-system, "PingFang SC", "Noto Sans SC", system-ui, sans-serif;
+  position: fixed; inset: 0; z-index: 5; display: flex; flex-direction: column; align-items: center; justify-content: safe center; gap: 12px; overflow: auto;
+  padding: calc(max(10px, env(safe-area-inset-top)) + 64px) 22px 24px; background: linear-gradient(rgb(252 252 253/.74) 0 0), url(../../optik/wand.webp) 0 0/330px #edf5f8;
+  color: #22303a; text-align: center; font: 18px/1.5 -apple-system, "PingFang SC", "Noto Sans SC", system-ui, sans-serif;
 }
-#wait img { width: min(92vw, 560px); height: auto; border-radius: 22px; opacity: .92; }
-#wait p { margin: 0; max-width: 22em; }
-#wait small { font-size: 13px; opacity: .75; }
-#wait:not(.fail) p::after { content: ""; display: block; width: 42px; height: 42px; margin: 14px auto 0; border-radius: 50%; border: 5px solid rgba(255, 255, 255, .25); border-top-color: #f2c76e; animation: welt-spin 1s linear infinite; }
-@keyframes welt-spin { to { transform: rotate(360deg); } }
-@media (prefers-reduced-motion: reduce) { #wait p::after { animation: none; } }
-#wait .big { display: flex; align-items: center; min-height: 60px; padding: 0 34px; border-radius: 30px; background: #f2c76e; color: #1e2a5a; font-weight: 700; font-size: 22px; text-decoration: none; }
+#wait .fenster {
+  --b: 11px; position: relative; display: block; flex: none; box-sizing: border-box; width: min(100%, 460px, 62vh); padding: var(--b); border-radius: 5px;
+  background: url(../../optik/regal-brett.webp) 0 0 / auto var(--b) repeat-x, url(../../optik/regal-brett.webp) -150px 100% / auto var(--b) repeat-x, url(../../optik/regal-seite.webp) 0 0 / var(--b) auto repeat-y, url(../../optik/regal-seite.webp) 100% -120px / var(--b) auto repeat-y, #ac7c49;
+  box-shadow: 0 1px 2px rgba(60, 34, 4, .4), 0 12px 22px -8px rgba(60, 34, 4, .4);
+}
+#wait .fenster::after { content: ""; position: absolute; inset: var(--b); box-shadow: inset 0 0 0 1px rgba(72, 42, 8, .5), inset 0 4px 7px rgba(40, 22, 4, .5); }
+#wait img { display: block; width: 100%; height: auto; background: #dfedf3; }
+#wait h1 { margin: 10px 0 0; font: 800 30px/1.25 "Rund L", "T spiel", "Yuanti SC", "PingFang SC", "Noto Sans SC", system-ui, sans-serif; }
+#wait p { margin: 0; max-width: 22em; text-wrap: balance; }
+#wait small { font-size: 15px; color: #3f4f5a; }
+#wait .modell { font-size: 13px; color: #4b5b66; }
+#wait .balken { position: relative; flex: none; width: min(78vw, 320px); height: 14px; border-radius: 7px; overflow: hidden; background: #cbdae1; }
+#wait .balken i { position: absolute; inset: 0; border-radius: 7px; background: #1f6f8b; transform: scaleX(0); transform-origin: 0 50%; transition: transform .35s ease-out; }
+#wait .balken::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .55), transparent); animation: welt-lauf 1.5s linear infinite; } /* 搭世界那几秒页面是卡住的，这道光照样走 */
+@keyframes welt-lauf { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { #wait .balken::after { animation: none; display: none; } }
+#wait.fail :is(.balken, small) { display: none; }
+#komm {
+  position: fixed; z-index: 4; left: 50%; top: 46%; transform: translate(-50%, -50%); overflow: hidden; padding: 12px 22px 16px; border-radius: 22px; white-space: nowrap; pointer-events: none;
+  background: rgba(255, 253, 248, .94); color: #22303a; font: 700 18px/1.4 -apple-system, "PingFang SC", "Noto Sans SC", system-ui, sans-serif;
+}
+#komm[hidden] { display: none; }
+#komm i { position: absolute; left: 0; right: 0; bottom: 0; height: 5px; background: #1f6f8b; transform: scaleX(0); transform-origin: 0 50%; }
+#wait .big { display: flex; flex: none; align-items: center; justify-content: center; min-height: 60px; box-sizing: border-box; width: min(78vw, 280px); padding: 0 20px; border: 0; border-radius: 30px; background: #14566e; color: #fff; font-family: inherit; font-size: 21px; font-weight: 700; text-decoration: none; }
+#wait .leise { background: #fffdf8; color: #14566e; box-shadow: inset 0 0 0 2px #14566e; }
 #done {
   position: fixed; z-index: 6; left: 50%; top: 34%; transform: translateX(-50%); width: min(88vw, 340px); display: flex; flex-direction: column; align-items: center; gap: 12px;
   padding: 20px; border-radius: 24px; background: rgba(255, 250, 240, .96); color: #16302a; text-align: center; box-shadow: 0 8px 30px rgba(22, 48, 42, .3);
@@ -58,4 +81,4 @@ body.hl #done { display: none; }
 }
 #wave[hidden] { display: none; }
 body.hl #sound, body.hl #wave { display: none; }
-.noui #back, .noui #tip, .noui #wait, .noui #done, .noui #sound, .noui #wave { display: none; }
+.noui #back, .noui #tip, .noui #wait, .noui #komm, .noui #done, .noui #sound, .noui #wave { display: none; }

@@ -1,6 +1,7 @@
-/* 四个小世界共用的一层外壳（玩线，2026-12-26）：三种语言的按钮、大一点的返回、加载时说一声、
+/* 四个小世界共用的一层外壳（玩线，2026-12-26）：三种语言的按钮、大一点的返回、边装边说到哪了（进度、兔子来没来）、
    打不开时说清楚、换过角度后一推摇杆就回到跟着兔子。世界本身（场景、兔子、走路）不在这里改。
-   用法：<script src="welt.js" data-welt="w04"></script>，放在 #joy 之前或之后都行；语言看网址里的 ?lang=zh|de|en。 */
+   用法：<script src="welt.js" data-welt="w04"></script>，放在 #joy、#jump 后面、世界的脚本前面；语言看网址里的 ?lang=zh|de|en。
+   window.Welt 是给 start.js 报进度用的：schritt、hase、gezeigt、fehler、aus。 */
 (function () {
   "use strict";
   var me = document.currentScript, id = me.getAttribute("data-welt");
@@ -13,9 +14,9 @@
     w05: { zh: "日光圣殿", de: "Sonnentempel", en: "Sun Temple" }
   };
   var T = {
-    zh: { back: "回去", follow: "跟着兔子", view: "换个角度", show: "看动画", whale: "看鲸鱼", jump: "跳", done: "到啦！走到头了。", tip: "左手推圆盘走路，右手按“跳”", load: "小世界正在装……第一次要等一会儿", fail: "这台手机打不开这个小世界。先回去，玩别的。", modell: "兔子模型用 Tripo 生成，我们自己改过", sound: "声音", soundOn: "开声音", soundOff: "关声音", wave: "招招手" },
-    de: { back: "Zurück", follow: "Beim Hasen", view: "Ausblick", show: "Film ab", whale: "Wal!", jump: "Hüpf", done: "Angekommen! Hier ist das Ende.", tip: "Links laufen, rechts hüpfen", load: "Die Welt wird geladen … beim ersten Mal dauert es etwas", fail: "Auf diesem Gerät geht diese Welt leider nicht auf. Geh zurück und spiel etwas anderes.", modell: "Hasenmodell: mit Tripo erzeugt, von uns bearbeitet", sound: "Ton", soundOn: "Ton einschalten", soundOff: "Ton ausschalten", wave: "Winken" },
-    en: { back: "Back", follow: "Bunny", view: "View", show: "Watch", whale: "Whale!", jump: "Jump", done: "You made it to the end!", tip: "Left: walk. Right: jump.", load: "Loading the world … the first time takes a little while", fail: "This device can’t open this world. Go back and play something else.", modell: "Rabbit model: generated with Tripo, edited by us", sound: "Sound", soundOn: "Turn sound on", soundOff: "Turn sound off", wave: "Wave" }
+    zh: { back: "回去", follow: "跟着兔子", view: "换个角度", show: "看动画", whale: "看鲸鱼", jump: "跳", done: "到啦！走到头了。", tip: "左手推圆盘走路，右手按“跳”", laden: "正在铺小路……", bauen: "正在搭小世界……", erst: "第一次要等一会儿", hase: "兔子马上跳过来……", fail: "这台手机打不开这个小世界。先回去，玩别的。", netz: "网断了一下，小世界没装完。", weg: "画面断了一下，再打开一次就好。", nochmal: "再试一次", modell: "兔子模型用 Tripo 生成，我们自己改过", sound: "声音", soundOn: "开声音", soundOff: "关声音", wave: "招招手" },
+    de: { back: "Zurück", follow: "Beim Hasen", view: "Ausblick", show: "Film ab", whale: "Wal!", jump: "Hüpf", done: "Angekommen! Hier ist das Ende.", tip: "Links laufen, rechts hüpfen", laden: "Der Weg wird gelegt …", bauen: "Die kleine Welt wird aufgebaut …", erst: "Beim ersten Mal dauert es etwas", hase: "Der Hase hüpft gleich herbei …", fail: "Auf diesem Gerät geht diese Welt leider nicht auf. Geh zurück und spiel etwas anderes.", netz: "Das Netz war kurz weg, die Welt ist nicht ganz angekommen.", weg: "Das Bild ist kurz weggeblieben. Einfach noch mal öffnen.", nochmal: "Noch mal versuchen", modell: "Hasenmodell: mit Tripo erzeugt, von uns bearbeitet", sound: "Ton", soundOn: "Ton einschalten", soundOff: "Ton ausschalten", wave: "Winken" },
+    en: { back: "Back", follow: "Bunny", view: "View", show: "Watch", whale: "Whale!", jump: "Jump", done: "You made it to the end!", tip: "Left: walk. Right: jump.", laden: "Laying the path …", bauen: "Building the little world …", erst: "The first time takes a little while", hase: "The bunny is on its way …", fail: "This device can’t open this world. Go back and play something else.", netz: "The connection dropped, so the world didn’t finish loading.", weg: "The picture dropped out. Just open it again.", nochmal: "Try again", modell: "Rabbit model: generated with Tripo, edited by us", sound: "Sound", soundOn: "Turn sound on", soundOff: "Turn sound off", wave: "Wave" }
   }[lang];
   var back = (lang === "de" ? "../../spiel/" : "../../" + lang + "/spiel/") + "#" + id;
 
@@ -35,9 +36,15 @@
   ready(function () {
     var home = el("a", { id: "back", href: back }, "‹ " + T.back);
     var tip = el("div", { id: "tip", hidden: "" }, T.tip);
-    var wait = el("div", { id: "wait", role: "status" });
-    wait.append(el("img", { src: "../bild/" + id + ".webp", alt: "" }), el("p", {}, T.load), el("small", {}, T.modell));
-    document.body.append(home, tip, wait);
+    var wait = el("div", { id: "wait" });
+    var frame = el("span", { "class": "fenster" }), stage = el("p", { role: "status" }, T.laden);
+    var bar = el("div", { "class": "balken", role: "progressbar", "aria-label": NAMES[id][lang], "aria-valuemin": "0", "aria-valuemax": "100" }), fill = el("i", {});
+    frame.append(el("img", { src: "../bild/" + id + ".webp", alt: "", width: 960, height: 720, fetchpriority: "high" }));
+    bar.append(fill);
+    wait.append(frame, el("h1", {}, NAMES[id][lang]), stage, bar, el("small", {}, T.erst), el("small", { "class": "modell" }, T.modell));
+    var come = el("div", { id: "komm", role: "status", hidden: "" }), comeFill = el("i", {});
+    come.append(el("span", {}, T.hase), comeFill);
+    document.body.append(home, tip, wait, come);
     var jump = document.getElementById("jump");
     if (jump) jump.textContent = T.jump;
 
@@ -190,30 +197,72 @@
       }, 300);
     }, 300);
 
-    // 打不开就说清楚，不让孩子对着一个永远转圈的屏幕
-    function fail() {
+    // 装到哪了：脚本一个个到（前六成），然后搭世界（后四成），画出第一眼就把这一页收掉；兔子还没到的话，下面留一条小字
+    var part = 0, moved = Date.now(), shown = false, failed = false;
+    function progress(p) {
+      if (p <= part) return;
+      part = Math.min(1, p); moved = Date.now();
+      fill.style.transform = "scaleX(" + part + ")";
+      bar.setAttribute("aria-valuenow", String(Math.round(part * 100)));
+    }
+    progress(0.04);
+    var units = 0;
+    document.addEventListener("load", function (e) { // 三维库一个顶六个；全到大约十五份
+      var t = e.target, u = t.src || t.href || "";
+      if (t.tagName !== "SCRIPT" && t.rel !== "modulepreload") return;
+      units += /three-welt/.test(u) ? 6 : 1;
+      progress(Math.min(0.58, units / 15 * 0.6));
+    }, true);
+
+    // 打不开就说清楚，不让孩子对着一个永远转圈的屏幕。gl：这台机器画不了；netz：没下完；weg：画到一半画布被收走
+    function fail(kind) {
+      if (failed) return;
+      failed = true;
       clearInterval(watch);
+      come.hidden = true;
       wait.classList.add("fail");
-      wait.querySelector("p").textContent = T.fail;
-      var again = el("a", { class: "big", href: back }, "‹ " + T.back);
-      if (!wait.querySelector("a")) wait.append(again);
+      stage.textContent = kind === "netz" ? T.netz : kind === "weg" ? T.weg : T.fail;
+      if (kind === "netz" || kind === "weg") {
+        var again = el("button", { "class": "big", type: "button" }, T.nochmal);
+        again.addEventListener("click", function () { location.reload(); });
+        wait.append(again);
+      }
+      wait.append(el("a", { "class": kind === "netz" || kind === "weg" ? "big leise" : "big", href: back }, "‹ " + T.back));
       wait.style.display = "flex";
     }
+    window.Welt = {
+      aus: function () { return failed; },
+      // 先让这一步的字画到屏幕上，再去干会卡住画面的重活
+      schritt: function (name, p) {
+        stage.textContent = T[name]; progress(0.6 + 0.4 * p);
+        return new Promise(function (go) { var t = setTimeout(go, 120); requestAnimationFrame(function () { setTimeout(function () { clearTimeout(t); go(); }, 0); }); });
+      },
+      hase: function (p) { moved = Date.now(); comeFill.style.transform = "scaleX(" + p + ")"; },
+      gezeigt: function () {
+        shown = true; moved = Date.now();
+        document.documentElement.classList.add("da");
+        if (failed) return;
+        wait.style.display = "none";
+        if (!window.__v2.ready()) come.hidden = false;
+      },
+      fehler: fail
+    };
+
     var canvas = document.createElement("canvas");
     var gl = canvas.getContext("webgl2"), webgl = !!gl;
     if (gl && gl.getExtension("WEBGL_lose_context")) gl.getExtension("WEBGL_lose_context").loseContext(); // 只是问一声能不能画，问完就放掉
-    var maps = !!(window.HTMLScriptElement && HTMLScriptElement.supports && HTMLScriptElement.supports("importmap"));
-    var start = Date.now();
     var watch = setInterval(function () {
       var v = window.__v2;
-      if (v && v.ready()) { clearInterval(watch); wait.style.display = "none"; showTip(); return; }
-      if (Date.now() - start > 90000) fail();
+      if (shown && v && v.ready()) { clearInterval(watch); come.hidden = true; showTip(); return; }
+      if (Date.now() - moved > 90000) fail("netz");
     }, 200);
-    if (!webgl || !maps) fail();
+    if (!webgl) fail("gl");
     addEventListener("error", function (e) {
       if (window.__v2) return;
       // 脚本没下载下来（断网、缺文件）不会带文件名，只在那个 script 标签上报；脚本里出错才带文件名
-      if ((e.target && e.target.tagName === "SCRIPT") || (e.filename && /\.(js|html)/.test(e.filename))) fail();
+      if (e.target && e.target.tagName === "SCRIPT") fail("netz");
+      else if (e.filename && /\.(js|html)/.test(e.filename)) fail("gl");
     }, true);
+    addEventListener("unhandledrejection", function () { if (!window.__v2) fail("gl"); }); // 搭世界搭到一半出错
   });
 })();

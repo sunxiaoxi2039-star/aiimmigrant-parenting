@@ -27,7 +27,7 @@
 - “告诉老师”的意思：该大人接手了。
 - 你们多半都同意：两个人都怕孩子受伤，也都不想养出打人的孩子。
 - 真正在争的：说“推回去”，想说的是“你可以护着自己”，常被听成“去打人”。说“告诉老师”，想说的是“该大人接手了”，常被听成“忍着”。
-- 今晚先试一小步：能推回去吗？为了跑开能，追着打不行。
+- 今晚先试一小步：能推回去吗？为了脱身可以，追着打不行。
   - 孩子还在哭：蹲下，抱一抱，只问： “哪儿疼？慢慢告诉我。” (等不哭了 “手给我，咱们数一数。”)
   - 孩子睡了，刚争完：先跟另一半说： “咱俩都是怕孩子受伤。定一句话，两个人都跟孩子说。”
 
@@ -40,15 +40,39 @@
 五根都张开：一只手掌，停。被推被打又走不掉时，它也能把人推开，然后跑。
 五样是我们拼的；停、走开、告诉大人，有学校试过。
 
-一个说推回去，一个说告诉老师。中国家庭、德国家庭里，两种话都有人说。这一篇不判谁对，只帮两个大人今晚做成同一件事，再说清楚：什么是打闹、什么是欺凌，怎么跟老师说，打人的是自家孩子怎么办，没人带他玩怎么办，被笑长相和口音怎么办。3 到 12 岁用得上；数手指那一段最适合三到六岁。卡佳、李昂和五岁的米拉是编的，这样的晚上不是。带小数字的句子，点开就是出处；不带的，是过日子的经验，或者我们自己的看法。
+孩子在沙坑边被推了一把，一个说推回去，一个说告诉老师。这里先帮两个大人今晚定好同一句话，再讲打闹和欺凌怎么分，怎么跟老师说，自家孩子打了人、没人带他玩、被笑长相口音怎么办。3 到 12 岁用得上。
+
+*卡佳、李昂和米拉是编的，这样的晚上不是。小数字点开是出处，没有数字的是经验或我们的看法。*
 
 ### 这几样等不得
 
-1. **撞了头：**昏过去过、很难叫醒、特别困、发懵、记不起事、头越来越疼、反复吐、抽搐、说话、看东西或听东西不清、人不对劲、瞳孔一大一小、耳鼻出血流水、伤口大出血、手脚发麻或没力气、头骨凹下去或伤口里扎着东西、车祸那样的高速撞击，小孩哭个不停哄不住、不吃不喝，从一米或五级台阶以上摔下，有一样就打 112（在中国打 120）。 [1]叫不醒但呼吸正常，让他侧躺（稳定侧卧位），一直看着呼吸；没呼吸，或只是偶尔喘一口：先吹 5 口气，再做心肺复苏。 [2]醒着的话，尽量别挪动他。流血的伤口，先拿干净布按住。只吐一次、别的都正常，也马上去医院。 [3]拿不准，也打。看着没事，也最好让医生看一下，之后 3 天别让他一个人。 [4] [5]
+1. **撞了头：**昏过去过、很难叫醒、特别困、发懵、记不起事、头越来越疼、反复吐、抽搐、说话、看东西或听东西不清、人不对劲、瞳孔一大一小、耳鼻出血流水、伤口大出血、手脚发麻或没力气、头骨凹下去或伤口里扎着东西、车祸那样的高速撞击，小孩哭个不停哄不住、不吃不喝，从一米或五级台阶以上摔下，有一样就打 112（在中国打 120）。 [39]
+
+叫不醒但呼吸正常，让他侧躺（稳定侧卧位），一直看着呼吸；
+
+没呼吸，或只是偶尔喘一口：先吹 5 口气，再做心肺复苏。 [40]
+
+醒着的话，尽量别挪动他。流血的伤口，先拿干净布按住。
+
+只吐一次、别的都正常，也马上去医院。 [41]拿不准，也打。
+
+看着没事，也最好让医生看一下，之后 3 天别让他一个人。 [42] [43]
 (下面几条，对得上哪条看哪条。)
-2. **肚子、胸口或下身挨了踢打，之后一直喊疼、喘不上气、脸发白：**马上打 112（在中国打 120），先别给吃喝。 [6]胳膊腿动不了、歪了变形、看得见骨头：别动伤处，打 112（在中国打 120）。只是疼、不太敢动：当天看医生。 [7]血流得多：先拿干净布用力按住，再打 112。 [8]
-3. **被人咬破了皮、戳到眼睛、肿得厉害：**当天看医生，看着小也去。人咬的伤口很容易感染，先用肥皂和流水好好冲。 [9] [10]眼睛看不清、流血、扎进了东西：现在就去急诊，别揉、别拔；伤得重打 112。 [11]换过的恒牙整颗磕掉了：别擦别洗、别让它干着，泡在灭菌牛奶里，马上找牙医。 [12]
-4. **总是同一个孩子挨打、被笑话、没人理，**或者怕去幼儿园、学校：这可能不是打闹。今天就书面告诉老师，开头可以照抄：“老师好，同一个孩子已经好几次欺负我家孩子了，想这两天跟您当面谈谈。”（德语：„Guten Tag, unser Kind wird immer wieder von demselben Kind angegangen. Können wir in den nächsten Tagen persönlich sprechen?“）被威胁、抢东西、打伤，也一样；眼下有危险，打 110。
+2. **肚子、胸口或下身挨了踢打，之后一直喊疼、喘不上气、脸发白：**马上打 112（在中国打 120），先别给吃喝。 [44]
+
+胳膊腿动不了、歪了变形、看得见骨头：别动伤处，打 112（在中国打 120）。只是疼、不太敢动：当天看医生。 [45]
+
+血流得多：先拿干净布用力按住，再打 112。 [46]
+3. **被人咬破了皮、戳到眼睛、肿得厉害：**当天看医生，看着小也去。人咬的伤口很容易感染，先用肥皂和流水好好冲。 [47] [48]
+
+眼睛看不清、流血、扎进了东西：现在就去急诊，别揉、别拔；伤得重打 112。 [49]
+
+换过的恒牙整颗磕掉了：别擦别洗、别让它干着，泡在灭菌牛奶里，马上找牙医。 [50]
+4. **总是同一个孩子挨打、被笑话、没人理，**或者怕去幼儿园、学校：这可能不是打闹。今天就书面告诉老师，
+
+开头可以照抄：“老师好，同一个孩子已经好几次欺负我家孩子了，想这两天跟您当面谈谈。”（德语：„Guten Tag, unser Kind wird immer wieder von demselben Kind angegangen. Können wir in den nächsten Tagen persönlich sprechen?“）
+
+被威胁、抢东西、打伤，也一样；眼下有危险，打 110。
 5. **孩子说“我不想活了”，或者伤害自己：**别让他一个人待着，现在就打 112（在中国打 110 或 120）。想找人说话：0800 111 0 111（德语），夜里也有人接；在中国打 12356。
 
 - TelefonSeelsorge (在德国)：0800 111 0 111 · 大人撑不住了，或者孩子说不想活 · 全天 · 德语
@@ -62,18 +86,20 @@
 
 (沙坑边上，两只小手从两边攥着同一把红铲子往自己这边拽，沙子扬了起来。)
 
-下午四点多，卡佳去幼儿园接米拉。沙坑里，米拉和提姆攥着同一把红铲子，一个往这边拽，一个往那边拽，沙子扬得到处都是。提姆忽然腾出一只手，推了米拉一把。米拉一屁股坐进沙里，嘴一瘪，看妈妈。
+下午四点多，妈妈卡佳去幼儿园接五岁的米拉。沙坑里，米拉和提姆攥着同一把红铲子，一个往这边拽，一个往那边拽，沙子扬得到处都是。
+
+提姆忽然腾出一只手，推了米拉一把。米拉一屁股坐进沙里，嘴一瘪，看妈妈。
 
 卡佳上面有三个哥哥。在她家，不推回去，东西就再也拿不回来。她蹲下给米拉拍沙子，话已经出了口：
 
-> 卡佳：„Wenn der dich schubst, schubs zurück!“（他推你，你就推回去！）  
+> 卡佳：“他推你，你就推回去！” („Wenn der dich schubst, schubs zurück!“)  
 
 米拉看看提姆，又看看自己的手。
 
-晚饭时卡佳讲起这件事。李昂把筷子放下了。他小学时还过一次手，结果两个人一起在教室后面站了一节课。
+晚饭时卡佳讲起这件事。爸爸李昂把筷子放下了。他小学时还过一次手，结果两个人一起在教室后面站了一节课。
 
 > 李昂：“推回去？告诉老师啊。”  
-> 卡佳：„Die Erzieherin hat doch keine Augen im Hinterkopf.“（老师后脑勺上又没长眼睛。）  
+> 卡佳：“老师后脑勺上又没长眼睛。” („Die Erzieherin hat doch keine Augen im Hinterkopf.“)  
 > 李昂：“那也不能教她打人。”  
 
 卡佳听见的是：让她忍着。李昂听见的是：叫她去打架。两个人说的都不是这个意思。
@@ -88,7 +114,7 @@
 
 > 先抱，问哪儿疼，再把小手拿过来数给孩子听。
 
-四步，五分钟。别的事，明天白天两个大人再说。
+四步，五分钟，数手指最适合三到六岁。别的事，明天白天两个大人再说。
 
 1. **先抱。**蹲下来抱一抱，顺手看看伤没伤着。等不哭了，再问经过。 “过来抱抱。哪儿疼？”
 2. **问后面，不审前面。**一上来就问“是不是你先惹他的”，孩子多半听成“怪我”。 “后来呢？那时候你怎么办的？”
@@ -109,7 +135,13 @@
 
 “推回去”想说的是：大人不在场的时候，你可以护着自己。“告诉老师”想说的是：小孩未必分得清护自己和打人，这时候该大人接手了。
 
-**那到底先靠孩子，还是先靠大人？我们的读法：看几岁。**教育部写给幼儿园和家长的《3—6 岁儿童学习与发展指南》列的是：三四岁，和小朋友起冲突能听大人劝；四五岁，能在别人帮助下和平解决；五六岁，能自己协商解决，“不欺负别人，也不允许别人欺负自己”。 [13]
+**那到底先靠孩子，还是先靠大人？我们的读法：看几岁。**教育部写给幼儿园和家长的《3—6 岁儿童学习与发展指南》这样列：
+
+三四岁，和小朋友起冲突能听大人劝；
+
+四五岁，能在别人帮助下和平解决；
+
+五六岁，能自己协商解决，“不欺负别人，也不允许别人欺负自己”。 [1]
 
 指南只写各年龄能做到什么，没说先靠谁；也不是给每个孩子定的时间表。
 
@@ -121,9 +153,11 @@
 - de: „Stopp sagen, weggehen, Bescheid sagen. Wenn dich einer schubst oder haut und du nicht wegkommst: wegschubsen, wegrennen. Nicht hinterher.“
 - en: “Say stop, walk away, tell a grown-up. If someone pushes or hits you and you can’t get away: push them off and run. No chasing.”
 
-记不住五根手指，就记这三样：停、走开、告诉大人。两国法律认的自卫，只对正在进行的侵害。 [14] [15]
+记不住五根手指，就记这三样：停、走开、告诉大人。两国法律认的自卫，都只针对正在进行的侵害。 [2] [3]
 
-这三样有学校试过。美国俄勒冈州三所小学全校教过：6 个常动手动嘴的三到五年级学生，打人骂人都少了。 [16]那是全校一起学、大人跟着练；在家这样教、再加“推开、跑”，没查到有人试过。
+这三样有学校试过。美国俄勒冈州三所小学全校教过：6 个常动手动嘴的三到五年级学生，打人骂人都少了。 [4]
+
+那是全校一起学、大人跟着练；在家这样教、再加“推开、跑”，没查到有人试过。
 
 **拼一句你们家的约定**
 
@@ -171,9 +205,11 @@
 
 拿不准的时候看三样：**脸上怕不怕？喊停管不管用？是不是老是同一个人吃亏？**
 
-德国警察的预防网把欺凌（Mobbing）说成：较长时间里，有人被有针对性地欺负、羞辱、排挤；大家都愿意的打打闹闹、偶尔的取笑，不算。 [17]
+德国警察的预防网这样讲欺凌（Mobbing）：较长时间里，有人被盯着欺负、羞辱、排挤。大家都愿意的打打闹闹、偶尔的取笑，不算。 [5]
 
-中国教育部等 11 部门的方案里，欺凌是蓄意或恶意的欺负、侮辱，造成了伤害或损失，“单次或多次”都可能算；同时要求把欺凌和打闹嬉戏分清。 [18]两个家庭嘴里的“欺凌”，可能不是同一件事。
+中国教育部等 11 部门的方案里，欺凌是蓄意或恶意的欺负、侮辱，造成了伤害或损失，“单次或多次”都可能算；同时要求把欺凌和打闹嬉戏分清。 [6]
+
+你们俩嘴里的“欺凌”，可能不是同一件事。
 
 **分一分：孩子回来这么说，是哪一种？**
 
@@ -186,15 +222,17 @@
 
 一回推推搡搡，多半是吵架。老冲着一个人、他招架不了，才按欺凌办。拿不准，问老师看见了什么。
 
-打闹本身不是坏事。有研究发现，四到六岁的孩子判断什么算欺凌，主要看是不是在对人使坏（打、骂都算），不大看力量差多少、是不是老冲一个人。 [19]所以这一眼，得大人看。
+打闹本身不是坏事。有研究发现，四到六岁的孩子判断什么算欺凌，主要看是不是在对人使坏（打、骂都算），不大看力量差多少、是不是老冲一个人。 [7]所以这一眼，得大人看。
 
 ### 告诉老师，只是第一步
 
 > 告诉了还要约一个再碰头的日子。消息照抄就能发。
 
-该告诉，可常常不够。荷兰 32 所小学问过两千七百多个孩子：9 到 11 岁里，超过 16% 常被欺负，其中近一半没告诉老师；老师知道以后常常出面制止，可很多时候欺负没停，有的还更糟。 [20]
+该告诉，可常常不够。荷兰 32 所小学问过两千七百多个孩子：9 到 11 岁的，超过 16% 常被欺负，其中近一半没告诉老师。
 
-问的多是九岁以上的；三到八岁告诉老师管不管用，没查到清楚的结果。所以：告诉了，还要约一个再碰头的日子。
+老师知道以后常常出面制止，可很多时候欺负没停，有的还更糟。 [8]
+
+问的多是九岁以上的孩子；三到八岁的，告诉老师管不管用，没查到清楚的结果。所以告诉了，还要约一个再碰头的日子。
 
 发给老师的第一条，改一改就能发：
 
@@ -208,11 +246,15 @@
 - de: „Das ist jetzt das dritte Mal. Ich habe die Vorfälle mit Datum aufgeschrieben und bitte um ein Gespräch noch in dieser Woche.“
 - en: “This is the third time now. I’ve written them down with dates. Could we meet in person this week?”
 
-再碰头那天问三样：这星期又有没有？您做了什么？下一次哪天看？另外记个小本子：哪天几点、在哪儿、谁、说了什么、做了什么、谁看见了。 [21]
+再碰头那天问三样：这星期又有没有？您做了什么？下一次哪天看？
 
-怀疑是欺凌的时候，别自己去找对方孩子，也别去找对方家长：巴伐利亚州文教部就这么叮嘱家长。 [21]先找班主任；不行，再找校长、学校心理咨询、学校监管部门。
+另外记个小本子：哪天几点、在哪儿、谁、说了什么、做了什么、谁看见了。 [9]
 
-柏林的学校心理咨询不收钱、守密，可以匿名，也可以不让学校知道。 [22]
+怀疑是欺凌的时候，别自己去找对方孩子，也别去找对方家长：巴伐利亚州文教部就这么叮嘱家长。 [9]
+
+先找班主任；不行，再找校长、学校心理咨询、学校监管部门。
+
+柏林的学校心理咨询不收钱、守密，可以匿名，也可以不让学校知道。 [10]
 
 ### 要是打人的是你家孩子
 
@@ -229,13 +271,13 @@
 要是对方孩子撞了头、被咬破了皮，先劝对方带孩子看医生。
 
 1. **问自家孩子，先听完。**不急着定罪。 “今天在沙坑，出了什么事？”
-2. **说清哪儿不行：气可以，推人不行。**德国联邦公共健康研究所也这么建议：说清什么行、什么不行，给个简单办法。 [23] “你可以生气。推人不行。”
-3. **一起想一件能补上的事：**帮他把沙堡搭回去、画张画、问一句还疼不疼。别按着头道歉。 “你想怎么让他好受一点？”
+2. **说清哪儿不行：气可以，推人不行。**德国联邦公共健康研究所也这么建议：说清什么行、什么不行，给个简单办法。 [11] “你可以生气。推人不行。”
+3. **一起想一件能补上的事：**帮他把沙堡搭回去、画张画、问一句还疼不疼。别按着头道歉。 “咱们怎么让他好受一点？”
 4. **第二天回对方家长：**问到了什么，跟孩子怎么说的。 “我们跟孩子说好了：气上来先走开。要是再有，请马上告诉我。”
 
 气头上想打他一下“让他知道疼”，很常见。先忍住，说一句：“我火气上来了。我去喝口水，马上回来。”
 
-要是总是他先动手，要是在家和幼儿园都这样，跟老师和儿科医生谈一谈。教育咨询处不收钱。 [24]
+要是总是他先动手，或者在家和幼儿园都这样，跟老师和儿科医生谈一谈。教育咨询处不收钱。 [12]
 
 ### 没人带他玩
 
@@ -243,29 +285,37 @@
 
 先分清：是今天不带，还是天天不带。今天不带，常常过两天就好。
 
-要是一直被晾在一边，就不是小事：中国的学校保护规定要求教职工看到“恶意排斥、孤立他人”就制止，发现有学生被孤立、排挤就及时干预； [25]德国警察的预防网讲欺凌，也讲排挤。 [17]
+要是一直被晾在一边，就不是小事：中国的学校保护规定要求教职工看到“恶意排斥、孤立他人”就制止，发现有学生被孤立、排挤就及时干预； [13]
+
+德国警察的预防网讲欺凌，也讲排挤。 [5]
 
 先问老师看见了什么，再请老师在活动里给孩子配个伴儿。
 
-一个好朋友很值钱。一项追踪里，四、五年级的学生，没有好朋友的，被欺负以后越来越难受、越来越爱闹；有一个互相认定的好朋友的，没看到这样。 [26]
+一个好朋友很值钱。有一项追踪，看的是四、五年级的学生。没有好朋友的，被欺负以后越来越难受、越来越爱闹；有一个互相认定的好朋友的，没看到这样。 [14]
 
 所以不急着让全班都喜欢他，先帮他跟一个人好：请一个孩子来家里，时间短一点，事情具体一点，比如一起搭个帐篷。（怎么请、玩什么，是我们的主意。）
 
-“进场”可以练三步：
+怎么加入别人一起玩，可以练三步：
 
 1. 先在旁边看一会儿，看他们在玩什么。
 2. 带一句帮忙的话过去。 “我帮你们运沙子，行吗？”
 3. 被拒绝了，不是你不好。换一拨人，或者明天再问。 “好吧，那我先玩这个。”
 
-同一份指南还给了两个进场的办法：拿出玩具邀请大家一起玩，或者扮成某个角色加进去。 [13]
+同一份指南还给了两个加入的办法：拿出玩具邀请大家一起玩，或者扮成某个角色加进去。 [1]
 
-和人相处有些是能练的：25 项研究里，练过的学龄前孩子（多是有情绪行为问题或有风险的），在认情绪、管火气、想办法上平均好一些。 [27]慢热不是病，别逼他现在就上。
+和人相处有些是能练的：25 项研究里，练过的学龄前孩子（多是有情绪行为问题或有风险的），在认情绪、管火气、想办法上平均好一些。 [15]
+
+慢热不是病，别逼他现在就上。
 
 ### 因为长相、口音被笑
 
 > 错的是笑他的人。联邦反歧视局不管公立学校。
 
-“你眼睛怎么这么小！”“你妈说话好奇怪！”两种语言的家里，可能会碰上。这种话别当普通拌嘴。专门研究德国的亚裔孩子、中德混血孩子的，我们没查到。瑞士德语区一千多个幼儿园孩子里，移民背景的被接纳得少一些、受欺负多一些，当地话说得好不好和被接纳有关系。 [28]这不等于两种语言不好，也不等于德语一流就没事。
+“你眼睛怎么这么小！”“你妈说话好奇怪！”两种语言的家里，可能会碰上。这种话别当普通拌嘴。
+
+专门研究德国的亚裔孩子、中德混血孩子的，我们没查到。瑞士德语区一千多个幼儿园孩子里，移民背景的被接纳得少一些、受欺负多一些；当地话说得好不好，和被接纳有关系。 [16]
+
+这不等于两种语言不好，也不等于德语一流就没事。
 
 先跟孩子说清楚：错的是笑他的人，不是他的长相和口音。
 
@@ -283,7 +333,13 @@
 - de: „Unser Kind wird wegen seines Aussehens und seiner Sprache ausgelacht. Bitte sprechen Sie das in der Gruppe an und sagen Sie uns, was Sie vorhaben. Können wir nächste Woche reden?“
 - en: “Other children have been laughing at how our child looks and talks. Please speak to the group about it and tell us what you plan to do. Could we meet next week?”
 
-找外面的人帮忙，注意：联邦反歧视局官网写明，公立学校的事它帮不了。 [29]柏林学校里的事，可以找学校反歧视咨询点 ADAS：免费热线 0800 72 450 67，或 030 308 798 46（周一到周五 10–17:30；德语、土耳其语、英语）。12 月 18 日到 1 月 3 日停咨询，那时发邮件 beratung@adas-berlin.de。 [30]别的州，用反歧视局的咨询点地图找。 [31]
+想找外面的人帮忙：联邦反歧视局官网写明，公立学校的事它帮不了。 [17]
+
+柏林学校里的事，可以找学校反歧视咨询点 ADAS：免费热线 0800 72 450 67，或 030 308 798 46（周一到周五 10–17:30；德语、土耳其语、英语）。
+
+12 月 18 日到 1 月 3 日停咨询，那时发邮件 beratung@adas-berlin.de。 [18]
+
+别的州，用反歧视局的咨询点地图找。 [19]
 
 ### 星期五
 
@@ -293,11 +349,11 @@
 
 下午卡佳去接她。还是那个沙坑，还是那把红铲子。提姆一把抓住了铲柄。米拉喊了一声，他没松手。她松开铲子，张开手掌伸到他面前，又喊一声：
 
-> 米拉：„Stopp! Ich mag das nicht!“（停！我不喜欢！）  
+> 米拉：“停！我不喜欢！” („Stopp! Ich mag das nicht!“)  
 
 提姆愣了一下，铲子慢慢低了下去。过了一会儿，他问：
 
-> 提姆：„Willst du graben?“（你要挖吗？）  
+> 提姆：“你要挖吗？” („Willst du graben?“)  
 
 米拉想了想，接了过来。不是每回都这么顺；哪天他不停，她还有三根手指。
 
@@ -305,7 +361,9 @@
 
 晚上她跟李昂说：“下星期我跟老师约个时间。今天顺，不代表回回顺。”
 
-李昂想了一会儿：“你那半句也对。被推被打又走不掉，就推开，跑。”卡佳没说话，把拳头伸过去。李昂一根一根掰开，数到第五根：“告诉大人。大人有两个。”
+李昂想了一会儿：“你那半句也对。被推被打又走不掉，就推开，跑。”
+
+卡佳没说话，把拳头伸过去。李昂一根一根掰开，数到第五根：“告诉大人。大人有两个。”
 
 (一只小手张开着伸在前面：停。后面那个孩子手里的铲子低了下去，落进沙子里。)
 
@@ -315,17 +373,29 @@
 
 > 没有好证据。可“护自己”也不能一起否掉。
 
-短的回答：没有好证据。可“护自己”也不能一起否掉。两头的研究都摆出来。
+先说结论：没有好证据说打回去管用。可“护自己”也不能一起否掉。两头都摆出来。
 
-- **证据弱** (追踪研究)：美国 199 个五六岁的孩子跟了一个学年：男孩里，找朋友帮忙的，后来受欺负少一些；还手的，受欺负还在继续。 [32]
+- **证据弱** (追踪研究)：美国 199 个五六岁的孩子跟了一个学年：男孩里，找朋友帮忙的，后来受欺负少一些；还手的，受欺负还在继续。 [20]
   要留神：人少，靠孩子自己说；也可能是被欺负得狠的才还手。女孩身上没看出来。
 
-- **证据弱** (问卷)：两千六百多个学生里，一半说受过欺负。他们用得最多的办法是还手，觉得最管用的也是反击（75%）。 [33]
-  要留神：孩子自己打一次分，摘要没写年龄。做研究的人认为，学校该帮学生重新看这件事。
+- **证据弱** (问卷)：两千六百多个学生里，一半说受过欺负。他们用得最多的办法是还手，觉得最管用的也是反击（75%）。 [21]
+  要留神：孩子自己打分，只问过一次，摘要没写年龄。做研究的人认为，学校该帮学生重新看这件事。
 
-芬兰 500 多个学生里，同学普遍觉得：受害的人一还手，欺负就开始或者接着来。 [34]美国治安很差的社区里，2500 多个十二岁上下的中学生跟了一年：觉得爸妈赞成“打回去”的，更容易认为动手没什么，这种想法又和后来动手变多连在一起。 [35]那是半大孩子、那样的地方，别直接套到沙坑里的五岁孩子身上。
+芬兰 500 多个学生里，同学普遍觉得：受害的人一还手，欺负就开始或者接着来。 [22]
 
-还有一项对两百个十二岁上下孩子的追踪：爸妈建议孩子自己硬气地表明态度（论文里叫 assertive，不是还手）的，后来被欺负得更多；爸妈只回一句“去告诉大人”、自己不插手的，孩子后来反倒更少开口求助；爸妈自己出面找学校的，孩子更肯求助、更会解决冲突。 [36]（爸妈是对一个假想场景说的回应；相关不等于因果。喊一声“停”算不算这种“硬气”，没人查过。）
+美国治安很差的社区里，2500 多个十二岁上下的中学生跟了一年。觉得爸妈赞成“打回去”的，更容易认为动手没什么；这种想法，又和后来动手变多连在一起。 [23]
+
+那是半大孩子、那样的地方，别直接套到沙坑里的五岁孩子身上。
+
+还有一项追踪，看了两百个十二岁上下的孩子。
+
+爸妈建议孩子硬气地表明态度（论文里叫 assertive，不是还手）的，孩子后来被欺负得更多。
+
+爸妈只回一句“去告诉大人”、自己不插手的，孩子后来反倒更少开口求助。
+
+爸妈自己出面找学校的，孩子更肯求助、更会解决冲突。 [24]
+
+（爸妈答的是一个假想场景；相关不等于因果。喊一声“停”算不算这种“硬气”，没人查过。）
 
 被打的当下挡开、推开、跑掉，是另一回事。查到的两国官方材料里，没有一处叫孩子打回去。
 
@@ -335,41 +405,53 @@
 
 小孩之间推一下，基本轮不到法律。下面是出了伤、出了钱的时候。
 
-**德国法律, 德国民法典（BGB）第 832 条第 1 款第 2 句** [37]
+**德国法律, 德国民法典（BGB）第 832 条第 1 款第 2 句** [25]
 
 > Die Ersatzpflicht tritt nicht ein, wenn er seiner Aufsichtspflicht genügt oder wenn der Schaden auch bei gehöriger Aufsichtsführung entstanden sein würde.
 
 译文：看管的人尽到了看管义务，或者就算尽到了，损害也照样会发生，就不用赔。
 
-**中国法律, 民法典 第一千一百八十八条第一款** [38]
+**中国法律, 民法典 第一千一百八十八条第一款** [26]
 
 > 无民事行为能力人、限制民事行为能力人造成他人损害的，由监护人承担侵权责任。监护人尽到监护职责的，可以减轻其侵权责任。
 
-也就是说：德国看大人有没有看好，看好了可以一分不赔；中国由监护人赔，看好了只能减轻。中国的幼儿园和学校另有自己的责任。 [38]
+也就是说：德国看大人有没有看好，看好了可以一分不赔。
 
-在德国的幼儿园和学校里，孩子伤了孩子，人身伤害走法定事故保险，动手的孩子一般不用赔；故意伤人、或者事情出在上下学路上，另说 [39]；严重疏忽伤人的，事故保险事后也可能向他追偿。 [40]
+中国由监护人赔，看好了只能减轻。中国的幼儿园和学校另有自己的责任。 [26]
 
-大人打孩子：德国法律写明不许体罚； [41]中国法律禁止对孩子实施家庭暴力，殴打算在内； [42]明文禁“体罚”的，是学校和幼儿园的教职工。 [43]
+在德国的幼儿园和学校里，孩子伤了孩子，人身伤害走法定事故保险，动手的孩子一般不用赔；故意伤人、或者事情出在上下学路上，另说。 [27]
 
-年龄线：德国不满 7 岁，对自己造成的损害不负责； [44]不满 14 岁没有刑事责任能力。 [45]中国不满 8 周岁是无民事行为能力人。 [38]
+严重疏忽伤人的，事故保险事后也可能向他追偿。 [28]
 
-自卫只认正在进行的侵害。德国民法典这样写。 [14]中国 2026 年起施行的治安管理处罚法也写了：为免受正在进行的不法侵害而制止、造成损害的，不受处罚；明显过头、造成较大损害的，才处罚，但应当减轻；情节较轻的，不予处罚。 [15]
+大人打孩子：德国法律写明不许体罚； [29]
 
-欺凌：中国《未成年人保护法》第一百三十条有定义，第三十九条要求学校建立防控制度，发现了立即制止，通知双方家长。 [43]德国这边我们只查到各州自己的材料。
+中国法律禁止对孩子实施家庭暴力，殴打算在内； [30]明文禁“体罚”的，是学校和幼儿园的教职工。 [31]
 
-在中国的学校：学校启动调查以后，原则上 10 天内要查完；对结果有异议，可以向县级的防治学生欺凌部门申诉。 [18]
+年龄线：德国不满 7 岁，对自己造成的损害不负责； [32]不满 14 岁没有刑事责任能力。 [33]
+
+中国不满 8 周岁是无民事行为能力人。 [26]
+
+自卫只认正在进行的侵害。德国民法典这样写。 [2]
+
+中国 2026 年起施行的治安管理处罚法也写了：为免受正在进行的不法侵害而制止、造成损害的，不受处罚；明显过头、造成较大损害的，才处罚，但应当减轻；情节较轻的，不予处罚。 [3]
+
+欺凌：中国《未成年人保护法》第一百三十条有定义，第三十九条要求学校建立防控制度，发现了立即制止，通知双方家长。 [31]
+
+德国这边我们只查到各州自己的材料。
+
+在中国的学校：学校启动调查以后，原则上 10 天内要查完；对结果有异议，可以向县级的防治学生欺凌部门申诉。 [6]
 
 ### 七句常听到的话
 
 > 七句常听到的话，先猜再翻。
 
-- “打回去，他下次就不敢了。” → **还没有好证据**：五六岁时还手的男孩，后来还是常受欺负。 [32]可受过欺负的学生自己打分，反击排在最管用的第一位。 [33] 要留神：没查到有人做过“教孩子还手”的随机分组实验。
-- “告诉老师就行了。” → **只对一半**：该告诉。大人得跟着问，因为告诉了也常常没停。 [20] 要留神：研究问的多是九岁以上的孩子。
-- “小孩打打闹闹，大人别管。” → **只对一半**：一边倒、反复、孩子害怕，就得管。两边都愿意的打闹、斗嘴不算问题，偶尔被逗两句也还不算欺凌。 [17] 要留神：打闹也会变味：有人喊停他不停，就不算了。
-- “一个巴掌拍不响。” → **只对一半**：拿这话问挨欺负的孩子，等于叫他认错。日常吵架常常两边有份，欺凌却是占上风的一方冲着另一方。 [25] 要留神：也确实有孩子又欺负别人、又挨欺负。 [46]
-- “别理他就没事了。” → **只对一半**：同学的印象里，男生满不在乎能让事情停下来。 [34]可孩子自己打分时，“不理”用得很多，却没进最管用的几条。 [33] 要留神：是同学的印象和孩子自评，没查到做过试验的。
-- “幼儿园里哪有什么欺凌。” → **站不住**：五六岁就看得到有孩子一直挨欺负。 [32] 只是这个年纪，对“欺凌”这个词有点概念的只有一半出头。 [19] 要留神：中国法律里的“学生欺凌”指学生之间的事，法里说的“学校”是中小学等，不含幼儿园。 [43]
-- “交朋友大人帮不上。” → **还没有好证据**：朋友还得孩子自己交，和人相处有些能练。 [27]有一项试验里，爸妈学当“交友教练”后，有多动症的孩子和朋友相处时表现好了一点，友谊质量却没比对照组好。 [47] 要留神：试的是有情绪行为问题、有风险或有多动症的孩子；爸妈帮忙能不能让普通孩子多交到朋友，没查到。
+- “打回去，他下次就不敢了。” → **还没有好证据**：五六岁时还手的男孩，后来还是常受欺负。 [20]可受过欺负的学生自己打分，反击排在最管用的第一位。 [21] 要留神：没查到有人做过“教孩子还手”的随机分组实验。
+- “告诉老师就行了。” → **只对一半**：该告诉。大人得跟着问，因为告诉了也常常没停。 [8] 要留神：研究问的多是九岁以上的孩子。
+- “小孩打打闹闹，大人别管。” → **只对一半**：一边倒、反复、孩子害怕，就得管。两边都愿意的打闹、斗嘴不算问题，偶尔被逗两句也还不算欺凌。 [5] 要留神：打闹也会变味：有人喊停他不停，就不算了。
+- “一个巴掌拍不响。” → **只对一半**：拿这话问挨欺负的孩子，等于叫他认错。日常吵架常常两边有份，欺凌却是占上风的一方冲着另一方。 [13] 要留神：也确实有孩子又欺负别人、又挨欺负。 [34]
+- “别理他就没事了。” → **只对一半**：同学的印象里，男生满不在乎能让事情停下来。 [22]可孩子自己打分时，“不理”用得很多，却没进最管用的几条。 [21] 要留神：是同学的印象和孩子自评，没查到做过试验的。
+- “幼儿园里哪有什么欺凌。” → **站不住**：五六岁就看得到有孩子一直挨欺负。 [20] 只是这个年纪，对“欺凌”这个词有点概念的只有一半出头。 [7] 要留神：中国法律里的“学生欺凌”指学生之间的事，法里说的“学校”是中小学等，不含幼儿园。 [31]
+- “交朋友大人帮不上。” → **还没有好证据**：朋友还得孩子自己交，和人相处有些能练。 [15]有一项试验里，爸妈学当“交友教练”后，有多动症的孩子和朋友相处时表现好了一点，友谊质量却没比对照组好。 [35] 要留神：试的是有情绪行为问题、有风险或有多动症的孩子；爸妈帮忙能不能让普通孩子多交到朋友，没查到。
 
 ### 两本书，两个方向
 
@@ -378,7 +460,13 @@
 - 孩子：挑战 · Kinder fordern uns heraus：大人退出去。孩子的架，让他们自己解决。
 - 如何培养孩子的社会能力 · Raising a Thinking Child：大人进去问：怎么了？他什么感觉？还能怎么办？
 
-**孩子吵起来，退出去，还是进去问？**德雷克斯那本书第 24 章的标题是“别让自己卷进争吵里”（我们只看了试读本的目录）。 [48]舒尔的办法是进去问，让孩子自己想别的招；我们读的是美国司法部下属部门介绍这套课的简报，对象是四到七岁。 [49]两个办法对付的都是日常吵架。有人受伤、一边倒的欺凌，不能退出去，也不能叫孩子自己谈。
+**孩子吵起来，退出去，还是进去问？**
+
+德雷克斯那本书第 24 章的标题是“别让自己卷进争吵里”（我们只看了试读本的目录）。 [36]
+
+舒尔的办法是进去问，让孩子自己想别的招；我们读的是美国司法部下属部门介绍这套课的简报，对象是四到七岁。 [37]
+
+两个办法对付的都是日常吵架。有人受伤、一边倒的欺凌，不能退出去，也不能叫孩子自己谈。
 
 - 如何培养孩子的社会能力 · Raising a Thinking Child (https://parenting.aiimmigrant.de/zh/books/p33/): 先读. 四到七岁的孩子起冲突时，大人怎么问。我们读的是介绍这套课的简报，没读原书。
 - 如何说孩子才会听 · So sag ich’s meinem Kind (https://parenting.aiimmigrant.de/zh/books/p09/): 再读. 接住感受，一起想办法，别把孩子定成“受气包”“打人王”。内容来自出版社试读和别人的归纳。
@@ -388,11 +476,21 @@
 
 > 反复挨打、怕去上学、老自己动手：找人。
 
-下面几样，别再指望“让他们自己解决”：同一个孩子反复挨打、被笑话、被甩下；怕去幼儿园或学校，早上肚子疼、睡不好、问什么都不说；身上有伤、东西坏了说不清；或者他自己老动手，停不下来。（这几样是我们列的。）
+下面几样，别再指望“让他们自己解决”：
 
-先找老师；再找儿科或家庭医生；教育咨询处和学校心理咨询不收钱。 [24] [22]
+同一个孩子反复挨打、被笑话、被甩下；
 
-怕到上不了学：德国联邦健康网站写明，这时可以要求尽快开始心理治疗（德语叫 Akutbehandlung），打医保的约诊服务台（Terminservicestelle）约。 [50]
+怕去幼儿园或学校，早上肚子疼、睡不好、问什么都不说；
+
+身上有伤、东西坏了说不清；
+
+或者他自己老动手，停不下来。
+
+（这几样是我们列的。）
+
+先找老师；再找儿科或家庭医生；教育咨询处和学校心理咨询不收钱。 [12] [10]
+
+怕到上不了学：德国联邦健康网站写明，这时可以要求尽快开始心理治疗（德语叫 Akutbehandlung），打医保的约诊服务台（Terminservicestelle）约。 [38]
 
 跟老师或医生，第一句：
 
@@ -414,56 +512,56 @@
 
 ### 出处
 
-1. 官方：英国 NHS：头部受伤，什么情况打急救电话（英文） https://www.nhs.uk/conditions/head-injury-and-concussion/ (核对于 2026-12-26)
-2. 官方：奥地利官方健康门户：儿童心肺复苏和噎住急救（德文） https://www.gesundheit.gv.at/krankheiten/erste-hilfe/wiederbelebung-kinder.html (核对于 2026-12-26)
-3. 机构：德国儿科医生协会网站：撞头以后给家长的单子（德文） https://www.kinderaerzte-im-netz.de/media/68594d8eb49d38aadcdcc283/source/gehirnerschutterung-pdf..pdf (核对于 2026-12-26)
-4. 机构：德国健康信息网 gesundheitsinformation.de（IQWiG）：头部受伤怎么急救 https://www.gesundheitsinformation.de/erste-hilfe-bei-einer-kopfverletzung.html (核对于 2026-12-26)
-5. 机构：德国健康信息网 gesundheitsinformation.de（IQWiG）：脑震荡，什么时候打 112 https://www.gesundheitsinformation.de/gehirnerschuetterung.html (核对于 2026-12-26)
-6. 机构：德国红十字会（DRK）：胸口和肚子受伤怎么急救 https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verletzungen-am-koerperstamm/ (核对于 2026-12-26)
-7. 机构：德国红十字会（DRK）：骨折怎么急救 https://www.drk.de/hilfe-in-deutschland/erste-hilfe/knochenbruch/knochenbrueche/ (核对于 2026-12-26)
-8. 机构：德国红十字会（DRK）：出血怎么止 https://www.drk.de/hilfe-in-deutschland/erste-hilfe/blutungen-und-blutstillung/ (核对于 2026-12-26)
-9. 官方：奥地利健康门户网 gesundheit.gv.at：咬伤。写明人咬的伤口感染风险很高，最好 24 小时内看医生 https://www.gesundheit.gv.at/krankheiten/verletzungen/bissverletzungen (核对于 2026-12-26)
-10. 机构：德国儿科医生协会网站：小孩咬人以后怎么处理（德文） https://www.kinderaerzte-im-netz.de/news-archiv/meldung/wenn-kleine-kinder-beissen-umgang-mit-bisswunden-in-krippe-und-kita/ (核对于 2026-12-26)
-11. 官方：奥地利健康门户网 gesundheit.gv.at：眼里进异物和眼外伤怎么急救 https://www.gesundheit.gv.at/krankheiten/augen/augenentzuendung/fremdkoerper-auge.html (核对于 2026-12-26)
-12. 机构：德国联邦牙医协会（BZÄK）：门牙外伤的立场说明 https://www.bzaek.de/service/positionen-statements/einzelansicht/frontzahntrauma.html (核对于 2026-12-26)
-13. 官方：教育部：3-6 岁儿童学习与发展指南，2012 年，“人际交往”目标 2（正文是页面里的附件） http://www.moe.gov.cn/srcsite/A06/s3327/201210/t20121009_143254.html (核对于 2026-12-26)
-14. 法律：德国民法典第 227 条，正当防卫（法规网站 buzer.de） https://www.buzer.de/227_BGB.htm (核对于 2026-12-26)
-15. 法律：中华人民共和国治安管理处罚法，2025 年修订，2026 年 1 月 1 日起施行，第十九条（新华网全文） https://www.news.cn/legal/20250627/c1e6a443860a4606b98fc23496e56c8d/c.html (核对于 2026-12-26)
-16. 研究：Ross、Horner 2009，Journal of Applied Behavior Analysis。美国俄勒冈州三所小学全校教“停、走开、告诉大人”，观察 6 个学生 https://pmc.ncbi.nlm.nih.gov/articles/PMC2791686/ (核对于 2026-12-26)
-17. 官方：德国警察犯罪预防网：Mobbing（欺凌），2025 年 11 月 https://www.polizei-beratung.de/aktuelles/detailansicht/mobbing/ (核对于 2026-12-26)
-18. 官方：教育部等 11 部门：加强中小学生欺凌综合治理方案，2017 年 https://www.gov.cn/gongbao/content/2018/content_5294435.htm (核对于 2026-12-26)
-19. 研究：Monks、Smith 2006，British Journal of Developmental Psychology。孩子怎么理解欺凌，只读了摘要 https://doi.org/10.1348/026151005x82352 (核对于 2026-12-26)
-20. 研究：Fekkes 等 2005，Health Education Research。荷兰 32 所小学 2766 名学生，只读了摘要 https://doi.org/10.1093/her/cyg100 (核对于 2026-12-26)
-21. 官方：巴伐利亚州文教部：学校里的暴力预防，给家长的话 https://www.km.bayern.de/lernen/inhalte/gesundheit/praevention/gewaltpraevention (核对于 2026-12-26)
-22. 官方：柏林教育部门：给家长的信息，校园暴力和学校心理咨询 https://www.berlin.de/sen/bildung/unterstuetzung/gewalt-und-notfaelle/informationen-fuer-eltern/ (核对于 2026-12-26)
-23. 官方：德国联邦公共健康研究所（BIÖG）家长网 kindergesundheit-info.de：公平和顾及别人 https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/fairness-ruecksicht/ (核对于 2026-12-26)
-24. 官方：德国联邦家庭部的家庭门户网站：儿童和青少年帮助 https://familienportal.de/familienportal/lebenslagen/krise-und-konflikt/kinder-und-jugendhilfe (核对于 2026-12-26)
-25. 法律：教育部：未成年人学校保护规定，2021 年施行，第二十一至二十三条 https://www.gov.cn/zhengce/zhengceku/2021-06/02/content_5614946.htm (核对于 2026-12-26)
-26. 研究：Hodges 等 1999，Developmental Psychology。393 名四、五年级学生跟一年，只读了摘要 https://doi.org/10.1037//0012-1649.35.1.94 (核对于 2026-12-26)
-27. 研究：Dong 等 2023，Behavioral Sciences。25 项研究的汇总，有情绪行为问题或风险的学龄前孩子，只读了摘要 https://doi.org/10.3390/bs13110940 (核对于 2026-12-26)
-28. 研究：von Grünigen 等 2010，British Journal of Developmental Psychology。瑞士德语区 1090 名幼儿园孩子，只读了摘要 https://doi.org/10.1348/026151009x470582 (核对于 2026-12-26)
-29. 官方：德国联邦反歧视局：联系页面列明哪些事不受理，公立学校在内 https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/jetzt-kontakt-aufnehmen/jetzt-kontakt-aufnehmen-node.html (核对于 2026-12-26)
-30. 机构：ADAS，柏林的学校反歧视咨询点：电话、办公时间和停咨询通知 https://adas-berlin.de/ (核对于 2026-12-26)
-31. 官方：德国联邦反歧视局：各地反歧视咨询点地图 https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/andere_beratungsstellen_finden_advd/beratungsstellenlandkarte_advd_node.html (核对于 2026-12-26)
-32. 研究：Kochenderfer、Ladd 1997，Development and Psychopathology。美国 199 名 5–6 岁儿童跟一个学年，只读了摘要 https://doi.org/10.1017/s0954579497001065 (核对于 2026-12-26)
-33. 研究：Black、Weinles、Washington 2010，Youth Violence and Juvenile Justice。2615 名学生的问卷，读了摘要 https://doi.org/10.1177/1541204009349401 (核对于 2026-12-26)
-34. 研究：Salmivalli、Karhunen、Lagerspetz 1996，Aggressive Behavior。芬兰学生互相评价，只读了摘要 https://doi.org/10.1002/(SICI)1098-2337(1996)22:2%3C99::AID-AB3%3E3.0.CO;2-P (核对于 2026-12-26)
-35. 研究：Coleman 等 2024，Aggressive Behavior。美国 2575 名中学生，四次追踪，只读了摘要 https://doi.org/10.1002/ab.22135 (核对于 2026-12-26)
-36. 研究：Tu、Erath、Pettit、Vandenberg 2021，Journal of Early Adolescence。203 名少年和一位家长，读了摘要 https://doi.org/10.1177/0272431619899468 (核对于 2026-12-26)
-37. 法律：德国民法典第 832 条第 1 款（buzer.de） https://www.buzer.de/832_BGB.htm (核对于 2026-12-26)
-38. 法律：中华人民共和国民法典，第二十、一百八十一、一千一百八十八、一千一百九十九至一千二百零一条 https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html (核对于 2026-12-26)
-39. 法律：德国社会法典第七卷第 105、106 条，事故保险里的责任限制（buzer.de；第 2 条说明在园幼儿和在校学生是被保险人） https://www.buzer.de/106_SGB_VII.htm (核对于 2026-12-26)
-40. 法律：《社会法典》第七编第 110 条：保险机构向肇事者追偿（buzer.de，德文） https://www.buzer.de/110_SGB_VII.htm (核对于 2026-12-26)
-41. 法律：德国民法典第 1631 条第 2 款（buzer.de） https://www.buzer.de/1631_BGB.htm (核对于 2026-12-26)
-42. 法律：中华人民共和国反家庭暴力法，第十二条 https://www.gov.cn/zhengce/2015-12/28/content_5029898.htm (核对于 2026-12-26)
-43. 法律：中华人民共和国未成年人保护法，第二十七、三十九、一百三十条 https://www.cac.gov.cn/2020-10/22/c_1604928959588622.htm (核对于 2026-12-26)
-44. 法律：德国民法典第 828 条（dejure.org） https://dejure.org/gesetze/BGB/828.html (核对于 2026-12-26)
-45. 法律：德国刑法第 19 条（buzer.de） https://www.buzer.de/19_StGB.htm (核对于 2026-12-26)
-46. 研究：Lereya、Samara、Wolke 2013，Child Abuse & Neglect。研究汇总，里面有“又欺负人又挨欺负”的孩子，只读了摘要 https://doi.org/10.1016/j.chiabu.2013.03.001 (核对于 2026-12-26)
-47. 研究：Mikami 等 2020，Journal of Consulting and Clinical Psychology。172 个有多动症孩子（6–11 岁）的家庭，随机试验，只读了摘要 https://doi.org/10.1037/ccp0000607 (核对于 2026-12-26)
-48. 书：Dreikurs、Soltz：Kinder fordern uns heraus，出版社试读，只看了目录 https://www.klett-cotta.de/_files_media/reading_samples/4147.pdf (核对于 2026-12-26)
-49. 书：美国青少年司法与犯罪预防办公室 1999 年介绍 Shure 这套课的简报，没读原书 https://www.ojp.gov/pdffiles1/172847.pdf (核对于 2026-12-26)
-50. 官方：德国联邦健康网站 gesund.bund.de：孩子和少年的心理问题找谁 https://gesund.bund.de/wege-im-gesundheitswesen/kindheit/psychische-gesundheit/anlaufstellen (核对于 2026-12-26)
+1. 官方：教育部：3-6 岁儿童学习与发展指南，2012 年，“人际交往”目标 2（正文是页面里的附件） http://www.moe.gov.cn/srcsite/A06/s3327/201210/t20121009_143254.html (核对于 2026-12-26)
+2. 法律：德国民法典第 227 条，正当防卫（法规网站 buzer.de） https://www.buzer.de/227_BGB.htm (核对于 2026-12-26)
+3. 法律：中华人民共和国治安管理处罚法，2025 年修订，2026 年 1 月 1 日起施行，第十九条（新华网全文） https://www.news.cn/legal/20250627/c1e6a443860a4606b98fc23496e56c8d/c.html (核对于 2026-12-26)
+4. 研究：Ross、Horner 2009，Journal of Applied Behavior Analysis。美国俄勒冈州三所小学全校教“停、走开、告诉大人”，观察 6 个学生 https://pmc.ncbi.nlm.nih.gov/articles/PMC2791686/ (核对于 2026-12-26)
+5. 官方：德国警察犯罪预防网：Mobbing（欺凌），2025 年 11 月 https://www.polizei-beratung.de/aktuelles/detailansicht/mobbing/ (核对于 2026-12-26)
+6. 官方：教育部等 11 部门：加强中小学生欺凌综合治理方案，2017 年 https://www.gov.cn/gongbao/content/2018/content_5294435.htm (核对于 2026-12-26)
+7. 研究：Monks、Smith 2006，British Journal of Developmental Psychology。孩子怎么理解欺凌，只读了摘要 https://doi.org/10.1348/026151005x82352 (核对于 2026-12-26)
+8. 研究：Fekkes 等 2005，Health Education Research。荷兰 32 所小学 2766 名学生，只读了摘要 https://doi.org/10.1093/her/cyg100 (核对于 2026-12-26)
+9. 官方：巴伐利亚州文教部：学校里的暴力预防，给家长的话 https://www.km.bayern.de/lernen/inhalte/gesundheit/praevention/gewaltpraevention (核对于 2026-12-26)
+10. 官方：柏林教育部门：给家长的信息，校园暴力和学校心理咨询 https://www.berlin.de/sen/bildung/unterstuetzung/gewalt-und-notfaelle/informationen-fuer-eltern/ (核对于 2026-12-26)
+11. 官方：德国联邦公共健康研究所（BIÖG）家长网 kindergesundheit-info.de：公平和顾及别人 https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/fairness-ruecksicht/ (核对于 2026-12-26)
+12. 官方：德国联邦家庭部的家庭门户网站：儿童和青少年帮助 https://familienportal.de/familienportal/lebenslagen/krise-und-konflikt/kinder-und-jugendhilfe (核对于 2026-12-26)
+13. 法律：教育部：未成年人学校保护规定，2021 年施行，第二十一至二十三条 https://www.gov.cn/zhengce/zhengceku/2021-06/02/content_5614946.htm (核对于 2026-12-26)
+14. 研究：Hodges 等 1999，Developmental Psychology。393 名四、五年级学生跟一年，只读了摘要 https://doi.org/10.1037//0012-1649.35.1.94 (核对于 2026-12-26)
+15. 研究：Dong 等 2023，Behavioral Sciences。25 项研究的汇总，有情绪行为问题或风险的学龄前孩子，只读了摘要 https://doi.org/10.3390/bs13110940 (核对于 2026-12-26)
+16. 研究：von Grünigen 等 2010，British Journal of Developmental Psychology。瑞士德语区 1090 名幼儿园孩子，只读了摘要 https://doi.org/10.1348/026151009x470582 (核对于 2026-12-26)
+17. 官方：德国联邦反歧视局：联系页面列明哪些事不受理，公立学校在内 https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/jetzt-kontakt-aufnehmen/jetzt-kontakt-aufnehmen-node.html (核对于 2026-12-26)
+18. 机构：ADAS，柏林的学校反歧视咨询点：电话、办公时间和停咨询通知 https://adas-berlin.de/ (核对于 2026-12-26)
+19. 官方：德国联邦反歧视局：各地反歧视咨询点地图 https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/andere_beratungsstellen_finden_advd/beratungsstellenlandkarte_advd_node.html (核对于 2026-12-26)
+20. 研究：Kochenderfer、Ladd 1997，Development and Psychopathology。美国 199 名 5–6 岁儿童跟一个学年，只读了摘要 https://doi.org/10.1017/s0954579497001065 (核对于 2026-12-26)
+21. 研究：Black、Weinles、Washington 2010，Youth Violence and Juvenile Justice。2615 名学生的问卷，读了摘要 https://doi.org/10.1177/1541204009349401 (核对于 2026-12-26)
+22. 研究：Salmivalli、Karhunen、Lagerspetz 1996，Aggressive Behavior。芬兰学生互相评价，只读了摘要 https://doi.org/10.1002/(SICI)1098-2337(1996)22:2%3C99::AID-AB3%3E3.0.CO;2-P (核对于 2026-12-26)
+23. 研究：Coleman 等 2024，Aggressive Behavior。美国 2575 名中学生，四次追踪，只读了摘要 https://doi.org/10.1002/ab.22135 (核对于 2026-12-26)
+24. 研究：Tu、Erath、Pettit、Vandenberg 2021，Journal of Early Adolescence。203 名少年和一位家长，读了摘要 https://doi.org/10.1177/0272431619899468 (核对于 2026-12-26)
+25. 法律：德国民法典第 832 条第 1 款（buzer.de） https://www.buzer.de/832_BGB.htm (核对于 2026-12-26)
+26. 法律：中华人民共和国民法典，第二十、一百八十一、一千一百八十八、一千一百九十九至一千二百零一条 https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html (核对于 2026-12-26)
+27. 法律：德国社会法典第七卷第 105、106 条，事故保险里的责任限制（buzer.de；第 2 条说明在园幼儿和在校学生是被保险人） https://www.buzer.de/106_SGB_VII.htm (核对于 2026-12-26)
+28. 法律：《社会法典》第七编第 110 条：保险机构向肇事者追偿（buzer.de，德文） https://www.buzer.de/110_SGB_VII.htm (核对于 2026-12-26)
+29. 法律：德国民法典第 1631 条第 2 款（buzer.de） https://www.buzer.de/1631_BGB.htm (核对于 2026-12-26)
+30. 法律：中华人民共和国反家庭暴力法，第十二条 https://www.gov.cn/zhengce/2015-12/28/content_5029898.htm (核对于 2026-12-26)
+31. 法律：中华人民共和国未成年人保护法，第二十七、三十九、一百三十条 https://www.cac.gov.cn/2020-10/22/c_1604928959588622.htm (核对于 2026-12-26)
+32. 法律：德国民法典第 828 条（dejure.org） https://dejure.org/gesetze/BGB/828.html (核对于 2026-12-26)
+33. 法律：德国刑法第 19 条（buzer.de） https://www.buzer.de/19_StGB.htm (核对于 2026-12-26)
+34. 研究：Lereya、Samara、Wolke 2013，Child Abuse & Neglect。研究汇总，里面有“又欺负人又挨欺负”的孩子，只读了摘要 https://doi.org/10.1016/j.chiabu.2013.03.001 (核对于 2026-12-26)
+35. 研究：Mikami 等 2020，Journal of Consulting and Clinical Psychology。172 个有多动症孩子（6–11 岁）的家庭，随机试验，只读了摘要 https://doi.org/10.1037/ccp0000607 (核对于 2026-12-26)
+36. 书：Dreikurs、Soltz：Kinder fordern uns heraus，出版社试读，只看了目录 https://www.klett-cotta.de/_files_media/reading_samples/4147.pdf (核对于 2026-12-26)
+37. 书：美国青少年司法与犯罪预防办公室 1999 年介绍 Shure 这套课的简报，没读原书 https://www.ojp.gov/pdffiles1/172847.pdf (核对于 2026-12-26)
+38. 官方：德国联邦健康网站 gesund.bund.de：孩子和少年的心理问题找谁 https://gesund.bund.de/wege-im-gesundheitswesen/kindheit/psychische-gesundheit/anlaufstellen (核对于 2026-12-26)
+39. 官方：英国 NHS：头部受伤，什么情况打急救电话（英文） https://www.nhs.uk/conditions/head-injury-and-concussion/ (核对于 2026-12-26)
+40. 官方：奥地利官方健康门户：儿童心肺复苏和噎住急救（德文） https://www.gesundheit.gv.at/krankheiten/erste-hilfe/wiederbelebung-kinder.html (核对于 2026-12-26)
+41. 机构：德国儿科医生协会网站：撞头以后给家长的单子（德文） https://www.kinderaerzte-im-netz.de/media/68594d8eb49d38aadcdcc283/source/gehirnerschutterung-pdf..pdf (核对于 2026-12-26)
+42. 机构：德国健康信息网 gesundheitsinformation.de（IQWiG）：头部受伤怎么急救 https://www.gesundheitsinformation.de/erste-hilfe-bei-einer-kopfverletzung.html (核对于 2026-12-26)
+43. 机构：德国健康信息网 gesundheitsinformation.de（IQWiG）：脑震荡，什么时候打 112 https://www.gesundheitsinformation.de/gehirnerschuetterung.html (核对于 2026-12-26)
+44. 机构：德国红十字会（DRK）：胸口和肚子受伤怎么急救 https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verletzungen-am-koerperstamm/ (核对于 2026-12-26)
+45. 机构：德国红十字会（DRK）：骨折怎么急救 https://www.drk.de/hilfe-in-deutschland/erste-hilfe/knochenbruch/knochenbrueche/ (核对于 2026-12-26)
+46. 机构：德国红十字会（DRK）：出血怎么止 https://www.drk.de/hilfe-in-deutschland/erste-hilfe/blutungen-und-blutstillung/ (核对于 2026-12-26)
+47. 官方：奥地利健康门户网 gesundheit.gv.at：咬伤。写明人咬的伤口感染风险很高，最好 24 小时内看医生 https://www.gesundheit.gv.at/krankheiten/verletzungen/bissverletzungen (核对于 2026-12-26)
+48. 机构：德国儿科医生协会网站：小孩咬人以后怎么处理（德文） https://www.kinderaerzte-im-netz.de/news-archiv/meldung/wenn-kleine-kinder-beissen-umgang-mit-bisswunden-in-krippe-und-kita/ (核对于 2026-12-26)
+49. 官方：奥地利健康门户网 gesundheit.gv.at：眼里进异物和眼外伤怎么急救 https://www.gesundheit.gv.at/krankheiten/augen/augenentzuendung/fremdkoerper-auge.html (核对于 2026-12-26)
+50. 机构：德国联邦牙医协会（BZÄK）：门牙外伤的立场说明 https://www.bzaek.de/service/positionen-statements/einzelansicht/frontzahntrauma.html (核对于 2026-12-26)
 
 ## Deutsch: Streit, Hauen, Freundschaft
 
@@ -486,15 +584,39 @@
 Alle fünf offen heißt Stopp. Schubst oder haut dich einer und du kommst nicht weg: wegschubsen, rennen.
 Die fünf sind unsere Idee; drei davon haben Schulen erprobt.
 
-Einer sagt: zurückschubsen. Der andere sagt: Sag’s der Erzieherin. Beides hört man in deutschen wie in chinesischen Familien. Diese Seite entscheidet nicht, wer recht hat. Sie hilft euch, heute Abend dasselbe zu tun, und klärt den Rest: Was ist Toben, was Mobbing? Wie sagt man es in der Kita? Was, wenn das eigene Kind gehauen hat? Was, wenn keiner mitspielen will? Und wenn jemand wegen Aussehen oder Akzent lacht? Passt für Kinder von 3 bis 12, das Fingerzählen am besten für 3 bis 6. Katja, Li Ang und die fünfjährige Mila sind erfunden, solche Abende nicht. Sätze mit kleiner Zahl führen zur Quelle, ohne Zahl ist es Alltagserfahrung oder unsere Meinung.
+Euer Kind ist am Sandkasten geschubst worden. Einer sagt: zurückschubsen. Der andere: Sag’s der Erzieherin. Hier findet ihr für heute Abend einen gemeinsamen Satz. Danach geht es darum, was Toben und was Mobbing ist, wie ihr es in der Kita ansprecht und was ihr tut, wenn euer Kind gehauen hat, keiner mit ihm spielt oder jemand über Aussehen und Akzent lacht. Für Kinder von 3 bis 12.
+
+*Katja, Li Ang und Mila sind erfunden, solche Abende nicht. Die kleinen Zahlen führen zur Quelle. Ohne Zahl ist es Erfahrung oder unsere Meinung.*
 
 ### Das hier kann nicht warten
 
-1. **Kopf angeschlagen:** War das Kind bewusstlos, ist es sehr schläfrig, schwer zu wecken oder verwirrt, erinnert es sich nicht, werden die Kopfschmerzen stärker, muss es mehrmals brechen, krampft es, redet, sieht oder hört es undeutlich, verhält es sich anders als sonst, sind die Pupillen verschieden groß, kommt Blut oder Flüssigkeit aus Ohr oder Nase oder blutet die Wunde stark, ist ein Arm oder Bein neu taub oder schwach, ist eine Delle im Schädel oder steckt etwas in der Wunde, war es ein Aufprall mit hohem Tempo (etwa ein Autounfall), ist das Kind nicht zu beruhigen oder will nichts essen und trinken, oder ist es aus mehr als einem Meter bzw. 5 Stufen gefallen: sofort 112 (in China 120). [1] Ist es bewusstlos und atmet normal: in die stabile Seitenlage bringen und die Atmung immer wieder prüfen. Atmet es nicht oder schnappt es nur ab und zu: 5 Atemspenden, dann wiederbeleben. [2] Ist es wach: möglichst wenig bewegen. Die blutende Wunde mit einem sauberen Tuch abdrücken. Auch nur einmal erbrochen: sofort in die Klinik. [3] Im Zweifel auch anrufen. Auch wenn alles harmlos wirkt: lieber ärztlich untersuchen lassen und 3 Tage nicht allein lassen. [4] [5]
+1. **Kopf angeschlagen:** War das Kind bewusstlos, ist es sehr schläfrig, schwer zu wecken oder verwirrt, erinnert es sich nicht, werden die Kopfschmerzen stärker, muss es mehrmals brechen, krampft es, redet, sieht oder hört es undeutlich, verhält es sich anders als sonst, sind die Pupillen verschieden groß, kommt Blut oder Flüssigkeit aus Ohr oder Nase oder blutet die Wunde stark, ist ein Arm oder Bein neu taub oder schwach, ist eine Delle im Schädel oder steckt etwas in der Wunde, war es ein Aufprall mit hohem Tempo (etwa ein Autounfall), ist das Kind nicht zu beruhigen oder will nichts essen und trinken, oder ist es aus mehr als einem Meter bzw. 5 Stufen gefallen: sofort 112 (in China 120). [39]
+
+Ist es bewusstlos und atmet normal: in die stabile Seitenlage bringen und die Atmung immer wieder prüfen.
+
+Atmet es nicht oder schnappt es nur ab und zu nach Luft: 5 Atemspenden, dann wiederbeleben. [40]
+
+Ist es wach: möglichst wenig bewegen. Die blutende Wunde mit einem sauberen Tuch abdrücken.
+
+Auch nur einmal erbrochen: sofort in die Klinik. [41] Im Zweifel auch anrufen.
+
+Auch wenn alles harmlos wirkt: lieber ärztlich untersuchen lassen und 3 Tage nicht allein lassen. [42] [43]
 (Die nächsten Punkte: nur lesen, was zutrifft.)
-2. **Tritt oder Schlag gegen Bauch, Brust oder Unterleib, und danach anhaltende Schmerzen, Atemnot oder Blässe:** sofort 112 (in China 120), nichts zu essen oder trinken geben. [6]Kann es Arm oder Bein nicht bewegen, sieht die Stelle verdreht aus oder ist Knochen zu sehen: ruhig halten, 112 (in China 120). Tut es nur weh und es schont sich: heute noch zum Arzt. [7] Blutet es stark: mit einem sauberen Tuch fest draufdrücken, dann 112. [8]
-3. **Gebissen mit verletzter Haut, ins Auge getroffen oder stark geschwollen:** noch heute zum Arzt, auch wenn es klein aussieht. Menschenbisse entzünden sich leicht: gleich gründlich mit Wasser und Seife auswaschen. [9] [10]Sieht das Auge schlecht, blutet es oder steckt etwas drin: sofort in die Notaufnahme, nicht reiben, nichts herausziehen; bei schwerer Verletzung 112. [11]Ist ein bleibender Zahn ganz ausgeschlagen: nicht abwischen, nicht abspülen, nicht austrocknen lassen, in H-Milch legen und sofort zum Zahnarzt. [12]
-4. **Es trifft immer dasselbe Kind:** Es wird gehauen, ausgelacht oder links liegen gelassen, oder es will nicht mehr in die Kita oder Schule. Das ist vielleicht kein Toben. Noch heute schriftlich bei der Erzieherin oder Lehrkraft melden, zum Beispiel so: „Guten Tag, unser Kind wird immer wieder von demselben Kind angegangen. Können wir in den nächsten Tagen persönlich sprechen?“ Auch bei Drohungen, Wegnehmen oder Verletzungen. Ist gerade Gefahr: 110.
+2. **Tritt oder Schlag gegen Bauch, Brust oder Unterleib, und danach anhaltende Schmerzen, Atemnot oder Blässe:** sofort 112 (in China 120), nichts zu essen oder trinken geben. [44]
+
+Kann es Arm oder Bein nicht bewegen, sieht die Stelle verdreht aus oder ist Knochen zu sehen: ruhig halten, 112 (in China 120). Tut es nur weh und das Kind schont sich: heute noch zum Arzt. [45]
+
+Blutet es stark: mit einem sauberen Tuch fest draufdrücken, dann 112. [46]
+3. **Gebissen mit verletzter Haut, ins Auge getroffen oder stark geschwollen:** noch heute zum Arzt, auch wenn es klein aussieht. Menschenbisse entzünden sich leicht: gleich gründlich mit Wasser und Seife auswaschen. [47] [48]
+
+Sieht das Kind auf dem Auge schlecht, blutet das Auge oder steckt etwas drin: sofort in die Notaufnahme, nicht reiben, nichts herausziehen; bei schwerer Verletzung 112. [49]
+
+Ist ein bleibender Zahn ganz ausgeschlagen: nicht abwischen, nicht abspülen, nicht austrocknen lassen, in H-Milch legen und sofort zum Zahnarzt. [50]
+4. **Es trifft immer dasselbe Kind:** Es wird gehauen, ausgelacht oder links liegen gelassen, oder es will nicht mehr in die Kita oder Schule. Das ist vielleicht kein Toben. Noch heute schriftlich bei der Erzieherin oder Lehrkraft melden,
+
+zum Beispiel so: „Guten Tag, unser Kind wird immer wieder von demselben Kind angegangen. Können wir in den nächsten Tagen persönlich sprechen?“
+
+Auch bei Drohungen, Wegnehmen oder Verletzungen. Ist gerade Gefahr: 110.
 5. **Das Kind sagt „Ich will nicht mehr leben“ oder verletzt sich selbst:** Lass es nicht allein, sofort 112 (in China 110 oder 120). Zum Reden, auch nachts: 0800 111 0 111; in China 12356 (auf Chinesisch).
 
 - TelefonSeelsorge (In Deutschland): 0800 111 0 111 · Wenn du nicht mehr kannst oder das Kind nicht mehr leben will · rund um die Uhr · Deutsch
@@ -508,7 +630,9 @@ Einer sagt: zurückschubsen. Der andere sagt: Sag’s der Erzieherin. Beides hö
 
 (Am Rand des Sandkastens zerren zwei kleine Hände von zwei Seiten an derselben roten Schaufel, der Sand fliegt.)
 
-Kurz nach vier holt Katja Mila aus der Kita ab. Im Sandkasten hängen Mila und Tim an derselben roten Schaufel, einer zieht hierhin, die andere dorthin, der Sand fliegt. Plötzlich nimmt Tim eine Hand weg und schubst. Mila landet auf dem Po, der Mund verzieht sich, sie schaut zu Mama.
+Kurz nach vier holt Mama Katja die fünfjährige Mila aus der Kita ab. Im Sandkasten hängen Mila und Tim an derselben roten Schaufel, einer zieht hierhin, die andere dorthin, der Sand fliegt.
+
+Plötzlich nimmt Tim eine Hand weg und schubst. Mila landet auf dem Po, der Mund verzieht sich, sie schaut zu Mama.
 
 Katja hat drei große Brüder. Bei ihnen zu Hause galt: Wer nicht zurückschubst, sieht sein Zeug nie wieder. Sie geht in die Hocke, klopft den Sand ab, und da ist der Satz schon raus:
 
@@ -516,11 +640,11 @@ Katja hat drei große Brüder. Bei ihnen zu Hause galt: Wer nicht zurückschubst
 
 Mila schaut zu Tim, dann auf ihre Hände.
 
-Beim Abendessen erzählt Katja davon. Li Ang legt die Stäbchen hin. Er hat als Grundschüler einmal zurückgehauen, und dann standen beide eine Stunde lang hinten im Klassenzimmer.
+Beim Abendessen erzählt Katja davon. Papa Li Ang legt die Stäbchen hin. Als Grundschüler hat er einmal zurückgehauen. Danach standen beide Kinder eine Stunde lang hinten im Klassenzimmer.
 
-> Li Ang: „Zurückschubsen? Sag’s doch der Erzieherin.“ (推回去？告诉老师啊。)  
+> Li Ang: „Zurückschubsen? Sag’s doch der Erzieherin.“  
 > Katja: „Die Erzieherin hat doch keine Augen im Hinterkopf.“  
-> Li Ang: „Trotzdem bringen wir ihr nicht das Hauen bei.“ (那也不能教她打人。)  
+> Li Ang: „Trotzdem bringen wir ihr nicht das Hauen bei.“  
 
 Katja hört: Sie soll alles schlucken. Li Ang hört: Sie soll sich prügeln. Gemeint hat das keiner von beiden.
 
@@ -534,11 +658,11 @@ Beide sind still. Sie streiten über den Schubs, Mila denkt an morgen.
 
 > Erst in den Arm nehmen, dann die kleine Hand nehmen und die fünf Finger durchgehen.
 
-Vier Schritte, fünf Minuten. Alles andere besprecht ihr morgen bei Tageslicht.
+Vier Schritte, fünf Minuten. Das Fingerzählen passt am besten für 3- bis 6-Jährige. Alles andere besprecht ihr morgen bei Tageslicht.
 
 1. **Erst in den Arm.** Geh in die Hocke, halt dein Kind und schau nebenbei, ob es verletzt ist. Wenn die Tränen weg sind, frag, was war. „Komm her. Wo tut’s weh?“
 2. **Frag, was dann passiert ist, nicht, wer angefangen hat.** Bei „Hast du angefangen?“ hört ein Kind heraus: Du bist schuld. „Und dann? Was hast du da gemacht?“
-3. **Nimm die kleine Hand.** Zur Faust machen, Finger für Finger aufklappen, bei jedem laut einen Satz. Dann sucht sich dein Kind aus, was es morgen zuerst probiert. „Stopp. Lass das. Weggehen. Zu Freunden. Bescheid sagen. Welchen nimmst du zuerst?“
+3. **Nimm die kleine Hand.** Zur Faust machen, Finger für Finger aufklappen, bei jedem laut einen Satz. Dann sucht sich dein Kind aus, was es morgen zuerst probiert. „Stopp. Lass das. Weggehen. Zu Freunden. Bescheid sagen. Welchen Finger nimmst du zuerst?“
 4. **Einmal durchspielen.** Du spielst das Kind, das schubst, und tippst sanft an die Schulter. Sobald die Hand hochgeht und „Stopp“ kommt, hörst du wirklich auf. Lachen ist erlaubt. „Stopp!“
 
 Beim vierten Schritt zählt, dass du sofort aufhörst. Nur so glaubt das Kind, dass „Stopp“ etwas bewirkt. Beim fröhlichen Toben braucht es das alles nicht. Die Finger sind für Momente, die das Kind nicht mag.
@@ -555,7 +679,13 @@ Wenn das Kind schläft: unter euch:
 
 „Schubs zurück“ heißt: Wenn kein Großer da ist, darfst du dich schützen. „Sag’s der Erzieherin“ heißt: Kinder können Wehren und Hauen noch nicht gut auseinanderhalten, jetzt sind die Erwachsenen dran.
 
-**Also erst das Kind oder erst die Großen? Unsere Lesart: Es kommt aufs Alter an.** Ein Leitfaden des chinesischen Bildungsministeriums für Kindergärten und Eltern nennt als Ziele: mit drei, vier sich beim Streit von Erwachsenen beruhigen lassen; mit vier, fünf ihn mit Hilfe friedlich lösen; mit fünf, sechs ihn selbst aushandeln, „andere nicht drangsalieren und sich auch nicht drangsalieren lassen“. [13]
+**Also erst das Kind oder erst die Großen? Unsere Lesart: Es kommt aufs Alter an.** Ein Leitfaden des chinesischen Bildungsministeriums für Kindergärten und Eltern nennt als Ziele:
+
+mit drei, vier sich beim Streit von Erwachsenen beruhigen lassen;
+
+mit vier, fünf ihn mit Hilfe friedlich lösen;
+
+mit fünf, sechs ihn selbst aushandeln, „andere nicht drangsalieren und sich auch nicht drangsalieren lassen“. [1]
 
 Der Leitfaden beschreibt, was in welchem Alter gehen kann, nicht, wer zuerst dran ist. Ein Fahrplan für jedes Kind ist er auch nicht.
 
@@ -567,9 +697,11 @@ Eure Familienregel:
 - de: „Stopp sagen, weggehen, Bescheid sagen. Wenn dich einer schubst oder haut und du nicht wegkommst: wegschubsen, wegrennen. Nicht hinterher.“
 - en: “Say stop, walk away, tell a grown-up. If someone pushes or hits you and you can’t get away: push them off and run. No chasing.”
 
-Sind fünf Finger zu viel, merkt euch diese drei: Stopp, weggehen, Bescheid sagen. Auch das Recht in beiden Ländern erlaubt Gegenwehr nur gegen einen Angriff, der gerade läuft. [14] [15]
+Sind fünf Finger zu viel, merkt euch diese drei: Stopp, weggehen, Bescheid sagen. Auch das Recht in beiden Ländern erlaubt Gegenwehr nur gegen einen Angriff, der gerade läuft. [2] [3]
 
-Drei Grundschulen in Oregon haben diese drei Schritte allen Kindern beigebracht; bei den sechs Dritt- bis Fünftklässlern, die oft schlugen oder beschimpften, wurde das weniger. [16] Dort übte die ganze Schule mit den Erwachsenen. Fürs Üben zu Hause, mit „wegschubsen und rennen“ dazu, haben wir keine Prüfung gefunden.
+Drei Grundschulen in Oregon haben diese drei Schritte allen Kindern beigebracht; bei den sechs Dritt- bis Fünftklässlern, die oft andere schlugen oder beschimpften, wurde das weniger. [4]
+
+Dort übte die ganze Schule mit den Erwachsenen. Zum Üben zu Hause, mit „wegschubsen und rennen“ dazu, haben wir keine Studie gefunden.
 
 **Baut euren Satz**
 
@@ -617,9 +749,11 @@ Abends zu Oma:
 
 Unsicher? Schaut auf drei Dinge: **Hat das Kind Angst? Wirkt „Stopp“? Trifft es immer dasselbe Kind?**
 
-Die Polizeiliche Kriminalprävention spricht von Mobbing, wenn jemand über längere Zeit gezielt angegangen, gedemütigt und ausgegrenzt wird. Raufereien, bei denen alle mitmachen wollen, und gelegentliches Hänseln gehören nicht dazu. [17]
+Die Polizeiliche Kriminalprävention spricht von Mobbing, wenn jemand über längere Zeit gezielt angegangen, gedemütigt und ausgegrenzt wird. Raufereien, bei denen alle mitmachen wollen, und gelegentliches Hänseln gehören nicht dazu. [5]
 
-Nach einem Plan von elf chinesischen Ministerien und Behörden ist Mobbing absichtliches oder böswilliges Drangsalieren, das Verletzung oder Schaden anrichtet; auch ein einziger Vorfall kann dazuzählen, und Mobbing und Toben sollen unterschieden werden. [18]Wenn ihr beide „Mobbing“ sagt, meint ihr vielleicht nicht dasselbe.
+Nach einem Plan von elf chinesischen Ministerien und Behörden ist Mobbing absichtliches oder böswilliges Drangsalieren, das Verletzung oder Schaden anrichtet; auch ein einziger Vorfall kann dazuzählen, und Mobbing und Toben sollen unterschieden werden. [6]
+
+Wenn ihr beide „Mobbing“ sagt, meint ihr vielleicht nicht dasselbe.
 
 **Sortieren: Was ist das?**
 
@@ -632,13 +766,19 @@ Nach einem Plan von elf chinesischen Ministerien und Behörden ist Mobbing absic
 
 Ein einzelner Schubser ist meist ein Streit. Erst wenn es immer dasselbe Kind trifft und es sich nicht wehren kann, ist es Mobbing. Im Zweifel: Fragt, was die Erzieherin oder Lehrkraft gesehen hat.
 
-Toben an sich ist nichts Schlechtes. In einer Studie beurteilten Vier- bis Sechsjährige, was Mobbing ist, vor allem danach, ob jemand aggressiv handelt (hauen oder beschimpfen), und achteten wenig darauf, wer stärker ist oder ob es immer dasselbe Kind trifft. [19]Darauf müssen die Großen achten.
+Toben an sich ist nichts Schlechtes. In einer Studie beurteilten Vier- bis Sechsjährige, was Mobbing ist, vor allem danach, ob jemand aggressiv handelt (hauen oder beschimpfen), und achteten wenig darauf, wer stärker ist oder ob es immer dasselbe Kind trifft. [7]
+
+Darauf müssen die Großen achten.
 
 ### Bescheid sagen ist erst der Anfang
 
 > Bescheid sagen reicht nicht. Einen Termin zum Nachfragen ausmachen, die Nachricht zum Kopieren steht hier.
 
-Bescheid sagen ist richtig, reicht aber oft nicht. Befragt wurden rund 2700 Kinder an 32 niederländischen Grundschulen: Von den 9- bis 11-Jährigen wurden mehr als 16 Prozent regelmäßig gemobbt, fast die Hälfte davon hatte der Lehrkraft nichts gesagt. Wusste die Lehrkraft Bescheid, griff sie oft ein, doch in vielen Fällen blieb es gleich oder wurde sogar schlimmer. [20]
+Bescheid sagen ist richtig, reicht aber oft nicht.
+
+Befragt wurden rund 2700 Kinder an 32 niederländischen Grundschulen: Von den 9- bis 11-Jährigen wurden mehr als 16 Prozent regelmäßig gemobbt, fast die Hälfte davon hatte der Lehrkraft nichts gesagt.
+
+Wusste die Lehrkraft Bescheid, griff sie oft ein, doch in vielen Fällen blieb es gleich oder wurde sogar schlimmer. [8]
 
 Befragt wurden vor allem Kinder ab neun; ob Bescheid sagen bei Drei- bis Achtjährigen hilft, haben wir nicht klar belegt gefunden. Darum gleich einen Termin zum Nachfragen ausmachen.
 
@@ -654,11 +794,15 @@ Es ist wieder passiert:
 - de: „Das ist jetzt das dritte Mal. Ich habe die Vorfälle mit Datum aufgeschrieben und bitte um ein Gespräch noch in dieser Woche.“
 - en: “This is the third time now. I’ve written them down with dates. Could we meet in person this week?”
 
-Beim Nachfragen drei Dinge: Ist es diese Woche wieder passiert? Was haben Sie getan? Wann schauen wir wieder? Und führt ein kleines Heft: Tag und Uhrzeit, wo, wer, was gesagt und getan wurde, wer es gesehen hat. [21]
+Beim Nachfragen drei Dinge: Ist es diese Woche wieder passiert? Was haben Sie getan? Wann schauen wir wieder?
 
-Bei Mobbingverdacht nicht selbst zum anderen Kind oder zu dessen Eltern gehen, rät das bayerische Kultusministerium den Eltern. [21]Erst die Klassenleitung, dann Schulleitung, Schulpsychologie oder Schulaufsicht.
+Und führt ein kleines Heft: Tag und Uhrzeit, wo, wer, was gesagt und getan wurde, wer es gesehen hat. [9]
 
-In Berlin ist die Schulpsychologie kostenlos und vertraulich, auch anonym, und die Schule muss nichts davon erfahren. [22]
+Bei Mobbingverdacht nicht selbst zum anderen Kind oder zu dessen Eltern gehen, rät das bayerische Kultusministerium den Eltern. [9]
+
+Erst die Klassenleitung, dann Schulleitung, Schulpsychologie oder Schulaufsicht.
+
+In Berlin ist die Schulpsychologie kostenlos und vertraulich, auch anonym, und die Schule muss nichts davon erfahren. [10]
 
 ### Wenn euer Kind gehauen hat
 
@@ -675,25 +819,27 @@ Die erste Antwort an die anderen Eltern:
 Hat sich das andere Kind den Kopf gestoßen oder ging beim Beißen die Haut auf, ratet dazu, zum Arzt zu gehen.
 
 1. **Erst das eigene Kind fragen und ausreden lassen.** Noch nicht urteilen. „Was war heute am Sandkasten?“
-2. **Klar sagen, was nicht geht: Wut ja, Schubsen nein.** So rät es auch das Bundesinstitut für Öffentliche Gesundheit: klären, was geht und was nicht, und eine einfache Lösung vorschlagen. [23] „Wütend sein darfst du. Schubsen nicht.“
+2. **Klar sagen, was nicht geht: Wut ja, Schubsen nein.** So rät es auch das Bundesinstitut für Öffentliche Gesundheit: klären, was geht und was nicht, und eine einfache Lösung vorschlagen. [11] „Wütend sein darfst du. Schubsen nicht.“
 3. **Gemeinsam etwas zum Wiedergutmachen suchen:** die Sandburg wieder aufbauen, ein Bild malen, fragen, ob es noch wehtut. Keine erzwungene Entschuldigung. „Was könnte ihm jetzt guttun?“
 4. **Am nächsten Tag den anderen Eltern schreiben:** was ihr erfahren und mit eurem Kind vereinbart habt. „Wir haben ausgemacht: Wenn unser Kind wütend wird, geht es erst mal weg. Wenn wieder was ist, sag uns bitte gleich Bescheid.“
 
 Die Lust, ihm eine zu verpassen, „damit es merkt, wie das ist“, kennen viele. Lasst es und sagt lieber: „Ich merk, ich werd gleich laut. Ich hol mir kurz ein Wasser, bin gleich wieder da.“
 
-Fängt euer Kind immer wieder an oder läuft es zu Hause und in der Kita so, sprecht mit der Erzieherin und mit der Kinderärztin oder dem Kinderarzt. Die Erziehungsberatung kostet nichts. [24]
+Fängt euer Kind immer wieder an oder läuft es zu Hause und in der Kita so, sprecht mit der Erzieherin und mit der Kinderärztin oder dem Kinderarzt. Die Erziehungsberatung kostet nichts. [12]
 
 ### Wenn keiner mitspielen will
 
 > Heute nicht mitspielen dürfen ist etwas anderes als jeden Tag. Erst ein guter Freund.
 
-Erst klären: heute nicht oder jeden Tag nicht? War es nur heute, ist es oft bald vergessen.
+Erst klären: Darf es nur heute nicht mitspielen oder jeden Tag nicht? War es nur heute, ist es oft bald vergessen.
 
-Bleibt ein Kind ständig außen vor, ist das ernst: Nach Chinas Schutzvorschrift für Schulen müssen Lehrkräfte böswilliges Ausgrenzen und Isolieren unterbinden und eingreifen, wenn sie merken, dass ein Kind außen vor bleibt. [25]Auch die Polizeiliche Kriminalprävention zählt Ausgrenzen zum Mobbing. [17]
+Bleibt ein Kind ständig außen vor, ist das ernst: Nach Chinas Schutzvorschrift für Schulen müssen Lehrkräfte böswilliges Ausgrenzen und Isolieren unterbinden und eingreifen, wenn sie merken, dass ein Kind außen vor bleibt. [13]
+
+Auch die Polizeiliche Kriminalprävention zählt Ausgrenzen zum Mobbing. [5]
 
 Fragt die Erzieherin, was sie sieht, und bittet sie, eurem Kind beim Spielen jemanden an die Seite zu geben.
 
-Ein guter Freund ist viel wert. Eine Längsschnittstudie mit Viert- und Fünftklässlern fand: Nur Kinder ohne eine gegenseitige Freundschaft wurden nach Mobbing zunehmend bedrückter und auffälliger. [26]
+Ein guter Freund ist viel wert. Eine Längsschnittstudie mit Viert- und Fünftklässlern fand: Nur Kinder ohne eine gegenseitige Freundschaft wurden nach Mobbing zunehmend bedrückter und auffälliger. [14]
 
 Also nicht gleich alle gewinnen wollen, sondern erst eines: Ladet ein Kind nach Hause ein, kurz und mit etwas Konkretem, zum Beispiel ein Zelt bauen. (Wie ihr einladet und was die beiden spielen, ist unsere Idee.)
 
@@ -703,15 +849,23 @@ Wie man dazustößt, kann man in drei Schritten üben:
 2. Mit etwas dazukommen, das hilft. „Soll ich euch Sand bringen?“
 3. Heißt es nein, liegt es nicht an dir. Andere fragen oder morgen noch mal. „Okay, dann spiel ich erst was anderes.“
 
-Derselbe Leitfaden nennt zwei Wege ins Spiel: ein Spielzeug holen und die anderen einladen, oder eine Rolle übernehmen und so dazukommen. [13]
+Derselbe Leitfaden nennt zwei Wege ins Spiel: ein Spielzeug holen und die anderen einladen, oder eine Rolle übernehmen und so dazukommen. [1]
 
-Miteinander umgehen lässt sich zum Teil üben: In 25 Studien schnitten geübte Vorschulkinder (meist mit Verhaltens- oder Gefühlsproblemen oder einem Risiko dafür) im Schnitt besser ab, beim Erkennen von Gefühlen, beim Umgang mit Wut und beim Lösungen-Finden. [27]Zurückhaltung ist keine Krankheit, drängt euer Kind nicht.
+Miteinander umgehen lässt sich zum Teil üben: In 25 Studien schnitten Vorschulkinder, die das geübt hatten (meist mit Verhaltens- oder Gefühlsproblemen oder einem Risiko dafür), im Schnitt besser ab: beim Erkennen von Gefühlen, beim Umgang mit Wut und beim Lösungen-Finden. [15]
+
+Zurückhaltung ist keine Krankheit, drängt euer Kind nicht.
 
 ### Wenn jemand über Aussehen oder Akzent lacht
 
 > Wer lacht, liegt falsch. Die Antidiskriminierungsstelle des Bundes hilft bei öffentlichen Schulen nicht.
 
-„Warum hast du so kleine Augen?“ „Deine Mama redet komisch!“ In zweisprachigen Familien kann so etwas vorkommen. Behandelt es nicht wie einen normalen Streit. Studien speziell über Kinder in Deutschland mit asiatischen oder chinesisch-deutschen Wurzeln haben wir nicht gefunden. In der Deutschschweiz wurden unter gut tausend Kindergartenkindern die mit Migrationshintergrund weniger angenommen und häufiger geärgert; wie gut sie die Ortssprache sprachen, hing damit zusammen, wie sehr sie angenommen wurden. [28]Das heißt nicht, dass zwei Sprachen schaden, und auch nicht, dass perfektes Deutsch alles löst.
+„Warum hast du so kleine Augen?“ „Deine Mama redet komisch!“ In zweisprachigen Familien kann so etwas vorkommen. Behandelt es nicht wie einen normalen Streit.
+
+Studien speziell über Kinder in Deutschland mit asiatischen oder chinesisch-deutschen Wurzeln haben wir nicht gefunden.
+
+In der Deutschschweiz wurden unter gut tausend Kindergartenkindern die mit Migrationshintergrund weniger angenommen und häufiger geärgert; wie gut sie die Ortssprache sprachen, hing damit zusammen, wie sehr sie angenommen wurden. [16]
+
+Das heißt nicht, dass zwei Sprachen schaden, und auch nicht, dass perfektes Deutsch alles löst.
 
 Sagt eurem Kind zuerst: Wer so redet, macht etwas falsch. An deinem Gesicht und deiner Sprache liegt es nicht.
 
@@ -729,7 +883,13 @@ An die Erzieherin oder Lehrkraft:
 - de: „Unser Kind wird wegen seines Aussehens und seiner Sprache ausgelacht. Bitte sprechen Sie das in der Gruppe an und sagen Sie uns, was Sie vorhaben. Können wir nächste Woche reden?“
 - en: “Other children have been laughing at how our child looks and talks. Please speak to the group about it and tell us what you plan to do. Could we meet next week?”
 
-Hilfe von außen: Die Antidiskriminierungsstelle des Bundes schreibt selbst, dass sie bei öffentlichen Schulen nicht helfen kann. [29]Für Schulen in Berlin gibt es die Anlaufstelle ADAS: kostenlose Hotline 0800 72 450 67 oder 030 308 798 46 (Mo–Fr 10–17:30 Uhr, auf Deutsch, Türkisch oder Englisch). Vom 18.12. bis 3.1. macht sie Beratungspause, dann an beratung@adas-berlin.de schreiben. [30]In anderen Bundesländern findet ihr Beratungsstellen über die Landkarte der Antidiskriminierungsstelle. [31]
+Hilfe von außen: Die Antidiskriminierungsstelle des Bundes schreibt selbst, dass sie bei öffentlichen Schulen nicht helfen kann. [17]
+
+Für Schulen in Berlin gibt es die Anlaufstelle ADAS: kostenlose Hotline 0800 72 450 67 oder 030 308 798 46 (Mo–Fr 10–17:30 Uhr, auf Deutsch, Türkisch oder Englisch).
+
+Vom 18.12. bis 3.1. macht sie Beratungspause, dann an beratung@adas-berlin.de schreiben. [18]
+
+In anderen Bundesländern findet ihr Beratungsstellen über die Landkarte der Antidiskriminierungsstelle. [19]
 
 ### Freitag
 
@@ -751,7 +911,9 @@ Auf dem Heimweg freut sich Katja noch nicht zu früh.
 
 Abends sagt sie zu Li Ang: „Nächste Woche mache ich einen Termin mit der Erzieherin. Heute ging’s gut, das heißt nicht, dass es immer gut geht.“
 
-Li Ang überlegt: „Deine Hälfte stimmt auch. Wenn einer sie schubst oder haut und sie nicht wegkommt: wegschubsen, wegrennen.“ Katja sagt nichts und hält ihm die Faust hin. Li Ang klappt Finger für Finger auf und ist beim fünften: „Den Großen Bescheid sagen. Davon hat sie zwei.“
+Li Ang überlegt: „Deine Hälfte stimmt auch. Wenn einer sie schubst oder haut und sie nicht wegkommt: wegschubsen, wegrennen.“
+
+Katja sagt nichts und hält ihm die Faust hin. Li Ang klappt Finger für Finger auf und ist beim fünften: „Den Großen Bescheid sagen. Davon hat sie zwei.“
 
 (Vorn eine kleine Hand, weit geöffnet: Stopp. Dahinter sinkt die Schaufel in der anderen Kinderhand, bis in den Sand.)
 
@@ -761,17 +923,29 @@ Li Ang überlegt: „Deine Hälfte stimmt auch. Wenn einer sie schubst oder haut
 
 > Gute Belege gibt es nicht. Sich schützen darf man trotzdem.
 
-Kurz gesagt: Gute Belege gibt es nicht. Das heißt aber nicht, dass man sich nicht schützen darf. Hier steht beides.
+Kurz gesagt: Dass Zurückhauen hilft, ist nicht gut belegt. Schützen darf man sich trotzdem. Hier steht beides.
 
-- **Schwach belegt** (Längsschnittstudie): 199 Kinder in den USA, fünf und sechs Jahre alt, wurden ein Schuljahr lang begleitet: Jungen, die sich Hilfe bei Freunden holten, wurden danach seltener geärgert; wer zurückhaute, wurde weiter geärgert. [32]
+- **Schwach belegt** (Längsschnittstudie): 199 Kinder in den USA, fünf und sechs Jahre alt, wurden ein Schuljahr lang begleitet: Jungen, die sich Hilfe bei Freunden holten, wurden danach seltener geärgert; wer zurückhaute, wurde weiter geärgert. [20]
   Zu bedenken: Wenige Kinder, Angaben von ihnen selbst. Vielleicht hauen auch gerade die zurück, die es besonders schlimm trifft. Bei Mädchen zeigte sich das nicht.
 
-- **Schwach belegt** (Befragung): Von gut 2600 Schülerinnen und Schülern sagte die Hälfte, sie seien schon gemobbt worden. Am häufigsten schlugen sie zurück, und als wirksamstes Mittel nannten sie ebenfalls die Gegenwehr mit Gewalt (75 Prozent). [33]
+- **Schwach belegt** (Befragung): Von gut 2600 Schülerinnen und Schülern sagte die Hälfte, sie seien schon gemobbt worden. Am häufigsten schlugen sie zurück, und als wirksamstes Mittel nannten sie ebenfalls die Gegenwehr mit Gewalt (75 Prozent). [21]
   Zu bedenken: Einmal selbst eingeschätzt; das Alter steht nicht in der Zusammenfassung. Die Forschenden meinen, Schulen sollten Kindern helfen, das neu zu bewerten.
 
-Unter gut 500 Schülerinnen und Schülern in Finnland hatten viele den Eindruck: Schlägt das Opfer zurück, fängt das Ärgern an oder geht weiter. [34]Gut 2500 etwa Zwölfjährige in US-Vierteln mit viel Gewalt wurden ein Jahr lang befragt: Wer meinte, die Eltern fänden Vergeltung richtig, hielt Hauen eher für in Ordnung, und dieses Denken hing mit häufigerem Zuschlagen zusammen. [35]Das sind ältere Kinder in einer anderen Umgebung; auf eine Fünfjährige am Sandkasten lässt sich das nicht einfach übertragen.
+Unter gut 500 Schülerinnen und Schülern in Finnland hatten viele den Eindruck: Schlägt das Opfer zurück, fängt das Ärgern an oder geht weiter. [22]
 
-Und eine Studie mit 200 etwa Zwölfjährigen: Riet man ihnen zu Hause, selbstbewusst aufzutreten („assertive“, nicht zurückschlagen), wurden sie später öfter gemobbt. Hieß es nur „Sag’s einem Erwachsenen“, ohne dass die Eltern selbst etwas taten, suchten sie später sogar seltener Hilfe. Gingen die Eltern selbst zur Schule, holten sich die Kinder eher Hilfe und lösten Konflikte besser. [36](Die Eltern antworteten auf eine ausgedachte Situation. Zusammenhang ist nicht Ursache. Ob ein „Stopp!“ so etwas ist, hat niemand untersucht.)
+Gut 2500 etwa Zwölfjährige in US-Vierteln mit viel Gewalt wurden ein Jahr lang befragt: Wer meinte, die Eltern fänden Vergeltung richtig, hielt Hauen eher für in Ordnung, und dieses Denken hing mit häufigerem Zuschlagen zusammen. [23]
+
+Das sind ältere Kinder in einer anderen Umgebung; auf eine Fünfjährige am Sandkasten lässt sich das nicht einfach übertragen.
+
+Und eine Studie mit 200 etwa Zwölfjährigen:
+
+Riet man ihnen zu Hause, selbstbewusst aufzutreten („assertive“, nicht zurückschlagen), wurden sie später öfter gemobbt.
+
+Hieß es nur „Sag’s einem Erwachsenen“, ohne dass die Eltern selbst etwas taten, suchten sie später sogar seltener Hilfe.
+
+Gingen die Eltern selbst zur Schule, holten sich die Kinder eher Hilfe und lösten Konflikte besser. [24]
+
+(Die Eltern antworteten auf eine ausgedachte Situation. Zusammenhang ist nicht Ursache. Ob ein „Stopp!“ als so ein Auftreten zählt, hat niemand untersucht.)
 
 Sich im Moment losmachen, wegschubsen, wegrennen ist etwas anderes. In den amtlichen Texten aus beiden Ländern, die wir gefunden haben, rät niemand Kindern zum Zurückschlagen.
 
@@ -781,41 +955,53 @@ Sich im Moment losmachen, wegschubsen, wegrennen ist etwas anderes. In den amtli
 
 Ein Schubser unter Kindern ist meist kein Fall fürs Gesetz. Das Folgende gilt, wenn jemand verletzt wird oder ein Schaden entsteht.
 
-**Deutsches Recht, § 832 Abs. 1 Satz 2 BGB** [37]
+**Deutsches Recht, § 832 Abs. 1 Satz 2 BGB** [25]
 
 > Die Ersatzpflicht tritt nicht ein, wenn er seiner Aufsichtspflicht genügt oder wenn der Schaden auch bei gehöriger Aufsichtsführung entstanden sein würde.
 
-**Chinesisches Recht, Zivilgesetzbuch der VR China, Art. 1188 Abs. 1** [38]
+**Chinesisches Recht, Zivilgesetzbuch der VR China, Art. 1188 Abs. 1** [26]
 
 > 无民事行为能力人、限制民事行为能力人造成他人损害的，由监护人承担侵权责任。监护人尽到监护职责的，可以减轻其侵权责任。
 
 Übersetzung: Fügt jemand ohne oder mit beschränkter Geschäftsfähigkeit anderen einen Schaden zu, haftet die sorgeberechtigte Person. Hat sie ihre Pflicht erfüllt, kann die Haftung gemindert werden.
 
-Das heißt: In Deutschland kommt es darauf an, ob die Aufsicht gestimmt hat; wenn ja, muss unter Umständen gar nichts gezahlt werden. In China haften die Sorgeberechtigten und können bei erfüllter Pflicht nur eine Minderung erreichen. Kindergärten und Schulen haben in China eigene Pflichten. [38]
+Das heißt: In Deutschland kommt es darauf an, ob die Aufsicht gestimmt hat; wenn ja, muss unter Umständen gar nichts gezahlt werden.
 
-In deutschen Kitas und Schulen gilt außerdem: Verletzt ein Kind ein anderes, kommt die gesetzliche Unfallversicherung für den Personenschaden auf; das Kind haftet in der Regel nicht, außer bei Vorsatz oder auf dem Hin- und Heimweg. [39] Bei grober Fahrlässigkeit kann außerdem die Unfallkasse ihre Kosten von ihm zurückfordern. [40]
+In China haften die Sorgeberechtigten und können bei erfüllter Pflicht nur eine Minderung erreichen. Kindergärten und Schulen haben in China eigene Pflichten. [26]
 
-Kinder körperlich zu bestrafen ist in Deutschland ausdrücklich verboten. [41]Chinas Recht verbietet häusliche Gewalt gegen Kinder, Schlagen eingeschlossen; [42]ein ausdrückliches Verbot von Körperstrafen gilt dort für das Personal in Schulen und Kindergärten. [43]
+In deutschen Kitas und Schulen gilt außerdem: Verletzt ein Kind ein anderes, kommt die gesetzliche Unfallversicherung für den Personenschaden auf; das Kind haftet in der Regel nicht, außer bei Vorsatz oder auf dem Hin- und Heimweg. [27]
 
-Altersgrenzen: Wer noch nicht sieben ist, haftet in Deutschland nicht für Schäden. [44]Unter 14 ist niemand strafmündig. [45]In China gelten Kinder unter acht als geschäftsunfähig. [38]
+Bei grober Fahrlässigkeit kann außerdem die Unfallkasse ihre Kosten von ihm zurückfordern. [28]
 
-Notwehr gibt es nur gegen einen Angriff, der gerade läuft. So steht es im deutschen BGB. [14]Auch Chinas Gesetz über Ordnungsstrafen (neue Fassung seit 2026) sagt: Wer einen laufenden Angriff abwehrt und dabei Schaden anrichtet, wird nicht bestraft; bei deutlichem Übermaß und größerem Schaden muss die Strafe gemildert werden, in leichten Fällen entfällt sie. [15]
+Kinder körperlich zu bestrafen ist in Deutschland ausdrücklich verboten. [29]
 
-Mobbing: Chinas Jugendschutzgesetz definiert es (Art. 130) und verpflichtet Schulen zu Vorbeugung, sofortigem Eingreifen und dazu, beide Elternpaare zu informieren (Art. 39). [43]Für Deutschland haben wir nur Regelungen der einzelnen Länder gefunden.
+Chinas Recht verbietet häusliche Gewalt gegen Kinder, Schlagen eingeschlossen; [30] ein ausdrückliches Verbot von Körperstrafen gilt dort für das Personal in Schulen und Kindergärten. [31]
 
-An Schulen in China gilt: Untersucht die Schule einen Vorfall, soll sie in der Regel innerhalb von 10 Tagen fertig sein. Wer mit dem Ergebnis nicht einverstanden ist, kann sich an die zuständige Stelle auf Kreisebene wenden. [18]
+Altersgrenzen: Wer noch nicht sieben ist, haftet in Deutschland nicht für Schäden. [32] Unter 14 ist niemand strafmündig. [33]
+
+In China gelten Kinder unter acht als geschäftsunfähig. [26]
+
+Notwehr gibt es nur gegen einen Angriff, der gerade läuft. So steht es im deutschen BGB. [2]
+
+Auch Chinas Gesetz über Ordnungsstrafen (neue Fassung seit 2026) sagt: Wer einen laufenden Angriff abwehrt und dabei Schaden anrichtet, wird nicht bestraft; bei deutlichem Übermaß und größerem Schaden muss die Strafe gemildert werden, in leichten Fällen entfällt sie. [3]
+
+Mobbing: Chinas Jugendschutzgesetz definiert es (Art. 130) und verpflichtet Schulen zu Vorbeugung, sofortigem Eingreifen und dazu, beide Elternpaare zu informieren (Art. 39). [31]
+
+Für Deutschland haben wir nur Regelungen der einzelnen Länder gefunden.
+
+An Schulen in China gilt: Untersucht die Schule einen Vorfall, soll sie in der Regel innerhalb von 10 Tagen fertig sein. Wer mit dem Ergebnis nicht einverstanden ist, kann sich an die zuständige Stelle auf Kreisebene wenden. [6]
 
 ### Sieben Sätze, die man oft hört
 
 > Sieben Sätze, die man oft hört. Erst raten, dann umdrehen.
 
-- „Hau zurück, dann lässt er dich in Ruhe.“ → **Nicht gut belegt**: Jungen, die mit fünf oder sechs zurückhauten, wurden weiter geärgert. [32] Betroffene Schüler nannten das Zurückschlagen aber als wirksamsten Weg. [33] Zu bedenken: Ein Experiment mit ausgelosten Gruppen, in dem Kindern das Zurückhauen beigebracht wurde, haben wir nicht gefunden.
-- „Sag’s der Erzieherin, dann hört das auf.“ → **Halb richtig**: Bescheid sagen ist richtig. Fragt trotzdem nach, denn oft hört es auch dann nicht auf. [20] Zu bedenken: Befragt wurden vor allem Kinder ab neun.
-- „Das machen die unter sich aus.“ → **Halb richtig**: Einseitig, immer wieder, mit Angst: dann eingreifen. Raufen und Streiten, bei dem alle mitmachen wollen, ist unproblematisch, und gelegentliche Hänseleien sind noch kein Mobbing. [17] Zu bedenken: Aus Spaß kann Ernst werden: Wer bei Stopp weitermacht, tobt nicht mehr.
-- „Zum Streiten gehören immer zwei.“ → **Halb richtig**: Wer das einem gemobbten Kind sagt, gibt ihm die Schuld. Beim alltäglichen Streit haben oft beide ihren Anteil, beim Mobbing geht eine überlegene Seite auf ein Kind los. [25] Zu bedenken: Es gibt auch Kinder, die beides sind: Opfer und Täter. [46]
-- „Ignorier ihn einfach.“ → **Halb richtig**: Mitschüler hatten den Eindruck: Wenn ein Junge sich unbeeindruckt zeigt, hört es eher auf. [34] Die Betroffenen selbst ignorierten oft, hielten es aber nicht für besonders wirksam. [33] Zu bedenken: Eindrücke und Selbsteinschätzungen; ein Experiment haben wir nicht gefunden.
-- „Mobbing gibt’s im Kindergarten noch nicht.“ → **Stimmt nicht**: Schon mit fünf, sechs Jahren sieht man Kinder, die immer wieder drankommen. [32] Nur hat in diesem Alter erst gut die Hälfte eine Vorstellung davon, was „Mobbing“ heißt. [19] Zu bedenken: In Chinas Gesetz ist „Schülermobbing“ etwas zwischen Schülern; „Schule“ meint dort Grund- und weiterführende Schulen, nicht den Kindergarten. [43]
-- „Beim Freundefinden können Eltern nicht helfen.“ → **Nicht gut belegt**: Freunde finden muss das Kind selbst, aber manches im Umgang lässt sich üben. [27]In einem Versuch mit Kindern mit ADHS lernten die Eltern, ihr Kind beim Freundschaften-Schließen zu coachen; danach verhielten sich die Kinder im Spiel etwas besser, die Freundschaften waren aber nicht besser als in der Vergleichsgruppe. [47] Zu bedenken: Untersucht wurden Kinder mit Verhaltens- oder Gefühlsproblemen, einem Risiko dafür oder ADHS. Ob Elternhilfe anderen Kindern mehr Freunde bringt, haben wir nicht gefunden.
+- „Hau zurück, dann lässt er dich in Ruhe.“ → **Nicht gut belegt**: Jungen, die mit fünf oder sechs zurückhauten, wurden weiter geärgert. [20] Betroffene Schüler nannten das Zurückschlagen aber als wirksamsten Weg. [21] Zu bedenken: Ein Experiment mit ausgelosten Gruppen, in dem Kindern das Zurückhauen beigebracht wurde, haben wir nicht gefunden.
+- „Sag’s der Erzieherin, dann hört das auf.“ → **Halb richtig**: Bescheid sagen ist richtig. Fragt trotzdem nach, denn oft hört es auch dann nicht auf. [8] Zu bedenken: Befragt wurden vor allem Kinder ab neun.
+- „Das machen die unter sich aus.“ → **Halb richtig**: Einseitig, immer wieder, mit Angst: dann eingreifen. Raufen und Streiten, bei dem alle mitmachen wollen, ist unproblematisch, und gelegentliche Hänseleien sind noch kein Mobbing. [5] Zu bedenken: Aus Spaß kann Ernst werden: Wer bei Stopp weitermacht, tobt nicht mehr.
+- „Zum Streiten gehören immer zwei.“ → **Halb richtig**: Wer das einem gemobbten Kind sagt, gibt ihm die Schuld. Beim alltäglichen Streit haben oft beide ihren Anteil, beim Mobbing geht eine überlegene Seite auf ein Kind los. [13] Zu bedenken: Es gibt auch Kinder, die beides sind: Opfer und Täter. [34]
+- „Ignorier ihn einfach.“ → **Halb richtig**: Mitschüler hatten den Eindruck: Wenn ein Junge sich unbeeindruckt zeigt, hört es eher auf. [22] Die Betroffenen selbst ignorierten oft, hielten es aber nicht für besonders wirksam. [21] Zu bedenken: Eindrücke und Selbsteinschätzungen; ein Experiment haben wir nicht gefunden.
+- „Mobbing gibt’s im Kindergarten noch nicht.“ → **Stimmt nicht**: Schon mit fünf, sechs Jahren sieht man Kinder, die immer wieder geärgert werden. [20] Nur hat in diesem Alter erst gut die Hälfte eine Vorstellung davon, was „Mobbing“ heißt. [7] Zu bedenken: In Chinas Gesetz ist „Schülermobbing“ etwas zwischen Schülern; „Schule“ meint dort Grund- und weiterführende Schulen, nicht den Kindergarten. [31]
+- „Beim Freundefinden können Eltern nicht helfen.“ → **Nicht gut belegt**: Freunde finden muss das Kind selbst, aber manches im Umgang lässt sich üben. [15]In einem Versuch mit Kindern mit ADHS lernten die Eltern, ihr Kind beim Freundschaften-Schließen zu coachen; danach verhielten sich die Kinder im Spiel etwas besser, die Freundschaften waren aber nicht besser als in der Vergleichsgruppe. [35] Zu bedenken: Untersucht wurden Kinder mit Verhaltens- oder Gefühlsproblemen, einem Risiko dafür oder ADHS. Ob Elternhilfe anderen Kindern mehr Freunde bringt, haben wir nicht gefunden.
 
 ### Zwei Bücher, zwei Richtungen
 
@@ -824,7 +1010,13 @@ An Schulen in China gilt: Untersucht die Schule einen Vorfall, soll sie in der R
 - Kinder fordern uns heraus · 孩子：挑战: Raushalten. Den Streit sollen die Kinder selbst lösen.
 - Raising a Thinking Child · 如何培养孩子的社会能力: Reingehen und fragen: Was war los? Wie ging es ihm damit? Was könnte man noch tun?
 
-**Kinder streiten: raushalten oder nachfragen?** Kapitel 24 im Buch von Dreikurs heißt „Sich nicht in einen Streit verwickeln lassen“ (gesehen haben wir nur die Leseprobe mit dem Inhaltsverzeichnis). [48]Bei Shure fragt ihr nach und lasst das Kind selbst auf andere Ideen kommen; gelesen haben wir nur eine Zusammenfassung des Kurses, herausgegeben von einer US-Behörde, für Kinder von vier bis sieben. [49]Beides ist für den Alltagsstreit gedacht. Bei Verletzungen oder einseitigem Mobbing gilt weder „raushalten“ noch „Klärt das unter euch“.
+**Kinder streiten: raushalten oder nachfragen?**
+
+Kapitel 24 im Buch von Dreikurs heißt „Sich nicht in einen Streit verwickeln lassen“ (gesehen haben wir nur die Leseprobe mit dem Inhaltsverzeichnis). [36]
+
+Bei Shure fragt ihr nach und lasst das Kind selbst auf andere Ideen kommen; gelesen haben wir nur eine Zusammenfassung des Kurses, herausgegeben von einer US-Behörde, für Kinder von vier bis sieben. [37]
+
+Beides ist für den Alltagsstreit gedacht. Bei Verletzungen oder einseitigem Mobbing gilt weder „raushalten“ noch „Klärt das unter euch“.
 
 - Raising a Thinking Child · 如何培养孩子的社会能力 (https://parenting.aiimmigrant.de/books/p33/): Zuerst. Wie Erwachsene bei Konflikten von Vier- bis Siebenjährigen nachfragen können. Gelesen haben wir die Zusammenfassung des Kurses, nicht das Buch.
 - So sag ich’s meinem Kind · 如何说孩子才会听 (https://parenting.aiimmigrant.de/books/p09/): Dann. Gefühle ernst nehmen, gemeinsam Lösungen suchen, das Kind nicht als Opfer oder Schläger abstempeln. Nach Leseproben und Zusammenfassungen anderer, nicht neu geprüft.
@@ -834,11 +1026,21 @@ An Schulen in China gilt: Untersucht die Schule einen Vorfall, soll sie in der R
 
 > Immer wieder getroffen, Angst vor der Kita, ständig selbst handgreiflich: Hilfe holen.
 
-Bei diesen Zeichen nicht mehr darauf setzen, dass die Kinder das unter sich regeln: Dasselbe Kind wird immer wieder gehauen, ausgelacht oder ausgeschlossen. Es will nicht in die Kita oder Schule, hat morgens Bauchweh, schläft schlecht, sagt nichts. Es hat blaue Flecken oder kaputte Sachen, die es nicht erklärt. Oder es haut selbst ständig und kann nicht aufhören. (Diese Liste ist von uns.)
+Bei diesen Zeichen nicht mehr darauf setzen, dass die Kinder das unter sich regeln:
 
-Erst zur Erzieherin oder Lehrkraft, dann zur Kinderärztin, zum Kinder- oder Hausarzt. Erziehungsberatung und Schulpsychologie kosten nichts. [24] [22]
+Dasselbe Kind wird immer wieder gehauen, ausgelacht oder ausgeschlossen.
 
-Geht vor Angst gar nichts mehr und das Kind kann nicht zur Schule, kann man eine psychotherapeutische Akutbehandlung in Anspruch nehmen, vermittelt über die Terminservicestelle, so das Gesundheitsportal des Bundes. [50]
+Es will nicht in die Kita oder Schule, hat morgens Bauchweh, schläft schlecht, sagt nichts.
+
+Es hat blaue Flecken oder kaputte Sachen, die es nicht erklärt.
+
+Oder es haut selbst ständig und kann nicht aufhören.
+
+(Diese Liste ist von uns.)
+
+Erst zur Erzieherin oder Lehrkraft, dann zur Kinderärztin, zum Kinder- oder Hausarzt. Erziehungsberatung und Schulpsychologie kosten nichts. [12] [10]
+
+Geht vor Angst gar nichts mehr und das Kind kann nicht zur Schule, kann man eine psychotherapeutische Akutbehandlung in Anspruch nehmen, vermittelt über die Terminservicestelle, so das Gesundheitsportal des Bundes. [38]
 
 Erster Satz bei der Erzieherin oder beim Arzt: 
 
@@ -860,56 +1062,56 @@ Bei einem Hilfetelefon anzurufen ist keine Anzeige. Du musst nichts vorbereiten,
 
 ### Quellen
 
-1. Amtlich: NHS: Kopfverletzung, wann den Notruf wählen (englisch) https://www.nhs.uk/conditions/head-injury-and-concussion/ (geprüft am 2026-12-26)
-2. Amtlich: Gesundheitsportal Österreich: Wiederbelebung bei Kindern https://www.gesundheit.gv.at/krankheiten/erste-hilfe/wiederbelebung-kinder.html (geprüft am 2026-12-26)
-3. Organisation: Kinderärzte im Netz: Aufklärungsbogen für Eltern nach Sturz auf den Kopf https://www.kinderaerzte-im-netz.de/media/68594d8eb49d38aadcdcc283/source/gehirnerschutterung-pdf..pdf (geprüft am 2026-12-26)
-4. Institut: gesundheitsinformation.de (IQWiG): Erste Hilfe bei einer Kopfverletzung https://www.gesundheitsinformation.de/erste-hilfe-bei-einer-kopfverletzung.html (geprüft am 2026-12-26)
-5. Institut: gesundheitsinformation.de (IQWiG): Gehirnerschütterung https://www.gesundheitsinformation.de/gehirnerschuetterung.html (geprüft am 2026-12-26)
-6. Institut: Deutsches Rotes Kreuz: Verletzungen am Körperstamm, Erste Hilfe https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verletzungen-am-koerperstamm/ (geprüft am 2026-12-26)
-7. Institut: Deutsches Rotes Kreuz: Knochenbrüche, Erste Hilfe https://www.drk.de/hilfe-in-deutschland/erste-hilfe/knochenbruch/knochenbrueche/ (geprüft am 2026-12-26)
-8. Institut: Deutsches Rotes Kreuz: Blutungen und Blutstillung, Erste Hilfe https://www.drk.de/hilfe-in-deutschland/erste-hilfe/blutungen-und-blutstillung/ (geprüft am 2026-12-26)
-9. Amtlich: Österreichisches Gesundheitsportal: Bissverletzungen. Menschenbisse haben ein hohes Infektionsrisiko, ärztlich möglichst binnen 24 Stunden https://www.gesundheit.gv.at/krankheiten/verletzungen/bissverletzungen (geprüft am 2026-12-26)
-10. Organisation: Kinderärzte im Netz: Wenn kleine Kinder beißen https://www.kinderaerzte-im-netz.de/news-archiv/meldung/wenn-kleine-kinder-beissen-umgang-mit-bisswunden-in-krippe-und-kita/ (geprüft am 2026-12-26)
-11. Amtlich: Österreichisches Gesundheitsportal: Fremdkörper im Auge und Augenverletzungen, Erste Hilfe https://www.gesundheit.gv.at/krankheiten/augen/augenentzuendung/fremdkoerper-auge.html (geprüft am 2026-12-26)
-12. Institut: Bundeszahnärztekammer: Positionspapier Frontzahntrauma https://www.bzaek.de/service/positionen-statements/einzelansicht/frontzahntrauma.html (geprüft am 2026-12-26)
-13. Amtlich: Bildungsministerium der VR China: Leitfaden für Lernen und Entwicklung von 3 bis 6 Jahren, 2012, Ziel 2 im Bereich Soziales (Anhang, Chinesisch) http://www.moe.gov.cn/srcsite/A06/s3327/201210/t20121009_143254.html (geprüft am 2026-12-26)
-14. Gesetz: § 227 BGB, Notwehr (buzer.de) https://www.buzer.de/227_BGB.htm (geprüft am 2026-12-26)
-15. Gesetz: Chinas Gesetz über Ordnungsstrafen, Neufassung 2025, in Kraft seit 1. Januar 2026, Art. 19 (Chinesisch) https://www.news.cn/legal/20250627/c1e6a443860a4606b98fc23496e56c8d/c.html (geprüft am 2026-12-26)
-16. Studie: Ross und Horner 2009, Journal of Applied Behavior Analysis: „Stop, walk, talk“ an drei Grundschulen in Oregon, sechs Kinder beobachtet https://pmc.ncbi.nlm.nih.gov/articles/PMC2791686/ (geprüft am 2026-12-26)
-17. Amtlich: Polizeiliche Kriminalprävention: Mobbing, November 2025 https://www.polizei-beratung.de/aktuelles/detailansicht/mobbing/ (geprüft am 2026-12-26)
-18. Amtlich: Elf chinesische Ministerien und Behörden: Plan gegen Mobbing an Schulen, 2017 (Chinesisch) https://www.gov.cn/gongbao/content/2018/content_5294435.htm (geprüft am 2026-12-26)
-19. Studie: Monks, Smith 2006, British Journal of Developmental Psychology. Wie Kinder Mobbing verstehen, nur Zusammenfassung gelesen https://doi.org/10.1348/026151005x82352 (geprüft am 2026-12-26)
-20. Studie: Fekkes u. a. 2005, Health Education Research. 2766 Kinder an 32 niederländischen Grundschulen, nur Zusammenfassung gelesen https://doi.org/10.1093/her/cyg100 (geprüft am 2026-12-26)
-21. Amtlich: Bayerisches Kultusministerium: Gewaltprävention, Hinweise für Eltern https://www.km.bayern.de/lernen/inhalte/gesundheit/praevention/gewaltpraevention (geprüft am 2026-12-26)
-22. Amtlich: Berliner Bildungsverwaltung: Gewalt und Notfälle, Informationen für Eltern, mit Schulpsychologie https://www.berlin.de/sen/bildung/unterstuetzung/gewalt-und-notfaelle/informationen-fuer-eltern/ (geprüft am 2026-12-26)
-23. Amtlich: Bundesinstitut für Öffentliche Gesundheit (BIÖG), kindergesundheit-info.de: Fairness und Rücksicht https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/fairness-ruecksicht/ (geprüft am 2026-12-26)
-24. Amtlich: Familienportal des Bundesfamilienministeriums: Kinder- und Jugendhilfe https://familienportal.de/familienportal/lebenslagen/krise-und-konflikt/kinder-und-jugendhilfe (geprüft am 2026-12-26)
-25. Gesetz: Chinesische Vorschrift zum Schutz Minderjähriger an Schulen, seit 2021, Art. 21 bis 23 (Chinesisch) https://www.gov.cn/zhengce/zhengceku/2021-06/02/content_5614946.htm (geprüft am 2026-12-26)
-26. Studie: Hodges u. a. 1999, Developmental Psychology. 393 Viert- und Fünftklässler über ein Jahr, nur Zusammenfassung gelesen https://doi.org/10.1037//0012-1649.35.1.94 (geprüft am 2026-12-26)
-27. Studie: Dong u. a. 2023, Behavioral Sciences. 25 Studien mit Vorschulkindern mit Verhaltens- oder Gefühlsproblemen oder Risiko, nur Zusammenfassung gelesen https://doi.org/10.3390/bs13110940 (geprüft am 2026-12-26)
-28. Studie: von Grünigen u. a. 2010, British Journal of Developmental Psychology. 1090 Kindergartenkinder in der Deutschschweiz, nur Zusammenfassung gelesen https://doi.org/10.1348/026151009x470582 (geprüft am 2026-12-26)
-29. Amtlich: Antidiskriminierungsstelle des Bundes: Kontaktseite, mit den Fällen, in denen sie nicht berät (öffentliche Schulen) https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/jetzt-kontakt-aufnehmen/jetzt-kontakt-aufnehmen-node.html (geprüft am 2026-12-26)
-30. Beratung: ADAS, Anlaufstelle für Diskriminierungsschutz an Schulen in Berlin: Telefon, Bürozeiten und Beratungspause https://adas-berlin.de/ (geprüft am 2026-12-26)
-31. Amtlich: Antidiskriminierungsstelle des Bundes: Karte der Beratungsstellen https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/andere_beratungsstellen_finden_advd/beratungsstellenlandkarte_advd_node.html (geprüft am 2026-12-26)
-32. Studie: Kochenderfer, Ladd 1997, Development and Psychopathology. 199 Fünf- und Sechsjährige in den USA über ein Schuljahr, nur Zusammenfassung gelesen https://doi.org/10.1017/s0954579497001065 (geprüft am 2026-12-26)
-33. Studie: Black, Weinles, Washington 2010, Youth Violence and Juvenile Justice. Befragung von 2615 Schülerinnen und Schülern, Zusammenfassung gelesen https://doi.org/10.1177/1541204009349401 (geprüft am 2026-12-26)
-34. Studie: Salmivalli, Karhunen, Lagerspetz 1996, Aggressive Behavior. Schüler in Finnland beurteilen einander, nur Zusammenfassung gelesen https://doi.org/10.1002/(SICI)1098-2337(1996)22:2%3C99::AID-AB3%3E3.0.CO;2-P (geprüft am 2026-12-26)
-35. Studie: Coleman u. a. 2024, Aggressive Behavior. 2575 Schüler in den USA, vier Befragungen, nur Zusammenfassung gelesen https://doi.org/10.1002/ab.22135 (geprüft am 2026-12-26)
-36. Studie: Tu, Erath, Pettit, Vandenberg 2021, Journal of Early Adolescence. 203 Jugendliche und je ein Elternteil, Zusammenfassung gelesen https://doi.org/10.1177/0272431619899468 (geprüft am 2026-12-26)
-37. Gesetz: § 832 Abs. 1 BGB (buzer.de) https://www.buzer.de/832_BGB.htm (geprüft am 2026-12-26)
-38. Gesetz: Zivilgesetzbuch der VR China, Art. 20, 181, 1188, 1199 bis 1201 (Chinesisch) https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html (geprüft am 2026-12-26)
-39. Gesetz: §§ 105 und 106 SGB VII, Haftungsbeschränkung in der Unfallversicherung (buzer.de; nach § 2 sind Kita-Kinder und Schüler versichert) https://www.buzer.de/106_SGB_VII.htm (geprüft am 2026-12-26)
-40. Gesetz: § 110 SGB VII: Rückgriff der Unfallversicherung (buzer.de) https://www.buzer.de/110_SGB_VII.htm (geprüft am 2026-12-26)
-41. Gesetz: § 1631 Abs. 2 BGB (buzer.de) https://www.buzer.de/1631_BGB.htm (geprüft am 2026-12-26)
-42. Gesetz: Gesetz gegen häusliche Gewalt der VR China, Art. 12 (Chinesisch) https://www.gov.cn/zhengce/2015-12/28/content_5029898.htm (geprüft am 2026-12-26)
-43. Gesetz: Jugendschutzgesetz der VR China, Art. 27, 39 und 130 (Chinesisch) https://www.cac.gov.cn/2020-10/22/c_1604928959588622.htm (geprüft am 2026-12-26)
-44. Gesetz: § 828 BGB (dejure.org) https://dejure.org/gesetze/BGB/828.html (geprüft am 2026-12-26)
-45. Gesetz: § 19 StGB (buzer.de) https://www.buzer.de/19_StGB.htm (geprüft am 2026-12-26)
-46. Studie: Lereya, Samara, Wolke 2013, Child Abuse & Neglect. Übersichtsarbeit, mit Kindern, die mobben und selbst gemobbt werden, nur Zusammenfassung gelesen https://doi.org/10.1016/j.chiabu.2013.03.001 (geprüft am 2026-12-26)
-47. Studie: Mikami u. a. 2020, Journal of Consulting and Clinical Psychology. 172 Familien mit Kindern mit ADHS, 6 bis 11 Jahre, Studie mit ausgelosten Gruppen, nur Zusammenfassung gelesen https://doi.org/10.1037/ccp0000607 (geprüft am 2026-12-26)
-48. Buch: Dreikurs, Soltz: Kinder fordern uns heraus, Leseprobe von Klett-Cotta, nur das Inhaltsverzeichnis https://www.klett-cotta.de/_files_media/reading_samples/4147.pdf (geprüft am 2026-12-26)
-49. Buch: US-Jugendjustizbehörde, 1999: Kurzbericht über den Kurs von Shure; das Buch selbst nicht gelesen https://www.ojp.gov/pdffiles1/172847.pdf (geprüft am 2026-12-26)
-50. Amtlich: gesund.bund.de: Anlaufstellen für psychische Gesundheit von Kindern https://gesund.bund.de/wege-im-gesundheitswesen/kindheit/psychische-gesundheit/anlaufstellen (geprüft am 2026-12-26)
+1. Amtlich: Bildungsministerium der VR China: Leitfaden für Lernen und Entwicklung von 3 bis 6 Jahren, 2012, Ziel 2 im Bereich Soziales (Anhang, Chinesisch) http://www.moe.gov.cn/srcsite/A06/s3327/201210/t20121009_143254.html (geprüft am 2026-12-26)
+2. Gesetz: § 227 BGB, Notwehr (buzer.de) https://www.buzer.de/227_BGB.htm (geprüft am 2026-12-26)
+3. Gesetz: Chinas Gesetz über Ordnungsstrafen, Neufassung 2025, in Kraft seit 1. Januar 2026, Art. 19 (Chinesisch) https://www.news.cn/legal/20250627/c1e6a443860a4606b98fc23496e56c8d/c.html (geprüft am 2026-12-26)
+4. Studie: Ross und Horner 2009, Journal of Applied Behavior Analysis: „Stop, walk, talk“ an drei Grundschulen in Oregon, sechs Kinder beobachtet https://pmc.ncbi.nlm.nih.gov/articles/PMC2791686/ (geprüft am 2026-12-26)
+5. Amtlich: Polizeiliche Kriminalprävention: Mobbing, November 2025 https://www.polizei-beratung.de/aktuelles/detailansicht/mobbing/ (geprüft am 2026-12-26)
+6. Amtlich: Elf chinesische Ministerien und Behörden: Plan gegen Mobbing an Schulen, 2017 (Chinesisch) https://www.gov.cn/gongbao/content/2018/content_5294435.htm (geprüft am 2026-12-26)
+7. Studie: Monks, Smith 2006, British Journal of Developmental Psychology. Wie Kinder Mobbing verstehen, nur Zusammenfassung gelesen https://doi.org/10.1348/026151005x82352 (geprüft am 2026-12-26)
+8. Studie: Fekkes u. a. 2005, Health Education Research. 2766 Kinder an 32 niederländischen Grundschulen, nur Zusammenfassung gelesen https://doi.org/10.1093/her/cyg100 (geprüft am 2026-12-26)
+9. Amtlich: Bayerisches Kultusministerium: Gewaltprävention, Hinweise für Eltern https://www.km.bayern.de/lernen/inhalte/gesundheit/praevention/gewaltpraevention (geprüft am 2026-12-26)
+10. Amtlich: Berliner Bildungsverwaltung: Gewalt und Notfälle, Informationen für Eltern, mit Schulpsychologie https://www.berlin.de/sen/bildung/unterstuetzung/gewalt-und-notfaelle/informationen-fuer-eltern/ (geprüft am 2026-12-26)
+11. Amtlich: Bundesinstitut für Öffentliche Gesundheit (BIÖG), kindergesundheit-info.de: Fairness und Rücksicht https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/fairness-ruecksicht/ (geprüft am 2026-12-26)
+12. Amtlich: Familienportal des Bundesfamilienministeriums: Kinder- und Jugendhilfe https://familienportal.de/familienportal/lebenslagen/krise-und-konflikt/kinder-und-jugendhilfe (geprüft am 2026-12-26)
+13. Gesetz: Chinesische Vorschrift zum Schutz Minderjähriger an Schulen, seit 2021, Art. 21 bis 23 (Chinesisch) https://www.gov.cn/zhengce/zhengceku/2021-06/02/content_5614946.htm (geprüft am 2026-12-26)
+14. Studie: Hodges u. a. 1999, Developmental Psychology. 393 Viert- und Fünftklässler über ein Jahr, nur Zusammenfassung gelesen https://doi.org/10.1037//0012-1649.35.1.94 (geprüft am 2026-12-26)
+15. Studie: Dong u. a. 2023, Behavioral Sciences. 25 Studien mit Vorschulkindern mit Verhaltens- oder Gefühlsproblemen oder Risiko, nur Zusammenfassung gelesen https://doi.org/10.3390/bs13110940 (geprüft am 2026-12-26)
+16. Studie: von Grünigen u. a. 2010, British Journal of Developmental Psychology. 1090 Kindergartenkinder in der Deutschschweiz, nur Zusammenfassung gelesen https://doi.org/10.1348/026151009x470582 (geprüft am 2026-12-26)
+17. Amtlich: Antidiskriminierungsstelle des Bundes: Kontaktseite, mit den Fällen, in denen sie nicht berät (öffentliche Schulen) https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/jetzt-kontakt-aufnehmen/jetzt-kontakt-aufnehmen-node.html (geprüft am 2026-12-26)
+18. Beratung: ADAS, Anlaufstelle für Diskriminierungsschutz an Schulen in Berlin: Telefon, Bürozeiten und Beratungspause https://adas-berlin.de/ (geprüft am 2026-12-26)
+19. Amtlich: Antidiskriminierungsstelle des Bundes: Karte der Beratungsstellen https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/andere_beratungsstellen_finden_advd/beratungsstellenlandkarte_advd_node.html (geprüft am 2026-12-26)
+20. Studie: Kochenderfer, Ladd 1997, Development and Psychopathology. 199 Fünf- und Sechsjährige in den USA über ein Schuljahr, nur Zusammenfassung gelesen https://doi.org/10.1017/s0954579497001065 (geprüft am 2026-12-26)
+21. Studie: Black, Weinles, Washington 2010, Youth Violence and Juvenile Justice. Befragung von 2615 Schülerinnen und Schülern, Zusammenfassung gelesen https://doi.org/10.1177/1541204009349401 (geprüft am 2026-12-26)
+22. Studie: Salmivalli, Karhunen, Lagerspetz 1996, Aggressive Behavior. Schüler in Finnland beurteilen einander, nur Zusammenfassung gelesen https://doi.org/10.1002/(SICI)1098-2337(1996)22:2%3C99::AID-AB3%3E3.0.CO;2-P (geprüft am 2026-12-26)
+23. Studie: Coleman u. a. 2024, Aggressive Behavior. 2575 Schüler in den USA, vier Befragungen, nur Zusammenfassung gelesen https://doi.org/10.1002/ab.22135 (geprüft am 2026-12-26)
+24. Studie: Tu, Erath, Pettit, Vandenberg 2021, Journal of Early Adolescence. 203 Jugendliche und je ein Elternteil, Zusammenfassung gelesen https://doi.org/10.1177/0272431619899468 (geprüft am 2026-12-26)
+25. Gesetz: § 832 Abs. 1 BGB (buzer.de) https://www.buzer.de/832_BGB.htm (geprüft am 2026-12-26)
+26. Gesetz: Zivilgesetzbuch der VR China, Art. 20, 181, 1188, 1199 bis 1201 (Chinesisch) https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html (geprüft am 2026-12-26)
+27. Gesetz: §§ 105 und 106 SGB VII, Haftungsbeschränkung in der Unfallversicherung (buzer.de; nach § 2 sind Kita-Kinder und Schüler versichert) https://www.buzer.de/106_SGB_VII.htm (geprüft am 2026-12-26)
+28. Gesetz: § 110 SGB VII: Rückgriff der Unfallversicherung (buzer.de) https://www.buzer.de/110_SGB_VII.htm (geprüft am 2026-12-26)
+29. Gesetz: § 1631 Abs. 2 BGB (buzer.de) https://www.buzer.de/1631_BGB.htm (geprüft am 2026-12-26)
+30. Gesetz: Gesetz gegen häusliche Gewalt der VR China, Art. 12 (Chinesisch) https://www.gov.cn/zhengce/2015-12/28/content_5029898.htm (geprüft am 2026-12-26)
+31. Gesetz: Jugendschutzgesetz der VR China, Art. 27, 39 und 130 (Chinesisch) https://www.cac.gov.cn/2020-10/22/c_1604928959588622.htm (geprüft am 2026-12-26)
+32. Gesetz: § 828 BGB (dejure.org) https://dejure.org/gesetze/BGB/828.html (geprüft am 2026-12-26)
+33. Gesetz: § 19 StGB (buzer.de) https://www.buzer.de/19_StGB.htm (geprüft am 2026-12-26)
+34. Studie: Lereya, Samara, Wolke 2013, Child Abuse & Neglect. Übersichtsarbeit, mit Kindern, die mobben und selbst gemobbt werden, nur Zusammenfassung gelesen https://doi.org/10.1016/j.chiabu.2013.03.001 (geprüft am 2026-12-26)
+35. Studie: Mikami u. a. 2020, Journal of Consulting and Clinical Psychology. 172 Familien mit Kindern mit ADHS, 6 bis 11 Jahre, Studie mit ausgelosten Gruppen, nur Zusammenfassung gelesen https://doi.org/10.1037/ccp0000607 (geprüft am 2026-12-26)
+36. Buch: Dreikurs, Soltz: Kinder fordern uns heraus, Leseprobe von Klett-Cotta, nur das Inhaltsverzeichnis https://www.klett-cotta.de/_files_media/reading_samples/4147.pdf (geprüft am 2026-12-26)
+37. Buch: US-Jugendjustizbehörde, 1999: Kurzbericht über den Kurs von Shure; das Buch selbst nicht gelesen https://www.ojp.gov/pdffiles1/172847.pdf (geprüft am 2026-12-26)
+38. Amtlich: gesund.bund.de: Anlaufstellen für psychische Gesundheit von Kindern https://gesund.bund.de/wege-im-gesundheitswesen/kindheit/psychische-gesundheit/anlaufstellen (geprüft am 2026-12-26)
+39. Amtlich: NHS: Kopfverletzung, wann den Notruf wählen (englisch) https://www.nhs.uk/conditions/head-injury-and-concussion/ (geprüft am 2026-12-26)
+40. Amtlich: Gesundheitsportal Österreich: Wiederbelebung bei Kindern https://www.gesundheit.gv.at/krankheiten/erste-hilfe/wiederbelebung-kinder.html (geprüft am 2026-12-26)
+41. Organisation: Kinderärzte im Netz: Aufklärungsbogen für Eltern nach Sturz auf den Kopf https://www.kinderaerzte-im-netz.de/media/68594d8eb49d38aadcdcc283/source/gehirnerschutterung-pdf..pdf (geprüft am 2026-12-26)
+42. Institut: gesundheitsinformation.de (IQWiG): Erste Hilfe bei einer Kopfverletzung https://www.gesundheitsinformation.de/erste-hilfe-bei-einer-kopfverletzung.html (geprüft am 2026-12-26)
+43. Institut: gesundheitsinformation.de (IQWiG): Gehirnerschütterung https://www.gesundheitsinformation.de/gehirnerschuetterung.html (geprüft am 2026-12-26)
+44. Institut: Deutsches Rotes Kreuz: Verletzungen am Körperstamm, Erste Hilfe https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verletzungen-am-koerperstamm/ (geprüft am 2026-12-26)
+45. Institut: Deutsches Rotes Kreuz: Knochenbrüche, Erste Hilfe https://www.drk.de/hilfe-in-deutschland/erste-hilfe/knochenbruch/knochenbrueche/ (geprüft am 2026-12-26)
+46. Institut: Deutsches Rotes Kreuz: Blutungen und Blutstillung, Erste Hilfe https://www.drk.de/hilfe-in-deutschland/erste-hilfe/blutungen-und-blutstillung/ (geprüft am 2026-12-26)
+47. Amtlich: Österreichisches Gesundheitsportal: Bissverletzungen. Menschenbisse haben ein hohes Infektionsrisiko, ärztlich möglichst binnen 24 Stunden https://www.gesundheit.gv.at/krankheiten/verletzungen/bissverletzungen (geprüft am 2026-12-26)
+48. Organisation: Kinderärzte im Netz: Wenn kleine Kinder beißen https://www.kinderaerzte-im-netz.de/news-archiv/meldung/wenn-kleine-kinder-beissen-umgang-mit-bisswunden-in-krippe-und-kita/ (geprüft am 2026-12-26)
+49. Amtlich: Österreichisches Gesundheitsportal: Fremdkörper im Auge und Augenverletzungen, Erste Hilfe https://www.gesundheit.gv.at/krankheiten/augen/augenentzuendung/fremdkoerper-auge.html (geprüft am 2026-12-26)
+50. Institut: Bundeszahnärztekammer: Positionspapier Frontzahntrauma https://www.bzaek.de/service/positionen-statements/einzelansicht/frontzahntrauma.html (geprüft am 2026-12-26)
 
 ## English: Hitting and making friends
 
@@ -932,15 +1134,39 @@ Bei einem Hilfetelefon anzurufen ist keine Anzeige. Du musst nichts vorbereiten,
 All five open means stop. If someone pushes or hits you and you can’t get away: push them off and run.
 The five are our idea; schools have tried three of them.
 
-One says push back. The other says tell the teacher. You hear both in German and in Chinese families. This page doesn’t decide who’s right. It helps you both do the same thing tonight, and sorts out the rest: what is rough play and what is bullying, how to tell nursery or school, what to do if your child did the hitting, what if nobody will play with them, and what if they’re laughed at for how they look or talk. For ages 3 to 12; the finger counting suits 3 to 6 best. Katja, Li Ang and five-year-old Mila are made up; evenings like this aren’t. A small number after a sentence takes you to the source; no number means everyday experience or our own view.
+Your child has been pushed at the sandpit. One of you says push back, the other says tell the teacher. Here you’ll find one line you can both say tonight. After that: how to tell rough play from bullying, how to raise it with nursery or school, and what to do if your child did the hitting, if nobody will play with them, or if they’re laughed at for how they look or talk. For ages 3 to 12.
+
+*Katja, Li Ang and Mila are made up; evenings like this aren’t. The small numbers take you to the source. No number means it’s experience or our own view.*
 
 ### These can’t wait
 
-1. **A knock to the head:** if your child passed out, is very sleepy, hard to wake or confused, can’t remember, has a headache that keeps getting worse, keeps being sick, has a fit, can’t speak, see or hear clearly, isn’t behaving like themselves, has pupils of different sizes, has blood or fluid coming from an ear or the nose, the wound is bleeding a lot, there is new numbness or weakness, a dent in the skull or something stuck in the wound, it was a high-speed knock such as a car crash, your child can’t be comforted or won’t eat or drink, or fell from more than a metre or down 5 stairs, call 112 now (120 in China). [1] If they are unconscious but breathing normally, put them in the recovery position and keep checking their breathing. If they aren’t breathing, or only gasping now and then, give 5 rescue breaths, then start CPR. [2] If they are awake, move them as little as possible. Press a clean cloth on a bleeding wound. Sick even once and otherwise fine: go to A&E now. [3] If in doubt, call anyway. Even if it seems minor, it’s worth having a doctor look, and don’t leave them alone for 3 days. [4] [5]
+1. **A knock to the head:** if your child passed out, is very sleepy, hard to wake or confused, can’t remember, has a headache that keeps getting worse, keeps being sick, has a fit, can’t speak, see or hear clearly, isn’t behaving like themselves, has pupils of different sizes, has blood or fluid coming from an ear or the nose, the wound is bleeding a lot, there is new numbness or weakness, a dent in the skull or something stuck in the wound, it was a high-speed knock such as a car crash, your child can’t be comforted or won’t eat or drink, or fell from more than a metre or down 5 stairs, call 112 now (120 in China). [39]
+
+If they are unconscious but breathing normally, put them in the recovery position and keep checking their breathing.
+
+If they aren’t breathing, or only gasping now and then, give 5 rescue breaths, then start CPR. [40]
+
+If they are awake, move them as little as possible. Press a clean cloth on a bleeding wound.
+
+Sick even once and otherwise fine: go to A&E now. [41] If in doubt, call anyway.
+
+Even if it seems minor, it’s worth having a doctor look, and don’t leave them alone for 3 days. [42] [43]
 (The rest: only read what applies.)
-2. **Kicked or hit in the belly, chest or private parts, and then pain that doesn’t go away, trouble breathing or a pale face:** call 112 now (120 in China) and give nothing to eat or drink. [6]If they can’t move an arm or leg, it looks out of shape or bone shows: keep it still and call 112 (120 in China). If it just hurts and they’re wary of using it, see a doctor today. [7] If it’s bleeding a lot, press a clean cloth on it firmly, then call 112. [8]
-3. **Bitten through the skin, hit in the eye or badly swollen:** see a doctor today, even if it looks small. Human bites get infected easily: wash it well with soap and water straight away. [9] [10]If they can’t see properly, the eye is bleeding or something is stuck in it: go to A&E now, no rubbing, don’t pull anything out; if it’s serious, call 112. [11]If a permanent tooth is knocked right out: don’t wipe or rinse it, don’t let it dry, put it in long-life (UHT) milk and go to a dentist at once. [12]
-4. **It’s always the same child** being hit, laughed at or left out, or they don’t want to go to nursery or school: that may not be rough play. Tell the teacher in writing today, for example: “Hello, the same child keeps picking on ours. Could we meet in the next few days?” The same for threats, things taken or injuries. If someone is in danger right now, 110.
+2. **Kicked or hit in the belly, chest or private parts, and then pain that doesn’t go away, trouble breathing or a pale face:** call 112 now (120 in China) and give nothing to eat or drink. [44]
+
+If they can’t move an arm or leg, it looks out of shape or bone shows: keep it still and call 112 (120 in China). If it just hurts and they’re wary of using it, see a doctor today. [45]
+
+If it’s bleeding a lot, press a clean cloth on it firmly, then call 112. [46]
+3. **Bitten through the skin, hit in the eye or badly swollen:** see a doctor today, even if it looks small. Human bites get infected easily: wash it well with soap and water straight away. [47] [48]
+
+If they can’t see properly, the eye is bleeding or something is stuck in it: go to A&E now, no rubbing, don’t pull anything out; if it’s serious, call 112. [49]
+
+If a permanent tooth is knocked right out: don’t wipe or rinse it, don’t let it dry, put it in long-life (UHT) milk and go to a dentist at once. [50]
+4. **It’s always the same child** being hit, laughed at or left out, or they don’t want to go to nursery or school: that may not be rough play. Tell the teacher in writing today,
+
+for example: “Hello, the same child keeps picking on ours. Could we meet in the next few days?”
+
+The same for threats, things taken or injuries. If someone is in danger right now, 110.
 5. **Your child says they don’t want to be alive, or hurts themselves:** don’t leave them alone, and call 112 now (110 or 120 in China). To talk, at night too: 0800 111 0 111, in German; in China 12356.
 
 - TelefonSeelsorge (In Germany): 0800 111 0 111 · When you can’t cope, or your child says they don’t want to live · day and night · in German
@@ -954,25 +1180,27 @@ One says push back. The other says tell the teacher. You hear both in German and
 
 (At the edge of the sandpit two small hands tug from two sides at the same red spade, and sand flies.)
 
-Just after four, Katja picks Mila up from nursery. In the sandpit Mila and Tim are both hanging on to the same red spade, one pulling this way, the other that way, sand flying. Suddenly Tim lets go with one hand and pushes. Mila lands on her bottom, her mouth goes wobbly, and she looks at her mum.
+Just after four, Katja picks up her five-year-old, Mila, from nursery. In the sandpit Mila and Tim are both hanging on to the same red spade, one pulling this way, the other that way, sand flying.
+
+Suddenly Tim lets go with one hand and pushes. Mila lands on her bottom, her mouth goes wobbly, and she looks at her mum.
 
 Katja has three older brothers. In her family, if you didn’t push back, you never saw your things again. She crouches to brush the sand off, and it’s already out:
 
-> Katja: „Wenn der dich schubst, schubs zurück!“ (If he pushes you, push him back!)  
+> Katja: “If he pushes you, push him back!” („Wenn der dich schubst, schubs zurück!“)  
 
 Mila looks at Tim, then at her own hands.
 
-At supper Katja tells the story. Li Ang puts down his chopsticks. At primary school he hit back once, and the two of them spent a whole lesson standing at the back of the class.
+At supper Katja tells the story. Mila’s dad, Li Ang, puts down his chopsticks. At primary school he hit back once, and the two of them spent a whole lesson standing at the back of the class.
 
-> Li Ang: “推回去？告诉老师啊。” (Push back? Tell the teacher!)  
-> Katja: „Die Erzieherin hat doch keine Augen im Hinterkopf.“ (The teacher hasn’t got eyes in the back of her head.)  
-> Li Ang: “那也不能教她打人。” (We still don’t teach her to hit.)  
+> Li Ang: “Push back? Tell the teacher!”  
+> Katja: “The teacher hasn’t got eyes in the back of her head.” („Die Erzieherin hat doch keine Augen im Hinterkopf.“)  
+> Li Ang: “We still don’t teach her to hit.”  
 
 Katja hears: let her put up with it. Li Ang hears: send her off to fight. Neither of them meant that.
 
 Mila has been poking at her food with a spoon. Suddenly she asks:
 
-> Mila: “提姆明天还跟我玩吗？” (Will Tim still play with me tomorrow?)  
+> Mila: “Will Tim still play with me tomorrow?”  
 
 Both go quiet. They’re arguing about the push. She’s thinking about tomorrow.
 
@@ -980,7 +1208,7 @@ Both go quiet. They’re arguing about the push. She’s thinking about tomorrow
 
 > A hug first, then take their hand and go through the five fingers.
 
-Four steps, five minutes. Everything else can wait till the two of you talk tomorrow.
+Four steps, five minutes. The finger counting suits ages 3 to 6 best. Everything else can wait till the two of you talk tomorrow.
 
 1. **Hug first.** Get down, hold them, and check for injuries while you’re at it. Once the crying stops, ask what happened. “Come here. Where does it hurt?”
 2. **Ask about after, not before.** “Did you start it?” mostly sounds to a child like “it’s your fault”. “And then? What did you do?”
@@ -1001,7 +1229,13 @@ Once your child is asleep, to each other:
 
 “Push back” means: when no grown-up is there, you’re allowed to protect yourself. “Tell the teacher” means: children can’t yet tell defending yourself from hitting, so this is where grown-ups take over.
 
-**So the child first, or the grown-ups? Our reading: it depends on age.** China’s Ministry of Education guide for kindergartens and parents sets these aims: at three to four, let an adult talk them round in a quarrel; at four to five, settle it peacefully with help; at five to six, work it out themselves, “not bullying others, and not letting others bully them”. [13]
+**So the child first, or the grown-ups? Our reading: it depends on age.** China’s Ministry of Education guide for kindergartens and parents sets these aims:
+
+at three to four, let an adult talk them round in a quarrel;
+
+at four to five, settle it peacefully with help;
+
+at five to six, work it out themselves, “not bullying others, and not letting others bully them”. [1]
 
 The guide says what children can manage at each age, not who goes first. It isn’t a timetable for every child.
 
@@ -1013,9 +1247,11 @@ Your family rule:
 - de: „Stopp sagen, weggehen, Bescheid sagen. Wenn dich einer schubst oder haut und du nicht wegkommst: wegschubsen, wegrennen. Nicht hinterher.“
 - en: “Say stop, walk away, tell a grown-up. If someone pushes or hits you and you can’t get away: push them off and run. No chasing.”
 
-If five fingers are too many, keep these three: stop, walk away, tell. The law in both countries only allows self-defence against an attack that is going on. [14] [15]
+If five fingers are too many, keep these three: stop, walk away, tell. The law in both countries only allows self-defence against an attack that is going on. [2] [3]
 
-Three primary schools in Oregon taught every pupil these three steps (“stop, walk, talk”); among six pupils in grades three to five who often hit or insulted others, that happened less. [16] There the whole school practised it with adults. We found no test of teaching it at home with “push them off and run” added.
+Three primary schools in Oregon taught every pupil these three steps (“stop, walk, talk”); among six pupils in grades three to five who often hit or insulted others, that happened less. [4]
+
+There the whole school practised it with adults. We found no test of teaching it at home with “push them off and run” added.
 
 **Build your family line**
 
@@ -1063,9 +1299,11 @@ To Grandma, in the evening:
 
 Not sure? Look at three things: **Is the child scared? Does “stop” work? Is it always the same child?**
 
-The German police prevention service calls it bullying (Mobbing) when someone is targeted, humiliated and shut out over a longer period. Scraps everyone wants to be in, and the odd bit of teasing, don’t count. [17]
+The German police prevention service calls it bullying (Mobbing) when someone is targeted, humiliated and shut out over a longer period. Scraps everyone wants to be in, and the odd bit of teasing, don’t count. [5]
 
-Under a plan by eleven Chinese ministries and agencies, bullying means deliberate or malicious mistreatment that causes injury or loss; a single incident can count, and bullying and rough play are to be told apart. [18]So when you both say “bullying”, you may not mean the same thing.
+Under a plan by eleven Chinese ministries and agencies, bullying means deliberate or malicious mistreatment that causes injury or loss; a single incident can count, and bullying and rough play are to be told apart. [6]
+
+So when you both say “bullying”, you may not mean the same thing.
 
 **Sort them: which is it?**
 
@@ -1078,13 +1316,19 @@ Under a plan by eleven Chinese ministries and agencies, bullying means deliberat
 
 A bit of shoving once is usually a quarrel. It’s bullying when it keeps hitting one child who can’t fend it off. Unsure? Ask what the teacher has seen.
 
-Rough play in itself isn’t bad. In one study, four- to six-year-olds judged what bullying is mainly by whether someone was being aggressive (hitting or name-calling), and paid little attention to who was stronger or whether it kept being the same child. [19]Spotting that is the grown-ups’ job.
+Rough play in itself isn’t bad. In one study, four- to six-year-olds judged what bullying is mainly by whether someone was being aggressive (hitting or name-calling), and paid little attention to who was stronger or whether it kept being the same child. [7]
+
+Spotting that is the grown-ups’ job.
 
 ### Telling the teacher is only the start
 
 > Telling isn’t enough. Fix a date to check back; the message is here to copy.
 
-Telling is right, but often not enough. Some 2,700 children at 32 Dutch primary schools were asked: more than 16% of the 9- to 11-year-olds were bullied regularly, and almost half of them hadn’t told the teacher. Teachers who knew often stepped in, but in many cases things stayed the same or got worse. [20]
+Telling is right, but often not enough.
+
+Some 2,700 children at 32 Dutch primary schools were asked: more than 16% of the 9- to 11-year-olds were bullied regularly, and almost half of them hadn’t told the teacher.
+
+Teachers who knew often stepped in, but in many cases things stayed the same or got worse. [8]
 
 The studies mostly asked children of nine and over; we found no clear result on whether telling helps at three to eight. So after telling, fix a date to check back.
 
@@ -1100,11 +1344,15 @@ It happened again:
 - de: „Das ist jetzt das dritte Mal. Ich habe die Vorfälle mit Datum aufgeschrieben und bitte um ein Gespräch noch in dieser Woche.“
 - en: “This is the third time now. I’ve written them down with dates. Could we meet in person this week?”
 
-At the check-in, ask three things: has it happened again this week? What have you done? When do we look again? And keep a little log: date and time, where, who, what was said and done, who saw it. [21]
+At the check-in, ask three things: has it happened again this week? What have you done? When do we look again?
 
-If you suspect bullying, don’t go to the other child or their parents yourself: that’s what Bavaria’s education ministry tells parents. [21]Start with the class teacher, then the head, the school psychologist or the school authority.
+And keep a little log: date and time, where, who, what was said and done, who saw it. [9]
 
-In Berlin the school psychology service is free and confidential, you can stay anonymous, and the school needn’t know. [22]
+If you suspect bullying, don’t go to the other child or their parents yourself: that’s what Bavaria’s education ministry tells parents. [9]
+
+Start with the class teacher, then the head, the school psychologist or the school authority.
+
+In Berlin the school psychology service is free and confidential, you can stay anonymous, and the school needn’t know. [10]
 
 ### If your child was the one hitting
 
@@ -1121,13 +1369,13 @@ First reply to the other parents:
 If the other child hit their head or was bitten through the skin, suggest they see a doctor.
 
 1. **Ask your own child and hear them out.** No verdict yet. “What happened at the sandpit today?”
-2. **Say clearly what isn’t okay: angry is fine, pushing isn’t.** Germany’s Federal Institute of Public Health advises the same: make clear what is and isn’t allowed, and offer a simple solution. [23] “You can be cross. You can’t push.”
+2. **Say clearly what isn’t okay: angry is fine, pushing isn’t.** Germany’s Federal Institute of Public Health advises the same: make clear what is and isn’t allowed, and offer a simple solution. [11] “You can be cross. You can’t push.”
 3. **Think of a way to make it better together:** rebuild the sandcastle, draw a picture, ask if it still hurts. No forced apology. “What might help them feel better?”
 4. **Message the other parents next day:** what you found out and what you agreed with your child. “We’ve agreed: when our child gets cross, they walk away first. If it happens again, please tell us straight away.”
 
 Wanting to give them a smack “so they know how it feels” is common in the moment. Hold back, and say: “I can feel I’m about to shout. I’m getting some water. I’ll be right back.”
 
-If it’s usually your child who starts, or it happens both at home and at nursery, talk to the teacher and to a paediatrician. Family advice centres (Erziehungsberatung) are free. [24]
+If it’s usually your child who starts, or it happens both at home and at nursery, talk to the teacher and to a paediatrician. Family advice centres (Erziehungsberatung) are free. [12]
 
 ### When nobody will play with them
 
@@ -1135,11 +1383,13 @@ If it’s usually your child who starts, or it happens both at home and at nurse
 
 First, which is it: left out today, or left out every day? Today often passes in a day or two.
 
-A child who is always on the outside is serious: China’s school protection rules require teachers to stop deliberate excluding and isolating, and to step in when they see a child left out. [25]The German police prevention service also describes bullying as shutting someone out. [17]
+A child who is always on the outside is serious: China’s school protection rules require teachers to stop deliberate excluding and isolating, and to step in when they see a child left out. [13]
+
+The German police prevention service also describes bullying as shutting someone out. [5]
 
 Ask the teacher what they see, and ask them to pair your child up with someone during play.
 
-One good friend is worth a lot. A long-term study of nine- to eleven-year-olds found that only children without a friendship both sides named became more withdrawn and more difficult after being bullied. [26]
+One good friend is worth a lot. A long-term study of nine- to eleven-year-olds found that only children without a friendship both sides named became more withdrawn and more difficult after being bullied. [14]
 
 So don’t aim for the whole group; aim for one. Invite one child home, keep it short and give it a job, like building a den. (How to invite and what to play is our own idea.)
 
@@ -1149,15 +1399,23 @@ Joining in can be practised in three steps:
 2. Come in with something useful. “Shall I fetch more sand?”
 3. If it’s a no, it isn’t about you. Try others, or ask again tomorrow. “Okay, I’ll do this first then.”
 
-The same guide offers two ways into a game: fetch a toy and invite the others, or take on a role and join in that way. [13]
+The same guide offers two ways into a game: fetch a toy and invite the others, or take on a role and join in that way. [1]
 
-Some of getting on with others can be practised: across 25 studies, preschoolers who practised (mostly with behavioural or emotional difficulties, or at risk of them) did better on average at reading feelings, handling anger and finding solutions. [27]Shyness isn’t an illness; don’t push.
+Some of getting on with others can be practised: across 25 studies, preschoolers who practised (mostly with behavioural or emotional difficulties, or at risk of them) did better on average at reading feelings, handling anger and finding solutions. [15]
+
+Shyness isn’t an illness; don’t push.
 
 ### When they’re laughed at for looks or accent
 
 > The fault is with the one laughing. The federal anti-discrimination agency doesn’t take state-school cases.
 
-“Why are your eyes so small?” “Your mum talks funny!” Families with two languages can run into this. Don’t treat it like an ordinary squabble. We found no research specifically on children in Germany with Asian or mixed Chinese–German backgrounds. In German-speaking Switzerland, among about a thousand kindergarten children, those from migrant families were less accepted and more picked on, and how well they spoke the local language was linked to being accepted. [28]That doesn’t mean two languages do harm, or that perfect German fixes everything.
+“Why are your eyes so small?” “Your mum talks funny!” Families with two languages can run into this. Don’t treat it like an ordinary squabble.
+
+We found no research specifically on children in Germany with Asian or mixed Chinese–German backgrounds.
+
+In German-speaking Switzerland, among about a thousand kindergarten children, those from migrant families were less accepted and more picked on, and how well they spoke the local language was linked to being accepted. [16]
+
+That doesn’t mean two languages do harm, or that perfect German fixes everything.
 
 Tell your child first: the one who says it is in the wrong. It isn’t your face, and it isn’t your language.
 
@@ -1175,7 +1433,13 @@ To the teacher:
 - de: „Unser Kind wird wegen seines Aussehens und seiner Sprache ausgelacht. Bitte sprechen Sie das in der Gruppe an und sagen Sie uns, was Sie vorhaben. Können wir nächste Woche reden?“
 - en: “Other children have been laughing at how our child looks and talks. Please speak to the group about it and tell us what you plan to do. Could we meet next week?”
 
-For help from outside, note that Germany’s Federal Anti-Discrimination Agency says itself it can’t help with state schools. [29]For schools in Berlin there is the ADAS advice service: free hotline 0800 72 450 67, or 030 308 798 46 (Mon–Fri 10–17:30, in German, Turkish or English). It pauses advice from 18 December to 3 January; write to beratung@adas-berlin.de then. [30]In other federal states, find advice centres on the agency’s map. [31]
+For help from outside, note that Germany’s Federal Anti-Discrimination Agency says itself it can’t help with state schools. [17]
+
+For schools in Berlin there is the ADAS advice service: free hotline 0800 72 450 67, or 030 308 798 46 (Mon–Fri 10–17:30, in German, Turkish or English).
+
+It pauses advice from 18 December to 3 January; write to beratung@adas-berlin.de then. [18]
+
+In other federal states, find advice centres on the agency’s map. [19]
 
 ### Friday
 
@@ -1185,11 +1449,11 @@ Putting her shoes on, Mila holds out her fist: Dad has to count again. At the fo
 
 In the afternoon Katja collects her. Same sandpit, same red spade. Tim grabs the handle. Mila shouts, but he holds on. So she lets go, holds her open hand up to him and shouts again:
 
-> Mila: „Stopp! Ich mag das nicht!“ (Stop! I don’t like that!)  
+> Mila: “Stop! I don’t like that!” („Stopp! Ich mag das nicht!“)  
 
 Tim looks startled, and the spade slowly sinks. After a while he asks:
 
-> Tim: „Willst du graben?“ (Do you want to dig?)  
+> Tim: “Do you want to dig?” („Willst du graben?“)  
 
 Mila thinks about it and takes the spade. It doesn’t go that smoothly every time; if he doesn’t stop one day, she has three more fingers.
 
@@ -1197,7 +1461,9 @@ On the way home Katja doesn’t celebrate too soon.
 
 In the evening she tells Li Ang: “I’ll arrange a time with her teacher next week. Today went well; that doesn’t mean it always will.”
 
-Li Ang thinks about it: “Your half is right too. If someone pushes or hits her and she can’t get away: push them off and run.” Katja says nothing and holds out her fist. Li Ang opens it finger by finger, and at the fifth: “Tell a grown-up. She’s got two.”
+Li Ang thinks about it: “Your half is right too. If someone pushes or hits her and she can’t get away: push them off and run.”
+
+Katja says nothing and holds out her fist. Li Ang opens it finger by finger, and at the fifth: “Tell a grown-up. She’s got two.”
 
 (In front, a small hand held out wide open: stop. Behind it, the spade in the other child’s hand has sunk down into the sand.)
 
@@ -1207,17 +1473,29 @@ Li Ang thinks about it: “Your half is right too. If someone pushes or hits her
 
 > There’s no good evidence. Protecting yourself is still allowed.
 
-Short answer: there’s no good evidence. That doesn’t mean you may not protect yourself. Here are both sides.
+Short answer: there’s no good evidence that hitting back works. You may still protect yourself. Here are both sides.
 
-- **Weak evidence** (long-term study): 199 five- and six-year-olds in the US were followed for a school year: boys who got help from friends were picked on less afterwards; those who hit back went on being picked on. [32]
+- **Weak evidence** (long-term study): 199 five- and six-year-olds in the US were followed for a school year: boys who got help from friends were picked on less afterwards; those who hit back went on being picked on. [20]
   Bear in mind: Small group, and the children’s own accounts. Perhaps those hit hardest are the ones who hit back. It didn’t show for girls.
 
-- **Weak evidence** (survey): Of some 2,600 pupils, half said they had been bullied. What they did most was fight back, and they also rated hitting back as the most effective (75%). [33]
+- **Weak evidence** (survey): Of some 2,600 pupils, half said they had been bullied. What they did most was fight back, and they also rated hitting back as the most effective (75%). [21]
   Bear in mind: A one-off self-rating; the summary gives no ages. The researchers think schools should help pupils rethink this.
 
-Among some 500 pupils in Finland, classmates widely felt that when a victim hits back, the bullying starts or carries on. [34]In violent neighbourhoods in the US, some 2,500 twelve-year-olds were followed for a year: those who thought their parents backed payback were more likely to see fighting as fine, and that belief went with hitting more. [35]These are older children in a different setting; you can’t simply apply it to a five-year-old at the sandpit.
+Among some 500 pupils in Finland, classmates widely felt that when a victim hits back, the bullying starts or carries on. [22]
 
-And a study of 200 children of about twelve: where parents advised them to stand up for themselves (“assertive”, not hitting back), they were bullied more later. Where parents only said “tell an adult” and did nothing themselves, the children later asked for help even less. Where parents went to the school, the children sought help more and handled conflicts better. [36](The parents were answering an imagined situation, and a link isn’t a cause. Whether shouting “Stop!” counts as this, nobody has checked.)
+In violent neighbourhoods in the US, some 2,500 twelve-year-olds were followed for a year: those who thought their parents backed payback were more likely to see fighting as fine, and that belief went with hitting more. [23]
+
+These are older children in a different setting; you can’t simply apply it to a five-year-old at the sandpit.
+
+And a study of 200 children of about twelve:
+
+Where parents advised them to stand up for themselves (“assertive”, not hitting back), they were bullied more later.
+
+Where parents only said “tell an adult” and did nothing themselves, the children later asked for help even less.
+
+Where parents went to the school, the children sought help more and handled conflicts better. [24]
+
+(The parents were answering an imagined situation, and a link isn’t a cause. Whether shouting “Stop!” counts as this, nobody has checked.)
 
 Breaking free, pushing off and running in the moment is something else. In the official texts we found from both countries, nobody tells children to hit back.
 
@@ -1227,43 +1505,55 @@ Breaking free, pushing off and running in the moment is something else. In the o
 
 A shove between children is rarely a matter for the law. What follows applies when someone is hurt or money is involved.
 
-**German law, German Civil Code (BGB) § 832(1), second sentence** [37]
+**German law, German Civil Code (BGB) § 832(1), second sentence** [25]
 
 > Die Ersatzpflicht tritt nicht ein, wenn er seiner Aufsichtspflicht genügt oder wenn der Schaden auch bei gehöriger Aufsichtsführung entstanden sein würde.
 
 Translation: There is no duty to pay if the person supervising met their duty of supervision, or if the damage would have happened even with proper supervision.
 
-**Chinese law, Civil Code of the PRC, Art. 1188(1)** [38]
+**Chinese law, Civil Code of the PRC, Art. 1188(1)** [26]
 
 > 无民事行为能力人、限制民事行为能力人造成他人损害的，由监护人承担侵权责任。监护人尽到监护职责的，可以减轻其侵权责任。
 
 Translation: Where a person with no or limited capacity causes harm to others, the guardian is liable. A guardian who has fulfilled their duties may have the liability reduced.
 
-So in Germany it turns on whether supervision was adequate; if it was, nothing may be owed. In China the guardians are liable, and doing their duty only reduces it. Kindergartens and schools in China have duties of their own. [38]
+So in Germany it turns on whether supervision was adequate; if it was, nothing may be owed.
 
-And in German nurseries and schools: if one child injures another, statutory accident insurance pays for the injury; the child is generally not liable, unless it was deliberate or happened on the way there or home. [39] With gross negligence the insurer can also claim its costs back from the child. [40]
+In China the guardians are liable, and doing their duty only reduces it. Kindergartens and schools in China have duties of their own. [26]
 
-Germany bans physical punishment of children outright. [41]Chinese law bans domestic violence against children, beating included; [42]an explicit ban on physical punishment applies to school and kindergarten staff. [43]
+And in German nurseries and schools: if one child injures another, statutory accident insurance pays for the injury; the child is generally not liable, unless it was deliberate or happened on the way there or home. [27]
 
-Age limits: in Germany a child under seven isn’t liable for damage, [44]and nobody under 14 is criminally responsible. [45]In China children under eight have no legal capacity. [38]
+With gross negligence the insurer can also claim its costs back from the child. [28]
 
-Self-defence is only allowed against an attack that is going on; that is what Germany’s Civil Code says. [14]China’s public security penalties law (revised, in force 2026) says the same: harm done while stopping an ongoing attack isn’t punished; only going clearly too far and causing serious harm is punished, then with a reduced penalty, and not at all in minor cases. [15]
+Germany bans physical punishment of children outright. [29]
 
-Bullying: China’s law on the protection of minors defines it (Art. 130) and requires schools to prevent it, stop it at once and inform both families (Art. 39). [43]For Germany we found only rules of individual federal states.
+Chinese law bans domestic violence against children, beating included; [30] an explicit ban on physical punishment applies to school and kindergarten staff. [31]
 
-At schools in China: once the school has opened an inquiry it should normally finish within 10 days. If you disagree with the outcome, you can take it to the county-level body in charge. [18]
+Age limits: in Germany a child under seven isn’t liable for damage, [32] and nobody under 14 is criminally responsible. [33]
+
+In China children under eight have no legal capacity. [26]
+
+Self-defence is only allowed against an attack that is going on; that is what Germany’s Civil Code says. [2]
+
+China’s public security penalties law (revised, in force 2026) says the same: harm done while stopping an ongoing attack isn’t punished; only going clearly too far and causing serious harm is punished, then with a reduced penalty, and not at all in minor cases. [3]
+
+Bullying: China’s law on the protection of minors defines it (Art. 130) and requires schools to prevent it, stop it at once and inform both families (Art. 39). [31]
+
+For Germany we found only rules of individual federal states.
+
+At schools in China: once the school has opened an inquiry it should normally finish within 10 days. If you disagree with the outcome, you can take it to the county-level body in charge. [6]
 
 ### Seven things people often say
 
 > Seven things people often say. Guess, then turn them over.
 
-- “Hit back and he’ll leave you alone.” → **No good evidence**: Boys who hit back at five or six went on being picked on. [32] Yet pupils who had been bullied rated hitting back the most effective thing. [33] Bear in mind: We found no trial that randomly taught some children to hit back.
-- “Just tell the teacher and it’ll stop.” → **Half true**: Telling is right. Still, follow up, because it often doesn’t stop. [20] Bear in mind: The studies mostly asked children of nine and over.
-- “Let them sort it out themselves.” → **Half true**: One-sided, repeated, frightening: step in. Scuffling and arguing that everyone is happy with is fine, and the odd bit of teasing isn’t bullying yet. [17] Bear in mind: Play can turn: if someone carries on after stop, it isn’t play any more.
-- “It takes two to quarrel.” → **Half true**: Saying this to a bullied child puts the blame on them. In everyday quarrels both often play a part; bullying is a stronger side going for one child. [25] Bear in mind: Some children do both: they bully and are bullied. [46]
-- “Just ignore him.” → **Half true**: Classmates felt that when a boy seemed unbothered it tended to stop. [34] Bullied pupils often ignored it but didn’t rate that among the most effective things. [33] Bear in mind: Impressions and self-ratings; we found no experiment.
-- “There’s no bullying in nursery.” → **Doesn’t hold up**: You can already see five- and six-year-olds being picked on again and again. [32] Only just over half of children that age have some idea what “bullying” means. [19] Bear in mind: In Chinese law “student bullying” is between pupils, and “school” there means primary and secondary schools, not kindergartens. [43]
-- “Parents can’t help with making friends.” → **No good evidence**: Children have to make their own friends, but some of getting on with others can be practised. [27] In one trial with children with ADHD, parents learned to coach friendships; the children behaved a bit better with friends, but their friendships were no better than in the comparison group. [47] Bear in mind: The children studied had emotional or behavioural difficulties, a risk of them, or ADHD. We found nothing on whether parents’ help gets other children more friends.
+- “Hit back and he’ll leave you alone.” → **No good evidence**: Boys who hit back at five or six went on being picked on. [20] Yet pupils who had been bullied rated hitting back the most effective thing. [21] Bear in mind: We found no trial that randomly taught some children to hit back.
+- “Just tell the teacher and it’ll stop.” → **Half true**: Telling is right. Still, follow up, because it often doesn’t stop. [8] Bear in mind: The studies mostly asked children of nine and over.
+- “Let them sort it out themselves.” → **Half true**: One-sided, repeated, frightening: step in. Scuffling and arguing that everyone is happy with is fine, and the odd bit of teasing isn’t bullying yet. [5] Bear in mind: Play can turn: if someone carries on after stop, it isn’t play any more.
+- “It takes two to quarrel.” → **Half true**: Saying this to a bullied child puts the blame on them. In everyday quarrels both often play a part; bullying is a stronger side going for one child. [13] Bear in mind: Some children do both: they bully and are bullied. [34]
+- “Just ignore him.” → **Half true**: Classmates felt that when a boy seemed unbothered it tended to stop. [22] Bullied pupils often ignored it but didn’t rate that among the most effective things. [21] Bear in mind: Impressions and self-ratings; we found no experiment.
+- “There’s no bullying in nursery.” → **Doesn’t hold up**: You can already see five- and six-year-olds being picked on again and again. [20] Only just over half of children that age have some idea what “bullying” means. [7] Bear in mind: In Chinese law “student bullying” is between pupils, and “school” there means primary and secondary schools, not kindergartens. [31]
+- “Parents can’t help with making friends.” → **No good evidence**: Children have to make their own friends, but some of getting on with others can be practised. [15] In one trial with children with ADHD, parents learned to coach friendships; the children behaved a bit better with friends, but their friendships were no better than in the comparison group. [35] Bear in mind: The children studied had emotional or behavioural difficulties, a risk of them, or ADHD. We found nothing on whether parents’ help gets other children more friends.
 
 ### Two books, two directions
 
@@ -1272,7 +1562,13 @@ At schools in China: once the school has opened an inquiry it should normally fi
 - Children: The Challenge · 孩子：挑战: Stay out. Let the children settle their own quarrel.
 - Raising a Thinking Child · 如何培养孩子的社会能力: Go in and ask: what happened? How do they feel? What else could you try?
 
-**Children quarrel: stay out, or go in and ask?** Chapter 24 of the book by Dreikurs is called roughly “don’t get drawn into the fight” (we only saw the publisher’s sample with the contents page). [48]Shure’s approach is to ask questions and let the child come up with other ideas; we read only a US agency’s summary of the course, for ages four to seven. [49]Both are meant for everyday squabbles. With injuries or one-sided bullying, you neither stay out nor tell them to sort it out themselves.
+**Children quarrel: stay out, or go in and ask?**
+
+Chapter 24 of the book by Dreikurs is called roughly “don’t get drawn into the fight” (we only saw the publisher’s sample with the contents page). [36]
+
+Shure’s approach is to ask questions and let the child come up with other ideas; we read only a US agency’s summary of the course, for ages four to seven. [37]
+
+Both are meant for everyday squabbles. With injuries or one-sided bullying, you neither stay out nor tell them to sort it out themselves.
 
 - Raising a Thinking Child · 如何培养孩子的社会能力 (https://parenting.aiimmigrant.de/en/books/p33/): First. How adults can ask questions when four- to seven-year-olds clash. We read the summary of the course, not the book.
 - How to Talk So Kids Will Listen & Listen So Kids Will Talk · 如何说孩子才会听 (https://parenting.aiimmigrant.de/en/books/p09/): Then. Acknowledge feelings, look for solutions together, don’t cast a child as the victim or the bully. Based on publisher samples and other people’s summaries, not rechecked.
@@ -1282,11 +1578,21 @@ At schools in China: once the school has opened an inquiry it should normally fi
 
 > Picked on again and again, scared to go, or always the one hitting: get help.
 
-With these, stop relying on the children to sort it out: the same child is hit, laughed at or left out again and again; they don’t want to go to nursery or school, have tummy ache in the mornings, sleep badly, won’t talk; they have bruises or broken things they can’t explain; or they keep hitting and can’t stop. (This list is our own.)
+With these, stop relying on the children to sort it out:
 
-Start with the teacher, then a paediatrician or family doctor. Family advice centres and school psychologists are free. [24] [22]
+the same child is hit, laughed at or left out again and again;
 
-If fear stops a child going to school at all, you can ask for acute psychotherapy (Akutbehandlung) through the statutory appointment service, says Germany’s federal health website. [50]
+they don’t want to go to nursery or school, have tummy ache in the mornings, sleep badly, won’t talk;
+
+they have bruises or broken things they can’t explain;
+
+or they keep hitting and can’t stop.
+
+(This list is our own.)
+
+Start with the teacher, then a paediatrician or family doctor. Family advice centres and school psychologists are free. [12] [10]
+
+If fear stops a child going to school at all, you can ask for acute psychotherapy (Akutbehandlung) through the statutory appointment service, says Germany’s federal health website. [38]
 
 First sentence for the teacher or doctor: 
 
@@ -1308,53 +1614,53 @@ Ringing a helpline isn’t reporting anyone. You don’t need to prepare anythin
 
 ### Sources
 
-1. Official: NHS: head injury, when to call emergency services https://www.nhs.uk/conditions/head-injury-and-concussion/ (checked 2026-12-26)
-2. Official: Austrian public health portal: resuscitating children (in German) https://www.gesundheit.gv.at/krankheiten/erste-hilfe/wiederbelebung-kinder.html (checked 2026-12-26)
-3. Organisation: German paediatricians: leaflet for parents after a head injury (in German) https://www.kinderaerzte-im-netz.de/media/68594d8eb49d38aadcdcc283/source/gehirnerschutterung-pdf..pdf (checked 2026-12-26)
-4. Institute: gesundheitsinformation.de (IQWiG): first aid for head injuries (German) https://www.gesundheitsinformation.de/erste-hilfe-bei-einer-kopfverletzung.html (checked 2026-12-26)
-5. Institute: gesundheitsinformation.de (IQWiG): concussion (German) https://www.gesundheitsinformation.de/gehirnerschuetterung.html (checked 2026-12-26)
-6. Institute: German Red Cross: injuries to the trunk, first aid (German) https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verletzungen-am-koerperstamm/ (checked 2026-12-26)
-7. Institute: German Red Cross: fractures, first aid (German) https://www.drk.de/hilfe-in-deutschland/erste-hilfe/knochenbruch/knochenbrueche/ (checked 2026-12-26)
-8. Institute: German Red Cross: stopping bleeding, first aid (German) https://www.drk.de/hilfe-in-deutschland/erste-hilfe/blutungen-und-blutstillung/ (checked 2026-12-26)
-9. Official: Austrian national health portal: bite wounds. Human bites carry a high infection risk; see a doctor within 24 hours if possible (German) https://www.gesundheit.gv.at/krankheiten/verletzungen/bissverletzungen (checked 2026-12-26)
-10. Organisation: German paediatricians: when small children bite (in German) https://www.kinderaerzte-im-netz.de/news-archiv/meldung/wenn-kleine-kinder-beissen-umgang-mit-bisswunden-in-krippe-und-kita/ (checked 2026-12-26)
-11. Official: Austrian national health portal: objects in the eye and eye injuries, first aid (German) https://www.gesundheit.gv.at/krankheiten/augen/augenentzuendung/fremdkoerper-auge.html (checked 2026-12-26)
-12. Institute: German Dental Association (BZÄK): position paper on front-tooth trauma (German) https://www.bzaek.de/service/positionen-statements/einzelansicht/frontzahntrauma.html (checked 2026-12-26)
-13. Official: China’s Ministry of Education: Learning and development guide for ages 3 to 6, 2012, social domain, aim 2 (attachment, Chinese) http://www.moe.gov.cn/srcsite/A06/s3327/201210/t20121009_143254.html (checked 2026-12-26)
-14. Law: German Civil Code § 227, self-defence (buzer.de, German) https://www.buzer.de/227_BGB.htm (checked 2026-12-26)
-15. Law: PRC Public Security Administration Punishments Law, revised 2025, in force 1 January 2026, Art. 19 (Chinese) https://www.news.cn/legal/20250627/c1e6a443860a4606b98fc23496e56c8d/c.html (checked 2026-12-26)
-16. Study: Ross and Horner 2009, Journal of Applied Behavior Analysis: “stop, walk, talk” at three Oregon primary schools, six pupils observed https://pmc.ncbi.nlm.nih.gov/articles/PMC2791686/ (checked 2026-12-26)
-17. Official: German police crime prevention: Mobbing, November 2025 (German) https://www.polizei-beratung.de/aktuelles/detailansicht/mobbing/ (checked 2026-12-26)
-18. Official: Eleven Chinese ministries and agencies: plan against school bullying, 2017 (Chinese) https://www.gov.cn/gongbao/content/2018/content_5294435.htm (checked 2026-12-26)
-19. Study: Monks and Smith 2006, British Journal of Developmental Psychology. How children understand bullying, abstract only https://doi.org/10.1348/026151005x82352 (checked 2026-12-26)
-20. Study: Fekkes et al. 2005, Health Education Research. 2,766 pupils at 32 Dutch primary schools, abstract only https://doi.org/10.1093/her/cyg100 (checked 2026-12-26)
-21. Official: Bavarian education ministry: violence prevention, advice for parents (German) https://www.km.bayern.de/lernen/inhalte/gesundheit/praevention/gewaltpraevention (checked 2026-12-26)
-22. Official: Berlin education department: violence and emergencies, information for parents, including school psychology (German) https://www.berlin.de/sen/bildung/unterstuetzung/gewalt-und-notfaelle/informationen-fuer-eltern/ (checked 2026-12-26)
-23. Official: Germany’s Federal Institute of Public Health, kindergesundheit-info.de: fairness and consideration (German) https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/fairness-ruecksicht/ (checked 2026-12-26)
-24. Official: Family portal of Germany’s family ministry: child and youth services (German) https://familienportal.de/familienportal/lebenslagen/krise-und-konflikt/kinder-und-jugendhilfe (checked 2026-12-26)
-25. Law: PRC rules on protecting minors at school, in force 2021, Art. 21 to 23 (Chinese) https://www.gov.cn/zhengce/zhengceku/2021-06/02/content_5614946.htm (checked 2026-12-26)
-26. Study: Hodges et al. 1999, Developmental Psychology. 393 nine- to eleven-year-olds over a year, abstract only https://doi.org/10.1037//0012-1649.35.1.94 (checked 2026-12-26)
-27. Study: Dong et al. 2023, Behavioral Sciences. 25 studies of preschoolers with behavioural or emotional difficulties or risk, abstract only https://doi.org/10.3390/bs13110940 (checked 2026-12-26)
-28. Study: von Grünigen et al. 2010, British Journal of Developmental Psychology. 1,090 kindergarten children in German-speaking Switzerland, abstract only https://doi.org/10.1348/026151009x470582 (checked 2026-12-26)
-29. Official: Federal Anti-Discrimination Agency: contact page listing what it can’t help with, state schools included (German) https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/jetzt-kontakt-aufnehmen/jetzt-kontakt-aufnehmen-node.html (checked 2026-12-26)
-30. Advice: ADAS, anti-discrimination advice service for schools in Berlin: phone, office hours and counselling break (German) https://adas-berlin.de/ (checked 2026-12-26)
-31. Official: Federal Anti-Discrimination Agency: map of advice centres (German) https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/andere_beratungsstellen_finden_advd/beratungsstellenlandkarte_advd_node.html (checked 2026-12-26)
-32. Study: Kochenderfer and Ladd 1997, Development and Psychopathology. 199 US five- and six-year-olds over a school year, abstract only https://doi.org/10.1017/s0954579497001065 (checked 2026-12-26)
-33. Study: Black, Weinles and Washington 2010, Youth Violence and Juvenile Justice. Survey of 2,615 pupils, abstract read https://doi.org/10.1177/1541204009349401 (checked 2026-12-26)
-34. Study: Salmivalli, Karhunen and Lagerspetz 1996, Aggressive Behavior. Finnish pupils rating one another, abstract only https://doi.org/10.1002/(SICI)1098-2337(1996)22:2%3C99::AID-AB3%3E3.0.CO;2-P (checked 2026-12-26)
-35. Study: Coleman et al. 2024, Aggressive Behavior. 2,575 US pupils, four waves, abstract only https://doi.org/10.1002/ab.22135 (checked 2026-12-26)
-36. Study: Tu, Erath, Pettit and Vandenberg 2021, Journal of Early Adolescence. 203 young adolescents and a parent each, abstract read https://doi.org/10.1177/0272431619899468 (checked 2026-12-26)
-37. Law: German Civil Code § 832(1) (buzer.de, German) https://www.buzer.de/832_BGB.htm (checked 2026-12-26)
-38. Law: Civil Code of the PRC, Art. 20, 181, 1188, 1199 to 1201 (Chinese) https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html (checked 2026-12-26)
-39. Law: German Social Code VII §§ 105 and 106, limits on liability under accident insurance (buzer.de; § 2 lists nursery children and pupils as insured; German) https://www.buzer.de/106_SGB_VII.htm (checked 2026-12-26)
-40. Law: German Social Code VII, section 110: the insurer’s right of recourse (buzer.de, German) https://www.buzer.de/110_SGB_VII.htm (checked 2026-12-26)
-41. Law: German Civil Code § 1631(2) (buzer.de, German) https://www.buzer.de/1631_BGB.htm (checked 2026-12-26)
-42. Law: Anti-Domestic Violence Law of the PRC, Art. 12 (Chinese) https://www.gov.cn/zhengce/2015-12/28/content_5029898.htm (checked 2026-12-26)
-43. Law: PRC Law on the Protection of Minors, Art. 27, 39 and 130 (Chinese) https://www.cac.gov.cn/2020-10/22/c_1604928959588622.htm (checked 2026-12-26)
-44. Law: German Civil Code § 828 (dejure.org, German) https://dejure.org/gesetze/BGB/828.html (checked 2026-12-26)
-45. Law: German Criminal Code § 19 (buzer.de, German) https://www.buzer.de/19_StGB.htm (checked 2026-12-26)
-46. Study: Lereya, Samara and Wolke 2013, Child Abuse & Neglect. Review that includes children who both bully and are bullied, abstract only https://doi.org/10.1016/j.chiabu.2013.03.001 (checked 2026-12-26)
-47. Study: Mikami et al. 2020, Journal of Consulting and Clinical Psychology. 172 families of 6- to 11-year-olds with ADHD, randomised trial, abstract only https://doi.org/10.1037/ccp0000607 (checked 2026-12-26)
-48. Book: Dreikurs and Soltz: Kinder fordern uns heraus (Children: The Challenge), Klett-Cotta sample, contents page only https://www.klett-cotta.de/_files_media/reading_samples/4147.pdf (checked 2026-12-26)
-49. Book: US Office of Juvenile Justice, 1999: bulletin on Shure’s course; book itself not read https://www.ojp.gov/pdffiles1/172847.pdf (checked 2026-12-26)
-50. Official: gesund.bund.de: where to turn for children’s mental health (German) https://gesund.bund.de/wege-im-gesundheitswesen/kindheit/psychische-gesundheit/anlaufstellen (checked 2026-12-26)
+1. Official: China’s Ministry of Education: Learning and development guide for ages 3 to 6, 2012, social domain, aim 2 (attachment, Chinese) http://www.moe.gov.cn/srcsite/A06/s3327/201210/t20121009_143254.html (checked 2026-12-26)
+2. Law: German Civil Code § 227, self-defence (buzer.de, German) https://www.buzer.de/227_BGB.htm (checked 2026-12-26)
+3. Law: PRC Public Security Administration Punishments Law, revised 2025, in force 1 January 2026, Art. 19 (Chinese) https://www.news.cn/legal/20250627/c1e6a443860a4606b98fc23496e56c8d/c.html (checked 2026-12-26)
+4. Study: Ross and Horner 2009, Journal of Applied Behavior Analysis: “stop, walk, talk” at three Oregon primary schools, six pupils observed https://pmc.ncbi.nlm.nih.gov/articles/PMC2791686/ (checked 2026-12-26)
+5. Official: German police crime prevention: Mobbing, November 2025 (German) https://www.polizei-beratung.de/aktuelles/detailansicht/mobbing/ (checked 2026-12-26)
+6. Official: Eleven Chinese ministries and agencies: plan against school bullying, 2017 (Chinese) https://www.gov.cn/gongbao/content/2018/content_5294435.htm (checked 2026-12-26)
+7. Study: Monks and Smith 2006, British Journal of Developmental Psychology. How children understand bullying, abstract only https://doi.org/10.1348/026151005x82352 (checked 2026-12-26)
+8. Study: Fekkes et al. 2005, Health Education Research. 2,766 pupils at 32 Dutch primary schools, abstract only https://doi.org/10.1093/her/cyg100 (checked 2026-12-26)
+9. Official: Bavarian education ministry: violence prevention, advice for parents (German) https://www.km.bayern.de/lernen/inhalte/gesundheit/praevention/gewaltpraevention (checked 2026-12-26)
+10. Official: Berlin education department: violence and emergencies, information for parents, including school psychology (German) https://www.berlin.de/sen/bildung/unterstuetzung/gewalt-und-notfaelle/informationen-fuer-eltern/ (checked 2026-12-26)
+11. Official: Germany’s Federal Institute of Public Health, kindergesundheit-info.de: fairness and consideration (German) https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/fairness-ruecksicht/ (checked 2026-12-26)
+12. Official: Family portal of Germany’s family ministry: child and youth services (German) https://familienportal.de/familienportal/lebenslagen/krise-und-konflikt/kinder-und-jugendhilfe (checked 2026-12-26)
+13. Law: PRC rules on protecting minors at school, in force 2021, Art. 21 to 23 (Chinese) https://www.gov.cn/zhengce/zhengceku/2021-06/02/content_5614946.htm (checked 2026-12-26)
+14. Study: Hodges et al. 1999, Developmental Psychology. 393 nine- to eleven-year-olds over a year, abstract only https://doi.org/10.1037//0012-1649.35.1.94 (checked 2026-12-26)
+15. Study: Dong et al. 2023, Behavioral Sciences. 25 studies of preschoolers with behavioural or emotional difficulties or risk, abstract only https://doi.org/10.3390/bs13110940 (checked 2026-12-26)
+16. Study: von Grünigen et al. 2010, British Journal of Developmental Psychology. 1,090 kindergarten children in German-speaking Switzerland, abstract only https://doi.org/10.1348/026151009x470582 (checked 2026-12-26)
+17. Official: Federal Anti-Discrimination Agency: contact page listing what it can’t help with, state schools included (German) https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/jetzt-kontakt-aufnehmen/jetzt-kontakt-aufnehmen-node.html (checked 2026-12-26)
+18. Advice: ADAS, anti-discrimination advice service for schools in Berlin: phone, office hours and counselling break (German) https://adas-berlin.de/ (checked 2026-12-26)
+19. Official: Federal Anti-Discrimination Agency: map of advice centres (German) https://www.antidiskriminierungsstelle.gov.de/DE/wir-beraten-sie/andere_beratungsstellen_finden_advd/beratungsstellenlandkarte_advd_node.html (checked 2026-12-26)
+20. Study: Kochenderfer and Ladd 1997, Development and Psychopathology. 199 US five- and six-year-olds over a school year, abstract only https://doi.org/10.1017/s0954579497001065 (checked 2026-12-26)
+21. Study: Black, Weinles and Washington 2010, Youth Violence and Juvenile Justice. Survey of 2,615 pupils, abstract read https://doi.org/10.1177/1541204009349401 (checked 2026-12-26)
+22. Study: Salmivalli, Karhunen and Lagerspetz 1996, Aggressive Behavior. Finnish pupils rating one another, abstract only https://doi.org/10.1002/(SICI)1098-2337(1996)22:2%3C99::AID-AB3%3E3.0.CO;2-P (checked 2026-12-26)
+23. Study: Coleman et al. 2024, Aggressive Behavior. 2,575 US pupils, four waves, abstract only https://doi.org/10.1002/ab.22135 (checked 2026-12-26)
+24. Study: Tu, Erath, Pettit and Vandenberg 2021, Journal of Early Adolescence. 203 young adolescents and a parent each, abstract read https://doi.org/10.1177/0272431619899468 (checked 2026-12-26)
+25. Law: German Civil Code § 832(1) (buzer.de, German) https://www.buzer.de/832_BGB.htm (checked 2026-12-26)
+26. Law: Civil Code of the PRC, Art. 20, 181, 1188, 1199 to 1201 (Chinese) https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html (checked 2026-12-26)
+27. Law: German Social Code VII §§ 105 and 106, limits on liability under accident insurance (buzer.de; § 2 lists nursery children and pupils as insured; German) https://www.buzer.de/106_SGB_VII.htm (checked 2026-12-26)
+28. Law: German Social Code VII, section 110: the insurer’s right of recourse (buzer.de, German) https://www.buzer.de/110_SGB_VII.htm (checked 2026-12-26)
+29. Law: German Civil Code § 1631(2) (buzer.de, German) https://www.buzer.de/1631_BGB.htm (checked 2026-12-26)
+30. Law: Anti-Domestic Violence Law of the PRC, Art. 12 (Chinese) https://www.gov.cn/zhengce/2015-12/28/content_5029898.htm (checked 2026-12-26)
+31. Law: PRC Law on the Protection of Minors, Art. 27, 39 and 130 (Chinese) https://www.cac.gov.cn/2020-10/22/c_1604928959588622.htm (checked 2026-12-26)
+32. Law: German Civil Code § 828 (dejure.org, German) https://dejure.org/gesetze/BGB/828.html (checked 2026-12-26)
+33. Law: German Criminal Code § 19 (buzer.de, German) https://www.buzer.de/19_StGB.htm (checked 2026-12-26)
+34. Study: Lereya, Samara and Wolke 2013, Child Abuse & Neglect. Review that includes children who both bully and are bullied, abstract only https://doi.org/10.1016/j.chiabu.2013.03.001 (checked 2026-12-26)
+35. Study: Mikami et al. 2020, Journal of Consulting and Clinical Psychology. 172 families of 6- to 11-year-olds with ADHD, randomised trial, abstract only https://doi.org/10.1037/ccp0000607 (checked 2026-12-26)
+36. Book: Dreikurs and Soltz: Kinder fordern uns heraus (Children: The Challenge), Klett-Cotta sample, contents page only https://www.klett-cotta.de/_files_media/reading_samples/4147.pdf (checked 2026-12-26)
+37. Book: US Office of Juvenile Justice, 1999: bulletin on Shure’s course; book itself not read https://www.ojp.gov/pdffiles1/172847.pdf (checked 2026-12-26)
+38. Official: gesund.bund.de: where to turn for children’s mental health (German) https://gesund.bund.de/wege-im-gesundheitswesen/kindheit/psychische-gesundheit/anlaufstellen (checked 2026-12-26)
+39. Official: NHS: head injury, when to call emergency services https://www.nhs.uk/conditions/head-injury-and-concussion/ (checked 2026-12-26)
+40. Official: Austrian public health portal: resuscitating children (in German) https://www.gesundheit.gv.at/krankheiten/erste-hilfe/wiederbelebung-kinder.html (checked 2026-12-26)
+41. Organisation: German paediatricians: leaflet for parents after a head injury (in German) https://www.kinderaerzte-im-netz.de/media/68594d8eb49d38aadcdcc283/source/gehirnerschutterung-pdf..pdf (checked 2026-12-26)
+42. Institute: gesundheitsinformation.de (IQWiG): first aid for head injuries (German) https://www.gesundheitsinformation.de/erste-hilfe-bei-einer-kopfverletzung.html (checked 2026-12-26)
+43. Institute: gesundheitsinformation.de (IQWiG): concussion (German) https://www.gesundheitsinformation.de/gehirnerschuetterung.html (checked 2026-12-26)
+44. Institute: German Red Cross: injuries to the trunk, first aid (German) https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verletzungen-am-koerperstamm/ (checked 2026-12-26)
+45. Institute: German Red Cross: fractures, first aid (German) https://www.drk.de/hilfe-in-deutschland/erste-hilfe/knochenbruch/knochenbrueche/ (checked 2026-12-26)
+46. Institute: German Red Cross: stopping bleeding, first aid (German) https://www.drk.de/hilfe-in-deutschland/erste-hilfe/blutungen-und-blutstillung/ (checked 2026-12-26)
+47. Official: Austrian national health portal: bite wounds. Human bites carry a high infection risk; see a doctor within 24 hours if possible (German) https://www.gesundheit.gv.at/krankheiten/verletzungen/bissverletzungen (checked 2026-12-26)
+48. Organisation: German paediatricians: when small children bite (in German) https://www.kinderaerzte-im-netz.de/news-archiv/meldung/wenn-kleine-kinder-beissen-umgang-mit-bisswunden-in-krippe-und-kita/ (checked 2026-12-26)
+49. Official: Austrian national health portal: objects in the eye and eye injuries, first aid (German) https://www.gesundheit.gv.at/krankheiten/augen/augenentzuendung/fremdkoerper-auge.html (checked 2026-12-26)
+50. Institute: German Dental Association (BZÄK): position paper on front-tooth trauma (German) https://www.bzaek.de/service/positionen-statements/einzelansicht/frontzahntrauma.html (checked 2026-12-26)

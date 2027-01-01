@@ -4,15 +4,22 @@ NOTICES FOR /spiel/ (play pages and the four small worlds)
 
 Generated with Tripo (https://www.tripo3d.ai/) from our own artwork on
 2026-07-06 (image to 3D), then edited by us in Blender (tail and arms).
-The files are in welt/assets/models/.
+The file is welt/assets/models/bunny.glb (textures made smaller, the three
+movements put on one rabbit; see scripts/spiel-welt.mjs in the source).
 
 兔子模型用 Tripo 生成，我们自己改过。
 Das Hasenmodell wurde mit Tripo erzeugt und von uns bearbeitet.
 
-2. three.js r165 (welt/vendor/three/)
+2. three.js r165 and meshoptimizer 1.3.0 (welt/vendor/three/three-welt.js)
 
-MIT License, Copyright 2010-2024 three.js authors.
+One file holds the parts of three.js that the worlds use (core, GLTFLoader,
+BufferGeometryUtils) and the reference decoder of meshoptimizer.
+
+three.js: MIT License, Copyright 2010-2024 three.js authors.
 Full text: welt/vendor/three/LICENSE
+meshoptimizer: MIT License, Copyright (c) 2016-2026 Arseny Kapoulkine
+(reference decoder by Jasper St. Pierre).
+Full text: welt/vendor/three/LICENSE-meshoptimizer.txt
 
 3. Manrope and Resource Han Rounded fonts (fonts/)
 

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Steine-Abenteuer · 棋子大冒险</title>
+<meta name="theme-color" content="#FDF9F0">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="qizi.css?v=20695d81">
+<link rel="stylesheet" href="rahmen.css?v=44363b66">
+<link rel="preload" href="bild/btn_watch.webp" as="image">
+</head>
+<body>
+<div id="root"><div id="leiste"><a id="heim" href="../">← Spielen</a><h1 class="ttl" id="ttl">🐰 棋子大冒险</h1></div></div>
+<header>
+  <button class="pill" id="backBtn">地图</button>
+  <div class="knoepfe">
+    <button class="pill" id="stars">0</button>
+    <button class="pill icon" id="sndBtn"></button>
+    <button class="pill icon" id="langBtn"></button>
+    <button class="pill icon" id="parentBtn"></button>
+  </div>
+</header>
+<main>
+  <div class="screen" id="map"></div>
+  <div class="screen on" id="game">
+    <div id="bubble"><span class="panda">🐰</span><span id="msg" aria-live="polite"></span></div>
+    <div id="brett">
+      <canvas id="bd"></canvas>
+      <button id="los" hidden><img src="bild/btn_watch.webp" width="296" height="300" alt=""><span></span></button>
+    </div>
+    <div class="btnrow" id="btns"></div>
+  </div>
+  <div id="mehr" hidden>
+    <p id="mehrText"></p>
+    <div class="wege"><a id="mehrKapitel"></a><a id="mehr3d"></a></div>
+    <p id="mehrKlein"></p>
+  </div>
+  <section id="app"><h2 id="appTitel"></h2><p id="appText"></p></section>
+  <p id="stimme"></p>
+</main>
+<div id="modal"><div class="box" id="modalBody"></div></div>
+<noscript><p class="ohne">Das Spiel braucht JavaScript. · 这个游戏要打开 JavaScript 才能玩。 · This game needs JavaScript.</p></noscript>
+<script src="stimmen.js?v=b4217cef"></script>
+<script src="stand.js?v=5bafded3"></script>
+<script src="rahmen.js?v=d1a400f5"></script>
+<script src="karte.js?v=d45bf3e5"></script>
+<script src="spiel.js?v=7ff5308a"></script>
+</body>
+</html>

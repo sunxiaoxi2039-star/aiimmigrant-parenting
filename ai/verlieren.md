@@ -24,7 +24,7 @@
 ### “你就不能让她赢一盘？”
 
 - 爸爸看见：她这会儿的眼泪。
-- 妈妈看见：她以后总得会输。
+- 妈妈看见：她以后总得学会输。
 - 你们多半都同意：两个人都想让她下回还肯坐下来玩。
 - 真正在争的：让她赢，是护着她，还是哄她；照规矩，是教她，还是逼她。
 - 今晚先试一小步：输了掀盘的，不止你们家一个。我们的主意：挑掷骰子的棋，她本来就会真赢，不用谁让。下一盘开始前，问她： “这盘你要先走两步，还是照常？可以生气，别掀棋盘。”
@@ -55,14 +55,22 @@
 - Komm, ich mach das kurz.
 - I’ve got this.
 
-“你就不能让她赢一盘？”和“输了就是输了”，两句话都是为她好。这一篇不判谁对，只说掀盘那一刻怎么接、下一盘怎么开。前半篇今晚用得上，后半篇讲为什么。陈佳、约纳斯和六岁的米娅是编的，掀棋盘是真事。带小数字的句子，点开就是出处；不带的，是过日子的经验，或者我们自己的看法。
+还差一步就赢，她被踢回起点，一把掀了棋盘。下面讲：棋子还在地上时说哪一句，下一盘开局前先问哪一句，到底要不要让她赢。前半篇今晚就用得上，后半篇讲为什么。
+
+*陈佳、约纳斯和米娅是编的，掀棋盘是真事。小数字点开是出处，没有数字的是经验或我们的看法。*
 
 ### 先看一眼：什么时候不只是输不起
 
-1. **她说过想死、不想活（哪怕只一次、像气话）：**别让她一个人待着，当天去儿童青少年精神科（急诊）评估；眼下有危险或拿不准，打 112（在中国打 120）。打自己的头，抓、割、咬伤自己，或反复说自己是废物：当天找儿科。下面的热线能帮你拿主意，代替不了看医生。 [1]
-2. 不肯上学（不用等几个星期，刚开始就找） [2]；什么都不敢试，怕到吃不下、睡不着、不见人：找儿科医生。害怕在她生活里占得太满，就该去问。 [3]
+1. **她说过想死、不想活（哪怕只一次、像气话）：**别让她一个人待着，当天去儿童青少年精神科（急诊）评估；
+
+眼下有危险或拿不准，打 112（在中国打 120）。
+
+打自己的头，抓、割、咬伤自己，或反复说自己是废物：当天找儿科。
+
+下面的热线能帮你拿主意，代替不了看医生。 [36]
+2. 不肯上学（不用等几个星期，刚开始就找） [37]；什么都不敢试，怕到吃不下、睡不着、不见人：找儿科医生。害怕在她生活里占得太满，就该去问。 [38]
 3. 怕自己马上要动手：棋子不管，退一步。现在就打 0800 111 0 111（德语，夜里也有人接）；眼看要出事打 112 或 110。人在中国打 12356（各地钟点不同），眼看要出事打 120 或 110。
-4. 掀了棋盘，也不能打她、不能羞辱她。 [4]
+4. 掀了棋盘，也不能打她、不能羞辱她。 [26]
 
 - Notruf (在德国)：112 · 有人受伤、有生命危险 · 全天 · 德语
 - TelefonSeelsorge (在德国)：0800 111 0 111 · 撑不住了，想伤害自己或者孩子 · 全天 · 德语
@@ -79,25 +87,29 @@
 
 (一块画着圆圈跑道的棋盘翻在半空，棋子飞得到处都是。一只小手刚扫过去，另一只大手还捏着一颗骰子。)
 
-吃完饭，米娅摆好棋。一圈圆跑道，掷骰子，谁的子先全部进中间谁赢。今晚轮到约纳斯陪，陈佳在收桌子。
+吃完饭，六岁的米娅摆好棋。一圈圆跑道，掷骰子，谁的子先全部进中间谁赢。今晚轮到爸爸约纳斯陪，妈妈陈佳在收桌子。
 
-米娅的红子只差一步就进中间。约纳斯掷了个三，数一数，正好撞上她那颗红子。
+米娅的红子只差一步就进中间。约纳斯掷了个三，数一数，正好撞上它，要踢回起点。
 
 > 米娅：“不算！”  
 
 米娅手一扫。棋子和骰子滑了一地。
 
-> 约纳斯：„Ach komm, ich hab mich verzählt. Du darfst noch mal.“（哎，我数错了，你再来。）  
+> 约纳斯：“哎，我数错了，你再来。” („Ach komm, ich hab mich verzählt. Du darfst noch mal.“)  
 > 陈佳：“他没数错。输了就是输了。米娅，棋子自己捡。”  
 
 两个人一人一句，米娅钻到桌子底下，不出来了。
 
 她睡着以后，两个人在厨房。
 
-> 约纳斯：„Lass sie halt mal gewinnen!“（你就不能让她赢一盘？）  
+> 约纳斯：“你就不能让她赢一盘？” („Lass sie halt mal gewinnen!“)  
 > 陈佳：“让出来的赢，算什么赢？”  
 
-陈佳小时候在少体校打乒乓球，赢了教练点个头，输了自己满场捡球。约纳斯小时候跟哥哥下棋，从来没赢过，后来干脆不下了。两个人急的，都跟自己小时候有关。
+陈佳小时候在少体校打乒乓球，赢了教练点个头，输了自己满场捡球。
+
+约纳斯小时候跟哥哥下棋，从来没赢过，后来干脆不下了。
+
+两个人急的，都跟自己小时候有关。
 
 她睡了以后，发给另一半：
 
@@ -117,11 +129,15 @@
 - de: „Oh, das Brett ist umgeflogen. Du bist richtig wütend. Ich bin da.“
 - en: “Oh, the board’s gone flying. You’re really angry. I’m here.”
 
-四岁的孩子碰上失望，还能掀起一场风暴，德国联邦公共卫生研究所写给家长的页面说这是预料中的事。 [5]不管她脸上是什么表情，别笑她。 [6]留在她身边，等她缓到能听进话；别靠罚她、冷落她去改。 [7]
+德国联邦公共卫生研究所写给家长的页面说：四岁的孩子碰上失望，还能掀起一场风暴，这是预料中的事。 [1]
+
+不管她脸上是什么表情，别笑她。 [2]留在她身边，等她缓到能听进话。别靠罚她、冷落她去改。 [3]
 
 **六岁还掀呢？**没查到哪条线说几岁就不该掀了。要留意的不是岁数，是闹到吃不下、睡不着、不肯上学这些，见下面“该找人了”。
 
-**两个人怎么分。**一个陪她，另一个收碗、管别的。陪的那个快急了，另一个说声“我来”，换人。**一个人带：**坐在地上陪一会儿，棋子不用急着捡。
+**两个人怎么分。**一个陪她，另一个收碗、管别的。陪的那个快急了，另一个说声“我来”，换人。
+
+**一个人带：**坐在地上陪一会儿，棋子不用急着捡。
 
 换人：
 
@@ -145,9 +161,17 @@
 
 这里面是两个问题：**眼下，护住她“还想玩”；往后，练“输了以后怎么办”。**两个可以分开办。
 
-**偷偷放水**对孩子以后怎样，没查到有人量过。沾边的是两个很小的实验：12 个一输就垮的孩子里，只让他们一直成功的那一组，后来碰到失败照样垮。 [8]还有个找东西的游戏：怎么找都找得到以后，4、5 岁的孩子就不挑谁指得准了。 [9]两个都不是下棋，所以不能说让一盘就惯坏，也不能说让她赢能长自信。
+**偷偷放水**对孩子以后怎样，没查到有人量过。沾边的是两个很小的实验，都不是下棋。
 
-**摆明了让**是另一回事：她知道自己先走两步，赢了算数。偷偷让，她也可能看出来：有项研究里，5 岁起的孩子能从“好得不太可能”的结果猜到有人作弊。 [10]那是看故事，不是看爸爸下棋。
+12 个一输就垮的孩子里，只让他们一直成功的那一组，后来碰到失败照样垮。 [4]
+
+还有个找东西的游戏：怎么找都找得到以后，4、5 岁的孩子就不挑谁指得准了。 [5]
+
+所以不能说让一盘就惯坏，也不能说让她赢能长自信。
+
+**摆明了让**是另一回事：她知道自己先走两步，赢了算数。
+
+偷偷让，她也可能看出来。有项研究里，5 岁起的孩子能从“好得不太可能”的结果猜到有人作弊。 [6]那是看故事，不是看爸爸下棋。
 
 掷骰子的棋，她本来就会真赢，不用谁让。这是我们的主意，没有研究比过。
 
@@ -175,7 +199,7 @@
 
 “别掀棋盘”是约定，不是保证。她还是掀了，就照上面那样来一遍，下回再约。
 
-中国教育部给三到六岁孩子家长的指南说：经常和孩子玩带规则的游戏，遵守共同约定的规则；让她试有点难的事，注意调整难度。 [11]明着让两步，在我们看来就是调难度。
+中国教育部给三到六岁孩子家长的指南说：经常和孩子玩带规则的游戏，遵守共同约定的规则；让她试有点难的事，注意调整难度。 [7]明着让两步，在我们看来就是调难度。
 
 **大人做给她看。**自己走臭了，出声说一句：气归气，盘照样在。
 
@@ -185,7 +209,9 @@
 - de: „Mist, der Zug war nix. Na gut, ich guck nochmal.“
 - en: “Oh no, that was a rubbish move. Right, let me look again.”
 
-有个实验里，4、5 岁的孩子看见大人费了劲做成，自己更肯使劲；大人做成了又说一句“肯试很要紧”时最好。 [12]这是短时间的实验；也不是说不能让她看见你失手。
+有个实验里，4、5 岁的孩子看见大人费了劲做成，自己更肯使劲。大人做成了又说一句“肯试很要紧”，效果最好。 [8]
+
+这是短时间的实验；也不是说不能让她看见你失手。
 
 ### 她说“我就是笨”
 
@@ -196,14 +222,18 @@
 她说“我就是笨”：
 
 - zh: “你现在很气自己。是这一步还没学会，不等于笨。”
-- de: „Du bist gerade richtig sauer auf dich. Den Zug kannst du noch nicht, das ist was anderes als dumm.“
+- de: „Du bist gerade richtig sauer auf dich. Den Zug kannst du noch nicht, aber deshalb bist du nicht dumm.“
 - en: “You’re really cross with yourself. You can’t do that move yet. That’s not the same as being stupid.”
 
-一本讲儿童焦虑的书建议：让她说“这个我刚才不知道”，别说“我什么都不会”。 [13]
+一本讲儿童焦虑的书建议：让她说“这个我刚才不知道”，别说“我什么都不会”。 [9]
 
-夸她，多说她做了什么，少说她是什么。一项三百多个十岁上下孩子的研究里，夸“人”让孩子，尤其自尊低的，失败后更羞愧。 [14]至于“夸聪明还是夸努力”那个有名的实验，在中国复做基本没做出来； [15]提出这套说法的学者自己也说，光夸努力不够。 [16]
+夸她，多说她做了什么，少说她是什么样的人。
 
-专门教“能力能练出来”（成长型思维）的课，汇总起来对成绩的效果很小 [17]，研究者之间还在争 [18]。别指望一句话治好怕输。
+有项研究看了三百多个十岁上下的孩子：夸“人”的，失败后更羞愧，自尊低的尤其这样。 [10]
+
+“夸聪明还是夸努力”那个有名的实验，在中国复做，基本没做出来。 [11]提出这套说法的学者自己也说，光夸努力不够。 [12]
+
+有的课专门教“能力能练出来”（成长型思维）。汇总起来，对成绩的效果很小， [13]研究者之间还在争。 [14]别指望一句话治好怕输。
 
 ### 要是没那么顺呢
 
@@ -225,7 +255,7 @@
 - de: „Der Stein lag eben noch da drüben. Du willst gern gewinnen, oder? Wir spielen nach den Regeln. Oder fangen wir neu an?“
 - en: “That piece was over there a moment ago. You really want to win, don’t you? We play by the rules. Or shall we start again?”
 
-美国儿科学会的家长页说，游戏或功课太难时孩子更容易耍赖，重罚很少管用；多玩带运气的游戏，她能练着不耍赖。 [19]
+美国儿科学会的家长页说，游戏或功课太难时孩子更容易耍赖，重罚很少管用；多玩带运气的游戏，她能练着不耍赖。 [15]
 
 **画歪了，撕纸。**
 
@@ -254,9 +284,13 @@
 > 陈佳：“这盘你要先走两步，还是照常？可以生气，别掀棋盘。”  
 > 米娅：“两步。”  
 
-走到后面，米娅又差一步，又被踢回起点。这回踢她的是妈妈。米娅的手举在棋盘上方，停了好一会儿，最后拍在桌子上，哭了。盘没动。
+走到后面，米娅又差一步，又被踢回起点。这回踢她的是妈妈。
 
-约纳斯忍住了，没说“再来一次”。陈佳捡起那颗红子放回起点，问：“哪一步最让你气？”米娅指了指妈妈的骰子。陈佳笑了一下：“我小时候输了球，也想把拍子扔了。”
+米娅的手举在棋盘上方，停了好一会儿，最后拍在桌子上，哭了。盘没动。
+
+约纳斯忍住了，没说“再来一次”。
+
+陈佳捡起那颗红子放回起点，问：“哪一步最让你气？”米娅指了指妈妈的骰子。陈佳笑了一下：“我小时候输了球，也想把拍子扔了。”
 
 米娅还抽着鼻子，没走。过了一会儿，她自己掷了骰子。
 
@@ -268,13 +302,19 @@
 
 > 几岁懂输赢，为什么比输了最扫兴。
 
-太小的时候，输赢还不算什么：一组老实验里，不到两岁九个月的孩子不懂比赛的输赢，输赢也不影响情绪。 [20]
+太小的时候，输赢还不算什么：一组老实验里，不到两岁九个月的孩子不懂比赛的输赢，输赢也不影响情绪。 [16]
 
-会比了，就容易难受。840 个 4 到 8 岁的孩子里：比输给别人以后，各个年龄接着做的劲头都掉了；越大越会跟自己上次比。 [21]
+会比了，就容易难受。有项研究看了 840 个 4 到 8 岁的孩子：比输给别人以后，各个年龄接着做的劲头都掉了；越大越会跟自己上次比。 [17]
 
-孩子还常高估自己：43 项研究合起来，4 到 12 岁孩子的自估平均是实际表现的 1.3 倍，越大越接近。 [22]不用当场戳破。
+孩子还常高估自己：43 项研究合起来，4 到 12 岁的孩子给自己估的，平均是实际表现的 1.3 倍，越大估得越准。 [18]不用当场戳破。
 
-**看待失败，两边不太一样？**德国家长能直接比的研究没查到，查到的是中美。香港和美国五年级孩子的比较里，中国孩子说父母更少提成功、更多提失败，孩子对成功没那么高兴、对失败更消极。可中国妈妈陪得更多，情绪上的表现和美国妈妈差不多。 [23]一项 397 对母子的研究里，中国母亲更看重求进步、更常盯错处 [24]；另一项美中两国近 900 个十来岁孩子的追踪里，父母越对失败有反应，孩子一年后状态越差，在美国孩子身上往往更明显 [25]。
+**看待失败，两边不太一样？**直接比德国家长的研究没查到，查到的是中美。
+
+**香港和美国的五年级孩子：**中国孩子说父母更少提成功、更多提失败，自己对成功没那么高兴、对失败更消极。可中国妈妈陪得更多，情绪上的表现和美国妈妈差不多。 [19]
+
+**397 对母子：**中国母亲更看重求进步、更常盯错处。 [20]
+
+**美中两国近 900 个十来岁的孩子：**父母越对失败有反应，孩子一年后状态越差，在美国孩子身上往往更明显。 [21]
 
 ### 这七句话，站得住吗
 
@@ -282,19 +322,25 @@
 
 先猜，再翻过来看。猜错了不要紧，这几句到处都有人说。
 
-- “让着她一点嘛。” → **没人查过**：下棋让一让，对以后怎么面对输，没查到有人量过。沾边的是一个很小的实验：12 个一输就垮的孩子里，只让他们一直成功的那一组，后来碰到失败照样垮。 [8] 要留神：不能说：让一盘就惯坏，或者让她赢能长自信。
-- “输了就是输了，得学会。” → **只对一半**：带规则的游戏有输赢很正常，中国教育部给家长的指南也要孩子玩、守规则。可没有研究证明靠硬赢就能教会：一项 840 个 4 到 8 岁孩子的研究里，比输给别人以后，各年龄接着做的劲头都掉了。 [21] [11] 要留神：不等于一次都别让她输。
-- “都四岁了还输不起，惯的。” → **站不住**：四岁孩子碰上失望还能掀起一场风暴，德国联邦公共卫生研究所的家长页写明是预料中的事。 [5] 要留神：不是说几岁、闹多凶、闹多久都算正常。
-- “吃一堑，长一智。” → **只对一半**：错了以后看到对的做法，确实更记得住。可人常常学不进失败里的东西，伤面子时尤其如此（主要是成人研究）。 [27] [26] 要留神：气头上说像训话，缓过来再说。
-- “教她成长型思维就不怕输了。” → **站不住**：说“只要教了就不怕”，过头了：专门的课汇总起来，对成绩的效果很小，研究者还在争。 [18] [17] 要留神：不等于大人的态度无所谓。
-- “别夸聪明，夸努力就行。” → **只对一半**：夸“人”让自尊低的孩子失败后更羞愧。可“夸聪明还是夸努力”那个有名的实验，在中国复做基本没做出来。 [15] [14] 要留神：夸一句聪明，还不至于毁了她。
-- “缺挫折教育，得故意让她多输。” → **没人查过**：没查到支持故意制造失败的研究。中国指南说的是调整难度，让孩子经过努力做成。 [11] 要留神：也不是说该替她挡掉所有挫折。
+- “让着她一点嘛。” → **没人查过**：下棋让一让，对以后怎么面对输，没查到有人量过。沾边的是一个很小的实验：12 个一输就垮的孩子里，只让他们一直成功的那一组，后来碰到失败照样垮。 [4] 要留神：不能说：让一盘就惯坏，或者让她赢能长自信。
+- “输了就是输了，得学会。” → **只对一半**：带规则的游戏有输赢很正常，中国教育部给家长的指南也要孩子玩、守规则。可没有研究证明靠硬赢就能教会：一项 840 个 4 到 8 岁孩子的研究里，比输给别人以后，各年龄接着做的劲头都掉了。 [17] [7] 要留神：不等于一次都别让她输。
+- “都四岁了还输不起，惯的。” → **站不住**：四岁孩子碰上失望还能掀起一场风暴，德国联邦公共卫生研究所的家长页写明是预料中的事。 [1] 要留神：不是说几岁、闹多凶、闹多久都算正常。
+- “吃一堑，长一智。” → **只对一半**：错了以后看到对的做法，确实更记得住。可人常常学不进失败里的东西，伤面子时尤其如此（主要是成人研究）。 [23] [22] 要留神：气头上说像训话，缓过来再说。
+- “教她成长型思维就不怕输了。” → **站不住**：说“只要教了就不怕”，过头了：专门的课汇总起来，对成绩的效果很小，研究者还在争。 [14] [13] 要留神：不等于大人的态度无所谓。
+- “别夸聪明，夸努力就行。” → **只对一半**：夸“人”让自尊低的孩子失败后更羞愧。可“夸聪明还是夸努力”那个有名的实验，在中国复做基本没做出来。 [11] [10] 要留神：夸一句聪明，还不至于毁了她。
+- “缺挫折教育，得故意让她多输。” → **没人查过**：没查到支持故意制造失败的研究。中国指南说的是调整难度，让孩子经过努力做成。 [7] 要留神：也不是说该替她挡掉所有挫折。
 
 ### 几本书，各有各的说法
 
 > 错误是好事，还是要分步练？书跟书说得不一样。
 
-下面几本，着眼点不一样。《正面管教》那一路说，错误是学习的好机会，不是说错了无所谓，洒了的牛奶照样要擦。 [28]对很怕出错的孩子，写焦虑的书建议分步练、故意犯点小错，光说“没事”不够。 [13]按《如何说》办的七周家长课做过随机对照（293 位家长）：顶撞发脾气这类问题少了一点，担心难过这类两组一样。 [29]
+下面几本，着眼点不一样。
+
+《正面管教》那一路说，错误是学习的好机会，可洒了的牛奶照样要擦。 [24]
+
+对很怕出错的孩子，写焦虑的书建议分步练、故意犯点小错，光说“没事”不够。 [9]
+
+按《如何说》办的七周家长课，做过随机对照（293 位家长）：顶撞、发脾气这类问题少了一点，担心、难过这类两组一样。 [25]
 
 - 终身成长 · Selbstbild (https://parenting.aiimmigrant.de/zh/books/p21/): 先读. “还不会”和“不会”差在哪。记住作者后来的提醒：光夸努力不够。
 - 正面管教 · Positive Discipline (https://parenting.aiimmigrant.de/zh/books/p16/): 再读. 错了怎么一起补，又不放掉规矩。
@@ -306,19 +352,27 @@
 
 棋盘掀了也好，卷子发下来也好，两边法律都先管大人怎么对孩子。
 
-**德国法律, 民法典（BGB）第 1631 条第 2 款** [4]
+**德国法律, 民法典（BGB）第 1631 条第 2 款** [26]
 
 > Das Kind hat ein Recht auf Pflege und Erziehung unter Ausschluss von Gewalt, körperlichen Bestrafungen, seelischen Verletzungen und anderen entwürdigenden Maßnahmen.
 
 译文：孩子有权得到照料和教育，其中不得有暴力、体罚、精神上的伤害，以及其他有损尊严的做法。
 
-**中国法律, 家庭教育促进法 第十七条** [30]
+**中国法律, 家庭教育促进法 第十七条** [27]
 
 > 严慈相济，关心爱护与严格要求并重
 
-学校里，中国的全国性文件直接管名次：义务教育阶段（小学、初中）的日常考试结果不排名、不公布 [31]；成绩和名次，学校要方便学生和家长知道，但不得公开 [32]。
+学校里，中国的全国性文件直接管名次。义务教育阶段（小学、初中）的日常考试，结果不排名、不公布。 [28]成绩和名次，学校要方便学生和家长知道，但不得公开。 [29]
 
-德国学校归各州。查到的是：巴伐利亚小学课纲把走弯路、走不通的思路当作思考和交流的机会 [33]；各州文教部长会议的小学协议要求拼写订正要以积极、鼓励的方式进行 [34]。比不比也还在争：小学三、四年级的联邦青少年运动会从 2023/24 学年起不排名次，2026 年 6 月又决定下学年起恢复比赛。 [35]写在纸上，不等于每所学校都这么做。
+德国学校归各州。查到的是：
+
+巴伐利亚小学课纲把走弯路、走不通的思路当作思考和交流的机会。 [30]
+
+各州文教部长会议的小学协议要求，订正拼写要用积极、鼓励的方式。 [31]
+
+比不比，也还在争：小学三、四年级的联邦青少年运动会从 2023/24 学年起不排名次，2026 年 6 月又决定下学年起恢复比赛。 [32]
+
+写在纸上，不等于每所学校都这么做。
 
 ### 和她玩一局：演一次输
 
@@ -333,15 +387,33 @@
 
 没有研究说这能治掀盘。它只让你们在不急的时候，练过一次。
 
-合作游戏还是比赛游戏好，研究说得不一样：65 个 4 到 6 岁孩子玩了六周桌游，行为上看不出差别（不过孩子更爱玩合作游戏） [36]；更早的一项小研究里，玩完比赛游戏后推打多了 [37]。想换一种玩法，[站里「和孩子一起玩」](/zh/spiel/)那儿有一副吃子棋。
+合作游戏还是比赛游戏好，研究说得不一样。
+
+65 个 4 到 6 岁的孩子玩了六周桌游，行为上看不出差别，不过孩子更爱玩合作游戏。 [33]更早的一项小研究里，玩完比赛游戏后推打多了。 [34]
+
+想换一种玩法，[站里「和孩子一起玩」](/zh/spiel/)那儿有一副吃子棋。
 
 ### 这些，不按输不起处理
 
 > 有些样子不是输不起，今天就找人。
 
-不肯上学（不用等几个星期）；什么都不敢试，怕到吃不下、睡不着、不见人；反复说自己是废物；打自己的头，抓、割、咬破自己：这些别当脾气，今天就找人。说过想死、不想活，哪怕只一次：别让她一个人待着，当天去儿童青少年精神科（急诊）。眼下有危险或拿不准，打 112（在中国打 120）。
+**这些别当脾气，今天就找人：**
 
-德国：先找儿科医生，下班后打 116117 问、约（说过想死的，当天就看，见上）；再到儿童青少年精神科或心理治疗。中国：儿童医院或综合医院的心理科、精神专科医院的儿童青少年门诊，身体不舒服先查身体原因；孩子长期学习困难、旷课逃学，要及时就医。 [38]不管在哪国，孩子不肯上学，也可以找学校里管心理的老师。
+不肯上学（不用等几个星期）。
+
+什么都不敢试，怕到吃不下、睡不着、不见人。
+
+反复说自己是废物。
+
+打自己的头，抓、割、咬破自己。
+
+**说过想死、不想活，哪怕只一次：**别让她一个人待着，当天去儿童青少年精神科（急诊）。眼下有危险或拿不准，打 112（在中国打 120）。
+
+**德国：**先找儿科医生，下班后打 116117 问、约；再到儿童青少年精神科或心理治疗。说过想死的，当天就看，见[文末“要紧的时候”](#sofort)。
+
+**中国：**儿童医院或综合医院的心理科、精神专科医院的儿童青少年门诊。身体不舒服先查身体原因；孩子长期学习困难、旷课逃学，要及时就医。 [35]
+
+不管在哪国，孩子不肯上学，也可以找学校里管心理的老师。
 
 - Notruf (在德国)：112 · 有生命危险 · 全天 · 德语
 - Ärztlicher Bereitschaftsdienst (在德国)：116117 · 下班后的急病、预约看诊 · 全天 · 德语
@@ -360,44 +432,44 @@
 
 ### 出处
 
-1. 专业学会：neurologen-und-psychiater-im-netz：儿童青少年的自杀念头和尝试 https://www.neurologen-und-psychiater-im-netz.org/kinder-jugendpsychiatrie-psychosomatik-und-psychotherapie/warnzeichen/suizidabsichten-suizidversuch/ (核对于 2026-12-26)
-2. 医生协会：neurologen-und-psychiater-im-netz：孩子不去上学（德文） https://www.neurologen-und-psychiater-im-netz.org/media/5ac384d2b49d380d3fc751d0/source/fernbleiben_von_der_schule-pdf..pdf (核对于 2026-12-26)
-3. 官方：kindergesundheit-info.de：儿童的害怕 https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/emotionale-entwicklung/kindliche-aengste/ (核对于 2026-12-26)
-4. 法律：德国民法典第 1631 条第 2 款 https://www.buzer.de/1631_BGB.htm (核对于 2026-12-26)
-5. 官方：德国联邦公共卫生研究所，kindergesundheit-info.de：情绪发展 https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/emotionale-entwicklung/ (核对于 2026-12-26)
-6. 官方：kindergesundheit-info.de：强烈的情绪 https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/starke-gefuehle/ (核对于 2026-12-26)
-7. 官方：kindergesundheit-info.de：Trotzverhalten（主要讲更小的孩子） https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/trotzverhalten/ (核对于 2026-12-26)
-8. 研究：Dweck 1975，12 名一失败就垮的孩子，只读了摘要 https://doi.org/10.1037/h0077149 (核对于 2026-12-26)
-9. 研究：Palmquist 等 2016，4–5 岁藏东西游戏，只读了摘要 https://doi.org/10.1016/j.jecp.2016.07.015 (核对于 2026-12-26)
-10. 研究：Chung 等 2025，444 名 4–7 岁看故事，只读了摘要 https://doi.org/10.1111/desc.13598 (核对于 2026-12-26)
-11. 官方：教育部：3–6 岁儿童学习与发展指南（2012） http://www.moe.gov.cn/ewebeditor/uploadfile/2012/10/15/20121015120541355.doc (核对于 2026-12-26)
-12. 研究：Leonard 等 2020，4 个实验、520 名 4–5 岁，只读了摘要 https://doi.org/10.1111/cdev.13305 (核对于 2026-12-26)
-13. 书：Chansky《让孩子远离焦虑》读书指南（PDF） https://tamarchansky.com/wp-content/uploads/2026/09/PARENTS-Readers-Guide-for-Freeing-Your-Child-from-Anxiety.pdf (核对于 2026-12-26)
-14. 研究：Brummelman 等 2014，313 名、平均 10.4 岁，只读了摘要 https://doi.org/10.1037/a0031917 (核对于 2026-12-26)
-15. 研究：Li、Bates 2019，中国 624 名 9–13 岁，只读了摘要 https://doi.org/10.1037/xge0000669 (核对于 2026-12-26)
-16. 书：Carol Dweck 谈“假的成长型思维”（Edutopia） https://www.edutopia.org/blog/recognizing-overcoming-false-growth-mindset-carol-dweck (核对于 2026-12-26)
-17. 研究：Macnamara、Burgoyne 2023，汇总 63 项、97672 名学生，只读了摘要 https://doi.org/10.1037/bul0000352 (核对于 2026-12-26)
-18. 研究：Burnette 等 2023，汇总 53 个随机样本，只读了摘要 https://doi.org/10.1037/bul0000368 (核对于 2026-12-26)
-19. 机构：美国儿科学会家长页：Competition and Cheating https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Competition-and-Cheating.aspx (核对于 2026-12-26)
-20. 研究：Stipek 等 1992，1–5 岁系列研究，只读了摘要 https://pubmed.ncbi.nlm.nih.gov/1560797/ (核对于 2026-12-26)
-21. 研究：Butler 1998，840 名 4–8 岁，只读了摘要 https://pubmed.ncbi.nlm.nih.gov/9768486/ (核对于 2026-12-26)
-22. 研究：Xia 等 2024，汇总 43 项研究、4277 名，只读了摘要 https://doi.org/10.1111/cdev.14042 (核对于 2026-12-26)
-23. 研究：Ng 等 2007，421 名香港和美国五年级，另 128 对母子，只读了摘要 https://doi.org/10.1037/0012-1649.43.5.1239 (核对于 2026-12-26)
-24. 研究：Ng 等 2019，397 对母子，平均 13 岁，只读了摘要 https://doi.org/10.1037/dev0000834 (核对于 2026-12-26)
-25. 研究：Wei 等 2020，美国 447 名、中国 439 名，平均 13 岁，只读了摘要 https://doi.org/10.1037/dev0001125 (核对于 2026-12-26)
-26. 研究：Metcalfe 2017，从错误里学习的综述，只读了摘要 https://doi.org/10.1146/annurev-psych-010416-044022 (核对于 2026-12-26)
-27. 研究：Eskreis-Winkler、Fishbach 2022，从失败里学为什么难（主要是成人），只读了摘要 https://doi.org/10.1177/17456916211059817 (核对于 2026-12-26)
-28. 书：正面管教网站：Mistakes Are Wonderful Opportunities to Learn（看的是网站，不是书） https://www.positivediscipline.com/articles/mistakes-are-wonderful-opportunities-learn (核对于 2026-12-26)
-29. 研究：按《如何说》办的家长课随机对照，293 名学龄孩子的家长，只读了摘要 https://doi.org/10.1111/famp.70081 (核对于 2026-12-26)
-30. 法律：中华人民共和国家庭教育促进法第十七条 http://www.npc.gov.cn/npc/c2/c30834/202110/t20211023_314286.html (核对于 2026-12-26)
-31. 官方：教育部办公厅日常考试管理通知（2025 年 12 月，媒体转载） https://www.news.cn/20251217/cfa0c6bc87c14687b1646f99f2b2cbd8/c.html (核对于 2026-12-26)
-32. 法律：教育部《未成年人学校保护规定》（2021） http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202106/t20210601_534640.html (核对于 2026-12-26)
-33. 官方：巴伐利亚小学课纲 LehrplanPLUS：教育任务 https://www.lehrplanplus.bayern.de/bildungs-und-erziehungsauftrag/grundschule (核对于 2026-12-26)
-34. 官方：各州文教部长会议：小学工作协议（2024-03-15） https://www.fu-berlin.de/sites/dse/newsletter/2020-02/_media/KMK_Vereinbarung-zur-Arbeit-in-der-Grundschule_15032024.pdf (核对于 2026-12-26)
-35. 官方：黑森州文化部：联邦青少年运动会恢复比赛制 https://kultus.hessen.de/presse/wettkampf-bei-bundesjugendspielen-wieder-eingefuehrt (核对于 2026-12-26)
-36. 研究：Eriksson 等 2021，65 名 4–6 岁玩 6 周桌游，只读了摘要 https://doi.org/10.1111/sjop.12708 (核对于 2026-12-26)
-37. 研究：Bay-Hinitz 等 1994，70 名 4–5 岁，只读了摘要 https://doi.org/10.1901/jaba.1994.27-435 (核对于 2026-12-26)
-38. 媒体：国家卫健委 2025 年 2 月发布会（媒体转载） https://www.cn-healthcare.com/article/20250217/content-585740.html (核对于 2026-12-26)
+1. 官方：德国联邦公共卫生研究所，kindergesundheit-info.de：情绪发展 https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/emotionale-entwicklung/ (核对于 2026-12-26)
+2. 官方：kindergesundheit-info.de：强烈的情绪 https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/starke-gefuehle/ (核对于 2026-12-26)
+3. 官方：kindergesundheit-info.de：Trotzverhalten（主要讲更小的孩子） https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/trotzverhalten/ (核对于 2026-12-26)
+4. 研究：Dweck 1975，12 名一失败就垮的孩子，只读了摘要 https://doi.org/10.1037/h0077149 (核对于 2026-12-26)
+5. 研究：Palmquist 等 2016，4–5 岁藏东西游戏，只读了摘要 https://doi.org/10.1016/j.jecp.2016.07.015 (核对于 2026-12-26)
+6. 研究：Chung 等 2025，444 名 4–7 岁看故事，只读了摘要 https://doi.org/10.1111/desc.13598 (核对于 2026-12-26)
+7. 官方：教育部：3–6 岁儿童学习与发展指南（2012） http://www.moe.gov.cn/ewebeditor/uploadfile/2012/10/15/20121015120541355.doc (核对于 2026-12-26)
+8. 研究：Leonard 等 2020，4 个实验、520 名 4–5 岁，只读了摘要 https://doi.org/10.1111/cdev.13305 (核对于 2026-12-26)
+9. 书：Chansky《让孩子远离焦虑》读书指南（PDF） https://tamarchansky.com/wp-content/uploads/2026/09/PARENTS-Readers-Guide-for-Freeing-Your-Child-from-Anxiety.pdf (核对于 2026-12-26)
+10. 研究：Brummelman 等 2014，313 名、平均 10.4 岁，只读了摘要 https://doi.org/10.1037/a0031917 (核对于 2026-12-26)
+11. 研究：Li、Bates 2019，中国 624 名 9–13 岁，只读了摘要 https://doi.org/10.1037/xge0000669 (核对于 2026-12-26)
+12. 书：Carol Dweck 谈“假的成长型思维”（Edutopia） https://www.edutopia.org/blog/recognizing-overcoming-false-growth-mindset-carol-dweck (核对于 2026-12-26)
+13. 研究：Macnamara、Burgoyne 2023，汇总 63 项、97672 名学生，只读了摘要 https://doi.org/10.1037/bul0000352 (核对于 2026-12-26)
+14. 研究：Burnette 等 2023，汇总 53 个随机样本，只读了摘要 https://doi.org/10.1037/bul0000368 (核对于 2026-12-26)
+15. 机构：美国儿科学会家长页：Competition and Cheating https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Competition-and-Cheating.aspx (核对于 2026-12-26)
+16. 研究：Stipek 等 1992，1–5 岁系列研究，只读了摘要 https://pubmed.ncbi.nlm.nih.gov/1560797/ (核对于 2026-12-26)
+17. 研究：Butler 1998，840 名 4–8 岁，只读了摘要 https://pubmed.ncbi.nlm.nih.gov/9768486/ (核对于 2026-12-26)
+18. 研究：Xia 等 2024，汇总 43 项研究、4277 名，只读了摘要 https://doi.org/10.1111/cdev.14042 (核对于 2026-12-26)
+19. 研究：Ng 等 2007，421 名香港和美国五年级，另 128 对母子，只读了摘要 https://doi.org/10.1037/0012-1649.43.5.1239 (核对于 2026-12-26)
+20. 研究：Ng 等 2019，397 对母子，平均 13 岁，只读了摘要 https://doi.org/10.1037/dev0000834 (核对于 2026-12-26)
+21. 研究：Wei 等 2020，美国 447 名、中国 439 名，平均 13 岁，只读了摘要 https://doi.org/10.1037/dev0001125 (核对于 2026-12-26)
+22. 研究：Metcalfe 2017，从错误里学习的综述，只读了摘要 https://doi.org/10.1146/annurev-psych-010416-044022 (核对于 2026-12-26)
+23. 研究：Eskreis-Winkler、Fishbach 2022，从失败里学为什么难（主要是成人），只读了摘要 https://doi.org/10.1177/17456916211059817 (核对于 2026-12-26)
+24. 书：正面管教网站：Mistakes Are Wonderful Opportunities to Learn（看的是网站，不是书） https://www.positivediscipline.com/articles/mistakes-are-wonderful-opportunities-learn (核对于 2026-12-26)
+25. 研究：按《如何说》办的家长课随机对照，293 名学龄孩子的家长，只读了摘要 https://doi.org/10.1111/famp.70081 (核对于 2026-12-26)
+26. 法律：德国民法典第 1631 条第 2 款 https://www.buzer.de/1631_BGB.htm (核对于 2026-12-26)
+27. 法律：中华人民共和国家庭教育促进法第十七条 http://www.npc.gov.cn/npc/c2/c30834/202110/t20211023_314286.html (核对于 2026-12-26)
+28. 官方：教育部办公厅日常考试管理通知（2025 年 12 月，媒体转载） https://www.news.cn/20251217/cfa0c6bc87c14687b1646f99f2b2cbd8/c.html (核对于 2026-12-26)
+29. 法律：教育部《未成年人学校保护规定》（2021） http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202106/t20210601_534640.html (核对于 2026-12-26)
+30. 官方：巴伐利亚小学课纲 LehrplanPLUS：教育任务 https://www.lehrplanplus.bayern.de/bildungs-und-erziehungsauftrag/grundschule (核对于 2026-12-26)
+31. 官方：各州文教部长会议：小学工作协议（2024-03-15） https://www.fu-berlin.de/sites/dse/newsletter/2020-02/_media/KMK_Vereinbarung-zur-Arbeit-in-der-Grundschule_15032024.pdf (核对于 2026-12-26)
+32. 官方：黑森州文化部：联邦青少年运动会恢复比赛制 https://kultus.hessen.de/presse/wettkampf-bei-bundesjugendspielen-wieder-eingefuehrt (核对于 2026-12-26)
+33. 研究：Eriksson 等 2021，65 名 4–6 岁玩 6 周桌游，只读了摘要 https://doi.org/10.1111/sjop.12708 (核对于 2026-12-26)
+34. 研究：Bay-Hinitz 等 1994，70 名 4–5 岁，只读了摘要 https://doi.org/10.1901/jaba.1994.27-435 (核对于 2026-12-26)
+35. 媒体：国家卫健委 2025 年 2 月发布会（媒体转载） https://www.cn-healthcare.com/article/20250217/content-585740.html (核对于 2026-12-26)
+36. 专业学会：neurologen-und-psychiater-im-netz：儿童青少年的自杀念头和尝试 https://www.neurologen-und-psychiater-im-netz.org/kinder-jugendpsychiatrie-psychosomatik-und-psychotherapie/warnzeichen/suizidabsichten-suizidversuch/ (核对于 2026-12-26)
+37. 医生协会：neurologen-und-psychiater-im-netz：孩子不去上学（德文） https://www.neurologen-und-psychiater-im-netz.org/media/5ac384d2b49d380d3fc751d0/source/fernbleiben_von_der_schule-pdf..pdf (核对于 2026-12-26)
+38. 官方：kindergesundheit-info.de：儿童的害怕 https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/emotionale-entwicklung/kindliche-aengste/ (核对于 2026-12-26)
 
 ## Deutsch: Verlieren können
 
@@ -435,14 +507,22 @@
 - Komm, ich mach das kurz.
 - I’ve got this.
 
-„Lass sie halt mal gewinnen!“ und „Verloren ist verloren“: Beide Sätze meinen es gut mit ihr. Dieser Text entscheidet nicht, wer recht hat. Hier steht, wie ihr den Moment übersteht, in dem das Brett fliegt, und wie ihr die nächste Runde beginnt. Der erste Teil hilft heute Abend, der zweite erklärt, warum. Jia, Jonas und die sechsjährige Mia sind erfunden, fliegende Spielbretter nicht. Sätze mit kleiner Zahl haben eine Quelle (antippen), der Rest ist Erfahrung aus dem Alltag oder unsere Meinung.
+Ein Feld vor dem Ziel wird sie zurück an den Start geworfen. Da fliegt das Brett. Hier steht, was ihr sagt, solange die Steine noch am Boden liegen, was ihr vor der nächsten Runde fragt und ob ihr sie gewinnen lassen solltet. Der erste Teil hilft heute Abend, der zweite erklärt, warum.
+
+*Jia, Jonas und Mia sind erfunden, fliegende Spielbretter nicht. Die kleinen Zahlen führen zur Quelle. Ohne Zahl ist es Erfahrung oder unsere Meinung.*
 
 ### Zuerst: Ist das mehr als Verlierer-Frust?
 
-1. **Sagt sie, sie wolle sterben oder nicht mehr leben (auch nur einmal, auch im Trotz):** nicht allein lassen, noch heute in die Kinder- und Jugendpsychiatrie (Notfallambulanz); bei Gefahr oder im Zweifel 112 (in China 120). Schlägt, kratzt, schneidet oder beißt sie sich oder nennt sie sich immer wieder nichts wert: noch heute zum Kinderarzt. Die Nummern unten helfen beim Entscheiden, ersetzen aber keinen Arzt. [1]
-2. Will sie nicht mehr in die Schule (nicht erst nach Wochen handeln) [2], traut sich an gar nichts mehr, isst und schläft vor Angst nicht oder zieht sich von allen zurück: zum Kinderarzt. Wenn die Angst ihr Leben bestimmt, ist es Zeit zu fragen.  [3]
+1. **Sagt sie, sie wolle sterben oder nicht mehr leben (auch nur einmal, auch im Trotz):** nicht allein lassen, noch heute in die Kinder- und Jugendpsychiatrie (Notfallambulanz);
+
+bei Gefahr oder im Zweifel 112 (in China 120).
+
+Schlägt, kratzt, schneidet oder beißt sie sich oder nennt sie sich immer wieder nichts wert: noch heute zum Kinderarzt.
+
+Die Nummern unten helfen beim Entscheiden, ersetzen aber keinen Arzt. [36]
+2. Will sie nicht mehr in die Schule (nicht erst nach Wochen handeln) [37], traut sich an gar nichts mehr, isst und schläft vor Angst nicht oder zieht sich von allen zurück: zum Kinderarzt. Wenn die Angst ihr Leben bestimmt, ist es Zeit zu fragen.  [38]
 3. Du merkst, dass du gleich zuschlägst: Lass die Steine liegen und geh einen Schritt zurück. Ruf jetzt an: 0800 111 0 111, auch nachts; wird es gefährlich: 112 oder 110. In China: 12356 (Zeiten je nach Provinz), bei Gefahr 120 oder 110.
-4. Auch wenn das Brett fliegt: nicht schlagen, nicht beschämen.  [4]
+4. Auch wenn das Brett fliegt: nicht schlagen, nicht beschämen.  [26]
 
 - Notruf (In Deutschland): 112 · Jemand ist verletzt oder in Lebensgefahr · rund um die Uhr · Deutsch
 - TelefonSeelsorge (In Deutschland): 0800 111 0 111 · Du kannst nicht mehr, du hast Angst, dir oder dem Kind etwas anzutun · rund um die Uhr · Deutsch
@@ -459,25 +539,29 @@ Du hast Angst, dass du zuschlägst? 0800 111 0 111, auch nachts; wird es gefähr
 
 (Ein Spielbrett mit rundem Parcours fliegt durch die Luft, die Figuren wirbeln durcheinander. Eine kleine Hand ist gerade darüber gefegt, eine große Hand hält noch den Würfel.)
 
-Nach dem Essen baut Mia das Spiel auf: eine runde Bahn, ein Würfel, und wer zuerst alle Steine in der Mitte hat, gewinnt. Heute spielt Jonas mit, Jia räumt den Tisch ab.
+Nach dem Essen baut die sechsjährige Mia das Spiel auf: eine runde Bahn, ein Würfel, und wer zuerst alle Steine in der Mitte hat, gewinnt. Heute spielt Papa Jonas mit, Mama Jia räumt den Tisch ab.
 
-Mias roter Stein ist ein Feld vor der Mitte. Jonas würfelt eine Drei, zählt ab und landet genau auf ihm.
+Mias roter Stein ist ein Feld vor der Mitte. Jonas würfelt eine Drei, zählt ab und landet genau auf ihm. Der Stein muss zurück an den Start.
 
 > Mia: „Gilt nicht!“  
 
 Ihre Hand fegt übers Brett. Steine und Würfel liegen auf dem Boden.
 
 > Jonas: „Ach komm, ich hab mich verzählt. Du darfst noch mal.“  
-> Jia: “他没数错。输了就是输了。米娅，棋子自己捡。” (Er hat sich nicht verzählt. Verloren ist verloren. Mia, die Steine hebst du selber auf.)  
+> Jia: „Er hat sich nicht verzählt. Verloren ist verloren. Mia, die Steine hebst du selber auf.“  
 
 Jeder sagt seins, und Mia kriecht unter den Tisch und kommt nicht mehr raus.
 
 Später, als Mia schläft, in der Küche:
 
 > Jonas: „Lass sie halt mal gewinnen!“  
-> Jia: “让出来的赢，算什么赢？” (Ein geschenkter Sieg, was soll das für einer sein?)  
+> Jia: „Ein geschenkter Sieg? Was ist der denn wert?“  
 
-Jia hat als Kind an einer Sportschule Tischtennis gespielt: Wer gewann, bekam vom Trainer ein Nicken, wer verlor, sammelte die Bälle in der ganzen Halle ein. Jonas hat gegen seinen Bruder nie gewonnen und irgendwann gar nicht mehr gespielt. Was die beiden umtreibt, kommt aus ihrer eigenen Kindheit.
+Jia hat als Kind an einer Sportschule Tischtennis gespielt: Wer gewann, bekam vom Trainer ein Nicken, wer verlor, sammelte die Bälle in der ganzen Halle ein.
+
+Jonas hat gegen seinen Bruder nie gewonnen und irgendwann gar nicht mehr gespielt.
+
+Was die beiden umtreibt, kommt aus ihrer eigenen Kindheit.
 
 Für euch zwei, wenn sie schläft: 
 
@@ -487,7 +571,7 @@ Für euch zwei, wenn sie schläft:
 
 ### Solange die Steine am Boden liegen
 
-> Nicht richten. Ein Satz, dableiben, später zusammen einsammeln.
+> Nicht Schiedsrichter spielen. Ein Satz, dableiben, später zusammen einsammeln.
 
 Jetzt nicht Schiedsrichter spielen. „Lass sie doch“ und „Verloren ist verloren“ hört sie beides nicht. Geh in die Hocke und sag:
 
@@ -497,11 +581,15 @@ Mitten im Krach:
 - de: „Oh, das Brett ist umgeflogen. Du bist richtig wütend. Ich bin da.“
 - en: “Oh, the board’s gone flying. You’re really angry. I’m here.”
 
-Dass eine Enttäuschung auch bei Vierjährigen noch einen richtigen Sturm entfachen kann, beschreiben die Elternseiten des Bundesinstituts für Öffentliche Gesundheit als erwartbar.  [5] Auch wenn’s komisch aussieht: nicht darüber lachen.  [6] Bleib bei ihr, bis sie wieder ansprechbar ist, und versuch nicht, sie mit Strafe oder Abweisen zur Ruhe zu zwingen.  [7]
+Eine Enttäuschung kann auch bei Vierjährigen noch einen richtigen Sturm entfachen. Damit ist zu rechnen, schreibt das Bundesinstitut für Öffentliche Gesundheit auf seinen Elternseiten.  [1]
+
+Auch wenn’s komisch aussieht: nicht darüber lachen.  [2] Bleib bei ihr, bis sie wieder ansprechbar ist, und versuch nicht, sie mit Strafe oder Abweisen zur Ruhe zu zwingen.  [3]
 
 **Und mit sechs?** Eine Altersgrenze, ab der das nicht mehr passieren darf, haben wir nicht gefunden. Aufhorchen solltet ihr nicht beim Alter, sondern bei dem, was unten unter „Hilfe holen“ steht.
 
-**Wer macht was?** Einer bleibt bei ihr, der andere kümmert sich um Geschirr und Rest. Wird der, der bei ihr sitzt, selbst laut, sagt der andere „Komm, ich mach das kurz“ und löst ab. **Allein:** Setz dich zu ihr auf den Boden. Die Steine haben Zeit.
+**Wer macht was?** Einer bleibt bei ihr, der andere kümmert sich um Geschirr und Rest. Wird der, der bei ihr sitzt, selbst laut, sagt der andere „Komm, ich mach das kurz“ und löst ab.
+
+**Allein:** Setz dich zu ihr auf den Boden. Die Steine haben Zeit.
 
 Zum Wechseln: 
 
@@ -523,11 +611,19 @@ Der Zug, auf den sie zeigt, ist der, über den ihr vor der nächsten Runde reden
 
 > Heimlich verlieren und offen Vorsprung geben sind zwei verschiedene Dinge.
 
-Eigentlich sind es zwei Fragen: **Jetzt: Wie behält sie die Lust am Spielen? Später: Wie lernt sie, mit dem Verlieren klarzukommen?** Die lassen sich getrennt angehen.
+Das sind zwei Fragen: **Jetzt: Wie behält sie die Lust am Spielen? Später: Wie lernt sie, mit dem Verlieren klarzukommen?** Die lassen sich getrennt angehen.
 
-Was **heimliches Verlieren** auf Dauer bewirkt, hat nach unserer Suche niemand gemessen. Verwandt sind nur zwei sehr kleine Versuche: Von 12 Kindern, die beim ersten Misserfolg aufgaben, bekam eine Gruppe nur noch Erfolge; danach gab sie genauso schnell auf wie vorher.  [8] Und bei einem Suchspiel war Vier- und Fünfjährigen ziemlich egal, wer richtig zeigte, sobald sie ohnehin immer fündig wurden.  [9] Beides ist kein Brettspiel. Also weder „ein geschenkter Sieg verwöhnt“ noch „Gewinnen macht selbstbewusst“.
+Was **heimliches Verlieren** auf Dauer bewirkt, hat nach unserer Suche niemand gemessen. Verwandt sind nur zwei sehr kleine Versuche, beide ohne Brettspiel.
 
-**Offen Vorsprung geben** ist etwas anderes: Sie weiß, dass sie zwei Felder voraus startet, und ihr Sieg zählt. Heimliches Verlieren kann sie auch bemerken: In einer Studie merkten Kinder ab fünf an verdächtig guten Ergebnissen, dass jemand geschummelt hatte.  [10] Allerdings in Geschichten, nicht beim Spiel mit Papa.
+Von 12 Kindern, die beim ersten Misserfolg aufgaben, bekam eine Gruppe nur noch Erfolge; danach gab sie genauso schnell auf wie vorher.  [4]
+
+Bei einem Suchspiel war Vier- und Fünfjährigen ziemlich egal, wer richtig zeigte, sobald sie ohnehin immer fündig wurden.  [5]
+
+Also weder „ein geschenkter Sieg verwöhnt“ noch „Gewinnen macht selbstbewusst“.
+
+**Offen Vorsprung geben** ist etwas anderes: Sie weiß, dass sie zwei Felder voraus startet, und ihr Sieg zählt.
+
+Heimliches Verlieren kann sie auch bemerken: In einer Studie merkten Kinder ab fünf an verdächtig guten Ergebnissen, dass jemand geschummelt hatte.  [6] Allerdings in Geschichten, nicht beim Spiel mit Papa.
 
 Beim Würfeln kann sie sowieso ganz echt gewinnen, ohne dass jemand nachhilft. Das ist unsere Idee, keine Studie hat es verglichen.
 
@@ -555,7 +651,7 @@ Beim Aufbauen:
 
 „Das Brett bleibt auf dem Tisch“ ist eine Abmachung, keine Garantie. Fliegt es trotzdem, macht ihr es wie oben und versucht es beim nächsten Mal wieder.
 
-Chinas Bildungsministerium rät Eltern von Drei- bis Sechsjährigen, oft Spiele mit Regeln zu spielen und sich an die gemeinsamen Regeln zu halten, die Kinder an Schwieriges heranzulassen und den Schwierigkeitsgrad anzupassen.  [11] Zwei Felder Vorsprung sind für uns genau so eine Anpassung.
+Chinas Bildungsministerium rät Eltern von Drei- bis Sechsjährigen, oft Spiele mit Regeln zu spielen und sich an die gemeinsamen Regeln zu halten, die Kinder an Schwieriges heranzulassen und den Schwierigkeitsgrad anzupassen.  [7] Zwei Felder Vorsprung sind für uns genau so eine Anpassung.
 
 **Macht es vor.** Wenn dir selbst ein Zug danebengeht, sag es laut: Ärgern ist erlaubt, das Brett bleibt auf dem Tisch.
 
@@ -565,7 +661,9 @@ Wenn dir selbst ein Zug danebengeht:
 - de: „Mist, der Zug war nix. Na gut, ich guck nochmal.“
 - en: “Oh no, that was a rubbish move. Right, let me look again.”
 
-In einem Versuch strengten sich Vier- und Fünfjährige mehr an, wenn sie sahen, wie ein Erwachsener sich mühte und es dann schaffte; am meisten, wenn er danach sagte, dass Dranbleiben wichtig ist.  [12] Das waren kurze Versuche; vor ihr scheitern darfst du trotzdem.
+In einem Versuch strengten sich Vier- und Fünfjährige mehr an, wenn sie sahen, wie ein Erwachsener sich mühte und es dann schaffte. Am meisten half es, wenn er danach sagte, dass Dranbleiben wichtig ist.  [8]
+
+Das waren kurze Versuche; vor ihr scheitern darfst du trotzdem.
 
 ### Wenn sie sagt: „Ich bin dumm“
 
@@ -576,14 +674,18 @@ Nicht gleich „Du bist doch nicht dumm“. Mach aus „dumm“ eine einzelne Sa
 Wenn sie sagt: „Ich bin dumm“: 
 
 - zh: “你现在很气自己。是这一步还没学会，不等于笨。”
-- de: „Du bist gerade richtig sauer auf dich. Den Zug kannst du noch nicht, das ist was anderes als dumm.“
+- de: „Du bist gerade richtig sauer auf dich. Den Zug kannst du noch nicht, aber deshalb bist du nicht dumm.“
 - en: “You’re really cross with yourself. You can’t do that move yet. That’s not the same as being stupid.”
 
-Ein Buch über ängstliche Kinder schlägt vor: lieber „Das wusste ich gerade noch nicht“ als „Ich kann gar nichts“.  [13]
+Ein Buch über ängstliche Kinder schlägt vor: lieber „Das wusste ich gerade noch nicht“ als „Ich kann gar nichts“.  [9]
 
-Lobt eher, was sie gemacht hat, als wie sie ist. In einer Studie mit gut 300 Kindern um die zehn Jahre führte Lob für die Person dazu, dass sie sich nach Misserfolgen mehr schämten, vor allem Kinder mit wenig Selbstwert.  [14] Der bekannte Versuch „schlau oder fleißig loben“ ließ sich in China kaum wiederholen;  [15] und die Forscherin hinter der Idee sagt selbst, Fleiß loben allein reiche nicht.  [16]
+Lobt eher, was sie gemacht hat, als wie sie ist.
 
-Kurse, die beibringen, dass man Fähigkeiten trainieren kann (Growth Mindset), verbessern die Noten zusammengenommen nur sehr wenig [17], und die Forschung streitet noch [18]. Ein Satz heilt die Angst vorm Verlieren nicht.
+In einer Studie mit gut 300 Kindern um die zehn Jahre schämten sich Kinder nach Misserfolgen mehr, wenn sie für ihre Person gelobt worden waren, vor allem Kinder mit wenig Selbstwert.  [10]
+
+Der bekannte Versuch „schlau oder fleißig loben“ ließ sich in China kaum wiederholen.  [11] Und die Forscherin hinter der Idee sagt selbst, Fleiß loben allein reiche nicht.  [12]
+
+Es gibt Kurse, die beibringen, dass man Fähigkeiten trainieren kann (Growth Mindset). Zusammengenommen verbessern sie die Noten nur sehr wenig,  [13] und die Forschung streitet noch.  [14] Ein Satz heilt die Angst vorm Verlieren nicht.
 
 ### Wenn es nicht so glatt läuft
 
@@ -605,7 +707,7 @@ Du hast es gesehen:
 - de: „Der Stein lag eben noch da drüben. Du willst gern gewinnen, oder? Wir spielen nach den Regeln. Oder fangen wir neu an?“
 - en: “That piece was over there a moment ago. You really want to win, don’t you? We play by the rules. Or shall we start again?”
 
-Die US-Kinderärzte schreiben auf ihrer Elternseite: Ist ein Spiel oder eine Aufgabe zu schwer, schummeln Kinder eher, und harte Strafen helfen selten. Mehr Würfelspiele helfen ihr, sich ohne Schummeln zu messen.  [19]
+Die US-Kinderärzte schreiben auf ihrer Elternseite: Ist ein Spiel oder eine Aufgabe zu schwer, schummeln Kinder eher, und harte Strafen helfen selten. Mehr Würfelspiele helfen ihr, sich ohne Schummeln zu messen.  [15]
 
 **Das Bild ist verrutscht, und sie zerreißt es.**
 
@@ -631,12 +733,16 @@ Nach dem Schimpfen:
 
 Vor dem ersten Wurf fragt Jia:
 
-> Jia: “这盘你要先走两步，还是照常？可以生气，别掀棋盘。” (Zwei Felder Vorsprung oder wie immer? Ärgern darfst du dich, das Brett bleibt auf dem Tisch.)  
+> Jia: „Zwei Felder Vorsprung oder wie immer? Ärgern darfst du dich, das Brett bleibt auf dem Tisch.“  
 > Mia: „Zwei Felder.“  
 
-Später steht Mias Stein wieder ein Feld vor der Mitte, und wieder landet einer darauf. Diesmal ist es Mamas. Mias Hand schwebt über dem Brett, lange. Dann haut sie auf den Tisch und weint. Das Brett fliegt nicht.
+Später steht Mias Stein wieder ein Feld vor der Mitte, und wieder landet einer darauf. Diesmal ist es Mamas.
 
-Jonas verkneift sich das „Noch mal“. Jia hebt den roten Stein auf, stellt ihn zurück an den Start und fragt: “哪一步最让你气？” (Welcher Zug hat dich am meisten geärgert?) Mia zeigt auf Mamas Wurf. Jia lächelt: “我小时候输了球，也想把拍子扔了。” (Wenn ich früher verloren habe, wollte ich auch den Schläger wegschmeißen.)
+Mias Hand schwebt über dem Brett, lange. Dann haut sie auf den Tisch und weint. Das Brett fliegt nicht.
+
+Jonas verkneift sich das „Noch mal“.
+
+Jia hebt den roten Stein auf, stellt ihn zurück an den Start und fragt: „Welcher Zug hat dich am meisten geärgert?“ Mia zeigt auf Mamas Wurf. Jia lächelt: „Wenn ich früher verloren habe, wollte ich auch den Schläger wegschmeißen.“
 
 Mia zieht noch die Nase hoch und bleibt sitzen. Nach einer Weile würfelt sie.
 
@@ -648,13 +754,19 @@ Mia zieht noch die Nase hoch und bleibt sitzen. Nach einer Weile würfelt sie.
 
 > Ab wann Kinder Verlieren verstehen und warum Vergleichen so wehtut.
 
-Ganz klein zählt Gewinnen noch nicht: In einer alten Versuchsreihe verstanden Kinder unter zwei Jahren und neun Monaten den Wettkampf noch nicht, und Sieg oder Niederlage änderte nichts an ihrer Laune.  [20]
+Ganz klein zählt Gewinnen noch nicht: In einer alten Versuchsreihe verstanden Kinder unter zwei Jahren und neun Monaten den Wettkampf noch nicht, und Sieg oder Niederlage änderte nichts an ihrer Laune.  [16]
 
-Sobald sie vergleichen, tut es weh. Bei 840 Kindern von vier bis acht ließ die Lust weiterzumachen in jedem Alter nach, nachdem sie im Vergleich mit anderen verloren hatten. Sich mit dem eigenen letzten Mal zu vergleichen, gelang mit dem Alter immer besser.  [21]
+Sobald sie vergleichen, tut es weh. Bei 840 Kindern von vier bis acht ließ die Lust weiterzumachen in jedem Alter nach, nachdem sie im Vergleich mit anderen verloren hatten. Sich mit dem eigenen letzten Mal zu vergleichen, gelang mit dem Alter immer besser.  [17]
 
-Außerdem überschätzen Kinder sich gern: In 43 Studien zusammen schätzten Vier- bis Zwölfjährige sich im Schnitt 1,3-mal so gut ein, wie sie waren, je älter, desto genauer.  [22] Das muss man ihnen nicht auf der Stelle austreiben.
+Außerdem überschätzen Kinder sich gern: In 43 Studien zusammen schätzten Vier- bis Zwölfjährige sich im Schnitt 1,3-mal so gut ein, wie sie waren, je älter, desto genauer.  [18] Das muss man ihnen nicht auf der Stelle austreiben.
 
-**Zwei Länder, zwei Blicke aufs Scheitern?** Studien, die deutsche Eltern direkt vergleichen, haben wir nicht gefunden, nur China und USA. Im Vergleich von Fünftklässlern aus Hongkong und den USA erzählten die chinesischen Kinder, ihre Eltern sprächen Erfolge seltener und Misserfolge öfter an; sie freuten sich weniger über Erfolg und nahmen Misserfolg schwerer. Zugleich waren die chinesischen Mütter mehr dabei und zeigten ähnliche Gefühle wie die amerikanischen.  [23] In einer Studie mit 397 Mutter-Kind-Paaren legten chinesische Mütter mehr Wert aufs Besserwerden und schauten öfter auf Fehler [24]; in einer Längsschnittstudie mit knapp 900 Jugendlichen aus den USA und China ging es Kindern ein Jahr später schlechter, je stärker die Eltern auf Misserfolge reagierten, in den USA oft noch deutlicher [25].
+**Zwei Länder, zwei Blicke aufs Scheitern?** Studien, die deutsche Eltern direkt vergleichen, haben wir nicht gefunden, nur China und USA.
+
+**Fünftklässler aus Hongkong und den USA:** Die chinesischen Kinder erzählten, ihre Eltern sprächen Erfolge seltener und Misserfolge öfter an. Sie freuten sich weniger über Erfolg und nahmen Misserfolg schwerer. Zugleich waren die chinesischen Mütter mehr dabei und zeigten ähnliche Gefühle wie die amerikanischen.  [19]
+
+**397 Mutter-Kind-Paare:** Chinesische Mütter legten mehr Wert aufs Besserwerden und schauten öfter auf Fehler.  [20]
+
+**Knapp 900 Jugendliche aus den USA und China:** Je stärker die Eltern auf Misserfolge reagierten, desto schlechter ging es den Kindern ein Jahr später, in den USA oft noch deutlicher.  [21]
 
 ### Sieben Sätze, die alle kennen
 
@@ -662,19 +774,25 @@ Außerdem überschätzen Kinder sich gern: In 43 Studien zusammen schätzten Vie
 
 Erst raten, dann umdrehen. Falsch raten macht nichts, diese Sätze hört man überall.
 
-- „Lass sie doch gewinnen.“ → **Nie geprüft**: Ob Gewinnenlassen beim Spielen später beim Verlieren hilft, dazu haben wir keine Studie gefunden. Verwandt ist nur ein sehr kleiner Versuch: Von 12 Kindern, die beim Scheitern sofort einknickten, wurde eine Gruppe nur mit Erfolgen trainiert, und sie knickte danach genauso ein. [8] Zu bedenken: Daraus folgt nicht, dass ein geschenkter Sieg verwöhnt oder Selbstvertrauen macht.
-- „Verlieren muss man lernen.“ → **Halb richtig**: Spiele mit Regeln haben Sieger und Verlierer, und auch Chinas Bildungsministerium rät zu solchen Spielen. Dass man es beibringt, indem man sie nie schont, ist aber nicht belegt: In einer Studie mit 840 Kindern von 4 bis 8 ließ die Lust weiterzumachen in jedem Alter nach, nachdem sie im Vergleich verloren hatten.  [21] [11] Zu bedenken: Das heißt nicht, dass sie nie verlieren soll.
-- „Mit vier muss sie das doch können.“ → **Stimmt nicht**: Dass Enttäuschungen auch bei Vierjährigen noch einen Sturm auslösen können, beschreiben die Elternseiten des Bundesinstituts für Öffentliche Gesundheit als erwartbar. [5] Zu bedenken: Das heißt nicht, dass jedes Alter, jede Heftigkeit und jede Dauer normal ist.
-- „Aus Fehlern lernt man.“ → **Halb richtig**: Wer nach dem Fehler die richtige Lösung sieht, merkt sie sich tatsächlich besser. Aber oft lernt man aus Misserfolgen wenig, vor allem, wenn sie kränken (meist Studien mit Erwachsenen).  [27] [26] Zu bedenken: Mitten im Ärger klingt das wie eine Predigt. Später sagen.
-- „Sie braucht nur ein Growth Mindset.“ → **Stimmt nicht**: An dem „nur“ hapert es: Die Programme dazu bringen zusammengenommen bei den Noten sehr wenig, und die Forschung streitet noch.  [18] [17] Zu bedenken: Das heißt nicht, dass die Haltung der Großen egal ist.
-- „Nicht ‚schlau‘ sagen, sondern ‚fleißig‘.“ → **Halb richtig**: Lob für die Person ließ Kinder mit wenig Selbstwert nach Misserfolgen mehr Scham spüren. Der berühmte Versuch „schlau oder fleißig“ ließ sich in China aber kaum wiederholen.  [15] [14] Zu bedenken: Ein einzelnes „Du bist schlau“ macht noch nichts kaputt.
-- „Man muss sie absichtlich oft verlieren lassen, damit sie abhärtet.“ → **Nie geprüft**: Für absichtlich erzeugte Niederlagen haben wir keine Studie gefunden. Chinas Leitfaden spricht davon, die Schwierigkeit anzupassen, damit sich Mühe lohnt. [11] Zu bedenken: Auch nicht, dass man ihr jeden Frust ersparen soll.
+- „Lass sie doch gewinnen.“ → **Nie geprüft**: Ob Gewinnenlassen beim Spielen später beim Verlieren hilft, dazu haben wir keine Studie gefunden. Verwandt ist nur ein sehr kleiner Versuch: Von 12 Kindern, die beim Scheitern sofort einknickten, wurde eine Gruppe nur mit Erfolgen trainiert, und sie knickte danach genauso ein. [4] Zu bedenken: Daraus folgt nicht, dass ein geschenkter Sieg verwöhnt oder Selbstvertrauen macht.
+- „Verlieren muss man lernen.“ → **Halb richtig**: Spiele mit Regeln haben Sieger und Verlierer, und auch Chinas Bildungsministerium rät zu solchen Spielen. Dass man es beibringt, indem man sie nie schont, ist aber nicht belegt: In einer Studie mit 840 Kindern von 4 bis 8 ließ die Lust weiterzumachen in jedem Alter nach, nachdem sie im Vergleich verloren hatten.  [17] [7] Zu bedenken: Das heißt nicht, dass sie nie verlieren soll.
+- „Mit vier muss sie das doch können.“ → **Stimmt nicht**: Dass Enttäuschungen auch bei Vierjährigen noch einen Sturm auslösen können, beschreiben die Elternseiten des Bundesinstituts für Öffentliche Gesundheit als erwartbar. [1] Zu bedenken: Das heißt nicht, dass jedes Alter, jede Heftigkeit und jede Dauer normal ist.
+- „Aus Fehlern lernt man.“ → **Halb richtig**: Wer nach dem Fehler die richtige Lösung sieht, merkt sie sich tatsächlich besser. Aber oft lernt man aus Misserfolgen wenig, vor allem, wenn sie kränken (meist Studien mit Erwachsenen).  [23] [22] Zu bedenken: Mitten im Ärger klingt das wie eine Predigt. Später sagen.
+- „Sie braucht nur ein Growth Mindset.“ → **Stimmt nicht**: An dem „nur“ hapert es: Die Programme dazu bringen zusammengenommen bei den Noten sehr wenig, und die Forschung streitet noch.  [14] [13] Zu bedenken: Das heißt nicht, dass die Haltung der Großen egal ist.
+- „Nicht ‚schlau‘ sagen, sondern ‚fleißig‘.“ → **Halb richtig**: Lob für die Person ließ Kinder mit wenig Selbstwert nach Misserfolgen mehr Scham spüren. Der berühmte Versuch „schlau oder fleißig“ ließ sich in China aber kaum wiederholen.  [11] [10] Zu bedenken: Ein einzelnes „Du bist schlau“ macht noch nichts kaputt.
+- „Man muss sie absichtlich oft verlieren lassen, damit sie abhärtet.“ → **Nie geprüft**: Für absichtlich erzeugte Niederlagen haben wir keine Studie gefunden. Chinas Leitfaden spricht davon, die Schwierigkeit anzupassen, damit sich Mühe lohnt. [7] Zu bedenken: Das heißt auch nicht, dass man ihr jeden Frust ersparen soll.
 
 ### Wo die Bücher ansetzen
 
 > Fehler als Chance oder in kleinen Schritten üben? Die Bücher setzen verschieden an.
 
-Diese Bücher setzen an verschiedenen Stellen an. Positive Discipline nennt Fehler eine Chance zum Lernen, egal sind sie deshalb nicht: Verschüttete Milch wird trotzdem aufgewischt.  [28] Für sehr fehlerängstliche Kinder rät ein Buch über Kinderangst zu kleinen Schritten, auch zu absichtlichen Fehlern; „Ist doch nicht schlimm“ allein reicht nicht.  [13] Ein Elternkurs nach „So sag ich’s meinem Kind“ wurde mit 293 Eltern im Zufallsvergleich geprüft: Trotz und Wutausbrüche nahmen etwas ab, bei Sorgen und Traurigkeit gab es keinen Unterschied.  [29]
+Diese Bücher setzen an verschiedenen Stellen an.
+
+Positive Discipline nennt Fehler eine Chance zum Lernen. Verschüttete Milch wird trotzdem aufgewischt.  [24]
+
+Für sehr fehlerängstliche Kinder rät ein Buch über Kinderangst zu kleinen Schritten, auch zu absichtlichen Fehlern; „Ist doch nicht schlimm“ allein reicht nicht.  [9]
+
+Ein Elternkurs nach „So sag ich’s meinem Kind“ wurde mit 293 Eltern im Zufallsvergleich geprüft: Trotz und Wutausbrüche nahmen etwas ab, bei Sorgen und Traurigkeit gab es keinen Unterschied.  [25]
 
 - Selbstbild · 终身成长 (https://parenting.aiimmigrant.de/books/p21/): Zuerst. Der Unterschied zwischen „kann ich nicht“ und „kann ich noch nicht“. Dazu der spätere Hinweis der Autorin: Fleiß loben allein reicht nicht.
 - Positive Discipline · 正面管教 (https://parenting.aiimmigrant.de/books/p16/): Dann. Fehler gemeinsam ausbügeln, ohne die Regel aufzugeben.
@@ -686,19 +804,27 @@ Diese Bücher setzen an verschiedenen Stellen an. Positive Discipline nennt Fehl
 
 Ob Spielbrett oder Klassenarbeit: Beide Länder regeln zuerst, wie Erwachsene mit Kindern umgehen.
 
-**Deutsches Recht, § 1631 Absatz 2 BGB** [4]
+**Deutsches Recht, § 1631 Absatz 2 BGB** [26]
 
 > Das Kind hat ein Recht auf Pflege und Erziehung unter Ausschluss von Gewalt, körperlichen Bestrafungen, seelischen Verletzungen und anderen entwürdigenden Maßnahmen.
 
-**Chinesisches Recht, Gesetz zur Förderung der Familienerziehung (China), Artikel 17** [30]
+**Chinesisches Recht, Gesetz zur Förderung der Familienerziehung (China), Artikel 17** [27]
 
 > 严慈相济，关心爱护与严格要求并重
 
 Übersetzung: Strenge und Güte ergänzen einander; liebevolle Fürsorge und klare Anforderungen zählen gleich viel.
 
-In China verbieten nationale Vorgaben für die Pflichtschulzeit (Klasse 1–9), Ergebnisse von Alltagstests zu ranken oder zu veröffentlichen [31]; Schüler und Eltern sollen Noten und Platz erfahren können, öffentlich machen darf die Schule sie nicht [32].
+In China verbieten nationale Vorgaben für die Pflichtschulzeit (Klasse 1–9), Ergebnisse von Alltagstests zu ranken oder zu veröffentlichen.  [28] Schüler und Eltern sollen Noten und Platz erfahren können, öffentlich machen darf die Schule sie nicht.  [29]
 
-In Deutschland ist Schule Ländersache. Gefunden haben wir: Bayerns Grundschullehrplan sieht in Umwegen und falschen Wegen Anlässe zum Nachdenken und Reden [33]; die Kultusministerkonferenz will, dass Rechtschreibfehler positiv und ermutigend verbessert werden [34]. Gestritten wird auch hier: Die Bundesjugendspiele in Klasse 3 und 4 liefen seit 2023/24 ohne Rangfolge, im Juni 2026 wurde beschlossen, sie ab dem nächsten Schuljahr wieder als Wettkampf auszutragen.  [35] Was auf dem Papier steht, macht noch nicht jede Schule.
+In Deutschland ist Schule Ländersache. Gefunden haben wir:
+
+Bayerns Grundschullehrplan sieht in Umwegen und falschen Wegen Anlässe zum Nachdenken und Reden.  [30]
+
+Die Kultusministerkonferenz will, dass Rechtschreibfehler positiv und ermutigend verbessert werden.  [31]
+
+Gestritten wird auch hier: Die Bundesjugendspiele in Klasse 3 und 4 liefen seit 2023/24 ohne Rangfolge. Im Juni 2026 wurde beschlossen, sie ab dem nächsten Schuljahr wieder als Wettkampf auszutragen.  [32]
+
+Was auf dem Papier steht, macht noch nicht jede Schule.
 
 ### Eine Runde Verlieren vorspielen
 
@@ -713,15 +839,33 @@ ab 5 Jahren · zehn Minuten · ein Spiel reicht
 
 Keine Studie sagt, dass das das Brettumwerfen abstellt. So habt ihr es wenigstens einmal in Ruhe geübt.
 
-Ob Spiele mit- oder gegeneinander besser sind, sagt die Forschung nicht einheitlich: 65 Kinder von vier bis sechs spielten sechs Wochen Brettspiele; im Verhalten kein Unterschied (die Kinder mochten die kooperativen Spiele aber lieber) [36]; in einer älteren kleinen Studie gab es nach Wettkampfspielen mehr Schubsen und Hauen [37]. Wer es anders probieren will: Auf unserer [Spielseite](/spiel/) gibt es ein Spiel mit Rauswerfen.
+Ob Spiele mit- oder gegeneinander besser sind, sagt die Forschung nicht einheitlich.
+
+65 Kinder von vier bis sechs spielten sechs Wochen Brettspiele: im Verhalten kein Unterschied, die kooperativen Spiele mochten sie aber lieber.  [33] In einer älteren kleinen Studie gab es nach Wettkampfspielen mehr Schubsen und Hauen.  [34]
+
+Wer es anders probieren will: Auf unserer [Spielseite](/spiel/) gibt es ein Spiel mit Rauswerfen.
 
 ### Das läuft nicht unter „schlechter Verlierer“
 
-> Manches ist kein Verlieren-nicht-Können. Dann heute Hilfe holen.
+> Manches ist mehr als schlechtes Verlieren. Dann heute Hilfe holen.
 
-Will sie nicht mehr in die Schule (nicht erst nach Wochen handeln); traut sich an nichts mehr, so ängstlich, dass sie nicht isst, nicht schläft, niemanden sehen will; sagt immer wieder, sie sei nichts wert; schlägt sich gegen den Kopf, kratzt, schneidet, beißt sich: Das ist nicht bloß Trotz. Holt heute Hilfe. Sagt sie, sie wolle sterben oder nicht leben, auch nur einmal: nicht allein lassen, noch heute in die Kinder- und Jugendpsychiatrie (Notfallambulanz). Ist es gerade gefährlich oder bist du unsicher: 112 (in China 120).
+**Das ist nicht bloß Trotz. Holt heute Hilfe, wenn sie:**
 
-In Deutschland: zuerst zum Kinderarzt, abends und am Wochenende hilft 116117 weiter (bei Todeswünschen noch am selben Tag, siehe oben); dann Kinder- und Jugendpsychiatrie oder Psychotherapie. In China: Kinderklinik oder ein Krankenhaus mit psychologischer Sprechstunde, Kinder- und Jugendpsychiatrie, bei körperlichen Beschwerden erst körperlich abklären; bei anhaltenden Lernschwierigkeiten oder Schwänzen rechtzeitig zum Arzt.  [38] Bei Schulverweigerung helfen auch Schulpsychologen.
+nicht mehr in die Schule will (nicht erst nach Wochen handeln);
+
+sich an nichts mehr traut, so ängstlich, dass sie nicht isst, nicht schläft, niemanden sehen will;
+
+immer wieder sagt, sie sei nichts wert;
+
+sich gegen den Kopf schlägt, kratzt, schneidet oder beißt.
+
+**Sagt sie, sie wolle sterben oder nicht leben, auch nur einmal:** nicht allein lassen, noch heute in die Kinder- und Jugendpsychiatrie (Notfallambulanz). Ist es gerade gefährlich oder bist du unsicher: 112 (in China 120).
+
+**In Deutschland:** zuerst zum Kinderarzt, abends und am Wochenende hilft 116117 weiter; dann Kinder- und Jugendpsychiatrie oder Psychotherapie. Bei Todeswünschen noch am selben Tag, siehe [„Wenn’s ernst wird“ am Ende der Seite](#sofort).
+
+**In China:** Kinderklinik oder ein Krankenhaus mit psychologischer Sprechstunde, Kinder- und Jugendpsychiatrie, bei körperlichen Beschwerden erst körperlich abklären; bei anhaltenden Lernschwierigkeiten oder Schwänzen rechtzeitig zum Arzt.  [35]
+
+Bei Schulverweigerung helfen auch Schulpsychologen.
 
 - Notruf (In Deutschland): 112 · Jemand ist in Lebensgefahr · rund um die Uhr · Deutsch
 - Ärztlicher Bereitschaftsdienst (In Deutschland): 116117 · Krank außerhalb der Sprechzeiten, Termine · rund um die Uhr · Deutsch
@@ -740,44 +884,44 @@ Am Telefon, der erste Satz:
 
 ### Quellen
 
-1. Fachgesellschaft: neurologen-und-psychiater-im-netz: Suizidabsichten und Suizidversuch bei Kindern und Jugendlichen https://www.neurologen-und-psychiater-im-netz.org/kinder-jugendpsychiatrie-psychosomatik-und-psychotherapie/warnzeichen/suizidabsichten-suizidversuch/ (geprüft am 2026-12-26)
-2. Ärzteverband: Neurologen und Psychiater im Netz: Fernbleiben von der Schule https://www.neurologen-und-psychiater-im-netz.org/media/5ac384d2b49d380d3fc751d0/source/fernbleiben_von_der_schule-pdf..pdf (geprüft am 2026-12-26)
-3. Amtlich: kindergesundheit-info.de: Kindliche Ängste https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/emotionale-entwicklung/kindliche-aengste/ (geprüft am 2026-12-26)
-4. Gesetz: § 1631 Absatz 2 Bürgerliches Gesetzbuch https://www.buzer.de/1631_BGB.htm (geprüft am 2026-12-26)
-5. Amtlich: Bundesinstitut für Öffentliche Gesundheit, kindergesundheit-info.de: Emotionale Entwicklung https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/emotionale-entwicklung/ (geprüft am 2026-12-26)
-6. Amtlich: kindergesundheit-info.de: Starke Gefühle https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/starke-gefuehle/ (geprüft am 2026-12-26)
-7. Amtlich: kindergesundheit-info.de: Trotzverhalten (vor allem für jüngere Kinder) https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/trotzverhalten/ (geprüft am 2026-12-26)
-8. Studie: Dweck 1975, 12 Kinder, die beim Scheitern einknickten, nur Zusammenfassung gelesen https://doi.org/10.1037/h0077149 (geprüft am 2026-12-26)
-9. Studie: Palmquist u. a. 2016, Versteckspiel mit 4- und 5-Jährigen, nur Zusammenfassung gelesen https://doi.org/10.1016/j.jecp.2016.07.015 (geprüft am 2026-12-26)
-10. Studie: Chung u. a. 2025, 444 Kinder von 4 bis 7 mit Geschichten, nur Zusammenfassung gelesen https://doi.org/10.1111/desc.13598 (geprüft am 2026-12-26)
-11. Amtlich: Bildungsministerium Chinas: Leitfaden zu Lernen und Entwicklung von 3- bis 6-Jährigen, 2012 (auf Chinesisch) http://www.moe.gov.cn/ewebeditor/uploadfile/2012/10/15/20121015120541355.doc (geprüft am 2026-12-26)
-12. Studie: Leonard u. a. 2020, 4 Versuche, 520 Kinder von 4 und 5, nur Zusammenfassung gelesen https://doi.org/10.1111/cdev.13305 (geprüft am 2026-12-26)
-13. Buch: Chansky, Freeing Your Child from Anxiety – Leseleitfaden (PDF, auf Englisch) https://tamarchansky.com/wp-content/uploads/2026/09/PARENTS-Readers-Guide-for-Freeing-Your-Child-from-Anxiety.pdf (geprüft am 2026-12-26)
-14. Studie: Brummelman u. a. 2014, 313 Kinder, im Schnitt 10,4 Jahre, nur Zusammenfassung gelesen https://doi.org/10.1037/a0031917 (geprüft am 2026-12-26)
-15. Studie: Li & Bates 2019, 624 Kinder von 9 bis 13 in China, nur Zusammenfassung gelesen https://doi.org/10.1037/xge0000669 (geprüft am 2026-12-26)
-16. Buch: Carol Dweck über das „falsche Growth Mindset“ (Edutopia, auf Englisch) https://www.edutopia.org/blog/recognizing-overcoming-false-growth-mindset-carol-dweck (geprüft am 2026-12-26)
-17. Studie: Macnamara & Burgoyne 2023, 63 Studien mit 97 672 Schülern, nur Zusammenfassung gelesen https://doi.org/10.1037/bul0000352 (geprüft am 2026-12-26)
-18. Studie: Burnette u. a. 2023, 53 Zufallsstichproben zusammengenommen, nur Zusammenfassung gelesen https://doi.org/10.1037/bul0000368 (geprüft am 2026-12-26)
-19. Fachverband: American Academy of Pediatrics, Elternseite: Competition and Cheating https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Competition-and-Cheating.aspx (geprüft am 2026-12-26)
-20. Studie: Stipek u. a. 1992, Versuchsreihe mit 1- bis 5-Jährigen, nur Zusammenfassung gelesen https://pubmed.ncbi.nlm.nih.gov/1560797/ (geprüft am 2026-12-26)
-21. Studie: Butler 1998, 840 Kinder von 4 bis 8, nur Zusammenfassung gelesen https://pubmed.ncbi.nlm.nih.gov/9768486/ (geprüft am 2026-12-26)
-22. Studie: Xia u. a. 2024, 43 Studien mit 4277 Kindern zusammengenommen, nur Zusammenfassung gelesen https://doi.org/10.1111/cdev.14042 (geprüft am 2026-12-26)
-23. Studie: Ng u. a. 2007, 421 Fünftklässler aus Hongkong und den USA und 128 Mutter-Kind-Paare, nur Zusammenfassung gelesen https://doi.org/10.1037/0012-1649.43.5.1239 (geprüft am 2026-12-26)
-24. Studie: Ng u. a. 2019, 397 Mutter-Kind-Paare, im Schnitt 13 Jahre, nur Zusammenfassung gelesen https://doi.org/10.1037/dev0000834 (geprüft am 2026-12-26)
-25. Studie: Wei u. a. 2020, 447 Jugendliche in den USA und 439 in China, im Schnitt 13, nur Zusammenfassung gelesen https://doi.org/10.1037/dev0001125 (geprüft am 2026-12-26)
-26. Studie: Metcalfe 2017, Überblick über das Lernen aus Fehlern, nur Zusammenfassung gelesen https://doi.org/10.1146/annurev-psych-010416-044022 (geprüft am 2026-12-26)
-27. Studie: Eskreis-Winkler & Fishbach 2022, warum Lernen aus Misserfolg schwerfällt (meist Erwachsene), nur Zusammenfassung gelesen https://doi.org/10.1177/17456916211059817 (geprüft am 2026-12-26)
-28. Buch: Website zu Positive Discipline: Mistakes Are Wonderful Opportunities to Learn (die Website, nicht das Buch) https://www.positivediscipline.com/articles/mistakes-are-wonderful-opportunities-learn (geprüft am 2026-12-26)
-29. Studie: Zufallsvergleich eines Elternkurses nach Faber & Mazlish, 293 Eltern von Schulkindern, nur Zusammenfassung gelesen https://doi.org/10.1111/famp.70081 (geprüft am 2026-12-26)
-30. Gesetz: Volksrepublik China, Gesetz zur Förderung der Familienerziehung, Artikel 17 (auf Chinesisch) http://www.npc.gov.cn/npc/c2/c30834/202110/t20211023_314286.html (geprüft am 2026-12-26)
-31. Amtlich: Bildungsministerium Chinas, Vorgaben zu Schultests (Dezember 2025, Pressewiedergabe, auf Chinesisch) https://www.news.cn/20251217/cfa0c6bc87c14687b1646f99f2b2cbd8/c.html (geprüft am 2026-12-26)
-32. Gesetz: Bildungsministerium Chinas: Verordnung zum Schutz Minderjähriger an Schulen, 2021 (auf Chinesisch) http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202106/t20210601_534640.html (geprüft am 2026-12-26)
-33. Amtlich: LehrplanPLUS Bayern, Grundschule: Bildungs- und Erziehungsauftrag https://www.lehrplanplus.bayern.de/bildungs-und-erziehungsauftrag/grundschule (geprüft am 2026-12-26)
-34. Amtlich: Kultusministerkonferenz: Vereinbarung zur Arbeit in der Grundschule, 15.03.2024 https://www.fu-berlin.de/sites/dse/newsletter/2020-02/_media/KMK_Vereinbarung-zur-Arbeit-in-der-Grundschule_15032024.pdf (geprüft am 2026-12-26)
-35. Amtlich: Hessisches Kultusministerium: Wettkampf bei Bundesjugendspielen wieder eingeführt https://kultus.hessen.de/presse/wettkampf-bei-bundesjugendspielen-wieder-eingefuehrt (geprüft am 2026-12-26)
-36. Studie: Eriksson u. a. 2021, 65 Kinder von 4 bis 6, sechs Wochen Brettspiele, nur Zusammenfassung gelesen https://doi.org/10.1111/sjop.12708 (geprüft am 2026-12-26)
-37. Studie: Bay-Hinitz u. a. 1994, 70 Kinder von 4 und 5, nur Zusammenfassung gelesen https://doi.org/10.1901/jaba.1994.27-435 (geprüft am 2026-12-26)
-38. Presse: Chinas Gesundheitskommission, Pressekonferenz Februar 2025 (Wiedergabe auf Chinesisch) https://www.cn-healthcare.com/article/20250217/content-585740.html (geprüft am 2026-12-26)
+1. Amtlich: Bundesinstitut für Öffentliche Gesundheit, kindergesundheit-info.de: Emotionale Entwicklung https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/emotionale-entwicklung/ (geprüft am 2026-12-26)
+2. Amtlich: kindergesundheit-info.de: Starke Gefühle https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/starke-gefuehle/ (geprüft am 2026-12-26)
+3. Amtlich: kindergesundheit-info.de: Trotzverhalten (vor allem für jüngere Kinder) https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/trotzverhalten/ (geprüft am 2026-12-26)
+4. Studie: Dweck 1975, 12 Kinder, die beim Scheitern einknickten, nur Zusammenfassung gelesen https://doi.org/10.1037/h0077149 (geprüft am 2026-12-26)
+5. Studie: Palmquist u. a. 2016, Versteckspiel mit 4- und 5-Jährigen, nur Zusammenfassung gelesen https://doi.org/10.1016/j.jecp.2016.07.015 (geprüft am 2026-12-26)
+6. Studie: Chung u. a. 2025, 444 Kinder von 4 bis 7 mit Geschichten, nur Zusammenfassung gelesen https://doi.org/10.1111/desc.13598 (geprüft am 2026-12-26)
+7. Amtlich: Bildungsministerium Chinas: Leitfaden zu Lernen und Entwicklung von 3- bis 6-Jährigen, 2012 (auf Chinesisch) http://www.moe.gov.cn/ewebeditor/uploadfile/2012/10/15/20121015120541355.doc (geprüft am 2026-12-26)
+8. Studie: Leonard u. a. 2020, 4 Versuche, 520 Kinder von 4 und 5, nur Zusammenfassung gelesen https://doi.org/10.1111/cdev.13305 (geprüft am 2026-12-26)
+9. Buch: Chansky, Freeing Your Child from Anxiety – Leseleitfaden (PDF, auf Englisch) https://tamarchansky.com/wp-content/uploads/2026/09/PARENTS-Readers-Guide-for-Freeing-Your-Child-from-Anxiety.pdf (geprüft am 2026-12-26)
+10. Studie: Brummelman u. a. 2014, 313 Kinder, im Schnitt 10,4 Jahre, nur Zusammenfassung gelesen https://doi.org/10.1037/a0031917 (geprüft am 2026-12-26)
+11. Studie: Li & Bates 2019, 624 Kinder von 9 bis 13 in China, nur Zusammenfassung gelesen https://doi.org/10.1037/xge0000669 (geprüft am 2026-12-26)
+12. Buch: Carol Dweck über das „falsche Growth Mindset“ (Edutopia, auf Englisch) https://www.edutopia.org/blog/recognizing-overcoming-false-growth-mindset-carol-dweck (geprüft am 2026-12-26)
+13. Studie: Macnamara & Burgoyne 2023, 63 Studien mit 97 672 Schülern, nur Zusammenfassung gelesen https://doi.org/10.1037/bul0000352 (geprüft am 2026-12-26)
+14. Studie: Burnette u. a. 2023, 53 Zufallsstichproben zusammengenommen, nur Zusammenfassung gelesen https://doi.org/10.1037/bul0000368 (geprüft am 2026-12-26)
+15. Fachverband: American Academy of Pediatrics, Elternseite: Competition and Cheating https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Competition-and-Cheating.aspx (geprüft am 2026-12-26)
+16. Studie: Stipek u. a. 1992, Versuchsreihe mit 1- bis 5-Jährigen, nur Zusammenfassung gelesen https://pubmed.ncbi.nlm.nih.gov/1560797/ (geprüft am 2026-12-26)
+17. Studie: Butler 1998, 840 Kinder von 4 bis 8, nur Zusammenfassung gelesen https://pubmed.ncbi.nlm.nih.gov/9768486/ (geprüft am 2026-12-26)
+18. Studie: Xia u. a. 2024, 43 Studien mit 4277 Kindern zusammengenommen, nur Zusammenfassung gelesen https://doi.org/10.1111/cdev.14042 (geprüft am 2026-12-26)
+19. Studie: Ng u. a. 2007, 421 Fünftklässler aus Hongkong und den USA und 128 Mutter-Kind-Paare, nur Zusammenfassung gelesen https://doi.org/10.1037/0012-1649.43.5.1239 (geprüft am 2026-12-26)
+20. Studie: Ng u. a. 2019, 397 Mutter-Kind-Paare, im Schnitt 13 Jahre, nur Zusammenfassung gelesen https://doi.org/10.1037/dev0000834 (geprüft am 2026-12-26)
+21. Studie: Wei u. a. 2020, 447 Jugendliche in den USA und 439 in China, im Schnitt 13, nur Zusammenfassung gelesen https://doi.org/10.1037/dev0001125 (geprüft am 2026-12-26)
+22. Studie: Metcalfe 2017, Überblick über das Lernen aus Fehlern, nur Zusammenfassung gelesen https://doi.org/10.1146/annurev-psych-010416-044022 (geprüft am 2026-12-26)
+23. Studie: Eskreis-Winkler & Fishbach 2022, warum Lernen aus Misserfolg schwerfällt (meist Erwachsene), nur Zusammenfassung gelesen https://doi.org/10.1177/17456916211059817 (geprüft am 2026-12-26)
+24. Buch: Website zu Positive Discipline: Mistakes Are Wonderful Opportunities to Learn (die Website, nicht das Buch) https://www.positivediscipline.com/articles/mistakes-are-wonderful-opportunities-learn (geprüft am 2026-12-26)
+25. Studie: Zufallsvergleich eines Elternkurses nach Faber & Mazlish, 293 Eltern von Schulkindern, nur Zusammenfassung gelesen https://doi.org/10.1111/famp.70081 (geprüft am 2026-12-26)
+26. Gesetz: § 1631 Absatz 2 Bürgerliches Gesetzbuch https://www.buzer.de/1631_BGB.htm (geprüft am 2026-12-26)
+27. Gesetz: Volksrepublik China, Gesetz zur Förderung der Familienerziehung, Artikel 17 (auf Chinesisch) http://www.npc.gov.cn/npc/c2/c30834/202110/t20211023_314286.html (geprüft am 2026-12-26)
+28. Amtlich: Bildungsministerium Chinas, Vorgaben zu Schultests (Dezember 2025, Pressewiedergabe, auf Chinesisch) https://www.news.cn/20251217/cfa0c6bc87c14687b1646f99f2b2cbd8/c.html (geprüft am 2026-12-26)
+29. Gesetz: Bildungsministerium Chinas: Verordnung zum Schutz Minderjähriger an Schulen, 2021 (auf Chinesisch) http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202106/t20210601_534640.html (geprüft am 2026-12-26)
+30. Amtlich: LehrplanPLUS Bayern, Grundschule: Bildungs- und Erziehungsauftrag https://www.lehrplanplus.bayern.de/bildungs-und-erziehungsauftrag/grundschule (geprüft am 2026-12-26)
+31. Amtlich: Kultusministerkonferenz: Vereinbarung zur Arbeit in der Grundschule, 15.03.2024 https://www.fu-berlin.de/sites/dse/newsletter/2020-02/_media/KMK_Vereinbarung-zur-Arbeit-in-der-Grundschule_15032024.pdf (geprüft am 2026-12-26)
+32. Amtlich: Hessisches Kultusministerium: Wettkampf bei Bundesjugendspielen wieder eingeführt https://kultus.hessen.de/presse/wettkampf-bei-bundesjugendspielen-wieder-eingefuehrt (geprüft am 2026-12-26)
+33. Studie: Eriksson u. a. 2021, 65 Kinder von 4 bis 6, sechs Wochen Brettspiele, nur Zusammenfassung gelesen https://doi.org/10.1111/sjop.12708 (geprüft am 2026-12-26)
+34. Studie: Bay-Hinitz u. a. 1994, 70 Kinder von 4 und 5, nur Zusammenfassung gelesen https://doi.org/10.1901/jaba.1994.27-435 (geprüft am 2026-12-26)
+35. Presse: Chinas Gesundheitskommission, Pressekonferenz Februar 2025 (Wiedergabe auf Chinesisch) https://www.cn-healthcare.com/article/20250217/content-585740.html (geprüft am 2026-12-26)
+36. Fachgesellschaft: neurologen-und-psychiater-im-netz: Suizidabsichten und Suizidversuch bei Kindern und Jugendlichen https://www.neurologen-und-psychiater-im-netz.org/kinder-jugendpsychiatrie-psychosomatik-und-psychotherapie/warnzeichen/suizidabsichten-suizidversuch/ (geprüft am 2026-12-26)
+37. Ärzteverband: Neurologen und Psychiater im Netz: Fernbleiben von der Schule https://www.neurologen-und-psychiater-im-netz.org/media/5ac384d2b49d380d3fc751d0/source/fernbleiben_von_der_schule-pdf..pdf (geprüft am 2026-12-26)
+38. Amtlich: kindergesundheit-info.de: Kindliche Ängste https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/emotionale-entwicklung/kindliche-aengste/ (geprüft am 2026-12-26)
 
 ## English: Losing
 
@@ -815,14 +959,22 @@ Am Telefon, der erste Satz:
 - Komm, ich mach das kurz.
 - I’ve got this.
 
-“Can’t you just let her win?” and “A loss is a loss”: both are meant for her good. This piece doesn’t decide who’s right. It shows how to get through the moment the board goes flying, and how to start the next game. The first part helps tonight; the second explains why. Jia, Jonas and six-year-old Mia are made up; flying boards aren’t. A sentence with a small number has a source: tap it. A sentence without one is everyday experience or our own view.
+One space from home, her piece is knocked back to the start, and the board goes flying. Here’s what to say while the pieces are still on the floor, what to ask before the next game, and whether you should let her win. The first part helps tonight; the second explains why.
+
+*Jia, Jonas and Mia are made up; flying boards aren’t. The small numbers take you to the source. No number means it’s everyday experience or our own view.*
 
 ### First: is this more than being a bad loser?
 
-1. **If she says she wants to die or doesn’t want to live (even once, even in a temper):** don’t leave her alone; go to child and adolescent psychiatry (emergency clinic) today; if there’s danger or you’re unsure, 112 (120 in China). If she hits, scratches, cuts or bites herself, or keeps saying she’s worthless: see a paediatrician today. The numbers below can help you decide but don’t replace a doctor. [1]
-2. She’s refusing school (don’t wait weeks) [2]; won’t try anything any more, too frightened to eat or sleep, avoiding everyone: see a paediatrician. When fear takes over her life, it’s time to ask.  [3]
+1. **If she says she wants to die or doesn’t want to live (even once, even in a temper):** don’t leave her alone; go to child and adolescent psychiatry (emergency clinic) today;
+
+if there’s danger or you’re unsure, 112 (120 in China).
+
+If she hits, scratches, cuts or bites herself, or keeps saying she’s worthless: see a paediatrician today.
+
+The numbers below can help you decide but don’t replace a doctor. [36]
+2. She’s refusing school (don’t wait weeks) [37]; won’t try anything any more, too frightened to eat or sleep, avoiding everyone: see a paediatrician. When fear takes over her life, it’s time to ask.  [38]
 3. You can feel you’re about to hit: leave the pieces and step back. Ring now: 0800 111 0 111 (in German), day and night; if someone is about to get hurt: 112 or 110. In China: 12356 (hours vary by province), in danger 120 or 110.
-4. Even when the board flies: no hitting, no shaming.  [4]
+4. Even when the board flies: no hitting, no shaming.  [26]
 
 - Notruf (emergency) (In Germany): 112 · Someone is hurt or in danger of their life · round the clock · German
 - TelefonSeelsorge (In Germany): 0800 111 0 111 · You can’t cope, or you’re afraid you’ll hurt yourself or your child · round the clock · German
@@ -839,25 +991,29 @@ Still afraid you might hit out? 0800 111 0 111, day and night, in German; if som
 
 (A game board with a round track is flying through the air, pieces scattering everywhere. A small hand has just swept across; a big hand is still holding the die.)
 
-After tea Mia sets up the game: a round track, a die, and whoever gets all their pieces into the middle first wins. Tonight Jonas is playing; Jia is clearing the table.
+After tea six-year-old Mia sets up the game: a round track, a die, and whoever gets all their pieces into the middle first wins. Tonight Dad, Jonas, is playing; Mum, Jia, is clearing the table.
 
-Mia’s red piece is one space from the middle. Jonas rolls a three, counts it out and lands right on top of it.
+Mia’s red piece is one space from the middle. Jonas rolls a three, counts it out and lands right on top of it. It has to go back to the start.
 
-> Mia: „Gilt nicht!“ (That doesn’t count!)  
+> Mia: “That doesn’t count!” („Gilt nicht!“)  
 
 Her hand sweeps across the board. Pieces and die are on the floor.
 
-> Jonas: „Ach komm, ich hab mich verzählt. Du darfst noch mal.“ (Oh, come on, I miscounted. Have another go.)  
-> Jia: “他没数错。输了就是输了。米娅，棋子自己捡。” (He didn’t miscount. A loss is a loss. Mia, pick the pieces up yourself.)  
+> Jonas: “Oh, come on, I miscounted. Have another go.” („Ach komm, ich hab mich verzählt. Du darfst noch mal.“)  
+> Jia: “He didn’t miscount. A loss is a loss. Mia, pick the pieces up yourself.”  
 
 Each says their piece, and Mia crawls under the table and won’t come out.
 
 Once she’s asleep, in the kitchen:
 
-> Jonas: „Lass sie halt mal gewinnen!“ (Can’t you just let her win?)  
-> Jia: “让出来的赢，算什么赢？” (A win you’re given: what kind of win is that?)  
+> Jonas: “Can’t you just let her win?” („Lass sie halt mal gewinnen!“)  
+> Jia: “A win you’re given: what kind of win is that?”  
 
-As a girl Jia played table tennis at a sports school: win and the coach nodded; lose and you picked up balls all over the hall. Jonas never once beat his brother at board games, and in the end he stopped playing. What drives each of them comes from their own childhood.
+As a girl Jia played table tennis at a sports school: win and the coach nodded; lose and you picked up balls all over the hall.
+
+Jonas never once beat his brother at board games, and in the end he stopped playing.
+
+What drives each of them comes from their own childhood.
 
 For the two of you, once she’s asleep: 
 
@@ -877,11 +1033,15 @@ Mid-storm:
 - de: „Oh, das Brett ist umgeflogen. Du bist richtig wütend. Ich bin da.“
 - en: “Oh, the board’s gone flying. You’re really angry. I’m here.”
 
-Germany’s Federal Institute for Public Health tells parents that disappointment can still set off a real storm in a four-year-old; that’s to be expected.  [5] Whatever her face is doing, don’t laugh at it.  [6] Stay with her until you can reach her again, and don’t try to change her by punishing or rejecting her.  [7]
+Disappointment can still set off a real storm in a four-year-old, and that’s to be expected, Germany’s Federal Institute for Public Health tells parents.  [1]
+
+Whatever her face is doing, don’t laugh at it.  [2] Stay with her until you can reach her again, and don’t try to change her by punishing or rejecting her.  [3]
 
 **And at six?** We found no age at which this has to stop. What to watch isn’t the age but the things under “Get help” below.
 
-**Who does what?** One stays with her, the other sees to the plates and everything else. If the one with her starts to get loud, the other says “I’ve got this” and takes over. **On your own:** sit down on the floor with her. The pieces can wait.
+**Who does what?** One stays with her, the other sees to the plates and everything else. If the one with her starts to get loud, the other says “I’ve got this” and takes over.
+
+**On your own:** sit down on the floor with her. The pieces can wait.
 
 Swapping: 
 
@@ -905,9 +1065,17 @@ The move she points to is the one you can talk about before the next game. That�
 
 There are really two questions: **Now: how does she keep wanting to play? Later: how does she learn to cope with losing?** You can tackle them separately.
 
-What **secretly losing on purpose** does in the long run, we found no one who has measured. The nearest are two very small experiments: of 12 children who fell apart at failure, the group given only successes fell apart just the same afterwards.  [8] And in a hiding game, once four- and five-year-olds found the prize whatever happened, they stopped caring who pointed the right way.  [9] Neither is a board game. So neither “a gifted win spoils her” nor “winning builds confidence” holds.
+What **secretly losing on purpose** does in the long run, we found no one who has measured. The nearest are two very small experiments, neither with a board game.
 
-**Giving an open head start** is different: she knows she starts two spaces ahead, and her win counts. She may also notice secret losing: in one study children from five guessed from a “too good to be true” result that someone had cheated.  [10] That was in stories, though, not playing with Dad.
+Of 12 children who fell apart at failure, the group given only successes fell apart just the same afterwards.  [4]
+
+In a hiding game, once four- and five-year-olds found the prize whatever happened, they stopped caring who pointed the right way.  [5]
+
+So neither “a gifted win spoils her” nor “winning builds confidence” holds.
+
+**Giving an open head start** is different: she knows she starts two spaces ahead, and her win counts.
+
+She may also notice secret losing: in one study children from five guessed from a “too good to be true” result that someone had cheated.  [6] That was in stories, though, not playing with Dad.
 
 With dice she can genuinely win anyway, without anyone helping. That’s our idea; no study has compared it.
 
@@ -935,7 +1103,7 @@ While setting up:
 
 “The board stays put” is an agreement, not a guarantee. If it flies anyway, do as above and try again next time.
 
-China’s Education Ministry advises parents of three- to six-year-olds to play games with rules often and stick to the agreed rules, to let children try harder things and to adjust the difficulty.  [11] To us a two-space head start is exactly such an adjustment.
+China’s Education Ministry advises parents of three- to six-year-olds to play games with rules often and stick to the agreed rules, to let children try harder things and to adjust the difficulty.  [7] To us a two-space head start is exactly such an adjustment.
 
 **Show her how.** When your own move goes wrong, say it out loud: being cross is allowed, the board stays.
 
@@ -945,7 +1113,9 @@ When you’ve blundered yourself:
 - de: „Mist, der Zug war nix. Na gut, ich guck nochmal.“
 - en: “Oh no, that was a rubbish move. Right, let me look again.”
 
-In one experiment, four- and five-year-olds tried harder after watching an adult struggle and then succeed, most of all when the adult said afterwards that sticking at it matters.  [12] These were short experiments, and it doesn’t mean she must never see you fail.
+In one experiment, four- and five-year-olds tried harder after watching an adult struggle and then succeed. It worked best when the adult said afterwards that sticking at it matters.  [8]
+
+These were short experiments, and it doesn’t mean she must never see you fail.
 
 ### When she says, “I’m stupid”
 
@@ -956,14 +1126,18 @@ Don’t rush to “You’re not stupid”. Make the “stupid” smaller until i
 When she says, “I’m stupid”: 
 
 - zh: “你现在很气自己。是这一步还没学会，不等于笨。”
-- de: „Du bist gerade richtig sauer auf dich. Den Zug kannst du noch nicht, das ist was anderes als dumm.“
+- de: „Du bist gerade richtig sauer auf dich. Den Zug kannst du noch nicht, aber deshalb bist du nicht dumm.“
 - en: “You’re really cross with yourself. You can’t do that move yet. That’s not the same as being stupid.”
 
-A book about anxious children suggests: “I didn’t know that just now” rather than “I can’t do anything”.  [13]
+A book about anxious children suggests: “I didn’t know that just now” rather than “I can’t do anything”.  [9]
 
-Praise what she did more than what she is. In a study of just over 300 children aged about ten, praise aimed at the person made children feel more ashamed after failing, especially those with low self-esteem.  [14] The well-known “praise clever or praise hard-working” experiment barely replicated in China;  [15] and the researcher behind the idea says herself that praising effort alone isn’t enough.  [16]
+Praise what she did more than what she is.
 
-Courses teaching that abilities can be trained (growth mindset) barely improve school results when pooled together [17], and researchers still argue [18]. One sentence won’t cure the fear of losing.
+In a study of just over 300 children aged about ten, children praised for the kind of person they were felt more ashamed after failing, especially those with low self-esteem.  [10]
+
+The well-known “praise clever or praise hard-working” experiment barely replicated in China.  [11] The researcher behind the idea says herself that praising effort alone isn’t enough.  [12]
+
+Some courses teach that abilities can be trained (growth mindset). Pooled together, they barely improve school results,  [13] and researchers still argue.  [14] One sentence won’t cure the fear of losing.
 
 ### When it doesn’t go smoothly
 
@@ -985,7 +1159,7 @@ You saw it:
 - de: „Der Stein lag eben noch da drüben. Du willst gern gewinnen, oder? Wir spielen nach den Regeln. Oder fangen wir neu an?“
 - en: “That piece was over there a moment ago. You really want to win, don’t you? We play by the rules. Or shall we start again?”
 
-American paediatricians’ parents’ site says children cheat more when a game or task is too hard, and harsh punishment rarely helps; playing more games of chance lets them compete without cheating.  [19]
+American paediatricians’ parents’ site says children cheat more when a game or task is too hard, and harsh punishment rarely helps; playing more games of chance lets them compete without cheating.  [15]
 
 **The drawing goes wrong and she tears it up.**
 
@@ -1011,12 +1185,16 @@ After shouting:
 
 Before the first roll Jia asks:
 
-> Jia: “这盘你要先走两步，还是照常？可以生气，别掀棋盘。” (A two-space head start or the same as usual? You can be cross, but the board stays put.)  
-> Mia: „Zwei Felder.“ (Two spaces.)  
+> Jia: “A two-space head start or the same as usual? You can be cross, but the board stays put.”  
+> Mia: “Two spaces.” („Zwei Felder.“)  
 
-Later Mia’s piece is one space from the middle again, and again someone lands on it. This time it’s Mum’s. Her hand hovers over the board for a long time. Then she slaps the table and cries. The board stays put.
+Later Mia’s piece is one space from the middle again, and again someone lands on it. This time it’s Mum’s.
 
-Jonas holds back the “Have another go”. Jia picks up the red piece, puts it back at the start and asks: “哪一步最让你气？” (Which move made you crossest?) Mia points at Mum’s roll. Jia smiles: “我小时候输了球，也想把拍子扔了。” (When I lost as a girl, I wanted to throw my bat too.)
+Mia’s hand hovers over the board for a long time. Then she slaps the table and cries. The board stays put.
+
+Jonas holds back the “Have another go”.
+
+Jia picks up the red piece, puts it back at the start and asks: “Which move made you crossest?” Mia points at Mum’s roll. Jia smiles: “When I lost as a girl, I wanted to throw my bat too.”
 
 Mia sniffs and stays. After a while she rolls.
 
@@ -1028,13 +1206,19 @@ Mia sniffs and stays. After a while she rolls.
 
 > When children grasp losing, and why comparisons sting.
 
-When they’re very small, winning doesn’t count yet: in an old series of experiments children under two years nine months didn’t understand competition, and winning or losing made no difference to their mood.  [20]
+When they’re very small, winning doesn’t count yet: in an old series of experiments children under two years nine months didn’t understand competition, and winning or losing made no difference to their mood.  [16]
 
-Once they compare, it hurts. In 840 children aged four to eight, the wish to carry on dropped at every age after losing in comparison with others. Comparing with their own last go came more with age.  [21]
+Once they compare, it hurts. In 840 children aged four to eight, the wish to carry on dropped at every age after losing in comparison with others. Comparing with their own last go came more with age.  [17]
 
-Children also like to overrate themselves: across 43 studies, four- to twelve-year-olds rated themselves on average 1.3 times as good as they were, more accurately as they grew.  [22] No need to set them straight on the spot.
+Children also like to overrate themselves: across 43 studies, four- to twelve-year-olds rated themselves on average 1.3 times as good as they were, more accurately as they grew.  [18] No need to set them straight on the spot.
 
-**Two countries, two ways of seeing failure?** We found no study comparing German parents directly, only China and the US. Comparing ten- and eleven-year-olds in Hong Kong and the US, the Chinese children said their parents mentioned successes less and failures more; they enjoyed success less and took failure harder. Yet the Chinese mothers were more involved and showed much the same feelings as the American ones.  [23] In a study of 397 mother–child pairs, Chinese mothers cared more about improving and pointed out mistakes more [24]; in a follow-up of nearly 900 young teenagers in the US and China, the more parents reacted to failure, the worse children felt a year later, often even more clearly in the US [25].
+**Two countries, two ways of seeing failure?** We found no study comparing German parents directly, only China and the US.
+
+**Ten- and eleven-year-olds in Hong Kong and the US:** the Chinese children said their parents mentioned successes less and failures more. They enjoyed success less and took failure harder. Yet the Chinese mothers were more involved and showed much the same feelings as the American ones.  [19]
+
+**397 mother–child pairs:** Chinese mothers cared more about improving and pointed out mistakes more.  [20]
+
+**Nearly 900 young teenagers in the US and China:** the more parents reacted to failure, the worse children felt a year later, often even more clearly in the US.  [21]
 
 ### Seven things everyone says
 
@@ -1042,19 +1226,25 @@ Children also like to overrate themselves: across 43 studies, four- to twelve-ye
 
 Guess first, then turn it over. Never mind if you’re wrong; people say these everywhere.
 
-- “Just let her win.” → **Never checked**: We found no study on whether letting a child win at games helps with losing later. The nearest is a very small experiment: of 12 children who fell apart at failure, one group was given only successes, and afterwards they fell apart just the same. [8] Bear in mind: It doesn’t show that one gifted win spoils her, or that winning builds confidence.
-- “She has to learn to lose.” → **Half true**: Games with rules have winners and losers, and China’s education ministry encourages them too. But nothing shows that winning against her hard teaches it: in a study of 840 children aged 4 to 8, the wish to carry on dropped at every age after losing a comparison.  [21] [11] Bear in mind: It doesn’t mean she should never lose.
-- “At four she ought to manage it.” → **Doesn’t hold up**: Germany’s Federal Institute for Public Health says plainly that disappointment can still unleash a storm in a four-year-old. [5] Bear in mind: It doesn’t mean any age, strength or length is normal.
-- “You learn from your mistakes.” → **Half true**: Seeing the right answer after a mistake really does help it stick. But people often learn little from failure, especially when it stings (mostly studies with adults).  [27] [26] Bear in mind: In the heat of the moment it sounds like a lecture. Say it later.
-- “She just needs a growth mindset.” → **Doesn’t hold up**: The “just” is what fails: pooled together, the programmes barely move school results, and researchers still argue.  [18] [17] Bear in mind: It doesn’t mean adults’ attitudes don’t matter.
-- “Don’t say clever, say hard-working.” → **Half true**: Praising the child herself made children with low self-esteem feel more ashamed after failure. But the famous “clever or hard-working” experiment barely replicated in China.  [15] [14] Bear in mind: One “you’re clever” won’t do harm on its own.
-- “Make her lose on purpose to toughen her up.” → **Never checked**: We found no study supporting manufactured defeats. China’s guide talks about adjusting the difficulty so that effort pays off. [11] Bear in mind: Nor that you should shield her from every frustration.
+- “Just let her win.” → **Never checked**: We found no study on whether letting a child win at games helps with losing later. The nearest is a very small experiment: of 12 children who fell apart at failure, one group was given only successes, and afterwards they fell apart just the same. [4] Bear in mind: It doesn’t show that one gifted win spoils her, or that winning builds confidence.
+- “She has to learn to lose.” → **Half true**: Games with rules have winners and losers, and China’s education ministry encourages them too. But nothing shows that winning against her hard teaches it: in a study of 840 children aged 4 to 8, the wish to carry on dropped at every age after losing a comparison.  [17] [7] Bear in mind: It doesn’t mean she should never lose.
+- “At four she ought to manage it.” → **Doesn’t hold up**: Germany’s Federal Institute for Public Health says plainly that disappointment can still unleash a storm in a four-year-old. [1] Bear in mind: It doesn’t mean any age, strength or length is normal.
+- “You learn from your mistakes.” → **Half true**: Seeing the right answer after a mistake really does help it stick. But people often learn little from failure, especially when it stings (mostly studies with adults).  [23] [22] Bear in mind: In the heat of the moment it sounds like a lecture. Say it later.
+- “She just needs a growth mindset.” → **Doesn’t hold up**: The “just” is what fails: pooled together, the programmes barely move school results, and researchers still argue.  [14] [13] Bear in mind: It doesn’t mean adults’ attitudes don’t matter.
+- “Don’t say clever, say hard-working.” → **Half true**: Praising the child herself made children with low self-esteem feel more ashamed after failure. But the famous “clever or hard-working” experiment barely replicated in China.  [11] [10] Bear in mind: One “you’re clever” won’t do harm on its own.
+- “Make her lose on purpose to toughen her up.” → **Never checked**: We found no study supporting manufactured defeats. China’s guide talks about adjusting the difficulty so that effort pays off. [7] Bear in mind: Nor that you should shield her from every frustration.
 
 ### Where the books start from
 
 > Mistakes as opportunities, or practice in small steps? The books start in different places.
 
-These books start in different places. Positive Discipline calls mistakes a chance to learn – not that they don’t matter: spilt milk still gets wiped up.  [28] For children very afraid of mistakes, a book on childhood anxiety advises small steps, even making mistakes on purpose; “it doesn’t matter” alone isn’t enough.  [13] A parents’ course based on How to Talk So Kids Will Listen was tested in a randomised trial with 293 parents: defiance and outbursts eased a little; worries and sadness didn’t differ.  [29]
+These books start in different places.
+
+Positive Discipline calls mistakes a chance to learn. Spilt milk still gets wiped up.  [24]
+
+For children very afraid of mistakes, a book on childhood anxiety advises small steps, even making mistakes on purpose; “it doesn’t matter” alone isn’t enough.  [9]
+
+A parents’ course based on How to Talk So Kids Will Listen was tested in a randomised trial with 293 parents: defiance and outbursts eased a little; worries and sadness didn’t differ.  [25]
 
 - Mindset · 终身成长 (https://parenting.aiimmigrant.de/en/books/p21/): First. The gap between “can’t” and “can’t yet”. Plus the author’s later caution: praising effort alone isn’t enough.
 - Positive Discipline, 2nd Edition · 正面管教 (https://parenting.aiimmigrant.de/en/books/p16/): Then. Putting mistakes right together without dropping the rule.
@@ -1066,21 +1256,29 @@ These books start in different places. Positive Discipline calls mistakes a chan
 
 Board game or class test, both countries first set out how adults treat children.
 
-**German law, German Civil Code (BGB) section 1631(2)** [4]
+**German law, German Civil Code (BGB) section 1631(2)** [26]
 
 > Das Kind hat ein Recht auf Pflege und Erziehung unter Ausschluss von Gewalt, körperlichen Bestrafungen, seelischen Verletzungen und anderen entwürdigenden Maßnahmen.
 
 Translation: Children have a right to care and upbringing free of violence, corporal punishment, emotional harm and other degrading measures.
 
-**Chinese law, China’s Family Education Promotion Law, article 17** [30]
+**Chinese law, China’s Family Education Promotion Law, article 17** [27]
 
 > 严慈相济，关心爱护与严格要求并重
 
 Translation: Strictness and kindness go together; loving care and firm expectations weigh equally.
 
-In China, national rules for compulsory schooling (years 1–9) say routine test results aren’t to be ranked or made public [31]; pupils and parents should be able to learn marks and rank, but they mustn’t be made public [32].
+In China, national rules for compulsory schooling (years 1–9) say routine test results aren’t to be ranked or made public.  [28] Pupils and parents should be able to learn marks and rank, but the school mustn’t make them public.  [29]
 
-In Germany schools are run by the states. What we found: Bavaria’s primary curriculum treats detours and wrong paths as chances to think and talk [33]; the education ministers want spelling corrected in a positive, encouraging way [34]. It’s argued over here too: the national school sports days for years 3 and 4 had no rankings from 2023/24; in June 2026 it was decided to make them competitive again from the next school year.  [35] What’s on paper isn’t yet what every school does.
+In Germany schools are run by the states. What we found:
+
+Bavaria’s primary curriculum treats detours and wrong paths as chances to think and talk.  [30]
+
+The education ministers want spelling corrected in a positive, encouraging way.  [31]
+
+It’s argued over here too: the national school sports days for years 3 and 4 had no rankings from 2023/24. In June 2026 it was decided to make them competitive again from the next school year.  [32]
+
+What’s on paper isn’t yet what every school does.
 
 ### A round of acting out losing
 
@@ -1095,15 +1293,33 @@ age 5 and up · ten minutes · any board game
 
 No study says this stops board-flipping. But you’ll have practised it once, calmly.
 
-Whether cooperative or competitive games are better, research doesn’t agree: 65 four- to six-year-olds played board games for six weeks with no difference in how they behaved (though they enjoyed the cooperative games more) [36]; in an older small study there was more pushing and hitting after competitive games [37]. For a change, our [games page](/en/spiel/) has a capture game.
+Whether cooperative or competitive games are better, research doesn’t agree.
+
+65 four- to six-year-olds played board games for six weeks, with no difference in how they behaved, though they enjoyed the cooperative games more.  [33] In an older small study there was more pushing and hitting after competitive games.  [34]
+
+For a change, our [games page](/en/spiel/) has a capture game.
 
 ### This isn’t filed under “bad loser”
 
 > Some things aren’t just sore losing. Get help today.
 
-She’s refusing school (don’t wait weeks); won’t try anything, so frightened she can’t eat or sleep or see anyone; keeps saying she’s worthless; hits her head, scratches, cuts, bites herself: that isn’t just a tantrum. Get help today. If she says she wants to die or doesn’t want to live, even once: don’t leave her alone; child and adolescent psychiatry (emergency clinic) today. If there’s danger right now, or you’re unsure: 112 (120 in China).
+**These aren’t just a tantrum. Get help today if she:**
 
-In Germany: the paediatrician first; evenings and weekends 116117 helps (if she has talked about dying, the same day, see above); then child and adolescent psychiatry or psychotherapy. In China: a children’s hospital or a hospital with a psychology clinic, child and adolescent psychiatry, and check physical causes first for physical complaints; for lasting learning problems or truancy, see a doctor in good time.  [38] School psychologists can help with school refusal.
+is refusing school (don’t wait weeks);
+
+won’t try anything, so frightened she can’t eat or sleep or see anyone;
+
+keeps saying she’s worthless;
+
+hits her head, scratches, cuts or bites herself.
+
+**If she says she wants to die or doesn’t want to live, even once:** don’t leave her alone; child and adolescent psychiatry (emergency clinic) today. If there’s danger right now, or you’re unsure: 112 (120 in China).
+
+**In Germany:** the paediatrician first; evenings and weekends 116117 helps; then child and adolescent psychiatry or psychotherapy. If she has talked about dying, the same day: see [“If it’s serious” at the end of the page](#sofort).
+
+**In China:** a children’s hospital or a hospital with a psychology clinic, child and adolescent psychiatry, and check physical causes first for physical complaints; for lasting learning problems or truancy, see a doctor in good time.  [35]
+
+School psychologists can help with school refusal.
 
 - Notruf (emergency) (In Germany): 112 · Someone’s life is in danger · round the clock · German
 - Ärztlicher Bereitschaftsdienst (out-of-hours doctor) (In Germany): 116117 · Ill outside surgery hours, appointments · round the clock · German
@@ -1122,41 +1338,41 @@ On the phone, your first sentence:
 
 ### Sources
 
-1. Specialist society: neurologen-und-psychiater-im-netz: suicidal intentions and attempts in children and adolescents (German) https://www.neurologen-und-psychiater-im-netz.org/kinder-jugendpsychiatrie-psychosomatik-und-psychotherapie/warnzeichen/suizidabsichten-suizidversuch/ (checked 2026-12-26)
-2. Medical association: German psychiatrists’ online service: school absence (German) https://www.neurologen-und-psychiater-im-netz.org/media/5ac384d2b49d380d3fc751d0/source/fernbleiben_von_der_schule-pdf..pdf (checked 2026-12-26)
-3. Official: kindergesundheit-info.de: children’s fears (in German) https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/emotionale-entwicklung/kindliche-aengste/ (checked 2026-12-26)
-4. Law: German Civil Code section 1631(2) https://www.buzer.de/1631_BGB.htm (checked 2026-12-26)
-5. Official: Germany’s Federal Institute for Public Health, kindergesundheit-info.de: emotional development (in German) https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/emotionale-entwicklung/ (checked 2026-12-26)
-6. Official: kindergesundheit-info.de: strong feelings (in German) https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/starke-gefuehle/ (checked 2026-12-26)
-7. Official: kindergesundheit-info.de: the defiant phase (mainly about younger children; in German) https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/trotzverhalten/ (checked 2026-12-26)
-8. Study: Dweck 1975, 12 children who gave up at failure, abstract only https://doi.org/10.1037/h0077149 (checked 2026-12-26)
-9. Study: Palmquist et al. 2016, a hiding game with 4- and 5-year-olds, abstract only https://doi.org/10.1016/j.jecp.2016.07.015 (checked 2026-12-26)
-10. Study: Chung et al. 2025, 444 children aged 4 to 7 with stories, abstract only https://doi.org/10.1111/desc.13598 (checked 2026-12-26)
-11. Official: China’s Ministry of Education: Learning and Development Guide for children aged 3 to 6, 2012 (in Chinese) http://www.moe.gov.cn/ewebeditor/uploadfile/2012/10/15/20121015120541355.doc (checked 2026-12-26)
-12. Study: Leonard et al. 2020, 4 experiments, 520 children aged 4 and 5, abstract only https://doi.org/10.1111/cdev.13305 (checked 2026-12-26)
-13. Book: Chansky, Freeing Your Child from Anxiety – readers’ guide (PDF) https://tamarchansky.com/wp-content/uploads/2026/09/PARENTS-Readers-Guide-for-Freeing-Your-Child-from-Anxiety.pdf (checked 2026-12-26)
-14. Study: Brummelman et al. 2014, 313 children, average age 10.4, abstract only https://doi.org/10.1037/a0031917 (checked 2026-12-26)
-15. Study: Li & Bates 2019, 624 children aged 9 to 13 in China, abstract only https://doi.org/10.1037/xge0000669 (checked 2026-12-26)
-16. Book: Carol Dweck on the “false growth mindset” (Edutopia) https://www.edutopia.org/blog/recognizing-overcoming-false-growth-mindset-carol-dweck (checked 2026-12-26)
-17. Study: Macnamara & Burgoyne 2023, 63 studies with 97,672 pupils, abstract only https://doi.org/10.1037/bul0000352 (checked 2026-12-26)
-18. Study: Burnette et al. 2023, 53 random samples pooled, abstract only https://doi.org/10.1037/bul0000368 (checked 2026-12-26)
-19. Professional body: American Academy of Pediatrics parents’ site: Competition and Cheating https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Competition-and-Cheating.aspx (checked 2026-12-26)
-20. Study: Stipek et al. 1992, a series with 1- to 5-year-olds, abstract only https://pubmed.ncbi.nlm.nih.gov/1560797/ (checked 2026-12-26)
-21. Study: Butler 1998, 840 children aged 4 to 8, abstract only https://pubmed.ncbi.nlm.nih.gov/9768486/ (checked 2026-12-26)
-22. Study: Xia et al. 2024, 43 studies with 4,277 children pooled, abstract only https://doi.org/10.1111/cdev.14042 (checked 2026-12-26)
-23. Study: Ng et al. 2007, 421 Hong Kong and US fifth graders plus 128 mother–child pairs, abstract only https://doi.org/10.1037/0012-1649.43.5.1239 (checked 2026-12-26)
-24. Study: Ng et al. 2019, 397 mother–child pairs, average age 13, abstract only https://doi.org/10.1037/dev0000834 (checked 2026-12-26)
-25. Study: Wei et al. 2020, 447 young people in the US and 439 in China, average age 13, abstract only https://doi.org/10.1037/dev0001125 (checked 2026-12-26)
-26. Study: Metcalfe 2017, a review of learning from errors, abstract only https://doi.org/10.1146/annurev-psych-010416-044022 (checked 2026-12-26)
-27. Study: Eskreis-Winkler & Fishbach 2022, why learning from failure is hard (mostly adults), abstract only https://doi.org/10.1177/17456916211059817 (checked 2026-12-26)
-28. Book: Positive Discipline website: Mistakes Are Wonderful Opportunities to Learn (the website, not the book) https://www.positivediscipline.com/articles/mistakes-are-wonderful-opportunities-learn (checked 2026-12-26)
-29. Study: Randomised trial of a parents’ course based on Faber & Mazlish, 293 parents of school-age children, abstract only https://doi.org/10.1111/famp.70081 (checked 2026-12-26)
-30. Law: People’s Republic of China Family Education Promotion Law, article 17 (in Chinese) http://www.npc.gov.cn/npc/c2/c30834/202110/t20211023_314286.html (checked 2026-12-26)
-31. Official: China’s Education Ministry, notice on school tests (December 2025, press report, in Chinese) https://www.news.cn/20251217/cfa0c6bc87c14687b1646f99f2b2cbd8/c.html (checked 2026-12-26)
-32. Law: China’s Education Ministry: rules on protecting minors at school, 2021 (in Chinese) http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202106/t20210601_534640.html (checked 2026-12-26)
-33. Official: Bavaria’s primary school curriculum (LehrplanPLUS, in German) https://www.lehrplanplus.bayern.de/bildungs-und-erziehungsauftrag/grundschule (checked 2026-12-26)
-34. Official: German education ministers’ conference: agreement on primary school work, 15.03.2024 (in German) https://www.fu-berlin.de/sites/dse/newsletter/2020-02/_media/KMK_Vereinbarung-zur-Arbeit-in-der-Grundschule_15032024.pdf (checked 2026-12-26)
-35. Official: Hesse Ministry of Education: competition returns to the national youth games (in German) https://kultus.hessen.de/presse/wettkampf-bei-bundesjugendspielen-wieder-eingefuehrt (checked 2026-12-26)
-36. Study: Eriksson et al. 2021, 65 children aged 4 to 6, six weeks of board games, abstract only https://doi.org/10.1111/sjop.12708 (checked 2026-12-26)
-37. Study: Bay-Hinitz et al. 1994, 70 children aged 4 and 5, abstract only https://doi.org/10.1901/jaba.1994.27-435 (checked 2026-12-26)
-38. Press: China’s National Health Commission, press conference of February 2025 (report in Chinese) https://www.cn-healthcare.com/article/20250217/content-585740.html (checked 2026-12-26)
+1. Official: Germany’s Federal Institute for Public Health, kindergesundheit-info.de: emotional development (in German) https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/emotionale-entwicklung/ (checked 2026-12-26)
+2. Official: kindergesundheit-info.de: strong feelings (in German) https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/starke-gefuehle/ (checked 2026-12-26)
+3. Official: kindergesundheit-info.de: the defiant phase (mainly about younger children; in German) https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/trotzverhalten/ (checked 2026-12-26)
+4. Study: Dweck 1975, 12 children who gave up at failure, abstract only https://doi.org/10.1037/h0077149 (checked 2026-12-26)
+5. Study: Palmquist et al. 2016, a hiding game with 4- and 5-year-olds, abstract only https://doi.org/10.1016/j.jecp.2016.07.015 (checked 2026-12-26)
+6. Study: Chung et al. 2025, 444 children aged 4 to 7 with stories, abstract only https://doi.org/10.1111/desc.13598 (checked 2026-12-26)
+7. Official: China’s Ministry of Education: Learning and Development Guide for children aged 3 to 6, 2012 (in Chinese) http://www.moe.gov.cn/ewebeditor/uploadfile/2012/10/15/20121015120541355.doc (checked 2026-12-26)
+8. Study: Leonard et al. 2020, 4 experiments, 520 children aged 4 and 5, abstract only https://doi.org/10.1111/cdev.13305 (checked 2026-12-26)
+9. Book: Chansky, Freeing Your Child from Anxiety – readers’ guide (PDF) https://tamarchansky.com/wp-content/uploads/2026/09/PARENTS-Readers-Guide-for-Freeing-Your-Child-from-Anxiety.pdf (checked 2026-12-26)
+10. Study: Brummelman et al. 2014, 313 children, average age 10.4, abstract only https://doi.org/10.1037/a0031917 (checked 2026-12-26)
+11. Study: Li & Bates 2019, 624 children aged 9 to 13 in China, abstract only https://doi.org/10.1037/xge0000669 (checked 2026-12-26)
+12. Book: Carol Dweck on the “false growth mindset” (Edutopia) https://www.edutopia.org/blog/recognizing-overcoming-false-growth-mindset-carol-dweck (checked 2026-12-26)
+13. Study: Macnamara & Burgoyne 2023, 63 studies with 97,672 pupils, abstract only https://doi.org/10.1037/bul0000352 (checked 2026-12-26)
+14. Study: Burnette et al. 2023, 53 random samples pooled, abstract only https://doi.org/10.1037/bul0000368 (checked 2026-12-26)
+15. Professional body: American Academy of Pediatrics parents’ site: Competition and Cheating https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Competition-and-Cheating.aspx (checked 2026-12-26)
+16. Study: Stipek et al. 1992, a series with 1- to 5-year-olds, abstract only https://pubmed.ncbi.nlm.nih.gov/1560797/ (checked 2026-12-26)
+17. Study: Butler 1998, 840 children aged 4 to 8, abstract only https://pubmed.ncbi.nlm.nih.gov/9768486/ (checked 2026-12-26)
+18. Study: Xia et al. 2024, 43 studies with 4,277 children pooled, abstract only https://doi.org/10.1111/cdev.14042 (checked 2026-12-26)
+19. Study: Ng et al. 2007, 421 Hong Kong and US fifth graders plus 128 mother–child pairs, abstract only https://doi.org/10.1037/0012-1649.43.5.1239 (checked 2026-12-26)
+20. Study: Ng et al. 2019, 397 mother–child pairs, average age 13, abstract only https://doi.org/10.1037/dev0000834 (checked 2026-12-26)
+21. Study: Wei et al. 2020, 447 young people in the US and 439 in China, average age 13, abstract only https://doi.org/10.1037/dev0001125 (checked 2026-12-26)
+22. Study: Metcalfe 2017, a review of learning from errors, abstract only https://doi.org/10.1146/annurev-psych-010416-044022 (checked 2026-12-26)
+23. Study: Eskreis-Winkler & Fishbach 2022, why learning from failure is hard (mostly adults), abstract only https://doi.org/10.1177/17456916211059817 (checked 2026-12-26)
+24. Book: Positive Discipline website: Mistakes Are Wonderful Opportunities to Learn (the website, not the book) https://www.positivediscipline.com/articles/mistakes-are-wonderful-opportunities-learn (checked 2026-12-26)
+25. Study: Randomised trial of a parents’ course based on Faber & Mazlish, 293 parents of school-age children, abstract only https://doi.org/10.1111/famp.70081 (checked 2026-12-26)
+26. Law: German Civil Code section 1631(2) https://www.buzer.de/1631_BGB.htm (checked 2026-12-26)
+27. Law: People’s Republic of China Family Education Promotion Law, article 17 (in Chinese) http://www.npc.gov.cn/npc/c2/c30834/202110/t20211023_314286.html (checked 2026-12-26)
+28. Official: China’s Education Ministry, notice on school tests (December 2025, press report, in Chinese) https://www.news.cn/20251217/cfa0c6bc87c14687b1646f99f2b2cbd8/c.html (checked 2026-12-26)
+29. Law: China’s Education Ministry: rules on protecting minors at school, 2021 (in Chinese) http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202106/t20210601_534640.html (checked 2026-12-26)
+30. Official: Bavaria’s primary school curriculum (LehrplanPLUS, in German) https://www.lehrplanplus.bayern.de/bildungs-und-erziehungsauftrag/grundschule (checked 2026-12-26)
+31. Official: German education ministers’ conference: agreement on primary school work, 15.03.2024 (in German) https://www.fu-berlin.de/sites/dse/newsletter/2020-02/_media/KMK_Vereinbarung-zur-Arbeit-in-der-Grundschule_15032024.pdf (checked 2026-12-26)
+32. Official: Hesse Ministry of Education: competition returns to the national youth games (in German) https://kultus.hessen.de/presse/wettkampf-bei-bundesjugendspielen-wieder-eingefuehrt (checked 2026-12-26)
+33. Study: Eriksson et al. 2021, 65 children aged 4 to 6, six weeks of board games, abstract only https://doi.org/10.1111/sjop.12708 (checked 2026-12-26)
+34. Study: Bay-Hinitz et al. 1994, 70 children aged 4 and 5, abstract only https://doi.org/10.1901/jaba.1994.27-435 (checked 2026-12-26)
+35. Press: China’s National Health Commission, press conference of February 2025 (report in Chinese) https://www.cn-healthcare.com/article/20250217/content-585740.html (checked 2026-12-26)
+36. Specialist society: neurologen-und-psychiater-im-netz: suicidal intentions and attempts in children and adolescents (German) https://www.neurologen-und-psychiater-im-netz.org/kinder-jugendpsychiatrie-psychosomatik-und-psychotherapie/warnzeichen/suizidabsichten-suizidversuch/ (checked 2026-12-26)
+37. Medical association: German psychiatrists’ online service: school absence (German) https://www.neurologen-und-psychiater-im-netz.org/media/5ac384d2b49d380d3fc751d0/source/fernbleiben_von_der_schule-pdf..pdf (checked 2026-12-26)
+38. Official: kindergesundheit-info.de: children’s fears (in German) https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/emotionale-entwicklung/kindliche-aengste/ (checked 2026-12-26)

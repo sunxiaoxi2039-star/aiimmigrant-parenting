@@ -48,165 +48,203 @@ button { font: inherit; color: inherit; cursor: pointer; touch-action: manipulat
 .lang a[aria-current="true"] { color: var(--ink); font-weight: 700; }
 .lang a[aria-current="true"]::after { content: ""; position: absolute; left: 10px; right: 10px; bottom: 8px; height: 2px; border-radius: 2px; background: var(--copper); }
 
-main { max-width: 640px; margin: 0 auto; padding: 3px 20px 34px; }
-.kicker { font-weight: 700; font-size: 15px; color: var(--copper2); letter-spacing: .02em; }
-h1 { font-size: min(31px, 8vw); margin-top: 2px; }
-.lead { margin-top: 6px; color: var(--soft); }
-/* 开头：一块缝着鲸鱼的亚麻布标，旁边是小标题和「刚输了棋」；标题自己占一行，不跟谁抢。电脑上那块布标放大，挨着黄卡片，一样高 */
-.auftakt { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "wal kopf" "titel titel" "heute heute"; column-gap: 12px; align-items: center; }
-.auftakt > h1 { grid-area: titel; }
-.auftakt > .heute { grid-area: heute; }
-.wal { grid-area: wal; position: relative; display: block; width: 74px; height: 57px; border-radius: 10px; background: #efe9dc url(/optik/x-spielen.webp) 43% 37% / 128%; box-shadow: 0 1px 1px rgba(34, 48, 58, .16), 0 4px 9px rgba(34, 48, 58, .16); }
-.wal::before { content: ""; position: absolute; inset: 3.5px; border: 1.5px dashed var(--copper); border-radius: 7px; pointer-events: none; }
-.kopfzeile { grid-area: kopf; display: flex; flex-direction: column; align-items: flex-start; }
-.sofort { display: inline-flex; align-items: center; min-height: 44px; margin: -10px 0 -9px; font-size: 15px; font-weight: 700; color: var(--teal2); }
-#verlieren { scroll-margin-top: 10px; }
-
-/* 大卡片和大按钮 */
-.karte { margin-top: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
-/* 木窗：里头是游戏真截图，外头套咱们家的窗框和窗台，大图小图同一种。木头和书架那块一样 */
-.fenster { --b: 11px; position: relative; display: block; margin: 12px 13px 0; padding: var(--b); border-radius: 5px; background: url(/optik/regal-brett.webp) 0 0 / auto var(--b) repeat-x, url(/optik/regal-brett.webp) -150px 100% / auto var(--b) repeat-x, url(/optik/regal-seite.webp) 0 0 / var(--b) auto repeat-y, url(/optik/regal-seite.webp) 100% -120px / var(--b) auto repeat-y, #ac7c49; box-shadow: inset 0 1px 0 rgba(255, 240, 210, .6), inset 0 0 0 1px rgba(72, 42, 8, .16), 0 1px 1px rgba(60, 34, 4, .3), 0 7px 14px -5px rgba(60, 34, 4, .5); }
-.fenster img { width: 100%; object-fit: cover; }
-.fenster::after { content: ""; position: absolute; inset: var(--b); box-shadow: inset 0 0 0 1px rgba(72, 42, 8, .5), inset 0 4px 7px rgba(40, 22, 4, .5), 0 0 0 1px rgba(255, 240, 210, .3); pointer-events: none; }
-.fenster::before { content: ""; position: absolute; left: -7px; right: -7px; bottom: calc(var(--b) * -.7); height: var(--b); border-radius: 3px; background: linear-gradient(rgba(255, 240, 210, .45), transparent 3px, rgba(72, 42, 8, .22)), url(/optik/regal-brett.webp) -60px 0 / auto var(--b); box-shadow: 0 1px 1px rgba(60, 34, 4, .35), 0 6px 8px -3px rgba(60, 34, 4, .5); }
-.karte .fenster img { aspect-ratio: 3 / 2; }
-.karte .fenster + .in { padding-top: 20px; }
-.hinweis { margin-top: 6px; }
-.karte > .in { padding: 14px 16px 16px; }
-.karte h2 { font-size: 21px; }
-.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-.chips li { padding: 2px 10px; border-radius: 999px; background: var(--tint); font-size: 14px; line-height: 1.55; color: var(--soft); }
-.knopf { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; margin: 12px 8px 0 0; padding: 6px 22px; border: 0; border-radius: 24px; font: 700 16px/1.3 var(--sans); text-align: center; text-decoration: none; }
-.knopf.haupt { background: var(--copper2); color: var(--cream); }
-.knopf.zwei { background: var(--teal2); color: var(--cream); }
-.knopf.leise { background: var(--card); color: var(--teal2); border: 1.5px solid var(--teal); }
-@media (hover: hover) { .knopf:hover { filter: brightness(1.08); } }
-.knopf:active { filter: brightness(.94); }
+main { max-width: 640px; margin: 0 auto; padding: 8px 20px 34px; }
+h1 { font-size: min(29px, 7.5vw); white-space: pre-line; }
+html:not([lang="zh-Hans"]) h1 { font-size: min(27px, 6.9vw); line-height: 1.2; }
+h2 { font-size: 24px; }
+main > section + section { margin-top: 34px; }
 .klein { margin-top: 10px; font-size: 14.5px; line-height: 1.55; color: var(--quiet); }
 
-.schritte { margin-top: 12px; counter-reset: s; }
-.schritte li { position: relative; padding: 9px 0 9px 38px; border-top: 1px solid var(--line); line-height: 1.5; }
-.schritte li::before { counter-increment: s; content: counter(s); position: absolute; left: 0; top: 9px; width: 26px; height: 26px; border-radius: 50%; background: var(--teal); color: var(--cream); font: 700 14px/26px var(--sans); text-align: center; }
-.punktbild { margin: 8px 0 0; width: 100%; max-width: 358px; border-radius: 12px; border: 1px solid var(--line); }
-.brettbild { margin: 14px auto 0; width: min(100%, 320px); }
-.brettbild img { border-radius: 14px; width: 100%; }
-figcaption { margin-top: 6px; font-size: 14.5px; line-height: 1.5; color: var(--quiet); text-align: center; }
+/* 按钮只有两种：实心深青，和同一个青色的空心 */
+.knopf { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 6px 22px; border: 1.5px solid var(--teal2); border-radius: 24px; background: var(--teal2); color: var(--cream); font: 700 16px/1.25 var(--sans); text-align: center; text-decoration: none; }
+.knopf.leise { background: var(--card); color: var(--teal2); }
+@media (hover: hover) { .knopf:hover { filter: brightness(1.08); } }
+.knopf:active { transform: translateY(1px); filter: brightness(.94); }
 
-/* 今晚这十分钟：第一屏，先说纸和硬币，不用屏幕 */
-.heute { position: relative; margin-top: 12px; padding: 18px 20px 14px; border-radius: 14px; background: #efd56e url(/optik/filz-klein.webp) 50% 30% / 330px; box-shadow: 0 1px 1px rgba(34, 48, 58, .12), 0 8px 22px rgba(34, 48, 58, .13); line-height: 1.45; }
-.heute::before { content: ""; position: absolute; inset: 7px; border: 2.5px dashed var(--copper); border-radius: 9px; pointer-events: none; }
-.heute-kopf { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-.heute h2 { font-size: 23px; }
-.heute .unter { margin-top: 2px; font-size: 14px; }
-.brettklein { flex: none; width: 66px; height: 66px; }
-.heute ol { margin-top: 6px; }
-.heute li { padding: 8px 0 0; border-top: 1px solid rgba(34, 48, 58, .2); line-height: 1.45; }
-.heute b { display: inline-block; margin-right: 6px; color: #9d1f15; }
-.heute a { color: var(--ink); text-decoration-color: rgba(34, 48, 58, .5); }
-.heute .weiter { display: block; width: fit-content; min-height: 44px; padding: 11px 0 9px; font-weight: 700; color: #9d1f15; }
-.heute .dann { display: block; min-height: 44px; padding: 10px 0 2px; font-size: 15px; }
-.heute .achtung { margin-top: 2px; padding: 8px 11px 0; border: 2px solid var(--copper); border-radius: 12px; background: var(--card); color: var(--ink); font-size: 13.5px; line-height: 1.45; }
-.heute .achtung p + p { margin-top: 4px; font-weight: 700; }
-.heute .achtung a { color: var(--teal2); }
-.heute .achtung > a { display: inline-block; min-height: 44px; padding: 12px 0; font-weight: 700; }
-.heute .achtung a.tel { position: relative; white-space: nowrap; }
-.heute .achtung a.tel::before { content: ""; position: absolute; inset: -11px -4px; }
-.eigen { margin-top: 6px; }
+/* 第一屏：一句标题、一句规则、一块能下的棋盘 */
+.regel { display: flex; align-items: center; gap: 12px; margin-top: 8px; font-size: 16px; line-height: 1.45; color: var(--soft); }
+/* 规则画给不爱读字的人看：一颗黑子，四面都是白子 */
+.muster { flex: none; position: relative; width: 66px; height: 66px; border-radius: 10px; background: #d9ab6e url(/optik/regal-wand.webp) center / 180px; box-shadow: inset 0 0 0 1px rgba(110, 68, 22, .28), 0 2px 0 #a9793f, 0 4px 7px -1px rgba(60, 34, 4, .35); }
+.muster i { position: absolute; left: 22px; top: 22px; width: 22px; height: 22px; background: url(bild/stein-hell.webp) center / 126%; }
+.muster i:nth-child(1) { background-image: url(bild/stein-dunkel.webp); } .muster i:nth-child(2) { top: 2px; } .muster i:nth-child(3) { left: 42px; } .muster i:nth-child(4) { top: 42px; } .muster i:nth-child(5) { left: 2px; }
+.stand { display: flex; align-items: center; gap: 10px; width: 100%; max-width: 400px; min-height: 58px; margin: 8px auto 8px; padding: 5px 14px 5px 6px; border-radius: 16px; background: var(--card); box-shadow: 0 1px 1px rgba(34, 48, 58, .1), 0 3px 10px rgba(34, 48, 58, .09); }
+.stand p { min-width: 0; line-height: 1.3; }
+.stand b { display: block; font: 800 20px/1.2 var(--serif); }
+.stand .dazu { display: block; font-size: 14px; color: var(--soft); }
+.dran { flex: none; width: 48px; height: 48px; background: url(bild/stein-dunkel.webp) center / 122%; }
+.stand[data-dran="hell"] .dran { background-image: url(bild/stein-hell.webp); }
+.stand[data-dran="hase"] .dran { background: url(bild/hase.webp) center / contain no-repeat; }
+.stand[data-dran=""] .dran { background: url(bild/stein-dunkel.webp) 0 50% / 76% no-repeat, url(bild/stein-hell.webp) 100% 50% / 76% no-repeat; }
+.stand.sieg { background: #efd56e url(/optik/filz-klein.webp) 50% / 330px; }
+.stand.sieg .dazu { color: var(--ink); }
+/* 棋盘：真木头的图（optik/szenen/spiel_brett.py）。五道线在 14、32、50、68、86 %，每个点的按钮正好一格 18 % 宽，手机上六十多像素 */
+.brett { container-type: inline-size; position: relative; display: grid; grid-template: repeat(5, 1fr) / repeat(5, 1fr); width: 100%; max-width: 400px; aspect-ratio: 1; margin: 0 auto; padding: 5%; border-radius: 6.2%; background: url(bild/brett.webp) center / 100%; box-shadow: 0 2px 2px rgba(60, 34, 4, .3), 0 12px 20px -6px rgba(60, 34, 4, .5); touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.punkt { position: relative; min-width: 0; padding: 0; border: 0; background: none; -webkit-tap-highlight-color: transparent; }
+.punkt:focus-visible { z-index: 3; outline: 3px solid var(--copper); outline-offset: -5px; border-radius: 50%; }
+.stein { position: absolute; z-index: 1; inset: -12%; background: center / 100%; pointer-events: none; }
+.stein.dunkel { background-image: url(bild/stein-dunkel.webp); }
+.stein.hell { background-image: url(bild/stein-hell.webp); }
+.stein.not:not(.weg)::after { content: ""; position: absolute; inset: 7%; border: 2.5px dashed var(--copper); border-radius: 50%; }
+/* 空棋盘：中间那个点先冒一颗淡淡的子，知道往哪儿点 */
+.brett.leer .punkt:nth-child(13)::before { content: ""; position: absolute; inset: -12%; background: url(bild/stein-dunkel.webp) center / 100%; opacity: .42; }
+.brett:is([data-dran=""], [data-dran="warten"]) .punkt { cursor: default; }
+@media (hover: hover) {
+  .brett:is([data-dran="dunkel"], [data-dran="hell"]) .punkt:hover:not(:has(.stein))::before { content: ""; position: absolute; inset: -12%; background: url(bild/stein-dunkel.webp) center / 100%; opacity: .4; }
+  .brett[data-dran="hell"] .punkt:hover:not(:has(.stein))::before { background-image: url(bild/stein-hell.webp); opacity: .55; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .stein.frisch { animation: fallen .42s both; }
+  .stein.weg { z-index: 4; animation: huepfen .7s cubic-bezier(.3, 0, .7, 1) both; }
+  .stein.froh { animation: freuen .5s .1s ease-in-out 3; }
+  .brett.leer .punkt:nth-child(13)::before { animation: locken 1.7s ease-in-out infinite; }
+  .punkt.nein { animation: nein .3s; }
+  .stand.sieg .dran { animation: freuen .5s ease-in-out 3; }
+  .schnipsel i { animation: fliegen 1.5s cubic-bezier(.15, .7, .4, 1) both; }
+}
+@keyframes fallen { 0% { transform: translateY(-34%) scale(1.3); opacity: 0; } 45% { transform: scale(1.06, .9); opacity: 1; } 68% { transform: translateY(-5%) scale(.97, 1.05); } 85% { transform: scale(1.02, .98); } 100% { transform: none; } }
+@keyframes huepfen { 30% { transform: translateY(-46%) scale(1.22) rotate(-9deg); opacity: 1; } 100% { transform: translateY(70%) scale(.5) rotate(24deg); opacity: 0; } }
+@keyframes freuen { 0%, 100% { transform: none; } 40% { transform: translateY(-12%) rotate(-6deg); } 70% { transform: scale(1.05, .94) rotate(4deg); } }
+@keyframes locken { 0%, 100% { transform: scale(.86); opacity: .25; } 50% { transform: scale(1.04); opacity: .62; } }
+@keyframes nein { 25% { transform: translateX(-6%); } 60% { transform: translateX(6%); } }
+@keyframes fliegen { 0% { transform: scale(.3); opacity: 1; } 65% { opacity: 1; } 100% { transform: translate(var(--x), var(--y)) rotate(var(--r)); opacity: 0; } }
+.schnipsel { position: absolute; z-index: 5; inset: 0; pointer-events: none; }
+.schnipsel i { position: absolute; left: 50%; top: 46%; width: 4.6cqw; height: 4.6cqw; margin: -2.3cqw; border-radius: 42% 58% 55% 45%; background: #efd56e url(/optik/filz-klein.webp) center / 60px; box-shadow: 0 1px 2px rgba(60, 34, 4, .35); }
+.schnipsel .f1 { background: #a9d79f url(/optik/filz-alltag.webp) center / 60px; }
+.schnipsel .f2 { background: #9fcfe2 url(/optik/filz-gross.webp) center / 60px; }
+.schnipsel .f3 { background: #ecb7a6 url(/optik/filz-dazwischen.webp) center / 60px; }
+.schnipsel .f4 { background: var(--copper); }
+.knoepfe { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; max-width: 400px; margin: 16px auto 0; }
+.knoepfe .knopf { padding: 6px 10px; }
+.knopf.neu:not(.ruft) { background: var(--card); color: var(--teal2); }
+.knopf[aria-disabled="true"] { border-color: var(--line); color: var(--quiet); cursor: default; }
+/* 跟谁下：两格的拨钮 */
+.modus { display: grid; grid-template-columns: 1fr 1fr; width: 100%; max-width: 400px; min-width: 0; margin: 10px auto 0; padding: 3px; border: 0; border-radius: 26px; background: var(--deep); box-shadow: inset 0 0 0 1px var(--line); }
+.modus label { position: relative; cursor: pointer; }
+.modus input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.modus label span { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 46px; border-radius: 23px; font-weight: 700; font-size: 15.5px; color: var(--soft); }
+.modus input:checked + span { background: var(--card); color: var(--ink); box-shadow: 0 1px 4px rgba(34, 48, 58, .22); }
+.modus input:focus-visible + span { outline: 3px solid var(--copper); outline-offset: 1px; }
+.mini { flex: none; width: 24px; height: 24px; background: url(bild/stein-dunkel.webp) center / 122%; }
+.mini.hell { margin-left: -13px; background-image: url(bild/stein-hell.webp); }
+.mini.hase { width: 34px; height: 34px; background: url(bild/hase.webp) center / contain no-repeat; }
+.spielfeld:not(.aktiv) :is(.stand, .knoepfe, .modus) { visibility: hidden; }
+.sofort { display: flex; align-items: center; justify-content: center; width: fit-content; min-height: 44px; margin: 6px auto 0; font-weight: 700; font-size: 16px; }
 
-.alter { margin-top: 12px; padding: 12px 14px; border-radius: 14px; background: var(--deep); font-size: 16px; }
-.alter b { display: block; }
+/* 游戏卡：都一样大，都是一张图、名字、一句话、一个按钮。整张都点得到 */
+.karten { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+.karte { position: relative; display: flex; flex-direction: column; padding: 9px 9px 10px; border-radius: 18px; background: var(--card); box-shadow: 0 1px 1px rgba(34, 48, 58, .12), 0 5px 14px rgba(34, 48, 58, .1); scroll-margin-top: 12px; }
+/* 木窗：书架那块木头做的框 */
+.fenster { --b: 6px; position: relative; display: block; padding: var(--b); border-radius: 10px; background: url(/optik/regal-brett.webp) 0 0 / auto var(--b) repeat-x, url(/optik/regal-brett.webp) -150px 100% / auto var(--b) repeat-x, url(/optik/regal-seite.webp) 0 0 / var(--b) auto repeat-y, url(/optik/regal-seite.webp) 100% -120px / var(--b) auto repeat-y, #ac7c49; box-shadow: inset 0 1px 0 rgba(255, 240, 210, .6), inset 0 0 0 1px rgba(72, 42, 8, .16), 0 2px 5px -1px rgba(60, 34, 4, .45); }
+.fenster img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 5px; }
+.fenster::after { content: ""; position: absolute; inset: var(--b); border-radius: 5px; box-shadow: inset 0 0 0 1px rgba(72, 42, 8, .4), inset 0 3px 5px rgba(40, 22, 4, .35); pointer-events: none; }
+.karte h3 { margin-top: 9px; font-size: 18px; hyphens: auto; text-wrap: wrap; }
+.satzchen { margin-top: 3px; font-size: 15px; line-height: 1.45; }
+.zeit { margin: 4px 0 9px; font-size: 13.5px; line-height: 1.4; color: var(--quiet); }
+.karte .knopf { margin-top: auto; min-height: 44px; padding: 5px 8px; font-size: 15.5px; }
+.karte .knopf::after { content: ""; position: absolute; inset: 0; border-radius: 18px; }
+.karte .laden { min-height: 2.8em; margin-top: 7px; font-size: 13px; line-height: 1.4; text-align: center; color: var(--quiet); }
+@supports (grid-template-rows: subgrid) { /* 一排里的名字、话、按钮都对齐 */
+  .karte:not(.ruhe) { display: grid; grid-row: span 6; grid-template-rows: subgrid; row-gap: 0; }
+  .ruhe { grid-row: span 6; }
+  .karte .laden { min-height: 0; }
+}
+.auswahl .klein a { font-weight: 700; padding: 12px 0; }
+/* 第八格：鲸鱼布标，去听故事 */
+.ruhe { padding: 0; background: #efe9dc url(/optik/x-spielen.webp) 45% 0 / 122% no-repeat; overflow: hidden; }
+.ruhe::before { content: ""; position: absolute; inset: 6px; border: 2px dashed var(--copper); border-radius: 13px; pointer-events: none; }
+.ruhe a { display: flex; flex-direction: column; justify-content: flex-end; height: 100%; min-height: 190px; padding: 18px 18px 20px; color: var(--ink); text-decoration: none; line-height: 1.4; }
+.ruhe b { font-size: 17px; }
+.ruhe span { font-size: 15px; text-decoration: underline; text-underline-offset: .22em; }
 
-/* 另外三个小世界 */
-h2.abschnitt { margin-top: 34px; font-size: 24px; }
-.welten { display: grid; gap: 12px; margin-top: 12px; }
-.klein-karte { display: grid; grid-template-columns: 116px 1fr; gap: 12px; align-items: start; padding: 10px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; scroll-margin-top: 12px; }
-.klein-karte .fenster { --b: 7px; margin: 2px 0 0 2px; }
-.klein-karte .fenster::before { left: -4px; right: -4px; }
-.klein-karte .fenster img { aspect-ratio: 1; }
-.klein-karte h3 { font-size: 18px; }
-.klein-karte p { font-size: 15px; line-height: 1.45; color: var(--soft); margin-top: 2px; }
-.klein-karte .knopf { width: auto; display: inline-flex; min-height: 48px; margin-top: 8px; padding: 4px 26px; font-size: 16px; }
-#w04 { scroll-margin-top: 10px; }
+/* 今晚就这十分钟：纸、硬币、转盘 */
+.heute .unter { margin-top: 2px; color: var(--soft); }
+.zwei { display: grid; gap: 12px; margin-top: 12px; }
+.zwei > li { padding: 14px 16px 16px; border-radius: 18px; background: var(--card); box-shadow: 0 1px 1px rgba(34, 48, 58, .12), 0 5px 14px rgba(34, 48, 58, .1); line-height: 1.55; scroll-margin-top: 12px; }
+.zwei > li > b { display: inline-block; margin-bottom: 4px; padding: 1px 12px; border-radius: 999px; background: #efd56e url(/optik/filz-klein.webp) center / 330px; font-size: 15px; }
+.beisein { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); font-weight: 700; font-size: 15.5px; }
+.reihe { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; margin-top: 6px; }
+.reihe .weiter { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
 
-/* 给爸妈 */
-.eltern { margin-top: 38px; border-top: 2px solid var(--ink); padding-top: 14px; }
-.eltern > h2 { font-size: 27px; }
-.eltern h3 { margin-top: 28px; font-size: 21px; }
-.senden { margin-top: 10px; }
-.punkte { margin-top: 10px; }
-.punkte li { padding: 10px 0; border-top: 1px solid var(--line); }
-.punkte b { display: block; }
-.zitat { margin-top: 10px; padding: 10px 14px; border-left: 3px solid var(--teal); background: var(--card); border-radius: 0 12px 12px 0; font-size: 15.5px; }
-.quelle { display: inline-block; font-size: 14px; padding: 11px 0; }
-.ehrlich { margin-top: 16px; padding: 14px 16px; border-radius: 16px; background: var(--deep); }
-.ehrlich h4 { margin: 0; font: 700 17px/1.45 var(--sans); }
-.ehrlich p { margin-top: 10px; font-size: 16px; }
-.intro { margin-top: 8px; }
-.sicher { margin-top: 12px; padding: 12px 14px; border: 2px solid var(--copper); border-radius: 14px; background: var(--card); font-size: 16px; }
-.sicher b { display: block; color: var(--copper2); }
-.sicher a.tel { position: relative; font-weight: 700; white-space: nowrap; }
-.sicher a.tel::before { content: ""; position: absolute; inset: -11px -4px; } /* 电话号码点的地方放大，和站里题页一样 */
-.szene { margin-top: 12px; padding: 12px 14px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; }
-.szene h4 { margin: 0; font: 700 18px/1.4 var(--sans); }
-.satz { margin-top: 8px; padding: 10px 12px; border-radius: 12px; }
-.satz.sag { background: var(--tint); }
-.satz.nie { background: transparent; border: 1px dashed var(--line); }
-.satz .wer { display: block; font-size: 13px; font-weight: 700; letter-spacing: .03em; color: var(--quiet); }
-.satz.nie .wer { color: var(--copper2); }
-.satz p { font-size: 18px; line-height: 1.45; }
-.satz.nie p { font-size: 16.5px; color: var(--soft); }
-.satz p + p { margin-top: 6px; font-size: 16px; color: var(--soft); }
-.satz .zeile { display: flex; gap: 8px; align-items: flex-start; justify-content: space-between; }
-.kopieren { flex: none; min-width: 72px; min-height: 44px; padding: 4px 12px; border: 1px solid var(--teal); border-radius: 22px; background: var(--card); color: var(--teal2); font-size: 14px; font-weight: 700; }
-.liste { margin-top: 10px; }
-.liste li { padding: 10px 0; border-top: 1px solid var(--line); }
-.liste a { display: inline-block; min-height: 44px; padding: 10px 0; font-weight: 700; }
-.zahlen { margin-top: 14px; padding: 12px 14px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); }
-.zahlen h4 { margin: 0; font: 700 17px/1.4 var(--sans); }
-.zahlen p { margin-top: 4px; font-size: 16px; }
-.zahlen ul { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 0 16px; }
-.zahlen a { display: inline-block; min-height: 44px; padding: 11px 0; font-size: 14px; }
+/* 收着的条目：小三角在右边，关掉脚本也点得开 */
+summary { cursor: pointer; list-style: none; -webkit-tap-highlight-color: transparent; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; flex: none; width: 9px; height: 9px; border: solid var(--teal2); border-width: 0 2.2px 2.2px 0; transform: translateY(-3px) rotate(45deg); }
+details[open] > summary::after { transform: translateY(3px) rotate(225deg); }
+.verschluckt summary { display: flex; align-items: center; gap: 10px; width: fit-content; min-height: 44px; font-size: 15px; color: var(--teal2); text-decoration: underline; text-underline-offset: .22em; text-decoration-thickness: 1px; }
+.verschluckt summary::after { width: 7px; height: 7px; }
+.verschluckt > div { margin-bottom: 8px; padding: 12px 14px 4px; border-radius: 14px; background: var(--deep); font-size: 15.5px; line-height: 1.6; }
+.verschluckt p + p { margin-top: 6px; font-weight: 700; }
+.verschluckt div > a { display: inline-block; min-height: 44px; padding: 10px 0; font-weight: 700; }
+a.tel { position: relative; font-weight: 700; white-space: nowrap; }
+a.tel::before { content: ""; position: absolute; inset: -11px -4px; } /* 电话号码点的地方放大，和站里题页一样 */
 
-/* 纸上吃子棋 */
-.papier { margin-top: 36px; border-top: 2px solid var(--ink); padding-top: 14px; }
-.papier h2 { font-size: 24px; }
-/* 棋盘是块木板：五道竖线正好压在板缝上（那张木纹六块板，放大到 120%，板缝就落在 10、30、50、70、90） */
-.brettpapier, .brettklein { background: linear-gradient(rgba(255, 238, 205, .28) 0 0), url(/optik/regal-wand.webp) 0 0 / 120% 120%; box-shadow: inset 0 1px 0 rgba(255, 244, 220, .7), inset 0 0 0 1px rgba(110, 68, 22, .28), 0 3px 0 #a9793f, 0 4px 2px rgba(60, 34, 4, .3), 0 10px 16px -5px rgba(60, 34, 4, .4); }
-.brettklein { border-radius: 6px; }
-.brettpapier { width: min(100%, 300px); margin: 14px auto 6px; display: block; border-radius: 8px; }
-.brettpapier path, .brettklein path { stroke: #5f3f1e; }
-:is(.brettpapier, .brettklein) circle:is([fill="#22303a"], [fill="#fff"]) { filter: drop-shadow(0 .9px .7px rgba(52, 28, 4, .55)); }
-.spielfeld .stand { margin-top: 10px; text-align: center; font-weight: 700; min-height: 1.6em; }
-.spielfeld .stand.sieg { color: var(--copper2); font-size: 20px; }
-.spielfeld .neu { display: flex; width: fit-content; margin: 4px auto 0; padding: 0 28px; }
-.spielfeld svg.aktiv { width: min(100%, 340px); touch-action: manipulation; }
-.spielfeld svg.aktiv circle.punkt { fill: transparent; cursor: pointer; outline: none; -webkit-tap-highlight-color: transparent; }
-.spielfeld svg.aktiv circle.punkt:focus { outline: none; }
-.spielfeld svg.aktiv circle.punkt:focus-visible { stroke: var(--copper); stroke-width: 1.6; }
-
-.regeln { margin-top: 12px; counter-reset: r; }
-.regeln li { position: relative; padding: 8px 0 8px 34px; border-top: 1px solid var(--line); line-height: 1.5; }
-.regeln li::before { counter-increment: r; content: counter(r) "."; position: absolute; left: 4px; font-weight: 700; color: var(--teal2); }
-.bogen-druck { display: none; }
-
-.rad { margin-top: 36px; border-top: 2px solid var(--ink); padding-top: 14px; scroll-margin-top: 10px; }
-.rad h2 { font-size: 24px; }
-.radbild { display: block; width: min(100%, 300px); margin: 14px auto 0; overflow: visible; }
+/* 转盘 */
+.rad { margin-top: 6px; scroll-margin-top: 12px; }
+.rad summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; }
+.rad h3 { font-size: 18px; color: var(--teal2); }
+.rad .klein { margin-top: 0; }
+.radbild { display: block; width: min(100%, 300px); margin: 14px auto 0; overflow: visible; filter: drop-shadow(0 5px 8px rgba(60, 34, 4, .28)); }
 .radbild text { font: 700 13px var(--sans); }
-.radspiel .knopf { display: flex; width: fit-content; max-width: 300px; margin-left: auto; margin-right: auto; }
-.radspiel .wer { margin-top: 12px; text-align: center; font: 600 20px/1.45 var(--serif); min-height: 2.9em; }
-.radnamen { margin-top: 6px; }
+.radspiel .knopf { display: flex; width: fit-content; min-width: 140px; margin: 14px auto 0; }
+.radspiel .knopf:disabled { opacity: .5; }
+.radspiel .wer { margin-top: 12px; text-align: center; font: 700 19px/1.45 var(--sans); min-height: 2.9em; }
+.radnamen { margin: 6px 0 0; padding: 0; border: 0; min-width: 0; }
 .radnamen legend { font-size: 14px; font-weight: 700; color: var(--quiet); padding: 0; }
-.radnamen fieldset, .radnamen { border: 0; padding: 0; }
 .radnamen .felder { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
 .radnamen input { width: 100%; min-height: 48px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--ink); font: 400 17px/1.3 var(--sans); }
 .radnamen .unten { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
-.radnamen .unten button { min-height: 44px; padding: 6px 16px; border: 1px solid var(--teal); border-radius: 22px; background: var(--card); color: var(--teal2); font-weight: 700; font-size: 14.5px; }
+.radnamen .unten button { min-height: 44px; padding: 6px 16px; border: 1.5px solid var(--teal2); border-radius: 22px; background: var(--card); color: var(--teal2); font-weight: 700; font-size: 14.5px; }
 
-.verbunden { margin-top: 34px; }
-.verbunden h2 { font-size: 22px; }
+/* 给爸妈：一摞整齐的条目 */
+.eintraege { margin-top: 12px; border-radius: 18px; background: var(--card); box-shadow: 0 1px 1px rgba(34, 48, 58, .12), 0 5px 14px rgba(34, 48, 58, .1); }
+.eintrag + .eintrag { border-top: 1px solid var(--line); }
+.eintrag { scroll-margin-top: 8px; }
+.eintrag > summary { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 14px; min-height: 64px; padding: 12px 18px 12px 16px; border-radius: 18px; }
+.eintrag h3 { font-size: 18px; text-wrap: wrap; }
+.eintrag > summary > span { grid-row: 2; margin-top: 2px; font-size: 14.5px; line-height: 1.4; color: var(--quiet); }
+.eintrag > summary::after { grid-column: 2; grid-row: 1 / 3; }
+@media (hover: hover) { .eintrag > summary:hover h3 { color: var(--teal2); } }
+.innen { padding: 2px 16px 20px; line-height: 1.6; }
+.innen > p { margin-top: 12px; }
+.innen > :first-child { margin-top: 0; }
+.innen h4 { margin: 22px 0 0; font: 700 17.5px/1.4 var(--sans); }
+.punkte { margin-top: 8px; }
+.punkte li { padding: 10px 0; border-top: 1px solid var(--line); }
+.punkte li:first-child { border-top: 0; }
+.punkte b { display: block; }
+.quelle { display: inline-block; font-size: 14.5px; padding: 11px 0; }
+.punkte.links li { padding: 0; }
+.sicher { margin-top: 12px; padding: 12px 14px; border: 2px solid var(--copper); border-radius: 14px; background: var(--card); font-size: 16px; }
+.sicher b { display: block; color: var(--copper2); }
+.innen .szene { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); scroll-margin-top: 8px; }
+.innen .szene h4 { margin: 0; }
+.satz { margin-top: 8px; }
+.satz.sag { padding: 10px 12px; border-radius: 14px; background: var(--tint); }
+.satz.nie { padding: 2px 12px; }
+.satz .wer { display: block; font-size: 13.5px; font-weight: 700; color: var(--quiet); }
+.satz.nie .wer { color: var(--copper2); }
+.satz p { font-size: 17.5px; line-height: 1.45; }
+.satz.nie p { font-size: 16px; color: var(--soft); }
+.satz .zeile { display: flex; gap: 8px; align-items: flex-start; justify-content: space-between; }
+.satz.sag .zeile + .zeile { margin-top: 8px; }
+.kopieren { flex: none; min-width: 72px; min-height: 44px; padding: 4px 12px; border: 1.5px solid var(--teal2); border-radius: 22px; background: var(--card); color: var(--teal2); font-size: 14px; font-weight: 700; }
+.regeln { margin-top: 4px; counter-reset: r; }
+.regeln li { position: relative; padding: 8px 0 8px 30px; border-top: 1px solid var(--line); line-height: 1.5; }
+.innen .regeln li:first-child { border-top: 0; }
+.regeln li::before { counter-increment: r; content: counter(r) "."; position: absolute; left: 2px; font-weight: 700; color: var(--teal2); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips li { padding: 2px 10px; border-radius: 999px; background: var(--tint); font-size: 14px; line-height: 1.55; color: var(--soft); }
+.brettbild { margin: 14px auto 16px; width: min(100%, 300px); }
+.brettbild img { border-radius: 14px; width: 100%; }
+figcaption { margin-top: 6px; font-size: 14.5px; line-height: 1.5; color: var(--quiet); text-align: center; }
+.senden { margin-top: 16px; }
+.bogen-druck { display: none; }
+
+.unten-zwei { margin-top: 34px; }
+.eltern + .verbunden { margin-top: 34px; }
+.verbunden h2 { font-size: 20px; }
 .verbunden a { display: block; min-height: 48px; padding: 12px 0; border-top: 1px solid var(--line); line-height: 1.45; }
-.gelesen { margin-top: 18px; font-size: 13.5px; color: var(--quiet); }
+.verbunden h2 + a { margin-top: 8px; }
 
 footer { border-top: 1px solid var(--line); background: var(--deep); }
 footer .w { max-width: 640px; margin: 0 auto; padding: 22px 20px 26px; }
@@ -217,48 +255,47 @@ footer .links a { display: inline-block; min-width: 44px; min-height: 44px; padd
 footer .fine { margin-top: 8px; font-size: 15px; color: var(--quiet); }
 footer .modell a { padding: 11px 0; }
 
-/* 手机上页头多了一行导航：图收扁一点，两个大按钮还在第一屏 */
-@media (max-width: 599px) { .karte .fenster img { aspect-ratio: 16 / 9; } }
+/* 矮屏：棋盘跟着收，按钮还在第一屏 */
+@media (max-width: 599px) and (max-height: 700px) { .brett, .stand, .knoepfe, .modus { max-width: 310px; } }
 
-/* 小手机（高 700 以下）：图矮一点，大按钮进第一屏 */
-@media (max-height: 700px) and (max-width: 599px) {
-  .lead { font-size: 15.5px; line-height: 1.5; }
-  .karte .fenster img { aspect-ratio: 12 / 5; }
-  .karte { margin-top: 10px; }
-  h1 { font-size: min(28px, 7.6vw); }
-  .karte h2 { font-size: 19px; }
+@media (min-width: 700px) {
+  .karten { gap: 18px; }
+  .karte { padding: 11px 11px 12px; }
 }
-
 @media (min-width: 900px) {
   .top { grid-template-columns: auto 1fr auto; grid-template-areas: "logo menu lang"; grid-template-rows: 60px; gap: 0 16px; }
   .menu { justify-content: center; gap: 0 8px; margin: 0; box-shadow: none; }
   .logo { column-gap: 12px; grid-template-columns: auto auto 1fr; } .logo svg { width: 34px; height: 34px; } .logo strong { font-size: 19px; }
   .logo small { display: block; grid-column: 3; grid-row: 1 / 3; align-self: center; padding-left: 12px; border-left: 1px solid var(--line2, #a9bdc8); font-size: 15px; }
-  main { max-width: 1040px; }
-  .erster { display: grid; grid-template-columns: 1.15fr 1fr; gap: 20px; align-items: start; }
-  .erster .karte { margin-top: 18px; }
-  h1 { font-size: 42px; max-width: 16em; }
-  .auftakt { grid-template-columns: minmax(0, 640px) minmax(0, 1fr); grid-template-areas: "kopf ." "titel ." "heute wal"; column-gap: 26px; align-items: stretch; }
-  .kopfzeile { flex-direction: row; align-items: center; justify-content: space-between; }
-  .sofort { margin: 0; }
-  .wal { width: auto; height: auto; margin-top: 12px; border-radius: 14px; background-position: 43% 50%; background-size: cover; box-shadow: 0 1px 1px rgba(34, 48, 58, .12), 0 8px 22px rgba(34, 48, 58, .13); }
-  .wal::before { inset: 7px; border-width: 2.5px; border-radius: 9px; }
-  .welten { grid-template-columns: repeat(3, 1fr); }
-  .klein-karte { display: block; }
-  .klein-karte .fenster { --b: 9px; margin: 3px 4px 16px; }
-  .klein-karte .fenster img { aspect-ratio: 4 / 3; }
-  .eltern, .papier, .rad, .verbunden, .gelesen { max-width: 640px; }
+  main { max-width: 1040px; padding-top: 22px; }
+  main > section + section { margin-top: 48px; }
+  h2 { font-size: 28px; }
+  /* 棋盘在左，话和按钮在右 */
+  .spielfeld { display: grid; grid-template-columns: 520px minmax(0, 1fr); grid-template-rows: auto auto auto auto auto auto 1fr; column-gap: 48px; align-items: start; }
+  .spielfeld > * { grid-column: 2; }
+  .spielfeld > .brett { grid-column: 1; grid-row: 1 / 8; max-width: 520px; }
+  .spielfeld :is(.stand, .knoepfe, .modus) { max-width: none; margin-left: 0; }
+  h1 { margin-top: 18px; font-size: 42px; }
+  html:not([lang="zh-Hans"]) h1 { font-size: 33px; }
+  .regel { margin-top: 18px; gap: 18px; font-size: 18.5px; line-height: 1.55; }
+  .stand { margin-top: 22px; min-height: 74px; }
+  .stand b { font-size: 25px; } .stand .dazu { font-size: 15.5px; } .dran { width: 60px; height: 60px; }
+  .sofort { margin-left: 0; }
+  .eltern + .verbunden { margin-top: 0; }
+  .karten { grid-template-columns: repeat(4, 1fr); margin-top: 16px; }
+  .auswahl .klein { max-width: 780px; }
+  .zwei { grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
+  .unten-zwei { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 40px; align-items: start; margin-top: 48px; }
 }
 
 /* 打印：只出纸上吃子棋那一张，中德两种话并排 */
 @media print {
   @page { margin: 12mm; }
   body { background: #fff; font-size: 12pt; }
-  body > :not(main), main > :not(.papier) { display: none !important; }
-  .papier { border: 0; margin: 0; padding: 0; max-width: none; }
-  .papier > :not(.bogen-druck) { display: none !important; }
+  body > :not(main), main > :not(.bogen-druck) { display: none !important; }
+  main { max-width: none; padding: 0; }
   .bogen-druck { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; }
-  .bogen-druck svg { grid-column: 1 / 3; width: 96mm; height: 96mm; justify-self: center; background: none; border: 1px solid #cbdae1; box-shadow: none; }
+  .bogen-druck svg { grid-column: 1 / 3; width: 96mm; height: 96mm; justify-self: center; border: 1px solid #cbdae1; }
   .bogen-druck svg path { stroke: #3f4f5a; }
   .bogen-druck h2 { font-size: 15pt; }
   .bogen-druck .regeln li { font-size: 9.5pt; padding: 1.5mm 0 1.5mm 6mm; }

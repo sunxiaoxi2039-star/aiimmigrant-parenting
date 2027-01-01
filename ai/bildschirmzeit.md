@@ -23,8 +23,8 @@
 
 ### “再看五分钟！”
 
-- 妈妈守的：说好的饭点。
-- 爸爸守的：说好的一集。
+- 妈妈在意：说好的饭点。
+- 爸爸在意：说好的一集。
 - 你们多半都同意：谁也不想每晚为一个平板哭一场。
 - 真正在争的：饭好了，故事没完：关，还是等？大人自己的手机，算不算？
 - 今晚先试一小步：关掉自动播放，跟孩子说： “这一集完了就关。结尾你讲给我听。” 快完时过去一起看。短视频、游戏没片尾：先说好到哪儿算完。
@@ -46,7 +46,9 @@
 - 下一集
 - 画的是一种反应，你家的可能不一样。
 
-下午说好：看一集，吃饭就关。六点四十饭好了，那一集还没完。小雅、托比和三个孩子是编的。带小数字的点开是出处，没带的是经验和看法。
+说好看一集，吃饭就关。饭好了，那一集还没完。这一篇讲开看之前怎么说，关的时候听谁的。
+
+*小雅、托比和三个孩子是编的。小数字点开是出处，没带的是经验和我们的看法。*
 
 ### 正在闹的时候
 
@@ -64,43 +66,57 @@
 
 > 关了又开，四十分钟。
 
-米饭跳闸了。一岁半的弟弟在高脚椅上敲勺子，八岁的哥哥在等平板。四岁的米拉盘腿坐在沙发上，动画片里那只小狐狸正要过河。
+六点四十，电饭锅跳了。
+
+一岁半的弟弟在高脚椅上敲勺子，八岁的哥哥在等平板。四岁的米拉盘腿坐在沙发上，动画片里那只小狐狸正要过河。
 
 > 小雅：“米拉，吃饭了。关了啊。”  
-> 托比：„Ach, noch fünf Minuten. Du hast eine Folge gesagt.“（再五分钟嘛。你说的是一集。）  
+> 托比：“再五分钟嘛。你说的是一集。” („Ach komm, noch fünf Minuten. Du hast eine Folge gesagt.“)  
 > 小雅：“哥哥还等着呢。今天五分钟，明天呢？”  
-> 托比：„Schalt mir mal in der 89. Minute ab, dann flipp ich auch aus.“（球赛第八十九分钟给我关了，我也得炸。）  
+> 托比：“球赛第八十九分钟给我关了，我也得炸。” („Mach mir mal in der 89. Minute den Fernseher aus. Da flipp ich auch aus.“)  
 
-弟弟把勺子一扔，小雅按了关机。米拉尖叫：„Der Fuchs ist im Wasser!“（狐狸还在水里！）托比又打开，下一集自己开始了。四十分钟后平板才收走，米拉哭着睡的。
+弟弟把勺子一扔，小雅按了关机。米拉尖叫：“狐狸还在水里！” („Der Fuchs ist im Wasser!“) 
+
+托比又打开，下一集自己开始了。四十分钟后平板才收走，米拉哭着睡的。
 
 小雅在意的是说好了“吃饭就关”。饭是她下班赶出来的。今天松五分钟，明天灶台边又是一句“再五分钟”。
 
 托比在意的是说好了一集。答应了又半路拔掉，是大人先改了口，下回米拉凭什么信“一集”？他宁可饭凉一点。
 
-换你，关不关？两个人都能做的一步在开看之前：看一眼这一集几分钟，赶不上饭点就换个短的。
+换你，关不关？
+
+有一步，两个人都做得到：开看之前，看一眼这一集几分钟。赶不上饭点，就换个短的。
 
 ### 今晚：让狐狸到家
 
-> 自动播放关掉，说几集。
+> 关掉自动播放，说几集。
 
-那五分钟变成四十分钟，是下一集自己开始的。西雅图一项研究里，家长反复说，这种时候最难关。28 个幼儿家庭连着记了两周：片子自己播完，比大人喊停闹得少；先说“快到点了”，孩子反而更不高兴，也许是大人料到难关才提醒。 [1]记录不是实验，想提醒照样提醒。
+五分钟变成四十分钟，是因为下一集自己开始了。西雅图一项研究里，家长反复说，这种时候最难关。
+
+28 个幼儿家庭连着记了两周：片子自己播完，比大人喊停闹得少。先说“快到点了”，孩子反而更不高兴，也许是大人料到要闹才提醒。 [1]
+
+这只是记录，说不准是不是提醒惹的，想提醒照样提醒。
 
 1. 开看之前，把自动播放关掉。
 2. 说几集，不说几分钟。小孩子看不懂钟，看得懂“演完了”。 “这一集完了就关。”
 
 ### 星期四到家了，星期六还是哭了
 
-> 一顺一哭，办法不换。
+> 一天顺，一天哭，办法不换。
 
-星期四，小雅先看片长，来得及，就说：看这一集，完了吃饭。快完时托比扣下手机，挨着米拉坐下。片尾一响，米拉扭头看他：„Der Fuchs ist zu Hause.“（小狐狸到家了。）自己按了暂停。
+星期四，小雅先看片长，来得及，就说：“看这一集，完了吃饭。”快完时，托比扣下手机，挨着米拉坐下。
 
-星期六没这么顺，她要第二集，哭了五分钟。小雅没说“就这一次”，只挨着她坐。哭完，米拉自己去翻那本狐狸书。下回开看前，照样说那一句。
+片尾一响，米拉扭头看他：“小狐狸到家了。” („Der Fuchs ist zu Hause.“) 她自己按了暂停。
+
+星期六没这么顺。米拉要第二集，哭了五分钟。小雅没说“就这一次”，只挨着她坐。
+
+哭完，米拉自己去翻那本狐狸书。下回开看前，照样说那一句。
 
 ### 关机那一刻，听谁的
 
-> 谁约的谁收尾，另一个小声问。
+> 谁跟孩子说好的谁收尾，另一个小声问。
 
-这一集谁跟她约的，谁陪到片尾；另一个不插话，也不重新打开。一个人带，自动播放关着就行。
+谁跟孩子说好看这一集，谁就陪到片尾；另一个不插话，也不重新打开。一个人带，自动播放关着就行。
 
 开看之前一起说：
 
@@ -114,17 +130,17 @@
 - de: „Darf sie die Folge zu Ende sehen? Du entscheidest.“
 - en: “Can she finish this one? Your call.”
 
-还有大人的手机。上海一项问卷里（孩子三到六岁），大人看得久的家里，孩子也常看得久，谁带谁看不出来。 [2]关机和吃饭那会儿，两部手机都扣下。
+还有大人的手机。上海一项问卷里（孩子三到六岁），大人看得久的，孩子也常看得久，谁影响谁，看不出来。 [2]关机和吃饭那会儿，两部手机都扣下。
 
 ### 做饭那二十分钟，一台平板三个娃
 
-> 做饭顶一阵，演完再换人。
+> 做饭时平板顶一阵，演完一集再换人。
 
-做晚饭时让平板顶一阵，很多家都这样。开锅前挑一集饭好之前能演完的，关掉自动播放，平板离灶台远、你瞟得到。演完她来摆筷子。
+做晚饭时让平板顶一阵，很多家都这样。开火前挑一集，饭好之前能演完的。关掉自动播放，平板离灶台远、你瞟得到。演完她来摆筷子。
 
 不想开屏就放[站里的德语广播剧](/zh/hoerspiel/)（四岁左右起），能只听十五分钟。
 
-三个孩子一台，只定一条：一集放到一半，谁也不换，大的要看别的、小的想换台，都等演完。大的想看长的，等小的睡了。
+三个孩子一台，只定一条：一集放到一半，谁也不换。大的想看长的，等小的睡了。
 
 轮到下一个的时候：
 
@@ -132,7 +148,11 @@
 - de: „Die Folge gehört noch ihr, die nächste suchst du aus.“
 - en: “This one’s hers. You choose the next.”
 
-官方的数：三岁以下，德国建议最好完全不用屏幕，中国卫健委 2025 年指南写完全不接触；3–6 岁，德国建议最好别天天看，一天最多 30 分钟。 [3] [4]
+官方的数：
+
+三岁以下，德国建议最好完全不用屏幕，中国卫健委 2025 年指南写完全不接触。
+
+3–6 岁，德国建议最好别天天看，一天最多 30 分钟。 [3] [4]
 
 ### 你们家是哪一种
 
@@ -141,7 +161,7 @@
 **挑一种，先试一样**
 
 - **要是晚上只有你一个大人** 自动播放关掉，挑一集短的，开看前说一次。 “这一集完了你按停，过来帮我摆筷子。”
-- **要是看短视频、打游戏** 没有片尾就造一个：一局、三条视频，或一个看得见的闹钟。开看前让她指给你看到哪儿算完。 “你说是哪一局，打完就关。”
+- **要是看短视频、打游戏** 没有片尾就造一个：一局、三条视频，或一个看得见的闹钟。开看前让她自己指：到哪儿算完。 “你说，打完哪一局就关？”
 - **要是白天老人帮着带** 只请爷爷奶奶、外公外婆帮一件事：一集演完按个暂停。 “这一集完了，麻烦您帮我按个停。”
 - **要是你想让她看动画学中文** 学龄前看中文动画学不学得会，我们没查到研究。九个月大的美国婴儿光看中文录像，分辨中文语音没进步，和真人面对面才有。 [5]看完陪她聊两句。 “小狐狸在水里怕不怕？讲给我听。”
 
@@ -151,9 +171,9 @@
 
 **一天一两分钟**
 
-第一天只看，不动手。
+第一天只看，不改。
 
-1. 今晚不改，只记一句：闹起来时片子停在哪儿，下一集是自己跳的还是谁点的。
+1. 今晚先不改，开头那两步明后天再做。只记一句：闹起来时片子停在哪儿，下一集是自己跳的还是谁点的。
 2. 开看之前，在她常看的应用里找到自动播放，关掉。
 3. 开看前蹲下来，手指比个“1”。 “看一集，这一集完了就关。”
 4. 快完时扣下手机，坐过去看最后两分钟。
@@ -169,7 +189,7 @@
 
 > 睡眠、眼睛、发育让你们担心，问儿科医生。
 
-孩子的睡眠、眼睛或发育让你们担心时，请去问儿科医生。
+担心孩子的睡眠、眼睛或发育，去问儿科医生。
 
 跟儿科医生，第一句：
 
@@ -177,7 +197,9 @@
 - de: „So lange schaut sie ungefähr am Tag, und wir machen uns Sorgen um ihren Schlaf.“
 - en: “This is roughly how long she watches each day, and we’re worried about her sleep.”
 
-**说的是你自己：**每天为屏幕吵到撑不住，或者火上来怕自己动手，现在就打电话，半夜也打。德国：0800 111 0 111，夜里也有人接。人在中国：12356。 [6]
+**说的是你自己：**每天为屏幕吵到撑不住，或者火上来怕自己动手，现在就打电话，半夜也打。
+
+德国：0800 111 0 111，夜里也有人接。人在中国：12356。 [6]
 
 - TelefonSeelsorge (在德国)：0800 111 0 111 · 夜里也有人接，什么都可以说。免费，不用报名字 · 全天 · 德语
 - Elterntelefon (在德国)：0800 111 0 550 · 当爸妈的撑不住了。免费，不用报名字 · 只在周一、三、五 9–17 点，周二、四 9–19 点有人接 · 德语
@@ -222,7 +244,9 @@
 - Nächste Folge
 - Gezeichnet ist eine Reaktion. Bei euch kann’s anders sein.
 
-„Eine Folge, dann essen wir.“ So war’s abgemacht. Um zwanzig vor sieben ist das Essen fertig, die Folge aber nicht. Xiaoya, Tobias und ihre drei Kinder sind erfunden. Die kleinen Zahlen führen zur Quelle, alles ohne Zahl ist Erfahrung und unsere Meinung.
+„Eine Folge, dann essen wir“, war abgemacht. Jetzt ist das Essen fertig und die Folge nicht: ausmachen oder warten? Hier steht, was ihr vor dem Start sagt und wer beim Ausschalten entscheidet. Dazu sieben Tage mit je einem kleinen Schritt.
+
+*Xiaoya, Tobias und ihre drei Kinder sind erfunden. Die kleinen Zahlen führen zur Quelle, alles ohne Zahl ist Erfahrung und unsere Meinung.*
 
 ### Wenn es gerade kracht
 
@@ -240,43 +264,57 @@
 
 > Essen fertig, Fuchs im Wasser. Aus, wieder an, 40 Minuten.
 
-Der Reiskocher klickt. Der Kleine, anderthalb, trommelt mit dem Löffel, der Große, acht, wartet aufs Tablet. Mila, vier, sitzt auf dem Sofa, und der Fuchs will gerade über den Fluss.
+Zwanzig vor sieben. Der Reiskocher klickt, die Folge läuft noch.
 
-> Xiaoya: “米拉，吃饭了。关了啊。” (Mila, Essen ist fertig. Ich mach aus.)  
+Der Kleine, anderthalb, trommelt mit dem Löffel. Der Große, acht, wartet aufs Tablet. Mila, vier, sitzt auf dem Sofa, und der Fuchs im Film will gerade über den Fluss.
+
+> Xiaoya: „Mila, Essen ist fertig. Ich mach aus.“ (米拉，吃饭了。关了啊。)  
 > Tobias: „Ach komm, noch fünf Minuten. Du hast eine Folge gesagt.“  
 > Xiaoya: „Ihr Bruder wartet. Heute fünf Minuten, und morgen?“  
 > Tobias: „Mach mir mal in der 89. Minute den Fernseher aus. Da flipp ich auch aus.“  
 
-Der Löffel fliegt, Xiaoya drückt auf Aus. Mila schreit: „Der Fuchs ist im Wasser!“ Tobias macht wieder an, die nächste Folge läuft schon. Erst vierzig Minuten später ist das Tablet weg, und Mila schläft weinend ein.
+Der Löffel fliegt, Xiaoya drückt auf Aus. Mila schreit: „Der Fuchs ist im Wasser!“
+
+Tobias macht wieder an, die nächste Folge startet von selbst. Erst vierzig Minuten später ist das Tablet weg, und Mila schläft weinend ein.
 
 Für Xiaoya zählt: Beim Essen ist Schluss. Sie hat nach der Arbeit gekocht. Gibt sie heute fünf Minuten dazu, heißt es morgen am Herd wieder „nur noch fünf“.
 
-Für Tobias zählt die eine Folge. Wer mittendrin ausmacht, bricht selbst die Abmachung. Warum sollte Mila beim nächsten Mal noch an „eine Folge“ glauben? Dann lieber lauwarmes Essen.
+Für Tobias zählt die eine Folge. Wer mittendrin ausmacht, bricht selbst die Abmachung. Warum sollte Mila beim nächsten Mal noch an „eine Folge“ glauben? Dann isst er lieber lauwarm.
 
-Was würdet ihr tun? Eins geht für beide, vor dem Start: gucken, wie lang die Folge ist. Passt sie nicht mehr vors Essen, nehmt eine kürzere.
+Was würdet ihr tun?
+
+Eins könnt ihr beide, noch vor dem Start: gucken, wie lang die Folge ist. Passt sie nicht mehr vors Essen, nehmt eine kürzere.
 
 ### Heute Abend: Der Fuchs darf ankommen
 
 > Autoplay aus, in Folgen rechnen, sie drückt selbst.
 
-Aus fünf Minuten wurden vierzig, weil die nächste Folge von selbst startete. Genau das sei das Schwerste, sagten Eltern in einer Studie aus Seattle immer wieder. Dazu haben 28 Familien mit kleinen Kindern zwei Wochen mitgeschrieben: War das Video von selbst aus, gab es weniger Theater, als wenn Mama oder Papa ausschaltete. Nach „gleich ist Schluss“ waren die Kinder eher verstimmter, vielleicht weil man warnt, wenn man Ärger erwartet. [1] Mitschriften sind kein Experiment, vorwarnen dürft ihr trotzdem.
+Aus fünf Minuten wurden vierzig, weil die nächste Folge von selbst startete. Genau das sei das Schwerste, sagten Eltern in einer Studie aus Seattle immer wieder.
+
+28 Familien mit kleinen Kindern haben dort zwei Wochen mitgeschrieben. War das Video von selbst aus, gab es weniger Theater, als wenn Mama oder Papa ausschaltete. Nach „gleich ist Schluss“ waren die Kinder eher schlechter gelaunt, vielleicht weil man warnt, wenn man Ärger erwartet. [1]
+
+Ob es am Vorwarnen lag, zeigen Mitschriften nicht. Ihr dürft also weiter vorwarnen.
 
 1. Vor dem Start das Autoplay ausschalten.
-2. In Folgen rechnen: „Vorbei“ verstehen Kleine, die Uhr noch nicht. „Nach der Folge ist Schluss.“
+2. In Folgen rechnen: „Vorbei“ verstehen kleine Kinder, die Uhr noch nicht. „Nach der Folge ist Schluss.“
 
 ### Donnerstag klappt’s, am Samstag gibt’s Tränen
 
 > Einmal klappt’s, einmal fließen Tränen. Der Plan bleibt.
 
-Am Donnerstag passt die Länge. „Die Folge noch, dann essen wir“, sagt Xiaoya. Kurz vor Schluss setzt sich Tobias ohne Handy dazu. Der Abspann läuft, Mila dreht sich zu ihm: „Der Fuchs ist zu Hause.“ Dann drückt sie selbst auf Pause.
+Am Donnerstag passt die Länge. „Die Folge noch, dann essen wir“, sagt Xiaoya. Kurz vor Schluss setzt sich Tobias ohne Handy dazu.
 
-Samstag läuft’s nicht so glatt. Sie will noch eine Folge und weint fünf Minuten. Xiaoya sagt nicht „ausnahmsweise“, sie bleibt einfach neben ihr sitzen. Danach holt Mila das Fuchsbuch. Nächstes Mal gilt wieder derselbe Satz.
+Der Abspann läuft, Mila dreht sich zu ihm: „Der Fuchs ist zu Hause.“ Dann drückt sie selbst auf Pause.
+
+Am Samstag läuft’s nicht so glatt. Mila will noch eine Folge und weint fünf Minuten. Xiaoya sagt nicht „ausnahmsweise“, sie bleibt einfach neben ihr sitzen.
+
+Danach holt Mila das Fuchsbuch. Nächstes Mal gilt wieder derselbe Satz.
 
 ### Beim Ausschalten: Wer hat das letzte Wort?
 
 > Beim Ausschalten entscheidet eine Person. Wer’s anders will, fragt leise.
 
-Wer die Folge abgemacht hat, bleibt bis zum Abspann dran. Der andere hält sich raus und macht nicht wieder an. Allein reicht’s, Autoplay auszumachen.
+Wer die Folge abgemacht hat, bleibt bis zum Abspann dran. Der andere hält sich raus und macht nicht wieder an. Bist du allein, reicht es, Autoplay auszumachen.
 
 Vor dem Start zusammen sagen: 
 
@@ -290,13 +328,13 @@ Der andere will mehr? Leise in der Küche fragen:
 - de: „Darf sie die Folge zu Ende sehen? Du entscheidest.“
 - en: “Can she finish this one? Your call.”
 
-Und eure Handys? Befragung in Shanghai, Kinder von 3 bis 6: Sitzen die Großen lange am Bildschirm, tun es die Kleinen oft auch. Wer wen beeinflusst, ist offen. [2] Beim Ausschalten und beim Essen: beide Handys umdrehen.
+Und eure Handys? Eine Befragung in Shanghai (Kinder von 3 bis 6) zeigt: Sitzen die Großen lange am Bildschirm, tun es die Kleinen oft auch. Wer wen beeinflusst, ist offen. [2] Beim Ausschalten und beim Essen: beide Handys umdrehen.
 
 ### Zwanzig Minuten am Herd, ein Tablet, drei Kinder
 
 > Beim Kochen darf das Tablet helfen. Gewechselt wird erst nach der Folge.
 
-Beim Kochen hält das Tablet kurz die Stellung, das machen viele. Nehmt eine Folge, die vor dem Essen durch ist, Autoplay aus, Tablet weg vom Herd, aber in Sicht. Danach deckt sie den Tisch mit.
+Beim Kochen hält das Tablet kurz die Stellung, das machen viele. Nehmt eine Folge, die vor dem Essen durch ist, und macht Autoplay aus. Das Tablet steht weg vom Herd, aber in Sicht. Danach deckt sie den Tisch mit.
 
 Lieber ohne Bildschirm? [Die Hörspiele auf unserer Seite](/hoerspiel/) sind ab etwa 4 und lassen sich auf 15 Minuten stellen.
 
@@ -308,7 +346,11 @@ Wenn der Nächste dran ist:
 - de: „Die Folge gehört noch ihr, die nächste suchst du aus.“
 - en: “This one’s hers. You choose the next.”
 
-Offiziell: Unter 3 rät das BIÖG am besten zu gar keinem Bildschirm, Chinas Gesundheitskommission (2025) zu überhaupt keinem. Von 3 bis 6 sagt das BIÖG: möglichst nicht täglich, höchstens 30 Minuten am Tag. [3] [4]
+Was offiziell gilt:
+
+Unter 3 rät das Bundesinstitut BIÖG, am besten ganz auf Bildschirme zu verzichten. Chinas Gesundheitskommission (2025) schreibt: überhaupt keiner.
+
+Von 3 bis 6 sagt das BIÖG: möglichst nicht täglich, höchstens 30 Minuten am Tag. [3] [4]
 
 ### Wie läuft’s bei euch?
 
@@ -317,9 +359,9 @@ Offiziell: Unter 3 rät das BIÖG am besten zu gar keinem Bildschirm, Chinas Ges
 **Sucht euch eins aus und probiert es**
 
 - **Wenn du abends allein bist** Autoplay aus, kurze Folge, den Satz einmal vorher. „Nach der Folge drückst du Stopp und hilfst mir beim Tischdecken.“
-- **Wenn es um Kurzvideos oder Spiele geht** Kein Abspann? Baut euch einen: eine Runde, drei Videos oder ein Wecker. Euer Kind zeigt vorher selbst, wo Schluss ist. „Sag du, welche Runde. Dann ist Schluss.“
+- **Wenn es um Kurzvideos oder Spiele geht** Kein Abspann? Baut euch einen: eine Runde, drei Videos oder ein Wecker. Euer Kind zeigt vorher selbst, wo Schluss ist. „Sag du: Nach welcher Runde ist Schluss?“
 - **Wenn tagsüber die Großeltern aufpassen** Bittet Oma und Opa nur um eins: nach der Folge Pause drücken. „Drückst du nach der Folge für mich auf Pause?“
-- **Wenn sie mit Filmen Chinesisch lernen soll** Ob Kindergartenkinder so Chinesisch lernen? Keine Studie gefunden. Bei neun Monate alten US-Babys brachten Mandarin-Aufnahmen allein nichts fürs Unterscheiden der Laute, echte Menschen schon. [5] Redet hinterher kurz drüber. „Hatte der Fuchs Angst im Wasser? Erzähl mal.“
+- **Wenn sie mit Filmen Chinesisch lernen soll** Ob Kindergartenkinder so Chinesisch lernen? Dazu haben wir keine Studie gefunden. Bei neun Monate alten US-Babys brachten Mandarin-Aufnahmen allein nichts fürs Unterscheiden der Laute, echte Menschen schon. [5] Redet hinterher kurz drüber. „Hatte der Fuchs Angst im Wasser? Erzähl mal.“
 
 ### Sieben Tage, jeden Tag ein Schritt
 
@@ -329,7 +371,7 @@ Offiziell: Unter 3 rät das BIÖG am besten zu gar keinem Bildschirm, Chinas Ges
 
 Am ersten Tag guckt ihr nur zu.
 
-1. Nichts ändern, nur merken: Wo ist der Film, wenn das Theater losgeht? Lief die Folge von selbst an?
+1. Nichts ändern, die zwei Schritte von ganz oben kommen morgen und übermorgen. Nur merken: Wo ist der Film, wenn das Theater losgeht? Lief die Folge von selbst an?
 2. Vor dem Start in ihrer liebsten App das Autoplay ausschalten.
 3. In die Hocke, einen Finger hoch. „Eine Folge. Danach ist Schluss.“
 4. Kurz vor Schluss Handy weg und mitschauen.
@@ -353,7 +395,9 @@ Der erste Satz in der Praxis:
 - de: „So lange schaut sie ungefähr am Tag, und wir machen uns Sorgen um ihren Schlaf.“
 - en: “This is roughly how long she watches each day, and we’re worried about her sleep.”
 
-**Wenn es um euch geht:** Streitet ihr jeden Tag bis zur Erschöpfung oder habt Angst, zuzuschlagen, ruft jetzt an, auch mitten in der Nacht. In Deutschland: 0800 111 0 111, auch nachts. In China: 12356. [6]
+**Wenn es um euch geht:** Streitet ihr jeden Tag bis zur Erschöpfung oder habt Angst, zuzuschlagen, ruft jetzt an, auch mitten in der Nacht.
+
+In Deutschland: 0800 111 0 111, auch nachts. In China: 12356. [6]
 
 - TelefonSeelsorge (In Deutschland): 0800 111 0 111 · auch nachts, über alles. Kostenlos, ohne Namen · rund um die Uhr · Deutsch
 - Elterntelefon (In Deutschland): 0800 111 0 550 · wenn ihr als Eltern nicht mehr könnt. Kostenlos, ohne Namen · nur Mo, Mi, Fr 9–17 Uhr; Di, Do 9–19 Uhr · Deutsch
@@ -398,7 +442,9 @@ Der erste Satz in der Praxis:
 - Next episode
 - One reaction, drawn. Yours may differ.
 
-“One episode, then dinner.” That was the deal. At twenty to seven dinner is ready and the episode isn’t. Xiaoya, Tobias and their three children are made up. A small number takes you to the source; anything without one is experience and our own view.
+“One episode, then dinner.” That was the deal. Now dinner is ready and the episode isn’t: switch it off, or wait? This is about what to say before it starts, and who decides at switch-off. Then seven days, one small step each.
+
+*Xiaoya, Tobias and their three children are made up. The small numbers take you to the source; anything without one is experience and our own view.*
 
 ### When it’s kicking off right now
 
@@ -416,26 +462,36 @@ Der erste Satz in der Praxis:
 
 > Dinner ready, fox in the river. Off, on again, 40 minutes.
 
-The rice cooker clicks off. The eighteen-month-old bangs a spoon, the eight-year-old wants the tablet, and on the sofa four-year-old Mila watches a little fox about to cross a river.
+Twenty to seven. The rice cooker clicks off, and the episode is still running.
 
-> Xiaoya: “米拉，吃饭了。关了啊。” (Mila, dinner’s ready. I’m turning it off.)  
-> Tobias: „Ach komm, noch fünf Minuten. Du hast eine Folge gesagt.“ (Oh, five more minutes. You said one episode.)  
-> Xiaoya: „Ihr Bruder wartet. Heute fünf Minuten, und morgen?“ (Her brother’s waiting. Five minutes today, and tomorrow?)  
-> Tobias: „Mach mir mal in der 89. Minute den Fernseher aus. Da flipp ich auch aus.“ (Switch the telly off on me in the 89th minute. I’d lose it too.)  
+The eighteen-month-old bangs a spoon, the eight-year-old wants the tablet, and on the sofa four-year-old Mila watches a little fox about to cross a river.
 
-The spoon goes flying, Xiaoya presses off and Mila screams: „Der Fuchs ist im Wasser!“ (The fox is in the water!) Tobias turns it back on; the next episode is already playing. Forty minutes later the tablet goes away, and Mila cries herself to sleep.
+> Xiaoya: “Mila, dinner’s ready. I’m turning it off.” (米拉，吃饭了。关了啊。)  
+> Tobias: “Oh, five more minutes. You said one episode.” („Ach komm, noch fünf Minuten. Du hast eine Folge gesagt.“)  
+> Xiaoya: “Her brother’s waiting. Five minutes today, and tomorrow?” („Ihr Bruder wartet. Heute fünf Minuten, und morgen?“)  
+> Tobias: “Switch the telly off on me in the 89th minute. I’d lose it too.” („Mach mir mal in der 89. Minute den Fernseher aus. Da flipp ich auch aus.“)  
+
+The spoon goes flying, Xiaoya presses off and Mila screams: “The fox is in the water!” („Der Fuchs ist im Wasser!“) 
+
+Tobias turns it back on, and the next episode starts by itself. Forty minutes later the tablet goes away, and Mila cries herself to sleep.
 
 For Xiaoya, dinner means off. She cooked after work. Give five minutes today and tomorrow she’ll hear “five more” at the stove again.
 
 For Tobias the deal is one episode. Stop halfway and it’s the grown-up who broke it. Why would Mila believe “one episode” next time? Better a lukewarm dinner.
 
-Would you switch it off? You can both do one thing before it starts: check how long it is. If it won’t end before dinner, pick a shorter one.
+Would you switch it off?
+
+There’s one thing you can both do before it starts: check how long it is. If it won’t end before dinner, pick a shorter one.
 
 ### Tonight: let the fox get home
 
 > Autoplay off, count episodes, let her press pause.
 
-Five minutes became forty because the next episode started by itself. Parents in a Seattle study kept naming that as the hardest part. In diaries from 28 families with little ones, a video that ended by itself caused less fuss than a parent switching it off. Children were more upset after “nearly time” warnings, perhaps because we warn when we expect trouble. [1] Diaries aren’t experiments; you can still warn her.
+Five minutes became forty because the next episode started by itself. Parents in a Seattle study kept naming that as the hardest part.
+
+For two weeks, 28 families with little ones kept diaries. A video that ended by itself caused less fuss than a parent switching it off. Children were more upset after “nearly time” warnings, perhaps because we warn when we expect trouble. [1]
+
+Diaries can’t show the warning was to blame; you can still warn her.
 
 1. Turn autoplay off before it starts.
 2. Count episodes: little ones get “it’s over” long before they can read a clock. “After this episode it’s off.”
@@ -444,9 +500,13 @@ Five minutes became forty because the next episode started by itself. Parents in
 
 > One good night, one in tears. The plan stays.
 
-On Thursday the length fits. “This episode, then it’s dinner,” says Xiaoya. Near the end Tobias sits down with Mila, phone away. At the credits she turns to him: „Der Fuchs ist zu Hause.“ (The fox is home.) Then she presses pause herself.
+On Thursday the length fits. “This episode, then it’s dinner,” says Xiaoya. Near the end Tobias sits down with Mila, phone away.
 
-Saturday isn’t so smooth: she wants another and cries five minutes. Xiaoya doesn’t say “just this once”, she just sits with her. Then Mila fetches the fox book. Next time: same sentence, before they start.
+At the credits she turns to him: “The fox is home.” („Der Fuchs ist zu Hause.“)  Then she presses pause herself.
+
+Saturday isn’t so smooth. Mila wants another and cries for five minutes. Xiaoya doesn’t say “just this once”, she just sits with her.
+
+Then Mila fetches the fox book. Next time: same sentence, before they start.
 
 ### At switch-off, who has the last word?
 
@@ -466,13 +526,13 @@ If the other wants to give more, ask quietly in the kitchen:
 - de: „Darf sie die Folge zu Ende sehen? Du entscheidest.“
 - en: “Can she finish this one? Your call.”
 
-And your phones? A Shanghai survey (ages three to six): where adults were long on screens, children often were too. Who leads whom, it can’t say. [2] At switch-off and dinner, phones face down.
+And your phones? In a Shanghai survey (ages three to six), where adults were long on screens, children often were too. Who leads whom, it can’t say. [2] At switch-off and dinner, phones face down.
 
 ### Twenty minutes at the stove, one tablet, three kids
 
 > The tablet can help while you cook. Swap only when the episode ends.
 
-While you cook, the tablet holds the fort, as in lots of homes. Pick an episode that ends before dinner, autoplay off, tablet in sight but away from the cooker. Then she helps lay the table.
+While you cook, the tablet holds the fort, as in lots of homes. Pick an episode that ends before dinner and turn autoplay off. Keep the tablet in sight but away from the cooker. Then she helps lay the table.
 
 No screen? [Our audio plays](/en/hoerspiel/) are in German, from about 4, and can run for just 15 minutes.
 
@@ -484,7 +544,11 @@ When it’s the next one’s turn:
 - de: „Die Folge gehört noch ihr, die nächste suchst du aus.“
 - en: “This one’s hers. You choose the next.”
 
-Officially: under 3, BIÖG says ideally no screen at all, China’s Health Commission (2025) none whatsoever. From 3 to 6, BIÖG: ideally not daily, at most 30 minutes a day. [3] [4]
+What the official advice says:
+
+Under 3, Germany’s federal institute (BIÖG) says ideally no screen at all, China’s Health Commission (2025) none whatsoever.
+
+From 3 to 6, BIÖG says ideally not daily, at most 30 minutes a day. [3] [4]
 
 ### What’s it like at yours?
 
@@ -493,7 +557,7 @@ Officially: under 3, BIÖG says ideally no screen at all, China’s Health Commi
 **Pick one and try it**
 
 - **If you’re on your own in the evening** Autoplay off, a short episode, the sentence once beforehand. “When it’s over, you press stop and help me lay the table.”
-- **If it’s short videos or games** No credits? Make an ending: one round, three videos or a timer. Your child shows you beforehand where it stops. “You tell me which round. Then it’s off.”
+- **If it’s short videos or games** No credits? Make an ending: one round, three videos or a timer. Your child shows you beforehand where it stops. “You tell me: after which round is it off?”
 - **If grandparents look after them in the day** Ask them for just one thing: press pause when it ends. “Could you press pause for me when this one ends?”
 - **If you want cartoons to teach her Chinese** Do pre-schoolers learn Chinese that way? We found no study. In nine-month-old US babies, recorded Mandarin alone did nothing for telling sounds apart; live sessions did. [5] Chat about it afterwards. “Was the fox scared in the water? Tell me.”
 
@@ -505,7 +569,7 @@ Officially: under 3, BIÖG says ideally no screen at all, China’s Health Commi
 
 Day one, you only watch.
 
-1. Change nothing. Just notice where the story is when the fuss starts, and whether the episode started by itself.
+1. Change nothing; the two steps at the top come tomorrow and the day after. Just notice where the story is when the fuss starts, and whether the episode started by itself.
 2. Before it starts, switch autoplay off in her favourite app.
 3. Crouch down and hold up one finger. “One episode. Then it’s off.”
 4. Near the end, phone down, watch with her.
@@ -529,7 +593,9 @@ First sentence at the surgery:
 - de: „So lange schaut sie ungefähr am Tag, und wir machen uns Sorgen um ihren Schlaf.“
 - en: “This is roughly how long she watches each day, and we’re worried about her sleep.”
 
-**If it’s about you:** if the daily fight is wearing you out, or you’re afraid you’ll hit out, ring now, even in the middle of the night. In Germany: 0800 111 0 111, at night too. In China: 12356. [6]
+**If it’s about you:** if the daily fight is wearing you out, or you’re afraid you’ll hit out, ring now, even in the middle of the night.
+
+In Germany: 0800 111 0 111, at night too. In China: 12356. [6]
 
 - TelefonSeelsorge (In Germany): 0800 111 0 111 · at night too, about anything. Free, no name needed · round the clock · German
 - Elterntelefon (In Germany): 0800 111 0 550 · when you can’t go on as a parent. Free, no name needed · only Mon, Wed, Fri 9 am–5 pm; Tue, Thu 9 am–7 pm · German

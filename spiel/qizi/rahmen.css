@@ -1,0 +1,51 @@
+/* 育儿网这份拷贝自己加的：回去的那一行、第一关上的开始按钮、完整版的去处。其余样式都是原件的（qizi.css）。 */
+:root { color-scheme:light; }
+[hidden] { display:none !important; }
+#root { width:100%; display:flex; justify-content:center; }
+#leiste { width:100%; max-width:540px; display:flex; align-items:center; justify-content:space-between; gap:10px;
+  min-height:44px; padding:6px 14px 0; padding-top:max(6px, env(safe-area-inset-top)); }
+#heim { display:inline-flex; align-items:center; min-height:44px; font-size:15px; font-weight:700; color:#1f6051; text-decoration:none; }
+#heim:hover { text-decoration:underline; }
+#leiste #qzpChip { position:static !important; width:44px !important; height:44px !important; flex:none; }
+/* 手指按得准（44），字看得清 */
+header .pill { min-width:44px; min-height:44px; }
+header .pill#stars { color:#7d5514; }
+#leiste .ttl { flex:1; margin:0; min-width:0; text-align:center; font-size:17px; font-weight:700; color:#96500f; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+header { padding-top:4px; }
+.knoepfe { display:flex; gap:7px; }
+#backBtn { visibility:visible; }
+#backBtn.weg { visibility:hidden; }
+#brett { position:relative; }
+/* 棋盘上那颗大绿圆：就是原来地图里「看一看」的图 */
+#los { position:absolute; inset:0; margin:auto; width:46%; height:max-content; border:none; background:none; padding:0;
+  cursor:pointer; font-family:inherit; display:flex; flex-direction:column; align-items:center; gap:4px; }
+#los img { width:100%; height:auto; display:block; filter:drop-shadow(0 8px 14px rgba(90,60,20,.3)); animation:pinbob2 1.6s ease-in-out infinite; }
+#los span { background:#FBF9F4; color:#5a4326; font-size:20px; font-weight:800; line-height:1.2; padding:7px 20px; border-radius:999px;
+  box-shadow:0 3px 8px rgba(120,80,20,.2); white-space:nowrap; }
+#los:active img { transform:scale(.95); }
+#los:focus-visible, #heim:focus-visible, #mehr a:focus-visible { outline:3px solid #1f6051; outline-offset:3px; border-radius:14px; }
+#btns { min-height:52px; }
+a.big { display:inline-block; text-decoration:none; }
+/* 地图：只留第一章那一段路 */
+.qzSeg { border-radius:22px; overflow:hidden; }
+.qzLvs { align-items:flex-start; margin-top:3%; }
+.qzLv { width:17%; min-width:0; }
+.qzLv span { white-space:normal; line-height:1.25; }
+/* 德文、英文的字长：气泡小一号，按钮不撑字距，两个按钮才排得进一行 */
+html:not([lang^="zh"]) .big { letter-spacing:0; padding:12px 18px; }
+html:not([lang^="zh"]) .qzPlank span { font-size:clamp(11px,2.1vw,17px); letter-spacing:0; white-space:nowrap; }
+html:not([lang^="zh"]) .qzPlank { width:88%; }
+@media (max-width:480px) { html:not([lang^="zh"]) #bubble { font-size:16px; line-height:1.45; } html:not([lang^="zh"]) .big { font-size:16px; padding:12px 16px; } }
+#mehr { width:100%; text-align:center; margin:2px 0 10px; color:#6b5230; }
+#mehr p { font-size:15px; line-height:1.55; }
+#mehr .wege { display:flex; flex-wrap:wrap; justify-content:center; gap:6px 18px; margin:2px 0; }
+#mehr a { display:inline-flex; align-items:center; min-height:44px; font-size:16px; font-weight:700; color:#1f6051; }
+#mehr #mehrKlein, #stimme { font-size:13px; color:#7d6640; line-height:1.55; }
+#stimme { text-align:center; margin-top:16px; }
+.ohne { padding:16px; text-align:center; }
+@media (max-width:480px) { header { padding:4px 10px 6px; } }
+@media (prefers-reduced-motion:reduce) { #los img { animation:none; } }
+html:not([lang^="zh"]) a.big { padding:12px 30px; }
+/* 棋盘下面：这是试玩版，App 做好了下载放这里 */
+#app { margin:16px auto 0; padding:14px 18px; max-width:420px; text-align:center; border:1.5px dashed #d8b98a; border-radius:18px; background:#fffdf8; color:#5a4326; }
+#app h2 { margin:0 0 4px; font-size:17px; } #app p { margin:0; font-size:15px; line-height:1.5; }

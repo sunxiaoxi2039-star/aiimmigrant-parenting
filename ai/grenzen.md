@@ -76,15 +76,23 @@
 - 她信吗
 - 一格一个晚上。指针画的是个意思，不是量出来的。
 
-气头上一句话出去了，两个大人接下来怎么办，第二天又怎么办。这一篇不判谁对，只说：气头上怎么先不定罚，话说大了怎么改，怎么不变成一个发话、一个收回。约纳斯、晓雯和五岁的艾玛是编的，这样的晚上不是。话主要照上小学前后的孩子写。带小数字的句子，点开就是出处；不带的，是过日子的经验，或者我们自己的看法。
+孩子把遥控器扔了，你脱口而出：“一个月不许看！”这一篇讲：气头上怎么先不定罚，话说大了怎么改，两个大人怎么不变成一个发话、一个收回。
+
+*约纳斯、晓雯和艾玛是编的，这样的晚上可是真的。话主要照上小学前后的孩子写。小数字点开是出处；没有数字的，是过日子的经验，或者我们的看法。*
 
 ### 万一：气得快动手了
 
 1. 先别定罚，也别碰她。手里的东西放下，退一步。
 2. 看一眼她待的地方安不安全，再去隔壁一分钟。走之前说一句：“我火气上来了。我去喝口水，马上回来。”
 3. **有几样不算后果，谁气头上都别用：**关在屋里、阳台上、门外；赶出门；不给饭吃。
-(后面两条，是给两种要紧的时候写的。用不上，直接往下看。)
-4. 已经动了手：先退开，请另一个大人过来。看看她伤着没有；有伤、没精神、叫不醒，打 112。没事，今天也打个电话：0800 111 0 111（德语），夜里也有人接。人在中国：有伤、没精神、叫不醒，打 120；想找人说话打 12356。
+(后面两条，是给两种要紧的时候写的。用不上，跳过就行。)
+4. 已经动了手：先退开，请另一个大人过来。
+
+看看她伤着没有；有伤、没精神、叫不醒，打 112。
+
+没事，今天也打个电话：0800 111 0 111（德语），夜里也有人接。
+
+人在中国：有伤、没精神、叫不醒，打 120；想找人说话打 12356。
 5. 她说不想活、弄伤自己、不敢回家：马上打 112 或 110（在中国打 120 或 110）。
 
 - TelefonSeelsorge (在德国)：0800 111 0 111 · 夜里也有人接。占线就换 0800 111 0 222 或者 116 123 · 全天 · 德语
@@ -103,13 +111,15 @@
 
 (晚上的客厅。小桌上一个遥控器背面朝上扣着。左边门口，浅棕头发的爸爸抱着胳膊；右边门口，黑头发的妈妈扶着门框。后墙那扇门开着一条缝，一个五岁左右的孩子穿着睡衣、光着脚站在里面，手里拎着一只布兔子。)
 
-约纳斯刚进门，自行车头盔还夹在胳膊底下。晓雯开了一下午会，这会儿站在灶台前。五岁的艾玛在看动画片，第三集。
+爸爸约纳斯刚进门，自行车头盔还夹在胳膊底下。妈妈晓雯开了一下午会，这会儿站在灶台前。五岁的艾玛在看动画片，第三集。
 
 “最后一集”，约纳斯说了两遍。第三遍，他走过去按了关。艾玛尖叫，遥控器飞出去，电池滚到沙发底下。
 
-> 约纳斯：„Noch einmal, und es gibt einen Monat kein Fernsehen!“（再闹，一个月不许看动画片！）  
+> 约纳斯：“再闹，一个月不许看动画片！” („Noch einmal, und es gibt einen Monat kein Fernsehen!“)  
 
-艾玛闹得更凶。„Gut. Ein Monat.“（好，一个月。）他装回电池，把遥控器扣在桌上。三遍好话，换来一个飞出去的遥控器。不这么说，还能怎么说？他想。
+艾玛闹得更凶。约纳斯装回电池，把遥控器扣在桌上：“好，一个月。” („Gut. Ein Monat.“) 
+
+三遍好话，换来一个飞出去的遥控器。他想：不这么说，还能怎么说？
 
 晓雯没说话。她看见女儿哭得打嗝。今晚轮到她哄睡。
 
@@ -117,16 +127,18 @@
 
 > 艾玛：“妈妈，看一集，就一集。”  
 
-晓雯朝阳台看了一眼。一个月，她想，他自己也守不住。
+晓雯朝阳台看了一眼。她想：一个月，他自己也守不住。
 
 > 晓雯：“就一集。”  
 
 约纳斯晾完衣服出来，电视响着，艾玛缩在妈妈胳膊底下。
 
-> 约纳斯：„Ich hab gerade einen Monat gesagt.“（我刚说了一个月。）  
-> 晓雯：„Den hältst du doch selbst nicht durch.“（你自己也守不住。）  
+> 约纳斯：“我刚说了一个月。” („Ich hab gerade einen Monat gesagt.“)  
+> 晓雯：“你自己也守不住。” („Den hältst du doch selbst nicht durch.“)  
 
-**晓雯觉得自己在帮忙收场：一个月，他自己也守不住。约纳斯只看见自己当着孩子被推翻了。**艾玛眼睛盯着屏幕，学到的是第三件事：这个不行，就去问另一个。
+**晓雯觉得自己在帮忙收场。约纳斯只看见自己当着孩子被推翻了。**
+
+艾玛眼睛盯着屏幕，学到的是第三件事：这个不行，就去问另一个。
 
 ### 气头上，先不定罚
 
@@ -142,11 +154,13 @@
 - de: „Darüber reden wir nach dem Essen.“
 - en: “We’ll talk about this after dinner.”
 
-这不是放过她，是告诉她：有事，现在不定。火小一点，你定得出自己守得住的。饭后就说，别拖到明天。
+这么说不等于放过她。她会知道：有事，现在不定。火小一点，你才定得出自己守得住的。饭后就说，别拖到明天。
 
-**旁边那一个：不当场改口。**两个方向都算：别当场拆，也别当场加码。**只有一种例外：对方要动手，或者要把她关到门外、阳台上，马上拦。**想接手，就说：“我来。”
+**旁边那一个：不当场改口。**别当场拆，也别当场加码。想接手，就说：“我来。”
 
-**已经说了“一个月”？** 别硬撑，也别偷偷松。自己当面改小。她几岁，挑一句：
+**只有一种例外：对方要动手，或者要把她关到门外、阳台上，马上拦。**
+
+**已经说了“一个月”？** 别硬撑，也别偷偷松。自己当面改小。孩子几岁，挑一句：
 
 **她几岁？**
 
@@ -154,13 +168,17 @@
 - 上小学：刚才那个一个月，我收回。算数的是：今晚不看，明天照常，看完你自己关。 / Den Monat von vorhin nehm ich zurück. Aber heute bleibt der Fernseher aus. Morgen wie immer, und du machst selbst aus.
 - 十几岁：我刚才说一个月，说过头了。饭后我们定一个两边都做得到的。 / Einen Monat, das war übertrieben. Nach dem Essen machen wir was aus, das wir beide schaffen.
 
-为什么当面改：一个月多半守不住。守到第五天松了口，她学到的是闹得够久就行；当面改，她看到的是大人说话当回事，说过头了会认。（这是我们推的，没查到有人量过。沾边的一项实验（量的是同一个妈妈，不是两个大人）：小孩缠着要人理时，她有时训、有时好好搭理，缠得更多、更难受。 [1]）
+为什么当面改？一个月多半守不住。守到第五天松了口，她学到的是：闹得够久就行。当面改，她看到的是：大人说话当回事，说过头了会认。
+
+这是我们推的，没查到有人量过。有一项沾边的实验，量的是同一个妈妈，没量两个大人：小孩缠着要人理时，她有时训、有时好好搭理，孩子缠得更多、更难受。 [1]
 
 ### 她睡了以后，五分钟
 
-> 发话的先认分量，松口的再认松口，然后一起定一条。
+> 发话的先认说重了，松口的再认松了口，然后一起定一条。
 
-两个人都不气了再开口，手机扣下。不翻旧账，只说今晚。**发话的那个可以先说。**不是因为错得多，是这一句最好放下。接着是另一个：一人一半，各说各的。
+两个人都不气了再开口，手机扣下。不翻旧账，只说今晚。
+
+**发话的那个可以先说。**跟谁错得多没关系，只是“一个月”这句最好放下。接着是另一个。一人一半，各说各的。
 
 她睡了，两个人还僵着：先递这一句：
 
@@ -171,7 +189,7 @@
 1. 发话的那个：只说自己罚重了，不扯对方。 “一个月我守不住。那是气话。” / „Einen Monat halte ich nicht durch. Das war die Wut.“
 2. 松口的那个：只说自己松口那一下。 “我没问你就让她看了。这一下是我不对。” / „Ich hab’s ihr erlaubt, ohne dich zu fragen. Das war mein Fehler.“
 3. 一起定明天这一条：一件事，当晚就能完，跟这事有关，两个人都做得到。 “看一集就关，她自己按。遥控器再飞，今晚归大人，明天还是她按。” / „Nach einer Folge ist Schluss, sie macht den Fernseher selber aus. Fliegt die Fernbedienung noch mal, gehört sie heute uns, morgen darf sie wieder selbst ausschalten.“
-4. 再定一个以后的规矩。 “当着她，不改对方的话。要改，两个人一起跟她说。” / „Vor ihr kippt keiner die Ansage vom anderen. Wenn wir was ändern, sagen wir’s ihr zusammen.“
+4. 再定一个以后的规矩。 “当着她，不改对方的话。要改，两个人一起跟她说。” / „Vor ihr fällt keiner dem anderen in den Rücken. Wenn wir was ändern, sagen wir’s ihr zusammen.“
 
 **哪半句会把五分钟搅黄？点一下划掉**
 
@@ -189,7 +207,9 @@
 
 > 五问过不了，换一句做得到的。
 
-话出口以前，先问自己五句：跟这件事有关吗？不怪她、不羞她、不让她疼吗？分量合理吗？对她有帮助吗？你真做得到吗？前四句，是《正面管教》作者尼尔森给“逻辑后果”定的标准 [2]，第五句是我们加的。
+话出口以前，先问自己五句：跟这件事有关吗？不怪她、不羞她、不让她疼吗？分量合理吗？对她有帮助吗？你真做得到吗？
+
+前四句，是《正面管教》作者尼尔森给“逻辑后果”定的标准， [2]第五句是我们加的。
 
 **这句狠话，卡在哪一问？**
 
@@ -240,18 +260,20 @@
 对方不吭声的时候：
 
 - zh: “我这一半说完了。你的，想好了再说。”
-- de: „Das war mein Teil. Sag deins, wenn du so weit bist.“
+- de: „Das war mein Teil. Deinen kannst du sagen, wenn du so weit bist.“
 - en: “That’s my part. Tell me yours when you’re ready.”
 
 **家里两个孩子。**谁惹的事，后果归谁；别一个闹，两个一起罚。
 
-**就你一个人。**五分钟照样开，对着纸：今天那句守得住吗？守不住，明早自己改小。改好的那一句贴在冰箱上，下回气头上照着念。
+**就你一个人。**那五分钟，对着纸：今天那句守得住吗？守不住，明早自己改小。改好的那一句贴在冰箱上，下回气头上照着念。
 
 ### 挑个好时候，和她定一条
 
 > 好时候定一条，后果让她挑。
 
-周末，谁都不饿不气的时候，挑一件天天吵的事。后果让她从两三个里挑，大人吼了怎么办，也定一条。两国法律都写了：照她懂事到哪一步，定事情要听听她的意见。 [3] [4]
+周末，谁都不饿不气的时候，挑一件天天吵的事。后果让她从两三个里挑。大人吼了怎么办，也定一条。
+
+两国法律都写了：照她懂事到哪一步，定事情要听听她的意见。 [3] [4]
 
 **拼一条我们家的规矩**
 
@@ -283,14 +305,16 @@
 
 > 她去找妈妈再要一集，这回两边一个答案。
 
-早上穿鞋的时候，约纳斯说：„Gestern hab ich einen Monat gesagt, das war zu viel. Heute Abend eine Folge, und du machst den Fernseher selber aus.“ 艾玛抬起头：„Echt?“
+早上穿鞋的时候，约纳斯说：“昨天说一个月，说多了。今晚看一集，看完你自己关。” („Gestern hab ich einen Monat gesagt, das war zu viel. Heute Abend eine Folge, und du machst den Fernseher selber aus.“) 
+
+艾玛抬起头：“真的？” („Echt?“) 
 
 晚上，一集放完，艾玛没按。她抱着遥控器，先看爸爸，又看妈妈，走到妈妈跟前。
 
 > 艾玛：“妈妈，再一集？”  
 > 晓雯：“这事我和爸爸一起定的，问我也一样。”  
 
-她扁了扁嘴，遥控器又飞了出去。这回谁也没喊。晓雯捡起来，扣在桌上。
+艾玛扁了扁嘴，遥控器又飞了出去。这回谁也没喊。晓雯捡起来，扣在桌上。
 
 > 晓雯：“今天它归我们了。明天你又可以自己关。”  
 
@@ -302,7 +326,11 @@
 
 > 天天吵、动过手、怕自己动手：今天就打电话。
 
-**她说不想活、弄伤自己、不敢回家：别等，马上打 112 或 110（在中国打 120 或 110）。**下面有一条对上了，也该有人来搭把手：几乎天天为这个吵；罚着罚着动了手，或者把她关起来；你们吵到摔东西，或者一个怕另一个；她在幼儿园、学校里也经常出问题，拖了很久。最后这一条照联邦公共卫生研究所的说法 [5]，前面几条是我们的看法。
+**她说不想活、弄伤自己、不敢回家：别等，马上打 112 或 110（在中国打 120 或 110）。**
+
+下面有一条对上了，也该有人来搭把手：几乎天天为这个吵；罚着罚着动了手，或者把她关起来；你们吵到摔东西，或者一个怕另一个；她在幼儿园、学校里也经常出问题，拖了很久。
+
+最后这一条照联邦公共卫生研究所的说法 [5]，前面几条是我们的看法。
 
 找人，从一句话开始。德国的教育咨询处（Erziehungsberatungsstelle）不收钱，两个人可以一起去。 [6]
 
@@ -312,7 +340,9 @@
 - de: „Wir streiten ständig darüber, wie wir mit unserem Kind umgehen, und brauchen Beratung.“
 - en: “We keep arguing about how to handle our child, and we’d like some advice.”
 
-**要是挨打、被吓唬的是你，**这就不是两个人怎么说话的事了。正在发生，打 110。不在眼前时：女性打 116 016，全天有人，可以请中文口译 [7]；男性打 0800 123 99 00，德语 [8]。
+**要是挨打、被吓唬的是你，**这就不是两个人怎么说话的事了。正在发生，打 110。
+
+不在眼前时：女性打 116 016，全天有人，可以请中文口译 [7]；男性打 0800 123 99 00，德语 [8]。
 
 - Elterntelefon (在德国)：0800 111 0 550 · 当爸妈的撑不住了。免费，不用报名字 · 只在周一、三、五 9–17 点，周二、四 9–19 点有人接 · 德语
 - Nummer gegen Kummer (在德国)：116 111 · 孩子自己打的 · 只在周一到周六 14–20 点有人接 · 德语
@@ -333,15 +363,27 @@
 
 > 跟事有关的叫后果，没关系的就是惩罚。
 
-同一颗球，三种结局。球撞翻了杯子，水洒她一身：这是**自然后果**，大人什么也没做。球收到明天：这是**逻辑后果**，大人定的，跟这事有关。一个月不许看动画片：跟球没关系，就是**惩罚**。
+她在屋里踢球，三种结局。
+
+球撞翻了杯子，水洒她一身：这是**自然后果**，大人什么也没做。
+
+球收到明天：这是**逻辑后果**，大人定的，跟这事有关。
+
+一个月不许看动画片：跟球没关系，就是**惩罚**。
 
 自然后果只能用在伤不了人的地方。马路边、药、开水旁边，没有“让她自己尝一回”。
 
-孩子怎么看？215 个十岁左右的孩子，和其中 168 个孩子的妈妈，给想出来的场景打分。和惹的事有关的限制，孩子觉得跟轻罚一样管用，但更能接受。 [9]量的是看法，不是后来听不听。
+孩子怎么看？215 个十岁左右的孩子，和其中 168 个孩子的妈妈，给想出来的场景打分。
 
-154 个家长课的随机试验合起来看：课里教了自然后果、逻辑后果的，孩子捣乱减得更多；教正强化、夸奖的也是。长期效果只有其中 42 个试验能比，哪一招都没更突出。这是拿不同的课比出来的，不能说单用后果就灵。 [10]
+和惹的事有关的限制，孩子觉得跟轻罚一样管用，但更能接受。 [9]量的是看法，没量后来听不听。
 
-德国联邦公共卫生研究所写：看得懂、讲得通的界限让孩子心里有底。 [11]早期帮助国家中心讲发脾气的那一页写：界限只设必要的那些，别为发脾气本身罚孩子。 [12]
+154 个家长课的随机试验合起来看：课里教了自然后果、逻辑后果的，孩子捣乱减得更多；教正强化、夸奖的也是。
+
+长期效果只有其中 42 个试验能比，哪一招都没更突出。这是拿不同的课比出来的，不能说单用后果就灵。 [10]
+
+德国联邦公共卫生研究所写：看得懂、讲得通的界限，让孩子心里有底。 [11]
+
+国家早期帮助中心讲发脾气的那一页写：界限只设必要的那些，别为发脾气本身罚孩子。 [12]
 
 ### 常听到的几句，站得住吗
 
@@ -368,28 +410,48 @@
 
 译文：孩子有权得到照料和教育，其中不得有暴力、体罚、精神上的伤害，以及其他有损尊严的做法。
 
-起草的人解释过为什么没把一切惩罚都禁掉：那样的话，父母连扣零花钱、不让看原本让看的节目都不行了。同一份说明里，当着朋友、全班让孩子出丑算精神上的伤害，对孩子极端冷淡也可能造成这样的伤害。 [24]所以在德国不能说“罚孩子违法”；禁的是打、羞辱、让她心里受伤的做法。
+起草的人解释过，为什么没把一切惩罚都禁掉：那样的话，父母连扣零花钱、不让看原本让看的节目都不行了。
 
-关起来呢？父母有权定孩子待在哪儿 [25]；可把人锁起来，刑法里有剥夺人身自由这一条。 [27]家里禁足到什么程度算过线，没查到官方说法。
+同一份说明里，当着朋友、全班让孩子出丑，算精神上的伤害。对孩子极端冷淡，也可能造成这样的伤害。 [24]
+
+所以在德国不能说“罚孩子违法”。禁的是打、羞辱、让她心里受伤的做法。
+
+关起来呢？父母有权定孩子待在哪儿。 [25]可把人锁起来，刑法里有剥夺人身自由这一条。 [27]家里禁足到什么程度算过线，没查到官方说法。
 
 **中国法律, 反家庭暴力法 第十二条** [28]
 
 > 未成年人的监护人应当以文明的方式进行家庭教育，依法履行监护和教育职责，不得实施家庭暴力。
 
-什么算家庭暴力，同一部法第二条有交代：除了打，还有限制人身自由、经常性谩骂和恐吓。 [28]最高法的解释把让人“冻饿”也算了进去。 [29]教育部写给幼儿园老师和家长的《3-6岁儿童学习与发展指南》里有：“不要打骂幼儿，以免他因害怕惩罚而说谎”。 [30]中国的未成年人保护法还写了：不满八岁的孩子，不许让他处于没人看护的状态。 [31]
+什么算家庭暴力，同一部法第二条有交代：除了打，还有限制人身自由、经常性谩骂和恐吓。 [28]最高法的解释把让人“冻饿”也算了进去。 [29]
 
-**两个大人意见不一呢？**德国写了：要设法达成一致；对孩子很重要的事谈不拢，一方可以请家庭法院把这一件事交给一个人定。 [23] [32]指的是对孩子很重要的事，不是看不看动画片。中国写的是父母双方共同参与，分居、离异的要互相配合；住在一起的意见不一怎么办，没查到条文。 [4]
+教育部写给幼儿园老师和家长的《3-6岁儿童学习与发展指南》里有：“不要打骂幼儿，以免他因害怕惩罚而说谎”。 [30]
+
+未成年人保护法还写了：不满八岁的孩子，不许让他处于没人看护的状态。 [31]
+
+**两个大人意见不一呢？**
+
+德国写了：要设法达成一致；对孩子很重要的事谈不拢，一方可以请家庭法院把这一件事交给一个人定。 [23] [32]看不看动画片，不算这种事。
+
+中国写的是父母双方共同参与，分居、离异的要互相配合。住在一起的意见不一怎么办，没查到条文。 [4]
 
 ### 几本书，顶在哪儿
 
-> 书在“后果是不是惩罚”上顶着。
+> 几本书说法不一：后果算不算惩罚？
 
 - 正面管教 · Positive Discipline：后果要跟事情有关、尊重人、合理、帮得上忙，缺一样就不算。
 - P.E.T.父母效能训练 · Familienkonferenz：后果也是一种罚。罚，整个不要。
 
-**“后果”是办法，还是换了名字的惩罚？**尼尔森分得开；戈登一系把逻辑后果、暂停也算进伤人的惩罚。 [33]尼尔森自己还写过一篇《别再用逻辑后果了（至少几乎不用）》，劝大人和孩子一起找办法。 [34]尼尔森也提醒：别让惩罚换个名字叫后果。
+**“后果”是办法，还是换了名字的惩罚？**
 
-**暂停（短暂离开）呢？**巴伐利亚州社会部的手册赞成，但管得很窄：少用；用在打人、咬人、揪头发、说难听话这类事上，事先讲好；几岁就几分钟。 [13]丹麦家庭治疗师尤尔担心，孩子听成的是“我们有冲突，是你的错”，他建议一家人一起停一停。 [35]
+尼尔森分得开。戈登一系把逻辑后果、暂停也算进伤人的惩罚。 [33]
+
+尼尔森还写过一篇《别再用逻辑后果了（至少几乎不用）》，劝大人和孩子一起找办法。 [34]尼尔森也提醒：别让惩罚换个名字叫后果。
+
+**暂停（短暂离开）呢？**
+
+巴伐利亚州社会部的手册赞成，但管得很窄：少用；用在打人、咬人、揪头发、说难听话这类事上，事先讲好；几岁就几分钟。 [13]
+
+丹麦家庭治疗师尤尔担心，孩子听成的是“我们有冲突，是你的错”。他建议一家人一起停一停。 [35]
 
 - 正面管教 · Positive Discipline (https://parenting.aiimmigrant.de/zh/books/p16/): 想立规矩. 和善而坚定：后果少用，多和孩子一起找办法。我们读的是作者网站上的文章，不是整本书。
 - 如何说孩子才会听 · So sag ich’s meinem Kind (https://parenting.aiimmigrant.de/zh/books/p09/): 想少罚几次. 第三章讲几种不靠惩罚的办法。我们读的是出版社的试读和一项研究里的归纳。
@@ -443,8 +505,8 @@
 - Da seid ihr euch wohl einig: Ihr wollt beide, dass sie hört. Und keiner will jeden Tag darüber streiten.
 - Worum es wirklich geht: Hat „nur eine Folge“ den Abend gerettet, oder ist einer dem anderen in den Rücken gefallen?
 - Ein Schritt für heute Abend: Nur gedacht? „Darüber reden wir nach dem Essen.“
-  - Der Monat ist raus: Noch zu retten: „Den Monat hab ich im Ärger gesagt. Heute bleibt der Fernseher aus.“ (Sie schläft? Sag: „Den Monat halte ich eh nicht durch, das war die Wut. Fünf Minuten?“)
-  - Du stehst daneben: Nicht kippen (droht Schlagen oder Gefahr: sofort dazwischen), sonst nur: „Okay. Wir reden, wenn sie schläft.“
+  - Der Monat ist raus: Noch zu retten: „Den Monat hab ich im Ärger gesagt. Heute bleibt der Fernseher aus.“ (Sie schläft? Sag: „Den Monat halte ich eh nicht durch, das war die Wut. Hast du fünf Minuten?“)
+  - Du stehst daneben: Nicht umwerfen (bei Schlägen oder Gefahr sofort dazwischengehen), nur sagen: „Okay. Wir reden, wenn sie schläft.“
 
 - Schieb mal: Wie lange?
 - heute
@@ -491,15 +553,23 @@
 - Glaubt sie dir?
 - Ein Kästchen, ein Abend. Tachos nur zur Anschauung.
 
-Ein Satz im Zorn ist raus. Was machen die zwei Erwachsenen dann, und was am nächsten Tag? Wer recht hat, entscheiden wir hier nicht. Es geht darum, in der Wut erst mal nichts zu verkünden, zu große Ansagen kleiner zu machen und nicht in „Einer bestraft, der andere hebt es wieder auf“ zu rutschen. Jonas, Xiaowen und die fünfjährige Emma haben wir erfunden, solche Abende nicht. Die Sätze passen vor allem für Kinder rund um den Schulstart. Steht hinter einem Satz eine kleine Zahl, führt sie zur Quelle. Ohne Zahl ist es Erfahrung aus dem Alltag oder unsere eigene Meinung.
+Die Fernbedienung fliegt, und dir rutscht raus: „Einen Monat kein Fernsehen!“ Hier geht es um drei Dinge: wie du in der Wut erst mal nichts verkündest, wie du eine zu große Ansage wieder kleiner machst und wie ihr verhindert, dass einer bestraft und der andere es wieder aufhebt.
+
+*Jonas, Xiaowen und Emma sind erfunden, solche Abende nicht. Die Sätze passen vor allem für Kinder rund um den Schulstart. Die kleinen Zahlen führen zur Quelle. Ohne Zahl ist es Erfahrung aus dem Alltag oder unsere eigene Meinung.*
 
 ### Nur für den Notfall: kurz davor, zuzuschlagen
 
 1. Verkünde jetzt nichts und fass dein Kind nicht an. Leg weg, was du in der Hand hast, und geh einen Schritt zurück.
 2. Schau kurz, ob dein Kind sicher ist. Dann geh für eine Minute nach nebenan. Sag vorher noch: „Ich merk, ich werd gleich laut. Ich hol mir kurz ein Wasser, bin gleich wieder da.“
 3. **Das sind keine Konsequenzen, für niemanden:** im Zimmer oder auf dem Balkon einsperren, vor die Tür setzen, Essen streichen.
-(Die letzten zwei Punkte sind für zwei ernste Fälle. Trifft keiner zu, lies einfach weiter.)
-4. Falls du schon zugeschlagen hast: Geh auf Abstand und hol den anderen Erwachsenen dazu. Schau, ob dein Kind verletzt ist. Ist es verletzt, wirkt es schlapp oder lässt es sich nicht wecken: 112. Auch wenn nichts ist, ruf noch heute an: 0800 111 0 111, auch nachts. In China: Ist es verletzt, schlapp oder nicht wach zu kriegen: 120. Zum Reden: 12356.
+(Die letzten zwei Punkte sind für zwei ernste Fälle. Trifft keiner zu, überspring sie einfach.)
+4. Falls du schon zugeschlagen hast: Geh auf Abstand und hol den anderen Erwachsenen dazu.
+
+Schau, ob dein Kind verletzt ist. Ist es verletzt, wirkt es schlapp oder lässt es sich nicht wecken: 112.
+
+Auch wenn nichts ist, ruf noch heute an: 0800 111 0 111, auch nachts.
+
+In China: Ist es verletzt, schlapp oder nicht wach zu kriegen: 120. Zum Reden: 12356.
 5. Sagt dein Kind, dass es nicht mehr leben will, verletzt es sich selbst oder traut es sich nicht nach Hause: sofort 112 oder 110 (in China 120 oder 110).
 
 - TelefonSeelsorge (In Deutschland): 0800 111 0 111 · Auch nachts geht jemand ran. Wenn besetzt ist: 0800 111 0 222 oder 116 123 · rund um die Uhr · Deutsch
@@ -518,34 +588,38 @@ Du hast Angst, dass du zuschlägst? 0800 111 0 111, auch nachts. In China: 12356
 
 (Abends im Wohnzimmer. Auf dem kleinen Tisch liegt die Fernbedienung mit der Rückseite nach oben. Links in der Tür steht der Papa mit hellbraunem Haar, die Arme verschränkt; rechts die Mama mit schwarzem Haar, die Hand am Rahmen. Hinten steht eine Tür einen Spalt offen, darin ein etwa fünfjähriges Kind im Schlafanzug, barfuß, mit einem Stoffhasen.)
 
-Jonas kommt gerade rein, den Fahrradhelm noch unterm Arm. Xiaowen saß den ganzen Nachmittag in Meetings und steht jetzt am Herd. Emma, fünf, schaut eine Trickserie, die dritte Folge.
+Papa Jonas kommt gerade rein, den Fahrradhelm noch unterm Arm. Mama Xiaowen saß den ganzen Nachmittag in Meetings und steht jetzt am Herd. Emma, fünf, schaut eine Trickserie, die dritte Folge.
 
 „Das ist die letzte“, sagt Jonas, zweimal. Beim dritten Mal geht er hin und drückt auf Aus. Emma kreischt, die Fernbedienung fliegt, die Batterien rollen unters Sofa.
 
 > Jonas: „Noch einmal, und es gibt einen Monat kein Fernsehen!“  
 
-Emma wird noch lauter. „Gut. Ein Monat.“ Er setzt die Batterien wieder ein und legt die Fernbedienung auf den Tisch, Tasten nach unten. Dreimal freundlich, und dann fliegt das Ding. Was hätte er denn sonst sagen sollen?
+Emma wird noch lauter. „Gut. Ein Monat“, sagt Jonas. Er setzt die Batterien wieder ein und legt die Fernbedienung auf den Tisch, Tasten nach unten.
+
+Dreimal freundlich, und dann fliegt das Ding. Was hätte er denn sonst sagen sollen?
 
 Xiaowen sagt nichts. Sie sieht, wie ihre Tochter weint, bis sie Schluckauf hat. Heute bringt sie Emma ins Bett.
 
 Viertel vor acht, nach dem Baden, schleicht Emma mit ihrem Stoffhasen heran.
 
-> Emma: “妈妈，看一集，就一集。” („Mama, nur eine Folge.“)  
+> Emma: „Mama, nur eine Folge.“ (妈妈，看一集，就一集。)  
 
 Xiaowen schaut Richtung Balkon. Einen Monat, denkt sie, das hält er selbst nicht durch.
 
-> Xiaowen: “就一集。” („Nur eine.“)  
+> Xiaowen: „Nur eine.“ (就一集。)  
 
 Als Jonas mit der Wäsche reinkommt, läuft der Fernseher, und Emma liegt unter Mamas Arm.
 
 > Jonas: „Ich hab gerade einen Monat gesagt.“  
 > Xiaowen: „Den hältst du doch selbst nicht durch.“  
 
-**Xiaowen glaubt, sie rettet die Lage: Einen Monat hält er selbst nicht durch. Jonas sieht nur, dass sie ihm vor dem Kind in den Rücken gefallen ist.** Emma schaut auf den Bildschirm und lernt etwas Drittes: Geht es beim einen nicht, frag den anderen.
+**Xiaowen glaubt, sie rettet die Lage. Jonas sieht nur, dass sie ihm vor dem Kind in den Rücken gefallen ist.**
+
+Emma schaut auf den Bildschirm und lernt etwas Drittes: Geht es beim einen nicht, frag den anderen.
 
 ### In der Wut: nichts verkünden
 
-> In der Wut nur die Sache stoppen. Was folgt, kommt nach dem Essen.
+> In der Wut nur die Sache stoppen. Was daraus folgt, besprecht ihr nach dem Essen.
 
 „Wenn wir laut werden“ rät, [beim Schreien keine Konsequenzen anzukündigen](/szenen/schreien/#buecher). Hier geht es von da aus weiter.
 
@@ -557,9 +631,11 @@ Die Wut steigt, noch ist nichts gesagt:
 - de: „Darüber reden wir nach dem Essen.“
 - en: “We’ll talk about this after dinner.”
 
-Damit ist sie nicht aus dem Schneider. Du sagst ihr: Darüber reden wir noch, aber nicht jetzt. Wenn du dich abgeregt hast, fällt dir etwas ein, das du auch durchhältst. Gleich nach dem Essen, nicht erst morgen.
+Damit ist sie nicht aus dem Schneider. Sie weiß: Darüber reden wir noch, aber nicht jetzt. Wenn du dich abgeregt hast, fällt dir etwas ein, das du auch durchhältst. Mach es gleich nach dem Essen, nicht erst morgen.
 
-**Wer daneben steht: die Ansage nicht vor dem Kind kippen.** Das gilt in beide Richtungen: nicht kippen, aber auch nicht draufsatteln. **Eine Ausnahme: Will der andere zuschlagen oder das Kind vor die Tür oder auf den Balkon sperren, geh sofort dazwischen.** Willst du übernehmen, sag: „Komm, ich mach das kurz.“
+**Wer daneben steht: die Ansage nicht vor dem Kind kippen.** Aber auch nicht draufsatteln. Willst du übernehmen, sag: „Komm, ich mach das kurz.“
+
+**Eine Ausnahme: Will der andere zuschlagen oder das Kind vor die Tür oder auf den Balkon sperren, geh sofort dazwischen.**
 
 **Der Monat ist schon raus?** Zieh ihn nicht stur durch und weich nicht heimlich auf. Sag offen, dass das zu viel war, und kürz die Strafe. Wie alt ist euer Kind?
 
@@ -569,13 +645,17 @@ Damit ist sie nicht aus dem Schneider. Du sagst ihr: Darüber reden wir noch, ab
 - Grundschule: Den Monat von vorhin nehm ich zurück. Aber heute bleibt der Fernseher aus. Morgen wie immer, und du machst selbst aus. / 刚才那个一个月，我收回。算数的是：今晚不看，明天照常，看完你自己关。
 - Teenager: Einen Monat, das war übertrieben. Nach dem Essen machen wir was aus, das wir beide schaffen. / 我刚才说一个月，说过头了。饭后我们定一个两边都做得到的。
 
-Warum offen: Einen Monat hält man meistens nicht durch. Gibst du am fünften Tag nach, lernt sie: Lange genug Theater, dann klappt’s. Machst du ihn offen kleiner, sieht sie: Was gesagt ist, zählt, und wenn es zu viel war, sagt man das. (Das folgern wir, gemessen hat es niemand. Etwas Verwandtes: Reagierte dieselbe Mutter im Versuch auf Quengeln mal mit Schimpfen, mal freundlich, quengelten die Kinder mehr und waren unglücklicher. Zwei Erwachsene wurden nicht untersucht. [1])
+Warum offen? Einen Monat hält man meistens nicht durch. Gibst du am fünften Tag nach, lernt sie: Lange genug Theater, dann klappt’s. Machst du ihn offen kleiner, sieht sie: Was gesagt ist, zählt, und wenn es zu viel war, sagt man das.
+
+Das folgern wir, eine Messung dazu haben wir nicht gefunden. Es gibt einen verwandten Versuch mit derselben Mutter, nicht mit zwei Erwachsenen: Reagierte sie auf Quengeln mal mit Schimpfen, mal freundlich, quengelten die Kinder mehr und waren unglücklicher. [1]
 
 ### Wenn sie schläft: fünf Minuten
 
-> Erst sagt, wer verhängt hat: zu groß. Dann der andere: ohne dich. Dann eine Regel.
+> Wer die Strafe verhängt hat, sagt: Das war zu viel. Wer nachgegeben hat, sagt: Ich hab dich nicht gefragt. Dann eine Regel zusammen.
 
-Erst reden, wenn keiner mehr kocht, Handys umdrehen. Nichts Altes, nur heute Abend. **Anfangen darf, wer den Satz gesagt hat.** Nicht, weil das der größere Fehler war, sondern weil er sich am leichtesten zurücknehmen lässt. Dann ist der andere dran. Jeder hat einen Teil, und jeder sagt nur seinen.
+Redet erst, wenn keiner mehr wütend ist, und dreht die Handys um. Nichts Altes, nur heute Abend.
+
+**Anfangen darf, wer den Satz gesagt hat.** Wer den größeren Fehler gemacht hat, spielt dabei keine Rolle. Der Monat lässt sich nur am leichtesten zurücknehmen. Dann ist der andere dran. Jeder hat einen Teil, und jeder sagt nur seinen.
 
 Sie schläft, ihr schweigt euch an: zuerst dieser Satz: 
 
@@ -586,7 +666,7 @@ Sie schläft, ihr schweigt euch an: zuerst dieser Satz:
 1. Wer den Monat verkündet hat: nur sagen, dass es zu viel war, nichts über den anderen. „Einen Monat halte ich nicht durch. Das war die Wut.“ / “一个月我守不住。那是气话。”
 2. Wer nachgegeben hat: nur über das eigene Nachgeben. „Ich hab’s ihr erlaubt, ohne dich zu fragen. Das war mein Fehler.“ / “我没问你就让她看了。这一下是我不对。”
 3. Zusammen die Regel für morgen: eine Sache, noch am selben Abend erledigt, mit dem Anlass verbunden, für beide machbar. „Nach einer Folge ist Schluss, sie macht den Fernseher selber aus. Fliegt die Fernbedienung noch mal, gehört sie heute uns, morgen darf sie wieder selbst ausschalten.“ / “看一集就关，她自己按。遥控器再飞，今晚归大人，明天还是她按。”
-4. Und eine Regel für euch beide. „Vor ihr kippt keiner die Ansage vom anderen. Wenn wir was ändern, sagen wir’s ihr zusammen.“ / “当着她，不改对方的话。要改，两个人一起跟她说。”
+4. Und eine Regel für euch beide. „Vor ihr fällt keiner dem anderen in den Rücken. Wenn wir was ändern, sagen wir’s ihr zusammen.“ / “当着她，不改对方的话。要改，两个人一起跟她说。”
 
 **Welche Hälfte macht wieder Streit daraus? Antippen und streichen**
 
@@ -604,7 +684,9 @@ Am nächsten Morgen: Wer den Monat verkündet hat, sagt es ihr, der andere steht
 
 > Wenn ein Satz die fünf Fragen nicht schafft: tauschen gegen einen, der hält.
 
-Bevor du eine Konsequenz ankündigst, fünf Fragen: Hat sie mit der Sache zu tun? Kommt sie ohne Vorwurf, Beschämung und Schmerz aus? Ist sie angemessen? Hilft sie dem Kind? Hältst du sie wirklich durch? Die ersten vier sind die Kriterien, die Jane Nelsen, Autorin von „Positive Discipline“, für logische Folgen nennt [2], die fünfte ist von uns.
+Bevor du eine Konsequenz ankündigst, fünf Fragen: Hat sie mit der Sache zu tun? Kommt sie ohne Vorwurf, Beschämung und Schmerz aus? Ist sie angemessen? Hilft sie dem Kind? Hältst du sie wirklich durch?
+
+Die ersten vier nennt Jane Nelsen, Autorin von „Positive Discipline“, als Kriterien für logische Folgen. [2] Die fünfte ist von uns.
 
 **Sortieren: Wo hakt der Satz?**
 
@@ -618,7 +700,7 @@ Die fünfte Frage vergisst man am leichtesten: Sag nur, was du morgen Abend noch
 
 ### Und wenn es nicht glattläuft?
 
-> Ist ihr egal, sie weint, sie fragt den anderen: je ein Satz.
+> Es ist ihr egal, sie weint, sie fragt den anderen: je ein Satz.
 
 **Sie sagt: „Ist mir doch egal.“** Nicht nachlegen. „Okay. Die Fernbedienung gehört heute trotzdem mir.“
 
@@ -655,22 +737,26 @@ Direkt nach dem Schrei:
 Wenn der andere schweigt: 
 
 - zh: “我这一半说完了。你的，想好了再说。”
-- de: „Das war mein Teil. Sag deins, wenn du so weit bist.“
+- de: „Das war mein Teil. Deinen kannst du sagen, wenn du so weit bist.“
 - en: “That’s my part. Tell me yours when you’re ready.”
 
 **Zwei Kinder.** Die Konsequenz trägt, wer es angestellt hat. Nicht beide bestrafen, weil eins tobt.
 
-**Du bist allein.** Die fünf Minuten machst du auf Papier: Kann ich das, was ich heute gesagt habe, wirklich durchziehen? Wenn nicht, sag morgen früh offen, dass es zu viel war, und kürz es. Den neuen Satz an den Kühlschrank und beim nächsten Mal ablesen.
+**Du bist allein.** Die fünf Minuten machst du auf Papier: Kann ich das, was ich heute gesagt habe, wirklich durchziehen? Wenn nicht, sag morgen früh offen, dass es zu viel war, und kürz es.
+
+Häng den neuen Satz an den Kühlschrank und lies ihn beim nächsten Mal ab.
 
 ### In einem guten Moment: zusammen eine Regel
 
 > In einem guten Moment eine Regel, und was passiert, sucht sie aus.
 
-Am Wochenende, wenn keiner Hunger hat und keiner sauer ist, nehmt euch etwas vor, worüber es jeden Tag kracht. Was dann passiert, darf das Kind aus zwei, drei Vorschlägen aussuchen, und für den Fall, dass ein Erwachsener laut wird, gibt es auch eine Regel. Nach dem deutschen und dem chinesischen Gesetz soll das Kind dabei mitreden, so weit es dafür schon alt und reif genug ist. [3] [4]
+Nehmt euch am Wochenende, wenn keiner Hunger hat und keiner sauer ist, etwas vor, worüber es jeden Tag kracht. Was dann passiert, darf das Kind aus zwei, drei Vorschlägen aussuchen. Wird ein Erwachsener laut, gibt es dafür auch eine Regel.
+
+Nach dem deutschen und dem chinesischen Gesetz soll das Kind dabei mitreden, so weit es dafür schon alt und reif genug ist. [3] [4]
 
 **Baut eure Regel**
 
-Viermal tippen, was passiert, sucht euer Kind aus. Die Regel steht auf Deutsch und Chinesisch da, zum Schicken oder für den Kühlschrank.
+Viermal tippen. Was passiert, sucht euer Kind aus. Die Regel steht auf Deutsch und Chinesisch da, zum Schicken oder für den Kühlschrank.
 
 - Worum geht es?
   - Fernseher aus: Wenn nach der Folge nicht ausgemacht wird / 看完动画片不肯关的时候
@@ -698,16 +784,18 @@ Ruf dein Kind gleich dazu: Es wählt aus, was passiert, dann lest ihr die Regel 
 
 > Sie geht zur Mama und will noch eine, und diesmal gibt es nur eine Antwort.
 
-Beim Schuheanziehen sagt Jonas: „Gestern hab ich einen Monat gesagt, das war zu viel. Heute Abend eine Folge, und du machst den Fernseher selber aus.“ Emma schaut hoch: „Echt?“
+Beim Schuheanziehen sagt Jonas: „Gestern hab ich einen Monat gesagt, das war zu viel. Heute Abend eine Folge, und du machst den Fernseher selber aus.“
+
+Emma schaut hoch: „Echt?“
 
 Abends ist die Folge zu Ende, und Emma macht nicht aus. Die Fernbedienung im Arm, schaut sie erst zu Papa, dann zu Mama, und geht zu Mama.
 
-> Emma: “妈妈，再一集？” („Mama, noch eine?“)  
-> Xiaowen: “这事我和爸爸一起定的，问我也一样。” („Das haben Papa und ich zusammen ausgemacht. Bei mir kriegst du dieselbe Antwort.“)  
+> Emma: „Mama, noch eine?“ (妈妈，再一集？)  
+> Xiaowen: „Das haben Papa und ich zusammen ausgemacht. Bei mir kriegst du dieselbe Antwort.“ (这事我和爸爸一起定的，问我也一样。)  
 
 Sie zieht eine Schnute, und wieder fliegt die Fernbedienung. Diesmal brüllt keiner. Xiaowen hebt sie auf und legt sie auf den Tisch, Tasten nach unten.
 
-> Xiaowen: “今天它归我们了。明天你又可以自己关。” („Heute gehört sie uns. Morgen darfst du wieder selbst ausschalten.“)  
+> Xiaowen: „Heute gehört sie uns. Morgen darfst du wieder selbst ausschalten.“ (今天它归我们了。明天你又可以自己关。)  
 
 Emma weint eine Weile, keiner von beiden nimmt etwas zurück. Dann kommt sie mit dem Stoffhasen und will eine Geschichte. Danach ist die Tür zu, davor liegt eine kleine Socke.
 
@@ -717,7 +805,11 @@ Emma weint eine Weile, keiner von beiden nimmt etwas zurück. Dann kommt sie mit
 
 > Jeden Tag Streit, schon zugeschlagen, Angst vor dir selbst: heute anrufen.
 
-**Sagt dein Kind, dass es nicht mehr leben will, verletzt es sich selbst oder traut es sich nicht nach Hause: nicht warten, sofort 112 oder 110 (in China 120 oder 110).** Auch sonst gilt: Trifft eins davon zu, holt euch jemanden: Ihr streitet fast jeden Tag deswegen. Beim Strafen wurde schon geschlagen oder eingesperrt. Beim Streiten fliegen Sachen, oder einer hat Angst vor dem anderen. Im Kindergarten oder in der Schule gibt es schon lange immer wieder Ärger. Der letzte Punkt folgt dem Bundesinstitut für Öffentliche Gesundheit [5], die anderen sind unsere Einschätzung.
+**Sagt dein Kind, dass es nicht mehr leben will, verletzt es sich selbst oder traut es sich nicht nach Hause: nicht warten, sofort 112 oder 110 (in China 120 oder 110).**
+
+Holt euch auch jemanden, wenn eins davon zutrifft: Ihr streitet fast jeden Tag deswegen. Beim Strafen wurde schon geschlagen oder eingesperrt. Beim Streiten fliegen Sachen, oder einer hat Angst vor dem anderen. Im Kindergarten oder in der Schule gibt es schon lange immer wieder Ärger.
+
+Der letzte Punkt folgt dem Bundesinstitut für Öffentliche Gesundheit [5], die anderen sind unsere Einschätzung.
 
 Anfangen kann man mit einem Satz. Die Erziehungsberatungsstelle kostet nichts, und ihr könnt zu zweit hingehen. [6]
 
@@ -727,7 +819,9 @@ Am Telefon oder an der Tür, der erste Satz:
 - de: „Wir streiten ständig darüber, wie wir mit unserem Kind umgehen, und brauchen Beratung.“
 - en: “We keep arguing about how to handle our child, and we’d like some advice.”
 
-**Wirst du selbst geschlagen oder bedroht,** geht es nicht mehr darum, wie ihr miteinander redet. Passiert es gerade: 110. Sonst: Frauen wählen die 116 016, rund um die Uhr, auch mit Dolmetscherin für Chinesisch [7]; Männer die 0800 123 99 00, auf Deutsch [8].
+**Wirst du selbst geschlagen oder bedroht,** geht es nicht mehr darum, wie ihr miteinander redet. Passiert es gerade: 110.
+
+Sonst: Frauen wählen die 116 016, rund um die Uhr, auch mit Dolmetscherin für Chinesisch [7]; Männer die 0800 123 99 00, auf Deutsch [8].
 
 - Elterntelefon (In Deutschland): 0800 111 0 550 · Wenn du als Mutter oder Vater nicht mehr kannst. Kostenlos und anonym · nur Mo, Mi, Fr 9–17 Uhr, Di, Do 9–19 Uhr · Deutsch
 - Nummer gegen Kummer (In Deutschland): 116 111 · Hier rufen Kinder selbst an · nur Mo–Sa 14–20 Uhr · Deutsch
@@ -748,15 +842,27 @@ Am Telefon oder an der Tür, der erste Satz:
 
 > Was mit der Sache zu tun hat, heißt logische Folge. Alles andere ist Strafe.
 
-Ein Ball, drei Ausgänge. Er stößt ein Glas um, und Emma ist nass: eine **natürliche Folge**, kein Erwachsener hat etwas getan. Der Ball ist bis morgen weg: eine **logische Folge**, von euch festgelegt, mit der Sache verbunden. Einen Monat kein Fernsehen: hat mit dem Ball nichts zu tun, also **Strafe**.
+Emma schießt im Zimmer einen Ball. Drei Ausgänge.
 
-Natürliche Folgen nur da, wo nichts passieren kann. Am Straßenrand, bei Medikamenten, bei kochendem Wasser gibt es kein „Soll sie es mal selbst merken“.
+Der Ball stößt ein Glas um, und Emma ist nass: eine **natürliche Folge**, kein Erwachsener hat etwas getan.
 
-Und wie sehen Kinder das? 215 Kinder um die zehn und 168 ihrer Mütter bewerteten ausgedachte Situationen. Eine Grenze, die zum Anlass passt, fanden die Kinder so wirksam wie eine leichte Strafe, aber annehmbarer. [9] Gemessen wurde die Meinung, nicht, ob sie später folgen.
+Der Ball ist bis morgen weg: eine **logische Folge**, von euch festgelegt, mit der Sache verbunden.
 
-In 154 Studien mit Zufallsgruppen zu Elternkursen wirkten Kurse stärker, wenn sie natürliche und logische Folgen vermittelten; dasselbe galt für positive Verstärkung und Lob. Für die längere Sicht ließen sich nur 42 davon vergleichen, da stach nichts heraus. Verglichen wurden verschiedene Kurse, also heißt das nicht: Konsequenzen allein reichen. [10]
+Einen Monat kein Fernsehen: hat mit dem Ball nichts zu tun, also **Strafe**.
 
-Das Bundesinstitut für Öffentliche Gesundheit schreibt: Verständliche und nachvollziehbare Grenzen geben Sicherheit, Halt und Orientierung. [11] Das Nationale Zentrum Frühe Hilfen rät beim Thema Wutanfälle: nur so viele Grenzen wie nötig, und für den Wutanfall selbst nicht bestrafen. [12]
+Natürliche Folgen taugen nur da, wo nichts passieren kann. Am Straßenrand, bei Medikamenten, bei kochendem Wasser gibt es kein „Soll sie es mal selbst merken“.
+
+Und wie sehen Kinder das? 215 Kinder um die zehn und 168 ihrer Mütter bewerteten ausgedachte Situationen.
+
+Eine Grenze, die zum Anlass passt, fanden die Kinder so wirksam wie eine leichte Strafe, aber annehmbarer. [9] Gemessen wurde die Meinung, nicht, ob sie später folgen.
+
+Forscher haben 154 Studien mit Zufallsgruppen zu Elternkursen ausgewertet. Kurse wirkten stärker, wenn sie natürliche und logische Folgen vermittelten; dasselbe galt für positive Verstärkung und Lob.
+
+Für die längere Sicht ließen sich nur 42 davon vergleichen, da stach nichts heraus. Verglichen wurden verschiedene Kurse. Dass Konsequenzen allein reichen, heißt das nicht. [10]
+
+Das Bundesinstitut für Öffentliche Gesundheit schreibt: Verständliche und nachvollziehbare Grenzen geben Sicherheit, Halt und Orientierung. [11]
+
+Das Nationale Zentrum Frühe Hilfen rät beim Thema Wutanfälle: nur so viele Grenzen wie nötig, und für den Wutanfall selbst nicht bestrafen. [12]
 
 ### Stimmt das, was alle sagen?
 
@@ -781,7 +887,11 @@ Erst raten, dann umdrehen. Falsch raten macht nichts, diese Sätze hört man üb
 
 > Das Kind hat ein Recht auf Pflege und Erziehung unter Ausschluss von Gewalt, körperlichen Bestrafungen, seelischen Verletzungen und anderen entwürdigenden Maßnahmen.
 
-Warum nicht jede Strafe verboten ist, steht in der Begründung des Entwurfs: Sonst dürften Eltern nicht mal das Taschengeld kürzen oder eine Sendung streichen. Dort steht auch: Ein Kind vor Freunden oder der Klasse bloßzustellen gilt als seelische Verletzung; auch extreme Gefühlskälte kann eine verursachen. [24] „Strafen sind in Deutschland verboten“ stimmt also nicht. Verboten sind Schlagen, Demütigen und alles, was das Kind seelisch verletzt.
+Warum nicht jede Strafe verboten ist, steht in der Begründung des Entwurfs: Sonst dürften Eltern nicht mal das Taschengeld kürzen oder eine Sendung streichen.
+
+Dort steht auch: Ein Kind vor Freunden oder der Klasse bloßzustellen gilt als seelische Verletzung; auch extreme Gefühlskälte kann eine verursachen. [24]
+
+„Strafen sind in Deutschland verboten“ stimmt also nicht. Verboten sind Schlagen, Demütigen und alles, was das Kind seelisch verletzt.
 
 Und Zimmerarrest? Eltern dürfen bestimmen, wo ihr Kind ist. [25] Jemanden einzusperren ist aber im Strafgesetzbuch Freiheitsberaubung. [27] Ab wann Zimmerarrest zu weit geht, dazu haben wir nichts Amtliches gefunden.
 
@@ -791,9 +901,17 @@ Und Zimmerarrest? Eltern dürfen bestimmen, wo ihr Kind ist. [25] Jemanden einzu
 
 Übersetzung: Wer für Minderjährige sorgeberechtigt ist, soll sie in der Familie auf zivilisierte Weise erziehen, seine Sorge- und Erziehungspflichten nach dem Gesetz erfüllen und darf keine häusliche Gewalt ausüben.
 
-Was häusliche Gewalt ist, steht in Artikel 2 desselben Gesetzes: außer Schlägen auch das Einschränken der Freiheit und regelmäßiges Beschimpfen und Einschüchtern. [28] Das Oberste Volksgericht zählt auch Hungern- und Frierenlassen dazu. [29] Im Leitfaden des Bildungsministeriums für Kita-Fachkräfte und Eltern (Drei- bis Sechsjährige) steht: Kinder nicht schlagen oder beschimpfen, sonst lügen sie aus Angst vor Strafe. [30] In China dürfen Kinder unter acht auch nicht unbeaufsichtigt bleiben. [31]
+Was häusliche Gewalt ist, steht in Artikel 2 desselben Gesetzes: außer Schlägen auch das Einschränken der Freiheit und regelmäßiges Beschimpfen und Einschüchtern. [28] Das Oberste Volksgericht zählt auch Hungern- und Frierenlassen dazu. [29]
 
-**Und wenn die Eltern sich nicht einig sind?** In Deutschland heißt es: Sie müssen versuchen, sich zu einigen. Bei Dingen von erheblicher Bedeutung kann das Familiengericht auf Antrag einem von beiden die Entscheidung übertragen. [23] [32] Gemeint sind Dinge, die für das Kind wirklich wichtig sind, nicht der Fernsehabend. In China heißt es: Beide Eltern sollen mitmachen, getrennte Eltern sich absprechen. Für Eltern, die zusammenleben und streiten, haben wir nichts gefunden. [4]
+Im Leitfaden des Bildungsministeriums für Kita-Fachkräfte und Eltern (Drei- bis Sechsjährige) steht: Kinder nicht schlagen oder beschimpfen, sonst lügen sie aus Angst vor Strafe. [30]
+
+In China dürfen Kinder unter acht auch nicht unbeaufsichtigt bleiben. [31]
+
+**Und wenn die Eltern sich nicht einig sind?**
+
+In Deutschland müssen sie versuchen, sich zu einigen. Bei Dingen von erheblicher Bedeutung kann das Familiengericht auf Antrag einem von beiden die Entscheidung übertragen. [23] [32] Der Fernsehabend gehört nicht dazu.
+
+In China heißt es: Beide Eltern sollen mitmachen, getrennte Eltern sich absprechen. Für Eltern, die zusammenleben und streiten, haben wir nichts gefunden. [4]
 
 ### Die Bücher im Vergleich
 
@@ -802,9 +920,17 @@ Was häusliche Gewalt ist, steht in Artikel 2 desselben Gesetzes: außer Schläg
 - Positive Discipline · 正面管教: Eine logische Folge muss zur Sache passen, respektvoll, angemessen und hilfreich sein. Fehlt eins, zählt sie nicht.
 - Familienkonferenz · P.E.T.父母效能训练: Auch eine „logische Folge“ ist eine Strafe. Strafen: ganz weg damit.
 
-**Ist die „logische Folge“ ein Ausweg oder nur ein neuer Name für Strafe?** Nelsen trennt beides; in der Gordon-Schule zählen auch logische Folgen und Auszeit zu den verletzenden Strafen. [33] Nelsen selbst hat sogar „Schluss mit logischen Folgen, jedenfalls fast“ geschrieben: lieber mit dem Kind nach Lösungen suchen. [34] Und sie warnt: Aus Strafe wird keine logische Folge, nur weil man sie so nennt.
+**Ist die „logische Folge“ ein Ausweg oder nur ein neuer Name für Strafe?**
 
-**Und die Auszeit?** Die Broschüre des bayerischen Sozialministeriums ist dafür, aber eng: selten, für Dinge wie Schlagen, Beißen, Haareziehen oder üble Worte, vorher angekündigt, so viele Minuten, wie das Kind alt ist. [13] Der dänische Familientherapeut Jesper Juul fürchtet, das Kind höre: „Wir haben einen Konflikt, und du bist schuld daran.“ Sein Vorschlag: eine Pause für alle. [35]
+Nelsen trennt beides. In der Gordon-Schule zählen auch logische Folgen und Auszeit zu den verletzenden Strafen. [33]
+
+Nelsen selbst hat sogar „Schluss mit logischen Folgen, jedenfalls fast“ geschrieben: lieber mit dem Kind nach Lösungen suchen. [34] Und sie warnt: Aus Strafe wird keine logische Folge, nur weil man sie so nennt.
+
+**Und die Auszeit?**
+
+Die Broschüre des bayerischen Sozialministeriums ist dafür, aber eng: selten, für Dinge wie Schlagen, Beißen, Haareziehen oder üble Worte, vorher angekündigt, so viele Minuten, wie das Kind alt ist. [13]
+
+Der dänische Familientherapeut Jesper Juul fürchtet, das Kind höre: „Wir haben einen Konflikt, und du bist schuld daran.“ Sein Vorschlag: eine Pause für alle. [35]
 
 - Positive Discipline · 正面管教 (https://parenting.aiimmigrant.de/books/p16/): Für Regeln. Freundlich und bestimmt: lieber gemeinsam Lösungen suchen als Konsequenzen verhängen. Wir haben Artikel auf der Website der Autorin gelesen, nicht das ganze Buch.
 - So sag ich’s meinem Kind · 如何说孩子才会听 (https://parenting.aiimmigrant.de/books/p09/): Weniger strafen. Kapitel 3 zeigt mehrere Wege ohne Strafe. Gelesen haben wir die Leseprobe und eine Zusammenfassung aus der Forschung.
@@ -906,15 +1032,23 @@ Was häusliche Gewalt ist, steht in Artikel 2 desselben Gesetzes: außer Schläg
 - Does she believe you?
 - One square, one evening. Dials only show the idea.
 
-One angry sentence is out. What do the two adults do next, and what about tomorrow? We don’t say who’s right. This is about not handing down a verdict in the heat, shrinking a verdict that was too big, and not sliding into one of you passing sentence while the other quietly cancels it. Jonas, Xiaowen and five-year-old Emma are made up; evenings like this aren’t. The lines are written mainly for children around school-starting age. A small number after a sentence leads to the source. Without one, it’s everyday experience or our own view.
+The remote flies, and out it comes: “No TV for a month!” This is about three things: how not to hand down a verdict in the heat, how to shrink one that was too big, and how to stop one of you passing sentence while the other quietly cancels it.
+
+*Jonas, Xiaowen and Emma are made up; evenings like this aren’t. The lines are written mainly for children around school-starting age. The small numbers take you to the source. No number means it’s everyday experience, or our own view.*
 
 ### When you’re close to raising your hand
 
 1. Hand down no verdict and don’t touch your child. Put down whatever you’re holding and take a step back.
 2. Check that your child is safe. Then go next door for a minute. Say before you go: “I can feel I’m about to shout. I’m getting some water. I’ll be right back.”
 3. **These aren’t consequences, for anyone:** locking a child in a room, on the balcony or outside; sending her out of the house; taking away food.
-(The last two points are for two serious cases. If neither applies, just read on.)
-4. If you’ve already hit out: step back and get the other adult. Check whether your child is hurt. If she’s hurt, floppy or you can’t wake her: 112. Even if she’s fine, ring someone today: 0800 111 0 111 (in German), day and night. In China: 120 if she’s hurt, floppy or you can’t wake her; to talk, 12356.
+(The last two points are for two serious cases. If neither applies, just skip them.)
+4. If you’ve already hit out: step back and get the other adult.
+
+Check whether your child is hurt. If she’s hurt, floppy or you can’t wake her: 112.
+
+Even if she’s fine, ring someone today: 0800 111 0 111 (in German), day and night.
+
+In China: 120 if she’s hurt, floppy or you can’t wake her; to talk, 12356.
 5. If she says she doesn’t want to live, hurts herself or is scared to go home: ring 112 or 110 at once (in China 120 or 110).
 
 - TelefonSeelsorge (In Germany): 0800 111 0 111 · Someone answers at night too. If busy: 0800 111 0 222 or 116 123 · day and night · German
@@ -933,30 +1067,34 @@ Afraid you might hit out? 0800 111 0 111, day and night, in German. In China: 12
 
 (Evening in the living room. The remote lies face down on the small table. In the left doorway Dad, with light brown hair, stands with folded arms; in the right one Mum, with black hair, holds the frame. The door at the back is open a crack: a child of about five in pyjamas stands there barefoot, holding a cloth rabbit.)
 
-Jonas has just come in, bike helmet still under his arm. Xiaowen has been in meetings all afternoon and is now at the stove. Emma, five, is watching a cartoon, third episode.
+Jonas, the dad, has just come in, bike helmet still under his arm. Xiaowen, the mum, has been in meetings all afternoon and is now at the stove. Emma, five, is watching a cartoon, third episode.
 
 “That’s the last one,” says Jonas, twice. The third time he walks over and switches it off. Emma shrieks, the remote flies, the batteries roll under the sofa.
 
-> Jonas: „Noch einmal, und es gibt einen Monat kein Fernsehen!“ (One more time and there’s no TV for a month!)  
+> Jonas: “One more time and there’s no TV for a month!” („Noch einmal, und es gibt einen Monat kein Fernsehen!“)  
 
-Emma gets louder. „Gut. Ein Monat.“ (Right. A month.) He puts the batteries back and lays the remote on the table, buttons down. Three polite goes, and then the thing flies. What else was he supposed to say?
+Emma gets louder. “Right. A month,” („Gut. Ein Monat.“)  says Jonas. He puts the batteries back and lays the remote on the table, buttons down.
+
+Three polite goes, and then the thing flies. What else was he supposed to say?
 
 Xiaowen says nothing. She watches her daughter cry until she has hiccups. Tonight it’s Xiaowen’s turn at bedtime.
 
 Quarter to eight, after the bath, Emma sidles up with her cloth rabbit.
 
-> Emma: “妈妈，看一集，就一集。” (Mum, one episode, just one.)  
+> Emma: “Mum, one episode, just one.” (妈妈，看一集，就一集。)  
 
 Xiaowen glances towards the balcony. A month, she thinks. He can’t keep that up himself.
 
-> Xiaowen: “就一集。” (Just one.)  
+> Xiaowen: “Just one.” (就一集。)  
 
 When Jonas comes in with the washing, the TV is on and Emma is curled under her mother’s arm.
 
-> Jonas: „Ich hab gerade einen Monat gesagt.“ (I’ve just said a month.)  
-> Xiaowen: „Den hältst du doch selbst nicht durch.“ (You won’t keep that up yourself.)  
+> Jonas: “I’ve just said a month.” („Ich hab gerade einen Monat gesagt.“)  
+> Xiaowen: “You won’t keep that up yourself.” („Den hältst du doch selbst nicht durch.“)  
 
-**Xiaowen thinks she is rescuing the evening: he can’t keep up a month himself. All Jonas sees is that she overruled him in front of their daughter.** Emma keeps her eyes on the screen and learns a third thing: if one says no, ask the other.
+**Xiaowen thinks she is rescuing the evening. All Jonas sees is that she overruled him in front of their daughter.**
+
+Emma keeps her eyes on the screen and learns a third thing: if one says no, ask the other.
 
 ### In the heat: no verdict
 
@@ -974,7 +1112,9 @@ Temper rising, nothing said yet:
 
 She isn’t getting away with it. You’re telling her: something happened, and I’m not deciding now. When your temper has cooled you’ll come up with something you can actually keep. Straight after dinner, not tomorrow.
 
-**If you’re standing next to it: no overruling in front of her.** That goes both ways: don’t overturn it, and don’t pile on either. **One exception: if the other one is about to hit her, or shut her outside or on the balcony, step in at once.** To take over, say: “I’ve got this.”
+**If you’re standing next to it: no overruling in front of her.** Don’t pile on either. To take over, say: “I’ve got this.”
+
+**One exception: if the other one is about to hit her, or shut her outside or on the balcony, step in at once.**
 
 **The month is already out?** Don’t push it through, and don’t quietly cave in. Shrink it out loud. How old is your child?
 
@@ -984,13 +1124,17 @@ She isn’t getting away with it. You’re telling her: something happened, and 
 - primary school: I’m taking back the month. What counts: nothing more tonight, tomorrow as usual, and you switch it off. / Den Monat von vorhin nehm ich zurück. Aber heute bleibt der Fernseher aus. Morgen wie immer, und du machst selbst aus.
 - teenager: A month was over the top. After dinner let’s agree on something we can both keep. / Einen Monat, das war übertrieben. Nach dem Essen machen wir was aus, das wir beide schaffen.
 
-Why out loud: a month usually isn’t kept. If you give in on day five, she learns that enough fuss works. If you shrink it openly, she sees that what you say counts, and that when it was too much, you say so. (That’s our reasoning; nobody has measured it. Something related: when the same mother answered toddlers’ pestering sometimes with a telling-off, sometimes with friendly attention, they pestered more and were more upset. Two adults weren’t studied. [1])
+Why out loud? A month usually isn’t kept. If you give in on day five, she learns that enough fuss works. If you shrink it openly, she sees that what you say counts, and that when it was too much, you say so.
+
+That’s our reasoning; we found no study that measured it. A related experiment looked at the same mother, not at two adults: when she answered toddlers’ pestering sometimes with a telling-off, sometimes with friendly attention, they pestered more and were more upset. [1]
 
 ### Once she’s asleep: five minutes
 
-> The one who sentenced owns the size, the other owns the giving in, then one rule.
+> The one who sentenced admits it was too much, the other admits giving in, then one rule together.
 
-Talk only once nobody is still cross, phones face down. Nothing old, just tonight. **The one who said the sentence gets to go first.** Not because it was the bigger mistake, but because it’s the easiest to let go. Then it’s the other one’s turn: each has a half, and says only their own.
+Talk only once nobody is still cross, phones face down. Nothing old, just tonight.
+
+**The one who said the sentence gets to go first.** That has nothing to do with whose mistake was bigger; a month is just the easiest thing to let go. Then it’s the other one’s turn: each has a half, and says only their own.
 
 She’s asleep and you’re not talking: this line first: 
 
@@ -1001,7 +1145,7 @@ She’s asleep and you’re not talking: this line first:
 1. The one who said the month: talk about the size, not the other person. “I can’t keep up a month. That was my temper.” / „Einen Monat halte ich nicht durch. Das war die Wut.“
 2. The one who gave in: only about giving in. “I let her without asking you. That was my mistake.” / „Ich hab’s ihr erlaubt, ohne dich zu fragen. Das war mein Fehler.“
 3. Together, tomorrow’s rule: one thing, done the same evening, linked to what happened, doable for you both. “One episode, then off, and she switches it off. If the remote flies again, it’s ours tonight; tomorrow she presses it again.” / „Eine Folge, dann macht sie selber aus. Fliegt die Fernbedienung, gehört sie heute uns.“
-4. And one rule for the two of you. “Neither of us overrules the other in front of her. If we change something, we tell her together.” / „Vor ihr kippt keiner die Ansage vom anderen. Ändern wir was, sagen wir’s zusammen.“
+4. And one rule for the two of you. “Neither of us overrules the other in front of her. If we change something, we tell her together.” / „Vor ihr fällt keiner dem anderen in den Rücken. Wenn wir was ändern, sagen wir’s ihr zusammen.“
 
 **Which half ruins the five minutes? Tap to cross it out**
 
@@ -1019,7 +1163,9 @@ Next morning: the one who said the month tells her, the other stands by:
 
 > If a threat fails the five questions, swap it for one you can keep.
 
-Before a consequence comes out, five questions: Is it linked to what happened? Is it free of blame, shame and pain? Is it proportionate? Does it help her? Will you actually keep it? The first four are the criteria Jane Nelsen, author of “Positive Discipline”, gives for logical consequences [2]; the fifth is ours.
+Before a consequence comes out, five questions: Is it linked to what happened? Is it free of blame, shame and pain? Is it proportionate? Does it help her? Will you actually keep it?
+
+The first four are the criteria Jane Nelsen, author of “Positive Discipline”, gives for logical consequences [2]; the fifth is ours.
 
 **Sort it: where does it fail?**
 
@@ -1070,18 +1216,20 @@ Just after shouting:
 When the other one stays silent: 
 
 - zh: “我这一半说完了。你的，想好了再说。”
-- de: „Das war mein Teil. Sag deins, wenn du so weit bist.“
+- de: „Das war mein Teil. Deinen kannst du sagen, wenn du so weit bist.“
 - en: “That’s my part. Tell me yours when you’re ready.”
 
 **Two children.** Whoever did it gets the consequence. Don’t punish both because one is kicking off.
 
-**It’s just you.** Do the five minutes on paper: can I keep today’s one? If not, shrink it openly tomorrow morning. Put the new line on the fridge and read it out next time.
+**It’s just you.** Do the five minutes on paper: can I keep what I said today? If not, shrink it openly tomorrow morning. Put the new line on the fridge and read it out next time.
 
 ### At a good moment, agree one rule
 
 > Agree one rule at a good moment, and let her pick the consequence.
 
-At the weekend, when nobody is hungry or cross, pick one thing that blows up every day. She picks the consequence from two or three, and there’s one for grown-ups who shout, too. Both countries’ laws say to hear the child, as far as their age and understanding allow. [3] [4]
+At the weekend, when nobody is hungry or cross, pick one thing that blows up every day. She picks the consequence from two or three. Make a rule for grown-ups who shout, too.
+
+Both countries’ laws say to hear the child, as far as their age and understanding allow. [3] [4]
 
 **Build your family rule**
 
@@ -1113,16 +1261,18 @@ Just you? Same thing: your child picks the consequence, then you read them the r
 
 > She goes to Mum for one more, and this time there is only one answer.
 
-Putting on shoes, Jonas says: „Gestern hab ich einen Monat gesagt, das war zu viel. Heute Abend eine Folge, und du machst den Fernseher selber aus.“ (I said a month yesterday, that was too much. One episode tonight, and you switch it off.) Emma looks up: „Echt?“ (Really?)
+Putting on shoes, Jonas says: “I said a month yesterday, that was too much. One episode tonight, and you switch it off.” („Gestern hab ich einen Monat gesagt, das war zu viel. Heute Abend eine Folge, und du machst den Fernseher selber aus.“) 
+
+Emma looks up: “Really?” („Echt?“) 
 
 In the evening the episode ends and Emma doesn’t press. Holding the remote, she looks at Dad, then at Mum, and goes to Mum.
 
-> Emma: “妈妈，再一集？” (Mum, one more?)  
-> Xiaowen: “这事我和爸爸一起定的，问我也一样。” (Dad and I decided that together. It’s the same from me.)  
+> Emma: “Mum, one more?” (妈妈，再一集？)  
+> Xiaowen: “Dad and I decided that together. It’s the same from me.” (这事我和爸爸一起定的，问我也一样。)  
 
 She pulls a face, and the remote flies again. This time nobody shouts. Xiaowen picks it up and lays it on the table, buttons down.
 
-> Xiaowen: “今天它归我们了。明天你又可以自己关。” (It’s ours tonight. Tomorrow you switch off yourself again.)  
+> Xiaowen: “It’s ours tonight. Tomorrow you switch off yourself again.” (今天它归我们了。明天你又可以自己关。)  
 
 Emma cries for a while, and neither of them takes anything back. Then she comes over with her rabbit and wants a story. Afterwards the door is shut, with one small sock lying outside it.
 
@@ -1132,7 +1282,11 @@ Emma cries for a while, and neither of them takes anything back. Then she comes 
 
 > Fighting every day, already hit out, scared you will: ring today.
 
-**If your child says she doesn’t want to live, hurts herself or is afraid to come home, don’t wait: ring 112 or 110 now (in China 120 or 110).** Otherwise too, if any of these fits, bring someone in: you fight about it nearly every day. A punishment has turned into hitting or locking in. Things get thrown when you argue, or one of you is afraid of the other. There’s been trouble at nursery or school too, again and again, for a long time. The last point follows Germany’s Federal Institute of Public Health [5]; the others are our judgement.
+**If your child says she doesn’t want to live, hurts herself or is afraid to come home, don’t wait: ring 112 or 110 now (in China 120 or 110).**
+
+Bring someone in, too, if any of these fits: you fight about it nearly every day. A punishment has turned into hitting or locking in. Things get thrown when you argue, or one of you is afraid of the other. There’s been trouble at nursery or school too, again and again, for a long time.
+
+The last point follows Germany’s Federal Institute of Public Health [5]; the others are our judgement.
 
 You can start with one sentence. Germany’s parenting advice centres (Erziehungsberatungsstelle) are free, and you can go together. [6]
 
@@ -1142,7 +1296,9 @@ On the phone or at the door, the first line:
 - de: „Wir streiten ständig darüber, wie wir mit unserem Kind umgehen, und brauchen Beratung.“
 - en: “We keep arguing about how to handle our child, and we’d like some advice.”
 
-**If you are the one being hit or threatened,** this is no longer about how you two talk. If it’s happening now: 110. Otherwise: women can ring 116 016 day and night, with an interpreter, including Chinese [7]; men 0800 123 99 00, in German [8].
+**If you are the one being hit or threatened,** this is no longer about how you two talk. If it’s happening now: 110.
+
+Otherwise: women can ring 116 016 day and night, with an interpreter, including Chinese [7]; men 0800 123 99 00, in German [8].
 
 - Elterntelefon (In Germany): 0800 111 0 550 · For parents who can’t cope. Free and anonymous. No one answers outside these hours · only Mon, Wed, Fri 9–17, Tue, Thu 9–19 · German
 - Nummer gegen Kummer (In Germany): 116 111 · Children ring this themselves · only Mon–Sat 14–20 · German
@@ -1163,15 +1319,27 @@ On the phone or at the door, the first line:
 
 > If it’s linked to what happened, it’s a consequence. If not, it’s punishment.
 
-One ball, three endings. It knocks over a glass and Emma is soaked: a **natural consequence**, no adult did anything. The ball is gone till tomorrow: a **logical consequence**, set by you and linked to what happened. No TV for a month: nothing to do with the ball, so it’s **punishment**.
+Emma kicks a ball indoors. Three endings.
+
+It knocks over a glass and Emma is soaked: a **natural consequence**, no adult did anything.
+
+The ball is gone till tomorrow: a **logical consequence**, set by you and linked to what happened.
+
+No TV for a month: nothing to do with the ball, so it’s **punishment**.
 
 Use natural consequences only where nothing bad can happen. By the road, with medicines or boiling water, there is no “let her find out”.
 
-And how do children see it? 215 children of about ten, and 168 of their mothers, rated made-up situations. A limit linked to what happened seemed to the children as effective as a mild punishment, but more acceptable. [9] It measured what they thought, not whether they’d obey later.
+And how do children see it? 215 children of about ten, and 168 of their mothers, rated made-up situations.
 
-Across 154 randomised trials of parenting programmes, programmes worked better when they taught natural and logical consequences; so did positive reinforcement and praise. Only 42 of them could be compared over the longer term, and there nothing stood out. These are comparisons between different programmes, so it doesn’t mean consequences alone do the job. [10]
+A limit linked to what happened seemed to the children as effective as a mild punishment, but more acceptable. [9] It measured what they thought, not whether they’d obey later.
 
-Germany’s Federal Institute of Public Health writes that clear, understandable limits give children security and orientation. [11] Its early-help centre, on tantrums, advises only as many limits as necessary, and no punishment for the tantrum itself. [12]
+Researchers pooled 154 randomised trials of parenting programmes. Programmes worked better when they taught natural and logical consequences; so did positive reinforcement and praise.
+
+Only 42 of them could be compared over the longer term, and there nothing stood out. These are comparisons between different programmes, so it doesn’t mean consequences alone do the job. [10]
+
+Germany’s Federal Institute of Public Health writes that clear, understandable limits give children security and orientation. [11]
+
+The National Centre for Early Prevention, on tantrums, advises only as many limits as necessary, and no punishment for the tantrum itself. [12]
 
 ### Things people say: do they hold up?
 
@@ -1198,7 +1366,11 @@ Guess first, then turn it over. Never mind if you’re wrong; people say these t
 
 Translation: A child has the right to care and upbringing without violence, physical punishment, emotional harm or other degrading measures.
 
-The draft explained why not every punishment was banned: otherwise parents couldn’t even cut pocket money or cancel a programme the child was normally allowed to watch. It also says that shaming a child in front of friends or the class counts as emotional harm, and that extreme coldness can cause it too. [24] So “punishing children is illegal in Germany” isn’t true. What’s banned is hitting, humiliating and hurting a child emotionally.
+The draft explained why not every punishment was banned: otherwise parents couldn’t even cut pocket money or cancel a programme the child was normally allowed to watch.
+
+It also says that shaming a child in front of friends or the class counts as emotional harm, and that extreme coldness can cause it too. [24]
+
+So “punishing children is illegal in Germany” isn’t true. What’s banned is hitting, humiliating and hurting a child emotionally.
 
 Being sent to your room? Parents may decide where their child is. [25] But locking someone in is, in the Criminal Code, unlawful detention. [27] We found no official line on when confinement goes too far.
 
@@ -1208,9 +1380,17 @@ Being sent to your room? Parents may decide where their child is. [25] But locki
 
 Translation: Guardians of minors shall bring them up at home in a civilised way, fulfil their duties of care and education according to the law, and must not commit domestic violence.
 
-What counts as domestic violence is set out in article 2 of the same law: besides beating, restricting someone’s freedom and regular verbal abuse and intimidation. [28] China’s Supreme Court also counts keeping someone hungry or cold. [29] An education ministry guide for teachers and parents of three- to six-year-olds says: don’t hit or scold children, or they will lie for fear of punishment. [30] China’s law also says children under eight may not be left unsupervised. [31]
+What counts as domestic violence is set out in article 2 of the same law: besides beating, restricting someone’s freedom and regular verbal abuse and intimidation. [28] China’s Supreme Court also counts keeping someone hungry or cold. [29]
 
-**And if the parents disagree?** German law says they must try to agree; on matters of major importance, the family court can, on request, give one of them the decision. [23] [32] That means things that really matter for the child, not whether to watch a cartoon. Chinese law speaks of shared involvement, and of cooperation between separated parents. We found nothing for parents living together who disagree. [4]
+An education ministry guide for teachers and parents of three- to six-year-olds says: don’t hit or scold children, or they will lie for fear of punishment. [30]
+
+China’s law also says children under eight may not be left unsupervised. [31]
+
+**And if the parents disagree?**
+
+German law says they must try to agree; on matters of major importance, the family court can, on request, give one of them the decision. [23] [32] Whether to watch a cartoon isn’t one of those.
+
+Chinese law speaks of shared involvement, and of cooperation between separated parents. We found nothing for parents living together who disagree. [4]
 
 ### The books side by side
 
@@ -1219,9 +1399,17 @@ What counts as domestic violence is set out in article 2 of the same law: beside
 - Positive Discipline, 2nd Edition · 正面管教: A consequence must be related, respectful, reasonable and helpful. Miss one and it doesn’t count.
 - Parent Effectiveness Training · P.E.T.父母效能训练: A “consequence” is punishment too. Get rid of punishment altogether.
 
-**Is a “consequence” a way out, or just a new name for punishment?** Nelsen separates the two; in Gordon’s school, logical consequences and time-out count as hurtful punishments too. [33] Nelsen herself even wrote “No more logical consequences, at least hardly ever”: better to look for solutions with the child. [34] And she warns: punishment doesn’t become a consequence just because you call it one.
+**Is a “consequence” a way out, or just a new name for punishment?**
 
-**And time-out?** Bavaria’s social ministry booklet is in favour, but narrowly: rarely, for things like hitting, biting, hair-pulling or rude words, announced in advance, as many minutes as the child’s age. [13] The Danish family therapist Jesper Juul worries the child hears: “We have a conflict, and it’s your fault.” His suggestion: a break for everyone. [35]
+Nelsen separates the two; in Gordon’s school, logical consequences and time-out count as hurtful punishments too. [33]
+
+Nelsen herself even wrote “No more logical consequences, at least hardly ever”: better to look for solutions with the child. [34] And she warns: punishment doesn’t become a consequence just because you call it one.
+
+**And time-out?**
+
+Bavaria’s social ministry booklet is in favour, but narrowly: rarely, for things like hitting, biting, hair-pulling or rude words, announced in advance, as many minutes as the child’s age. [13]
+
+The Danish family therapist Jesper Juul worries the child hears: “We have a conflict, and it’s your fault.” His suggestion: a break for everyone. [35]
 
 - Positive Discipline, 2nd Edition · 正面管教 (https://parenting.aiimmigrant.de/en/books/p16/): For rules. Kind and firm: look for solutions together rather than handing out consequences. We read articles on the author’s website, not the whole book.
 - How to Talk So Kids Will Listen & Listen So Kids Will Talk · 如何说孩子才会听 (https://parenting.aiimmigrant.de/en/books/p09/): Punish less. Chapter 3 shows several ways without punishment. We read the publisher’s sample and a summary from research.

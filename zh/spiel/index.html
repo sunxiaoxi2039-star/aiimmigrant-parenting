@@ -17,7 +17,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="../../spiel/bild/w04.webp" as="image">
+<link rel="preload" href="../../spiel/bild/brett.webp" as="image">
 <link rel="stylesheet" href="../../spiel/spiel.css">
 <script src="../../spiel/spiel.js" defer></script>
 </head>
@@ -28,109 +28,111 @@
 <div class="lang" role="group" aria-label="切换语言"><a data-set="zh" href="../../zh/spiel/" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">中文</a><a data-set="de" href="../../spiel/" hreflang="de" lang="de">DE</a><a data-set="en" href="../../en/spiel/" hreflang="en" lang="en">EN</a></div>
 </div></header>
 <main>
-<div class="auftakt">
-<span class="wal" aria-hidden="true"></span>
-<div class="kopfzeile"><p class="kicker">和孩子一起玩</p><a class="sofort" href="#verlieren">刚输了棋？看怎么说 ↓</a></div>
+<section class="spielfeld" id="spielen" data-spiel="{&quot;regel&quot;:&quot;把对方一颗子的上下左右堵住，就拿走它。先拿到一颗就赢。&quot;,&quot;brett&quot;:&quot;吃子棋盘，5 乘 5 个交叉点。方向键走动，回车落子&quot;,&quot;schwarz&quot;:&quot;黑子&quot;,&quot;weiss&quot;:&quot;白子&quot;,&quot;leer&quot;:&quot;空着&quot;,&quot;ort&quot;:&quot;第 {y} 排第 {x} 个&quot;,&quot;zug&quot;:&quot;轮到{wer}&quot;,&quot;gewonnen&quot;:&quot;{wer}拿到了，赢啦！&quot;,&quot;duDran&quot;:&quot;轮到你&quot;,&quot;hasePlatz&quot;:&quot;小兔下在{ort}&quot;,&quot;haseDenkt&quot;:&quot;小兔在想……&quot;,&quot;duGewinnst&quot;:&quot;你赢啦！&quot;,&quot;haseGewinnt&quot;:&quot;小兔拿到一颗&quot;,&quot;start&quot;:&quot;点一个交叉点，下第一颗&quot;,&quot;weiter&quot;:&quot;两个人轮流点&quot;,&quot;weiterHase&quot;:&quot;你下黑子，小兔下白子&quot;,&quot;gefahr&quot;:&quot;虚线圈里的只差一颗就被拿走&quot;,&quot;selbst&quot;:&quot;放这儿自己马上没有空点，换一个地方&quot;,&quot;voll&quot;:&quot;没地方下了，算平局&quot;,&quot;nochmal&quot;:&quot;再来一盘？&quot;,&quot;zuZweit&quot;:&quot;两个人下&quot;,&quot;mitHase&quot;:&quot;跟小兔下&quot;,&quot;modus&quot;:&quot;跟谁下&quot;,&quot;zurueck&quot;:&quot;悔一步&quot;,&quot;neu&quot;:&quot;再来一盘&quot;,&quot;ohne&quot;:&quot;没开脚本，这块棋盘点不动。纸上照样能下，规则在下面。&quot;}">
 <h1>今天先不讲道理，<wbr>玩十分钟</h1>
+<div class="regel"><span class="muster" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><p>把对方一颗子的上下左右堵住，就拿走它。先拿到一颗就赢。</p></div>
+<div class="stand"><span class="dran" aria-hidden="true"></span><p role="status" aria-live="polite"><b>轮到黑子</b><span class="dazu">点一个交叉点，下第一颗</span></p></div>
+<div class="brett"></div>
+<div class="knoepfe"><button class="knopf leise zurueck" type="button">悔一步</button><button class="knopf neu" type="button">再来一盘</button></div>
+<fieldset class="modus"><legend class="sr">跟谁下</legend><label><input type="radio" name="modus" value="zwei" checked><span><i class="mini dunkel"></i><i class="mini hell"></i>两个人下</span></label><label><input type="radio" name="modus" value="hase"><span><i class="mini hase"></i>跟小兔下</span></label></fieldset>
+<noscript><p class="klein">没开脚本，这块棋盘点不动。纸上照样能下，规则在下面。</p></noscript>
+<a class="sofort" href="#verlieren">刚输了棋？看怎么说 ↓</a>
+</section>
+
+<section class="auswahl" id="welten">
+<h2>还想玩？<wbr>挑一个</h2>
+<ul class="karten">
+<li class="karte" id="w04"><span class="fenster"><img src="../../spiel/bild/w04-k.webp" width="640" height="480" loading="lazy" alt=""></span><h3>月下星海</h3><p class="satzchen">走两步，鲸鱼跳出海面；按“招招手”，它跳得更高。</p><p class="zeit">4 岁起 · 玩几分钟</p><a class="knopf" href="../../spiel/welt/w04.html?lang=zh" aria-label="进去玩：月下星海">进去玩</a><p class="laden">第一次下载约 1 MB</p></li>
+<li class="karte" id="w02"><span class="fenster"><img src="../../spiel/bild/w02-k.webp" width="640" height="480" loading="lazy" alt=""></span><h3>雪地启程</h3><p class="satzchen">过木桥、走栈道，一路到山顶的星门。</p><p class="zeit">4 岁起 · 玩几分钟</p><a class="knopf" href="../../spiel/welt/w02.html?lang=zh" aria-label="进去玩：雪地启程">进去玩</a><p class="laden">第一次下载约 1 MB</p></li>
+<li class="karte" id="w03"><span class="fenster"><img src="../../spiel/bild/w03-k.webp" width="640" height="480" loading="lazy" alt=""></span><h3>天空花园</h3><p class="satzchen">云上的花园，走到大树下，一树花开。</p><p class="zeit">4 岁起 · 玩几分钟</p><a class="knopf" href="../../spiel/welt/w03.html?lang=zh" aria-label="进去玩：天空花园">进去玩</a><p class="laden">第一次下载约 1 MB</p></li>
+<li class="karte" id="w05"><span class="fenster"><img src="../../spiel/bild/w05-k.webp" width="640" height="480" loading="lazy" alt=""></span><h3>日光圣殿</h3><p class="satzchen">一级一级台阶，走到白色圆顶圣殿。</p><p class="zeit">4 岁起 · 玩几分钟</p><a class="knopf" href="../../spiel/welt/w05.html?lang=zh" aria-label="进去玩：日光圣殿">进去玩</a><p class="laden">第一次下载约 1 MB</p></li>
+<li class="karte" id="brett"><span class="fenster"><img src="../../spiel/bild/qizi-k.webp" width="640" height="480" loading="lazy" alt=""></span><h3>棋子大冒险</h3><p class="satzchen">真正学下棋：每一步都有人讲给孩子听。</p><p class="zeit">4 到 8 岁 · 试玩版，五小关</p><a class="knopf" href="../../spiel/qizi/?lang=zh" aria-label="进去玩：棋子大冒险">进去玩</a><p class="laden">第一次下载约 200 KB</p></li>
+<li class="karte" id="karte-rad"><span class="fenster"><img src="../../spiel/bild/rad.webp" width="640" height="480" loading="lazy" alt=""></span><h3>谁先说？</h3><p class="satzchen">转到谁，谁先说一件今天最好玩的事。</p><p class="zeit">一家人一起 · 半分钟</p><a class="knopf" href="#rad" aria-label="去转一下：谁先说？">去转一下</a><p class="laden">不用下载</p></li>
+<li class="karte" id="karte-papier"><span class="fenster"><img src="../../spiel/bild/papier.webp" width="640" height="480" loading="lazy" alt=""></span><h3>纸上吃子棋</h3><p class="satzchen">一张纸、几枚硬币，屏幕可以关了。</p><p class="zeit">5 岁起 · 一盘几分钟</p><a class="knopf" href="#papier" aria-label="规则和打印：纸上吃子棋">规则和打印</a><p class="laden">3 岁以下别碰硬币豆子，大人在旁边看着。</p></li>
+<li class="karte ruhe"><a href="../../zh/hoerspiel/"><b>玩累了？</b><span>躺下来，听个童话</span></a></li>
+</ul>
+<p class="klein">四个小世界能走能跳，不下棋。声音默认关，左上角喇叭打开。</p>
+</section>
 
 <section class="heute" id="heute">
-<div class="heute-kopf"><div><h2>今晚就这十分钟</h2><p class="unter">4 到 8 岁 · 一张纸、几枚硬币，不用屏幕。</p></div><svg class="brettklein" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M10 10H90M10 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/><path d="M10 30H90M30 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/><path d="M10 50H90M50 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/><path d="M10 70H90M70 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/><path d="M10 90H90M90 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/><circle cx="50" cy="50" r="8.6" fill="#22303a"/><circle cx="70" cy="50" r="8.6" fill="#fff" stroke="#3f4f5a" stroke-width=".8"/><circle cx="50" cy="30" r="3.4" fill="#1f6051"/><circle cx="50" cy="70" r="3.4" fill="#1f6051"/><circle cx="30" cy="50" r="3.4" fill="#1f6051"/></svg></div>
-<ol><li><b>8 分钟</b> 画一张小棋盘，硬币对豆子下吃子棋。开局前跟孩子说一句：“把我一颗子的上下左右都堵住，就能拿走它；谁先拿到一颗谁赢。”<a class="weiter" href="#papier">规则和打印 ↓</a></li><li><b>2 分钟</b> 收棋以后，一人说一件今天最好玩的事。<a class="weiter" href="#rad">谁先说？用转盘 ↓</a></li></ol>
-<div class="achtung"><p>家里有爱往嘴里塞东西的小的：硬币、豆子别让他够到，比乒乓球小的东西都可能呛住他。 <a href="https://www.kindersicherheit.de/kindersicherheit/unfallarten/ersticken" rel="noopener noreferrer">德国儿童安全工作组（德文）</a></p><p>孩子噎住、喘不上气：立刻拨打 <a class="tel" href="tel:112">112</a>（在中国：120）。还能用力咳：让他咳，盯着。咳不出、哭不出声：打 <a class="tel" href="tel:112">112</a>，同时动手。</p><a href="../szenen/essen/">怎么急救：看吃饭那一题的安全盒</a></div>
-<a class="dann" href="#w04">想看鲸鱼跳：下面有个小世界 ↓</a>
-</section>
-</div>
-
-<div class="erster">
-<section class="karte" id="w04">
-<span class="fenster"><img src="../../spiel/bild/w04.webp" width="960" height="720" alt="游戏里的真画面：夜里的海上栈道，一头大鲸鱼跃出海面，白色小兔站在栈道上" fetchpriority="high"></span>
-<div class="in">
-<h2>月下星海：<wbr>走两步，<wbr>鲸鱼跳出海面</h2>
-<ul class="chips"><li>4 岁起</li><li>玩几分钟</li><li>声音可开</li></ul>
-<a class="knopf zwei" href="../../spiel/welt/w04.html?lang=zh">进去看鲸鱼</a>
-<a class="knopf haupt" href="https://sunxiaoxi2039-star.github.io/qizi-adventure-v2/index.html?stay=1&amp;ch=1&amp;lang=zh" rel="noopener noreferrer">去下第一关</a>
-<p class="klein hinweis">会打开我们自己的棋盘游戏页；要是先看到一片锁，拉到最下面，点绿圈「看一看」。</p>
-<p class="klein">里面能走能跳，还不能下棋。声音默认关，左上角大喇叭打开。鲸鱼跳起来时按“招招手”，下一回跳得更高。第一次打开要下载约 4 MB，连着 Wi-Fi 快些。</p>
-</div>
-</section>
-
-<section class="karte" id="brett">
-<div class="in">
-<h2>棋子大冒险：<wbr>第一关</h2>
-<ul class="chips"><li>4 到 8 岁</li><li>第一章五小关</li><li>要开声音</li></ul>
-<a class="knopf haupt" href="https://sunxiaoxi2039-star.github.io/qizi-adventure-v2/index.html?stay=1&amp;ch=1&amp;lang=zh" rel="noopener noreferrer">去下第一关</a>
-<p class="klein">会打开另一个网址 sunxiaoxi2039-star.github.io（我们自己的棋盘游戏页），第一次约 13 MB。游戏里的「3D 棋境」要下 60 多 MB，手机流量不多就别点。</p>
-<ol class="schritte"><li>要是先看到一大片带锁的小牌子，别管它，拉到最下面。</li><li>点绿色圆圈「看一看」。打开声音，每一步都有人讲给孩子听；让孩子看完这一段，再点「我学会啦」。<img class="punktbild" src="../../spiel/bild/qizi-kanshikan.webp" width="716" height="178" loading="lazy" alt="最下面是一排圆圈，绿色的那个写着“看一看”"></li><li>过了一关，等夸奖念完（十秒上下），点「下一关」。</li><li>想让孩子听德语：进了一关以后，右上角的「中」点两下，变成「DE」。首页有几个字还是中文。</li></ol>
-<figure class="brettbild"><img src="../../spiel/bild/qizi-brett.webp" width="600" height="600" loading="lazy" alt="游戏里的棋盘：一颗黑子，旁边亮着三个写着“气”的绿点"><figcaption>第二小关长这样：把黑子周围的“气”一个个点亮。</figcaption></figure>
-</div>
-</section>
-</div>
-
-<h2 class="abschnitt" id="welten">另外三个小世界</h2>
-<p class="klein">点了才下载，每个几 MB。只走路和跳；声音默认关，左上角喇叭打开。</p>
-<div class="welten">
-<section class="klein-karte" id="w02"><span class="fenster"><img src="../../spiel/bild/w02.webp" width="800" height="600" loading="lazy" alt=""></span><div><h3>雪地启程</h3><p>雪地里的木桥和栈道，一路走到山顶的星门。</p><a class="knopf leise" href="../../spiel/welt/w02.html?lang=zh" aria-label="雪地启程">进去玩</a></div></section>
-<section class="klein-karte" id="w03"><span class="fenster"><img src="../../spiel/bild/w03.webp" width="800" height="600" loading="lazy" alt=""></span><div><h3>天空花园</h3><p>云上的花园，走到大树下的草坪，一树花开。</p><a class="knopf leise" href="../../spiel/welt/w03.html?lang=zh" aria-label="天空花园">进去玩</a></div></section>
-<section class="klein-karte" id="w05"><span class="fenster"><img src="../../spiel/bild/w05.webp" width="800" height="600" loading="lazy" alt=""></span><div><h3>日光圣殿</h3><p>一级一级台阶走上去，到白色圆顶圣殿。</p><a class="knopf leise" href="../../spiel/welt/w05.html?lang=zh" aria-label="日光圣殿">进去玩</a></div></section>
-</div>
-
-<section class="eltern" id="eltern">
-<h2>给爸妈的三样</h2>
-<div class="senden"><button class="knopf leise" type="button" data-send="../../spiel/" data-text="Zusammen spielen: ein kleines Go-Spiel und eine Welt zum Hineingehen" data-done="链接复制好了，贴给对方就行" hidden>把德文版发给另一半</button></div>
-
-<h3 id="lernt">1. 这盘棋练什么</h3>
-<ul class="punkte"><li><b>先看再动手</b>第一章让孩子先数清一颗子有几口“气”（它旁边的空点），再动手。棋盘上看得见。</li><li><b>输了还能再来</b>一盘小棋很短，想再来马上能开；不想来，也可以不来。</li><li><b>替对方想一步</b>对方落一子，就得想：这一步要吃我哪颗？不看对方，子就被提走了。</li></ul>
-<p class="zitat">哈佛大学儿童发展中心给 5 到 7 岁孩子的活动指南说：带点策略的棋类游戏，给孩子练习的机会：把计划记在脑子里好几步，再照对方的走法改主意。这是专家建议，不是实验结果。<br><a class="quelle" href="https://developingchild.harvard.edu/resources/handouts-tools/activities-guide-enhancing-and-practicing-executive-function-skills/" rel="noopener noreferrer">哈佛中心的活动指南（英文）</a></p>
-<div class="ehrlich"><h4>下围棋能让成绩变好吗？<wbr>我们没查到能这么说的研究。</h4>
-<p>国际象棋做过大实验：英国 4000 多个五年级学生（9 到 10 岁）按学校抽签分组，学棋那组的数学、阅读、科学成绩，看不出更好。<br><a class="quelle" href="https://discovery.ucl.ac.uk/id/eprint/1556447/" rel="noopener noreferrer">论文摘要（英文）</a></p><p>围棋和数学成绩，查到一个小实验：意大利 52 个四年级学生（9 岁左右），三个班抽签分成学国际象棋、学围棋、照常上课。棋课 15 小时，占的是数学和科学课。结束时做数学题，围棋班没有比照常上课的班好，反而低一些（按开课前成绩校正后平均 1.63 分对 2.60 分，用更严的算法，这个差距只算勉强）。局限：一组只有一个班，时间短，棋课顶掉了数学课。说明不了围棋伤数学，也看不出它帮数学。<br><a class="quelle" href="https://researchonline.lse.ac.uk/id/eprint/102187/" rel="noopener noreferrer">这项实验的公开全文（英文）</a></p><p>另一项小研究看注意力：34 个 7 到 12 岁的孩子（17 个有多动症）学了 16 周围棋，每周五天、每天两小时。有多动症的孩子，注意力评分和一项注意力测验变好了；记数字的测验两组都进步了。两组都学了棋，没有不学棋的对照组，说明不了是棋的功劳。<br><a class="quelle" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4023088/" rel="noopener noreferrer">研究全文（英文）</a></p>
-<p><b>所以：下棋图的是好玩、在一起。别拿它当补习班。</b></p></div>
-
-<h3 id="verlieren">2. 输了棋怎么说</h3>
-<p class="intro">输了就气、就哭，这个年纪很常见。德国联邦公共卫生研究所的育儿页写：四岁的孩子，失望起来还会气得天翻地覆。 <a class="quelle" href="https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/emotionale-entwicklung/" rel="noopener noreferrer">BIÖG：孩子的情绪发展（德文）</a></p>
-<div class="sicher"><b>气头上先顾安全</b><p>气得打人、扔硬东西：先把人和硬东西分开，守着孩子，等这阵过去。大人自己快忍不住动手：先停下，走开一步。</p><p>有人受伤：打 <a class="tel" href="tel:112">112</a>。</p><p>德国的求助电话，匿名、免费：Telefonseelsorge 全天有人接，<a class="tel" href="tel:08001110111">0800 111 0 111</a> 或 <a class="tel" href="tel:08001110222">0800 111 0 222</a>；还有家长热线 Elterntelefon，<a class="tel" href="tel:08001110550">0800 111 0 550</a>（周一、三、五 9–17 点，周二、四 9–19 点）。</p></div>
-<p class="intro">正在气头上，什么话都听不进：少说，在旁边等，等能听进话了再用下面的句子。</p>
-<div class="szene" id="brett"><h4>棋盘掀了</h4><div class="satz sag"><span class="wer">说这句</span><div class="zeile"><p lang="zh-Hans">棋盘翻了，你气坏了。先不下了，等气过去，咱们一起捡。</p><button class="kopieren" type="button" data-copy="棋盘翻了，你气坏了。先不下了，等气过去，咱们一起捡。" data-done="复制好了" hidden>复制</button></div><div class="zeile"><p lang="de">Oh, alles durcheinander. Du bist richtig wütend. Wir hören jetzt auf, und wenn die Wut weg ist, räumen wir zusammen auf.</p><button class="kopieren" type="button" data-copy="Oh, alles durcheinander. Du bist richtig wütend. Wir hören jetzt auf, und wenn die Wut weg ist, räumen wir zusammen auf." data-done="复制好了" hidden>复制</button></div></div><div class="satz nie"><span class="wer">别这么说</span><div class="zeile"><p lang="zh-Hans">再掀一次，以后别想下了！</p></div><div class="zeile"><p lang="de">Noch einmal, und wir spielen nie wieder!</p></div></div></div>
-<div class="szene" id="traenen"><h4>哭了</h4><div class="satz sag"><span class="wer">说这句</span><div class="zeile"><p lang="zh-Hans">输了是挺难受的。我在这儿。</p><button class="kopieren" type="button" data-copy="输了是挺难受的。我在这儿。" data-done="复制好了" hidden>复制</button></div><div class="zeile"><p lang="de">Verlieren fühlt sich blöd an, oder? Ich bin bei dir.</p><button class="kopieren" type="button" data-copy="Verlieren fühlt sich blöd an, oder? Ich bin bei dir." data-done="复制好了" hidden>复制</button></div></div><div class="satz nie"><span class="wer">别这么说</span><div class="zeile"><p lang="zh-Hans">别当爱哭鬼！</p></div><div class="zeile"><p lang="de">Sei keine Heulsuse!</p></div></div></div>
-<div class="szene" id="schluss"><h4>“我不玩了！”</h4><div class="satz sag"><span class="wer">说这句</span><div class="zeile"><p lang="zh-Hans">好，今天不下了。哪天想下，叫我。</p><button class="kopieren" type="button" data-copy="好，今天不下了。哪天想下，叫我。" data-done="复制好了" hidden>复制</button></div><div class="zeile"><p lang="de">Okay, für heute ist Schluss. Wenn du wieder Lust hast, sag Bescheid.</p><button class="kopieren" type="button" data-copy="Okay, für heute ist Schluss. Wenn du wieder Lust hast, sag Bescheid." data-done="复制好了" hidden>复制</button></div></div><div class="satz nie"><span class="wer">别这么说</span><div class="zeile"><p lang="zh-Hans">输不起就别玩！</p></div><div class="zeile"><p lang="de">Wer nicht verlieren kann, soll gar nicht erst spielen!</p></div></div></div>
-<div class="szene" id="schummeln"><h4>偷偷挪了子</h4><div class="satz sag"><span class="wer">说这句</span><div class="zeile"><p lang="zh-Hans">这颗子刚才在那儿。很想赢，是吧？咱们照规矩下，要不重新来一盘？</p><button class="kopieren" type="button" data-copy="这颗子刚才在那儿。很想赢，是吧？咱们照规矩下，要不重新来一盘？" data-done="复制好了" hidden>复制</button></div><div class="zeile"><p lang="de">Der Stein lag eben noch da drüben. Du willst gern gewinnen, oder? Wir spielen nach den Regeln. Oder fangen wir neu an?</p><button class="kopieren" type="button" data-copy="Der Stein lag eben noch da drüben. Du willst gern gewinnen, oder? Wir spielen nach den Regeln. Oder fangen wir neu an?" data-done="复制好了" hidden>复制</button></div></div><div class="satz nie"><span class="wer">别这么说</span><div class="zeile"><p lang="zh-Hans">你这个小赖皮！</p></div><div class="zeile"><p lang="de">Du Schummler!</p></div></div><p class="klein">美国儿科学会说：游戏或功课超出孩子应付得来的难度时，孩子容易作弊或自定规则；为这种事罚得过重，很少管用。长期作弊，或者在学校被当成爱作弊的孩子，可能需要更多帮助，比如找心理咨询师或儿童指导门诊。<br><a class="quelle" href="https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Competition-and-Cheating.aspx" rel="noopener noreferrer">美国儿科学会：比赛与作弊（英文）</a></p><p class="klein eigen">我们的建议（不是儿科学会说的）：围棋太难，就换小棋盘，只下吃子。</p></div>
-<div class="szene" id="danach"><h4>气过去以后，只问一句：</h4><div class="satz sag"><span class="wer">说这句</span><div class="zeile"><p lang="zh-Hans">刚才哪一步，最让你气？</p><button class="kopieren" type="button" data-copy="刚才哪一步，最让你气？" data-done="复制好了" hidden>复制</button></div><div class="zeile"><p lang="de">Welcher Zug hat dich am meisten geärgert?</p><button class="kopieren" type="button" data-copy="Welcher Zug hat dich am meisten geärgert?" data-done="复制好了" hidden>复制</button></div></div></div>
-<p class="intro">想让孩子赢得到，不用偷偷放水：围棋本来就有“让子”，大大方方让孩子先摆两颗，然后大人下第一手。</p>
-<p class="klein">这几句是我们写的，照的是那家研究所两页建议：认下孩子的气，别笑话，别靠罚来改，气过了再聊。页上还点名让大人尽量别说“Reiß dich doch zusammen!”（忍住，别这样）和“Sei keine Heulsuse!”（别当爱哭鬼）。</p>
-<p><a class="quelle" href="https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/starke-gefuehle/" rel="noopener noreferrer">BIÖG：陪孩子对付情绪（德文）</a> · <a class="quelle" href="https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/trotzverhalten/" rel="noopener noreferrer">BIÖG：孩子发脾气（德文）</a></p>
-
-<h3 id="weiter">3. 想接着学，先别花钱</h3>
-<ol class="liste"><li>先把公开版第一章下完。</li><li>画一张小棋盘，用硬币和豆子下吃子棋（下面就有）。</li><li>想看教程：网页《互动围棋之路》，有中文，一步一步点着学。<br><a class="quelle" href="https://way-to-go.gitlab.io/zh-CN/" rel="noopener noreferrer">互动围棋之路</a></li><li>想跟电脑下：COSUMI，从 5×5 下起，页面底下能换中文。<br><a class="quelle" href="https://www.cosumi.net/en/" rel="noopener noreferrer">COSUMI</a></li><li>想找真人下：德国围棋协会（DGoB）列着各城市的下棋点，有些专门欢迎孩子。<br><a class="quelle" href="https://www.dgob.de/spielen/spielabendliste/" rel="noopener noreferrer">下棋点清单（德文）</a></li><li>18 岁以下还能攒积分打 Kids- und Teenspokal。<br><a class="quelle" href="https://www.dgob.de/wettbewerbe/jugendturniere/kids-und-teenspokal/" rel="noopener noreferrer">协会的青少年杯（德文）</a></li></ol>
-<p class="intro"><b>别定计划表。一次十分钟，孩子说不想下，就收。</b></p>
-<div class="zahlen"><h4>老人教的和德国棋社的数法不一样</h4><p>在中国学棋的长辈，多半按中国规则“数子”；德国的下棋点和比赛，基本用日本规则“数目”。绝大多数对局，两种数法最多差一目，输赢一般不变。别为这个吵。</p><ul><li><a class="quelle" href="https://www.dgob.de/was-ist-go/regeln/japanische-regeln/" rel="noopener noreferrer">DGoB：日本规则（德文）</a></li><li><a class="quelle" href="https://www.dgob.de/was-ist-go/regeln/" rel="noopener noreferrer">DGoB：三套规则（德文）</a></li><li><a class="quelle" href="https://senseis.xmp.net/?Scoring" rel="noopener noreferrer">两种数法的差别（英文）</a></li></ul></div>
-</section>
-
-<section class="papier" id="papier">
-<h2>纸上吃子棋</h2>
-<ul class="chips"><li>5 岁起</li><li>一盘几分钟</li><li>不用屏幕和声音</li></ul>
-<p class="klein">屏幕关掉，纸和硬币就能下。想先试一盘，点下面的棋盘：两个人轮流点。</p>
-<div class="spielfeld" data-spiel="{&quot;brett&quot;:&quot;吃子棋盘，5 乘 5 个交叉点&quot;,&quot;leer&quot;:&quot;空点&quot;,&quot;schwarz&quot;:&quot;黑子&quot;,&quot;weiss&quot;:&quot;白子&quot;,&quot;zug&quot;:&quot;轮到{wer}&quot;,&quot;gewonnen&quot;:&quot;{wer}吃到了！{wer}赢&quot;,&quot;selbst&quot;:&quot;放在这儿一放下就没气了，换一个地方&quot;,&quot;gefahr&quot;:&quot;小心：有一块棋只剩一口气&quot;,&quot;voll&quot;:&quot;下满了，谁也没吃到，算平局&quot;,&quot;neu&quot;:&quot;再来一盘&quot;,&quot;ort&quot;:&quot;第 {y} 排第 {x} 个&quot;}"><svg class="brettpapier" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M10 10H90M10 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/><path d="M10 30H90M30 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/><path d="M10 50H90M50 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/><path d="M10 70H90M70 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/><path d="M10 90H90M90 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/><circle cx="50" cy="50" r="8.6" fill="#22303a"/><circle cx="70" cy="50" r="8.6" fill="#fff" stroke="#3f4f5a" stroke-width=".8"/><circle cx="50" cy="30" r="3.4" fill="#1f6051"/><circle cx="50" cy="70" r="3.4" fill="#1f6051"/><circle cx="30" cy="50" r="3.4" fill="#1f6051"/></svg><p class="stand" role="status" aria-live="polite"></p><button class="knopf leise neu" type="button" hidden></button></div>
-<ol class="regeln"><li>画 5 条横线、5 条竖线（或直接用这一张）。</li><li>两个人各拿一种东西当棋子：硬币对豆子。</li><li>轮流把一颗放在线的交叉点上，放下就不挪了。</li><li>一颗子上下左右挨着的空点，是它的“气”；连在一起的子共用气。气全被对方占住，就拿走。</li><li>谁先吃到一颗，谁赢。</li><li>让孩子先下。</li><li>不许下在一放下就没气、又吃不到对方的地方。</li></ol>
-<p class="alter"><b>按年纪换一换</b> 4 岁上下：先不下棋，摆一颗子，让孩子数它旁边有几个空点。5、6 岁：5 条线的吃子棋。再大一点：画 9 条线，谁先吃到 3 颗谁赢。两个孩子加一个大人：两个孩子对下，大人当裁判；小的那个只管数气、收子。</p>
-<button class="knopf leise" type="button" data-print hidden>打印这一张（中德双语）</button>
-<div class="bogen-druck"><svg class="brettpapier" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M10 10H90M10 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/><path d="M10 30H90M30 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/><path d="M10 50H90M50 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/><path d="M10 70H90M70 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/><path d="M10 90H90M90 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/></svg><div lang="zh-Hans"><h2>纸上吃子棋</h2><ol class="regeln"><li>画 5 条横线、5 条竖线（或直接用这一张）。</li><li>两个人各拿一种东西当棋子：硬币对豆子。</li><li>轮流把一颗放在线的交叉点上，放下就不挪了。</li><li>一颗子上下左右挨着的空点，是它的“气”；连在一起的子共用气。气全被对方占住，就拿走。</li><li>谁先吃到一颗，谁赢。</li><li>让孩子先下。</li><li>不许下在一放下就没气、又吃不到对方的地方。</li></ol><p class="achtung-druck">家里有爱往嘴里塞东西的小的：硬币、豆子别让他够到，比乒乓球小的东西都可能呛住他。 孩子噎住、喘不上气：立刻拨打 112（在中国：120）。还能用力咳：让他咳，盯着。咳不出、哭不出声：打 112，同时动手。</p></div><div lang="de"><h2>Steine fangen auf Papier</h2><ol class="regeln"><li>Fünf Linien quer, fünf längs (oder dieses Blatt nehmen).</li><li>Jede Seite nimmt eine Sorte: Münzen gegen Bohnen.</li><li>Abwechselnd einen Stein auf eine Kreuzung legen. Er bleibt dort liegen.</li><li>Die freien Punkte direkt daneben (oben, unten, links, rechts) sind seine „Freiheiten“; verbundene Steine teilen sie sich. Sind alle vom Gegner besetzt, kommt der Stein weg.</li><li>Wer zuerst einen Stein fängt, gewinnt.</li><li>Das Kind fängt an.</li><li>Verboten: dorthin legen, wo der eigene Stein sofort keine Freiheit hätte und auch nichts fängt.</li></ol><p class="achtung-druck">Kleines Kind, das alles in den Mund nimmt? Münzen und Bohnen weg: Alles kleiner als ein Tischtennisball kann gefährlich sein. Euer Kind hat sich verschluckt und bekommt keine Luft: sofort die 112 rufen (in China: 120). Kann es noch kräftig husten: husten lassen, beobachten. Kein Husten, kein Ton: 112 rufen und handeln.</p></div></div>
-</section>
-
-<section class="rad" id="rad">
-<h2>谁先说？</h2>
-<ul class="chips"><li>一家人一起</li><li>半分钟</li></ul>
+<h2>今晚就这十分钟</h2>
+<p class="unter">4 到 8 岁 · 一张纸、几枚硬币，不用屏幕。</p>
+<ol class="zwei">
+<li id="papier"><b>8 分钟</b><p>画一张小棋盘，硬币对豆子下吃子棋。开局前跟孩子说一句：“把我一颗子的上下左右都堵住，就能拿走它；谁先拿到一颗谁赢。”</p>
+<p class="beisein">3 岁以下别碰硬币豆子，大人在旁边看着。</p><details class="verschluckt"><summary>噎住了怎么办</summary><div><p>家里有爱往嘴里塞东西的小的：硬币、豆子别让他够到，比乒乓球小的东西都可能呛住他。 <a href="https://www.kindersicherheit.de/kindersicherheit/unfallarten/ersticken" rel="noopener noreferrer">德国儿童安全工作组（德文）</a></p><p>孩子噎住、喘不上气：立刻拨打 <a class="tel" href="tel:112">112</a>（在中国：120）。还能用力咳：让他咳，盯着。咳不出、哭不出声：打 <a class="tel" href="tel:112">112</a>，同时动手。</p><a href="../szenen/essen/">怎么急救：看吃饭那一题的安全盒</a></div></details>
+<div class="reihe"><button class="knopf" type="button" data-print hidden>打印这一张（中德双语）</button><a class="weiter" href="#regeln">规则全文</a></div></li>
+<li><b>2 分钟</b><p>收棋以后，一人说一件今天最好玩的事。</p>
+<details class="rad" id="rad"><summary><h3>谁先说？<wbr>转一下</h3></summary>
 <p class="klein">转到谁，谁先说一件今天最好玩的事。名字只存在这台手机上，不上传。</p>
 <div class="radspiel" data-rad="{&quot;titel&quot;:&quot;谁先说？&quot;,&quot;chips&quot;:[&quot;一家人一起&quot;,&quot;半分钟&quot;],&quot;hinweis&quot;:&quot;转到谁，谁先说一件今天最好玩的事。名字只存在这台手机上，不上传。&quot;,&quot;drehen&quot;:&quot;转！&quot;,&quot;satz&quot;:&quot;{wer}先说：今天最好玩的一件事是什么？&quot;,&quot;namen&quot;:&quot;家里人的名字&quot;,&quot;dazu&quot;:&quot;加一个人&quot;,&quot;leeren&quot;:&quot;清掉名字&quot;,&quot;wenig&quot;:&quot;至少填两个名字&quot;,&quot;person&quot;:&quot;第 {n} 个人&quot;,&quot;standard&quot;:[&quot;妈妈&quot;,&quot;爸爸&quot;,&quot;宝宝&quot;]}" hidden></div>
+</details></li>
+</ol>
+</section>
+
+<div class="unten-zwei">
+<section class="eltern" id="eltern">
+<h2>给爸妈，<wbr>点开看</h2>
+<div class="eintraege">
+<details class="eintrag" id="verlieren"><summary><h3>一输就哭、<wbr>就掀棋盘？</h3><span>输了棋怎么说：中德双语，点一下就复制</span></summary><div class="innen">
+<p>输了就气、就哭，这个年纪很常见。德国联邦公共卫生研究所的育儿页写：四岁的孩子，失望起来还会气得天翻地覆。 <a class="quelle" href="https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/emotionale-entwicklung/" rel="noopener noreferrer">BIÖG：孩子的情绪发展（德文）</a></p>
+<div class="sicher"><b>气头上先顾安全</b><p>气得打人、扔硬东西：先把人和硬东西分开，守着孩子，等这阵过去。大人自己快忍不住动手：先停下，走开一步。</p><p>有人受伤：打 <a class="tel" href="tel:112">112</a>。</p><p>德国的求助电话，匿名、免费：Telefonseelsorge 全天有人接，<a class="tel" href="tel:08001110111">0800 111 0 111</a> 或 <a class="tel" href="tel:08001110222">0800 111 0 222</a>；还有家长热线 Elterntelefon，<a class="tel" href="tel:08001110550">0800 111 0 550</a>（周一、三、五 9–17 点，周二、四 9–19 点）。</p></div>
+<p>正在气头上，什么话都听不进：少说，在旁边等，等能听进话了再用下面的句子。</p>
+<div class="szene" id="umgeworfen"><h4>棋盘掀了</h4><div class="satz sag"><span class="wer">说这句</span><div class="zeile"><p lang="zh-Hans">棋盘翻了，你气坏了。先不下了，等气过去，咱们一起捡。</p><button class="kopieren" type="button" data-copy="棋盘翻了，你气坏了。先不下了，等气过去，咱们一起捡。" data-done="复制好了" hidden>复制</button></div><div class="zeile"><p lang="de">Oh, alles durcheinander. Du bist richtig wütend. Wir hören jetzt auf, und wenn die Wut weg ist, räumen wir zusammen auf.</p><button class="kopieren" type="button" data-copy="Oh, alles durcheinander. Du bist richtig wütend. Wir hören jetzt auf, und wenn die Wut weg ist, räumen wir zusammen auf." data-done="复制好了" hidden>复制</button></div></div><div class="satz nie"><span class="wer">别这么说</span><div class="zeile"><p lang="zh-Hans">再掀一次，以后别想下了！</p></div><div class="zeile"><p lang="de">Noch einmal, und wir spielen nie wieder!</p></div></div></div>
+<div class="szene" id="traenen"><h4>哭了</h4><div class="satz sag"><span class="wer">说这句</span><div class="zeile"><p lang="zh-Hans">输了是挺难受的。我在这儿。</p><button class="kopieren" type="button" data-copy="输了是挺难受的。我在这儿。" data-done="复制好了" hidden>复制</button></div><div class="zeile"><p lang="de">Verlieren fühlt sich blöd an, oder? Ich bin bei dir.</p><button class="kopieren" type="button" data-copy="Verlieren fühlt sich blöd an, oder? Ich bin bei dir." data-done="复制好了" hidden>复制</button></div></div><div class="satz nie"><span class="wer">别这么说</span><div class="zeile"><p lang="zh-Hans">别当爱哭鬼！</p></div><div class="zeile"><p lang="de">Sei keine Heulsuse!</p></div></div></div>
+<div class="szene" id="schluss"><h4>“我不玩了！”</h4><div class="satz sag"><span class="wer">说这句</span><div class="zeile"><p lang="zh-Hans">好，今天不下了。哪天想下，叫我。</p><button class="kopieren" type="button" data-copy="好，今天不下了。哪天想下，叫我。" data-done="复制好了" hidden>复制</button></div><div class="zeile"><p lang="de">Okay, für heute ist Schluss. Wenn du wieder Lust hast, sag Bescheid.</p><button class="kopieren" type="button" data-copy="Okay, für heute ist Schluss. Wenn du wieder Lust hast, sag Bescheid." data-done="复制好了" hidden>复制</button></div></div><div class="satz nie"><span class="wer">别这么说</span><div class="zeile"><p lang="zh-Hans">输不起就别玩！</p></div><div class="zeile"><p lang="de">Wer nicht verlieren kann, soll gar nicht erst spielen!</p></div></div></div>
+<div class="szene" id="schummeln"><h4>偷偷挪了子</h4><div class="satz sag"><span class="wer">说这句</span><div class="zeile"><p lang="zh-Hans">这颗子刚才在那儿。很想赢，是吧？咱们照规矩下，要不重新来一盘？</p><button class="kopieren" type="button" data-copy="这颗子刚才在那儿。很想赢，是吧？咱们照规矩下，要不重新来一盘？" data-done="复制好了" hidden>复制</button></div><div class="zeile"><p lang="de">Der Stein lag eben noch da drüben. Du willst gern gewinnen, oder? Wir spielen nach den Regeln. Oder fangen wir neu an?</p><button class="kopieren" type="button" data-copy="Der Stein lag eben noch da drüben. Du willst gern gewinnen, oder? Wir spielen nach den Regeln. Oder fangen wir neu an?" data-done="复制好了" hidden>复制</button></div></div><div class="satz nie"><span class="wer">别这么说</span><div class="zeile"><p lang="zh-Hans">你这个小赖皮！</p></div><div class="zeile"><p lang="de">Du Schummler!</p></div></div><p class="klein">美国儿科学会说：游戏或功课超出孩子应付得来的难度时，孩子容易作弊或自定规则；为这种事罚得过重，很少管用。长期作弊，或者在学校被当成爱作弊的孩子，可能需要更多帮助，比如找心理咨询师或儿童指导门诊。<br><a class="quelle" href="https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Competition-and-Cheating.aspx" rel="noopener noreferrer">美国儿科学会：比赛与作弊（英文）</a></p><p class="klein">我们的建议（不是儿科学会说的）：围棋太难，就换小棋盘，只下吃子。</p></div>
+<div class="szene" id="danach"><h4>气过去以后，只问一句：</h4><div class="satz sag"><span class="wer">说这句</span><div class="zeile"><p lang="zh-Hans">刚才哪一步，最让你气？</p><button class="kopieren" type="button" data-copy="刚才哪一步，最让你气？" data-done="复制好了" hidden>复制</button></div><div class="zeile"><p lang="de">Welcher Zug hat dich am meisten geärgert?</p><button class="kopieren" type="button" data-copy="Welcher Zug hat dich am meisten geärgert?" data-done="复制好了" hidden>复制</button></div></div></div>
+<p>想让孩子赢得到，不用偷偷放水：围棋本来就有“让子”，大大方方让孩子先摆两颗，然后大人下第一手。</p>
+<p class="klein">这几句是我们写的，照的是那家研究所两页建议：认下孩子的气，别笑话，别靠罚来改，气过了再聊。页上还点名让大人尽量别说“Reiß dich doch zusammen!”（忍住，别这样）和“Sei keine Heulsuse!”（别当爱哭鬼）。</p>
+<p><a class="quelle" href="https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/starke-gefuehle/" rel="noopener noreferrer">BIÖG：陪孩子对付情绪（德文）</a><br><a class="quelle" href="https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/trotzverhalten/" rel="noopener noreferrer">BIÖG：孩子发脾气（德文）</a></p>
+</div></details>
+<details class="eintrag" id="lernt"><summary><h3>下棋能让成绩变好吗？</h3><span>这盘棋练什么，三项研究怎么说</span></summary><div class="innen">
+<h4>下围棋能让成绩变好吗？<wbr>我们没查到能这么说的研究。</h4>
+<p>国际象棋做过大实验：英国 4000 多个五年级学生（9 到 10 岁）按学校抽签分组，学棋那组的数学、阅读、科学成绩，看不出更好。<br><a class="quelle" href="https://discovery.ucl.ac.uk/id/eprint/1556447/" rel="noopener noreferrer">论文摘要（英文）</a></p>
+<p>围棋和数学成绩，查到一个小实验：意大利 52 个四年级学生（9 岁左右），三个班抽签分成学国际象棋、学围棋、照常上课。棋课 15 小时，占的是数学和科学课。结束时做数学题，围棋班没有比照常上课的班好，反而低一些（按开课前成绩校正后平均 1.63 分对 2.60 分，用更严的算法，这个差距只算勉强）。局限：一组只有一个班，时间短，棋课顶掉了数学课。说明不了围棋伤数学，也看不出它帮数学。<br><a class="quelle" href="https://researchonline.lse.ac.uk/id/eprint/102187/" rel="noopener noreferrer">这项实验的公开全文（英文）</a></p>
+<p>另一项小研究看注意力：34 个 7 到 12 岁的孩子（17 个有多动症）学了 16 周围棋，每周五天、每天两小时。有多动症的孩子，注意力评分和一项注意力测验变好了；记数字的测验两组都进步了。两组都学了棋，没有不学棋的对照组，说明不了是棋的功劳。<br><a class="quelle" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4023088/" rel="noopener noreferrer">研究全文（英文）</a></p>
+<p><b>所以：下棋图的是好玩、在一起。别拿它当补习班。</b></p>
+<h4>这盘棋练什么</h4>
+<ul class="punkte"><li><b>先看再动手</b>第一章让孩子先数清一颗子有几口“气”（它旁边的空点），再动手。棋盘上看得见。</li><li><b>输了还能再来</b>一盘小棋很短，想再来马上能开；不想来，也可以不来。</li><li><b>替对方想一步</b>对方落一子，就得想：这一步要吃我哪颗？不看对方，子就被提走了。</li></ul>
+<p>哈佛大学儿童发展中心给 5 到 7 岁孩子的活动指南说：带点策略的棋类游戏，给孩子练习的机会：把计划记在脑子里好几步，再照对方的走法改主意。这是专家建议，不是实验结果。<br><a class="quelle" href="https://developingchild.harvard.edu/resources/handouts-tools/activities-guide-enhancing-and-practicing-executive-function-skills/" rel="noopener noreferrer">哈佛中心的活动指南（英文）</a></p>
+</div></details>
+<details class="eintrag" id="weiter"><summary><h3>想接着学？<wbr>先别花钱</h3><span>教程、电脑对手、各城市的下棋点</span></summary><div class="innen">
+<ol class="punkte"><li>先把公开版第一章下完。</li><li>画一张小棋盘，用硬币和豆子下吃子棋（规则在这一页）。</li><li>想看教程：网页《互动围棋之路》，有中文，一步一步点着学。<br><a class="quelle" href="https://way-to-go.gitlab.io/zh-CN/" rel="noopener noreferrer">互动围棋之路</a></li><li>想跟电脑下：COSUMI，从 5×5 下起，页面底下能换中文。<br><a class="quelle" href="https://www.cosumi.net/en/" rel="noopener noreferrer">COSUMI</a></li><li>想找真人下：德国围棋协会（DGoB）列着各城市的下棋点，有些专门欢迎孩子。<br><a class="quelle" href="https://www.dgob.de/spielen/spielabendliste/" rel="noopener noreferrer">下棋点清单（德文）</a></li><li>18 岁以下还能攒积分打 Kids- und Teenspokal。<br><a class="quelle" href="https://www.dgob.de/wettbewerbe/jugendturniere/kids-und-teenspokal/" rel="noopener noreferrer">协会的青少年杯（德文）</a></li></ol>
+<p><b>别定计划表。一次十分钟，孩子说不想下，就收。</b></p>
+<h4>老人教的和德国棋社的数法不一样</h4><p>在中国学棋的长辈，多半按中国规则“数子”；德国的下棋点和比赛，基本用日本规则“数目”。绝大多数对局，两种数法最多差一目，输赢一般不变。别为这个吵。</p><p><a class="quelle" href="https://www.dgob.de/was-ist-go/regeln/japanische-regeln/" rel="noopener noreferrer">DGoB：日本规则（德文）</a><br><a class="quelle" href="https://www.dgob.de/was-ist-go/regeln/" rel="noopener noreferrer">DGoB：三套规则（德文）</a><br><a class="quelle" href="https://senseis.xmp.net/?Scoring" rel="noopener noreferrer">两种数法的差别（英文）</a></p>
+</div></details>
+<details class="eintrag" id="alter"><summary><h3>孩子才 4 岁？<wbr>先数空点</h3><span>按年纪换一换，两个孩子也能玩</span></summary><div class="innen">
+<ul class="punkte"><li><b>4 岁上下</b>先不下棋，摆一颗子，让孩子数它旁边有几个空点。</li><li><b>5、6 岁</b>5 条线的吃子棋。</li><li><b>再大一点</b>画 9 条线，谁先吃到 3 颗谁赢。</li><li><b>两个孩子加一个大人</b>两个孩子对下，大人当裁判；小的那个只管数气、收子。</li></ul>
+</div></details>
+<details class="eintrag" id="regeln"><summary><h3>规则全文，<wbr>就七条</h3><span>“气”是什么，哪里不许下</span></summary><div class="innen">
+<ol class="regeln"><li>画 5 条横线、5 条竖线（或直接用这一张）。</li><li>两个人各拿一种东西当棋子：硬币对豆子。</li><li>轮流把一颗放在线的交叉点上，放下就不挪了。</li><li>一颗子上下左右挨着的空点，是它的“气”；连在一起的子共用气。气全被对方占住，就拿走。</li><li>谁先吃到一颗，谁赢。</li><li>让孩子先下。</li><li>不许下在一放下就没气、又吃不到对方的地方。</li></ol>
+</div></details>
+<details class="eintrag" id="abenteuer"><summary><h3>棋子大冒险，<wbr>第一章学什么？</h3><span>五小关，中文、德语、英语都有人讲</span></summary><div class="innen">
+<ul class="chips"><li>4 到 8 岁</li><li>第一章五小关</li><li>要开声音</li></ul>
+<p>学围棋的第一件事：棋子旁边的空点叫“气”，气没了，棋子就要离开棋盘。</p>
+<ol class="regeln"><li>点棋盘中间的绿色大圆「开始」。打开声音，每一步都有人讲给孩子听；让孩子看完这一段，再点「我学会啦」。</li><li>过了一关，等夸奖念完（十秒上下），点「下一关」。</li><li>想让孩子听德语：右上角的「中」点两下，变成「DE」。</li></ol>
+<figure class="brettbild"><img src="../../spiel/bild/qizi-brett.webp" width="600" height="600" loading="lazy" alt="游戏里的棋盘：一颗黑子，旁边亮着三个写着“气”的绿点"><figcaption>第二小关长这样：把黑子周围的“气”一个个点亮。</figcaption></figure>
+<a class="knopf" href="../../spiel/qizi/?lang=zh">去下第一关</a>
+<p class="klein">五小关过完还想学，游戏里有去完整版的链接：会离开本站，要下载的也多得多，里头的「3D 棋境」要 60 多 MB，手机流量不多就别点。</p>
+</div></details>
+<details class="eintrag" id="quellen"><summary><h3>出处，<wbr>一条条都能点</h3><span>哪天看过、读了什么</span></summary><div class="innen">
+<p>出处哪天看过、我们读了什么：这一页的每条链接都在 2026-12-26 打开过。两项围棋小研究读了公开全文的方法和结果，象棋大实验读了摘要（年级在公开稿里核过）。</p>
+<ul class="punkte links"><li><a class="quelle" href="https://developingchild.harvard.edu/resources/handouts-tools/activities-guide-enhancing-and-practicing-executive-function-skills/" rel="noopener noreferrer">哈佛中心的活动指南（英文）</a></li><li><a class="quelle" href="https://discovery.ucl.ac.uk/id/eprint/1556447/" rel="noopener noreferrer">论文摘要（英文）</a></li><li><a class="quelle" href="https://researchonline.lse.ac.uk/id/eprint/102187/" rel="noopener noreferrer">这项实验的公开全文（英文）</a></li><li><a class="quelle" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4023088/" rel="noopener noreferrer">研究全文（英文）</a></li><li><a class="quelle" href="https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/emotionale-entwicklung/" rel="noopener noreferrer">BIÖG：孩子的情绪发展（德文）</a></li><li><a class="quelle" href="https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Competition-and-Cheating.aspx" rel="noopener noreferrer">美国儿科学会：比赛与作弊（英文）</a></li><li><a class="quelle" href="https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/starke-gefuehle/" rel="noopener noreferrer">BIÖG：陪孩子对付情绪（德文）</a></li><li><a class="quelle" href="https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/trotzverhalten/" rel="noopener noreferrer">BIÖG：孩子发脾气（德文）</a></li><li><a class="quelle" href="https://way-to-go.gitlab.io/zh-CN/" rel="noopener noreferrer">互动围棋之路</a></li><li><a class="quelle" href="https://www.cosumi.net/en/" rel="noopener noreferrer">COSUMI</a></li><li><a class="quelle" href="https://www.dgob.de/spielen/spielabendliste/" rel="noopener noreferrer">下棋点清单（德文）</a></li><li><a class="quelle" href="https://www.dgob.de/wettbewerbe/jugendturniere/kids-und-teenspokal/" rel="noopener noreferrer">协会的青少年杯（德文）</a></li><li><a class="quelle" href="https://www.dgob.de/was-ist-go/regeln/japanische-regeln/" rel="noopener noreferrer">DGoB：日本规则（德文）</a></li><li><a class="quelle" href="https://www.dgob.de/was-ist-go/regeln/" rel="noopener noreferrer">DGoB：三套规则（德文）</a></li><li><a class="quelle" href="https://senseis.xmp.net/?Scoring" rel="noopener noreferrer">两种数法的差别（英文）</a></li><li><a class="quelle" href="https://www.kindersicherheit.de/kindersicherheit/unfallarten/ersticken" rel="noopener noreferrer">德国儿童安全工作组（德文）</a></li></ul>
+</div></details>
+</div>
+<div class="senden"><button class="knopf leise" type="button" data-send="../../spiel/" data-text="Zusammen spielen: ein kleines Go-Spiel und eine Welt zum Hineingehen" data-done="链接复制好了，贴给对方就行" hidden>把德文版发给另一半</button></div>
 </section>
 
 <section class="verbunden">
 <h2>和这几页连着</h2>
 <a href="../szenen/bildschirmzeit/">“再看五分钟”吵起来时：换成一起玩十分钟</a><a href="../books/p13/">书架：《你就是孩子最好的玩具》，讲怎么陪孩子对付情绪</a><a href="../books/p09/">书架：《如何说孩子才会听》，话怎么说才听得进</a>
 </section>
-<p class="gelesen">出处哪天看过、我们读了什么：上面每条链接都在 2026-12-26 打开过。两项围棋小研究读了公开全文的方法和结果，象棋大实验读了摘要（年级在公开稿里核过）。</p>
+</div>
+<div class="bogen-druck"><svg class="brettpapier" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M10 10H90M10 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/><path d="M10 30H90M30 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/><path d="M10 50H90M50 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/><path d="M10 70H90M70 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/><path d="M10 90H90M90 10V90" stroke="#3f4f5a" stroke-width=".8" fill="none"/></svg><div lang="zh-Hans"><h2>纸上吃子棋</h2><ol class="regeln"><li>画 5 条横线、5 条竖线（或直接用这一张）。</li><li>两个人各拿一种东西当棋子：硬币对豆子。</li><li>轮流把一颗放在线的交叉点上，放下就不挪了。</li><li>一颗子上下左右挨着的空点，是它的“气”；连在一起的子共用气。气全被对方占住，就拿走。</li><li>谁先吃到一颗，谁赢。</li><li>让孩子先下。</li><li>不许下在一放下就没气、又吃不到对方的地方。</li></ol><p class="achtung-druck">家里有爱往嘴里塞东西的小的：硬币、豆子别让他够到，比乒乓球小的东西都可能呛住他。 孩子噎住、喘不上气：立刻拨打 112（在中国：120）。还能用力咳：让他咳，盯着。咳不出、哭不出声：打 112，同时动手。</p></div><div lang="de"><h2>Steine fangen auf Papier</h2><ol class="regeln"><li>Fünf Linien quer, fünf längs (oder dieses Blatt nehmen).</li><li>Jede Seite nimmt eine Sorte: Münzen gegen Bohnen.</li><li>Abwechselnd einen Stein auf eine Kreuzung legen. Er bleibt dort liegen.</li><li>Die freien Punkte direkt daneben (oben, unten, links, rechts) sind seine „Freiheiten“; verbundene Steine teilen sie sich. Sind alle vom Gegner besetzt, kommt der Stein weg.</li><li>Wer zuerst einen Stein fängt, gewinnt.</li><li>Das Kind fängt an.</li><li>Verboten: dorthin legen, wo der eigene Stein sofort keine Freiheit hätte und auch nichts fängt.</li></ol><p class="achtung-druck">Kleines Kind, das alles in den Mund nimmt? Münzen und Bohnen weg: Alles kleiner als ein Tischtennisball kann gefährlich sein. Euer Kind hat sich verschluckt und bekommt keine Luft: sofort die 112 rufen (in China: 120). Kann es noch kräftig husten: husten lassen, beobachten. Kein Husten, kein Ton: 112 rufen und handeln.</p></div></div>
 </main>
 <footer><div class="w">
 <p class="write"><span>哪里不对、缺了什么？</span><a href="mailto:sun.xiaoxi2039@gmail.com?subject=Parenting%20%E5%8F%8D%E9%A6%88">写信告诉我们</a></p>
-<nav class="links" aria-label="页脚"><a href="../../zh/#szenen">全部44题</a><a href="../../zh/fragen/">问一问</a><a href="../../zh/methodik/">方法</a><a href="../../zh/library/">书架</a><a href="../../zh/spiel/" aria-current="page">和孩子一起玩</a><a href="../../zh/datenschutz/">隐私</a><a href="../../zh/impressum/">站主信息</a></nav>
+<nav class="links" aria-label="页脚"><a href="../../zh/#szenen">全部44题</a><a href="../../zh/fragen/">问一问</a><a href="../../zh/methodik/">方法</a><a href="../../zh/library/">书架</a><a href="../../zh/spiel/" aria-current="page">和孩子一起玩</a><a href="../../zh/datenschutz/">隐私</a><a href="../../zh/impressum/">站主信息</a><a href="../../zh/notfall/">急事一张表</a></nav>
 <p class="fine">对话辅助，不给个案建议。AI 协助撰写，对照官方原页。公开测试版。</p>
 <p class="fine modell">兔子模型用 <a href="https://www.tripo3d.ai/" rel="noopener noreferrer">Tripo（tripo3d.ai）</a> 生成，我们自己改过。</p>
 </div></footer>
